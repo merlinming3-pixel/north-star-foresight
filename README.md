@@ -5,6 +5,8 @@
 **把一个模糊的商业问题,变成一份有依据、可证伪的行业前瞻判断。**
 **Turning a vague business question into evidence-backed, falsifiable industry foresight.**
 
+**中文** · [English](README_en.md) · [🔎 在线证据库 Online evidence libraries](https://merlinming3-pixel.github.io/north-star-foresight/)
+
 [简介](#简介--overview) · [看看结果](#看看结果它推出了什么) · [它怎么工作](#它怎么工作) · [回测](#回测站在过去推未来再和真实结果对账) · [仓库内容](#仓库里有什么) · [快速开始](#快速开始) · [许可](#许可禁止商业使用) · [联系](#联系与讨论)
 
 </div>
@@ -27,6 +29,8 @@ This repository publishes the **full architecture**, **the backtests**, and **fo
 ---
 
 ## 看看结果:它推出了什么
+
+> 🔎 **不用安装就能看**:四份推演的完整证据库已发布成网页 → **[https://merlinming3-pixel.github.io/north-star-foresight](https://merlinming3-pixel.github.io/north-star-foresight/)**。点开任意一个判断,就能看到它依赖哪些格子、哪些证据卡,以及卡片的原文链接与发布日期。
 
 下面四张"未来形态全景"图,分别来自四次完整运行。每一项都是一种新的商业形态,按**潜在规模**和**把握高低**摆放,颜色表示成败判断。
 
