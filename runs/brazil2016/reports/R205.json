@@ -1,0 +1,99 @@
+{
+ "格子结果": {
+  "按需服务平台(零工型)|规模与采用": {
+   "结果": "满足",
+   "说明": "补一手:Uber 众议院听证材料(2016-05,巴西 1 万司机/11 城)与 Uber 新闻室(2015-09,50 万用户);另有 Exame 2016-10(5 万司机/400 万活跃用户),口径冲突已注明。卡 R205-004/005/007/009"
+  },
+  "按需服务平台(零工型)|单位经济": {
+   "结果": "满足",
+   "说明": "一手:圣保罗市政府公告 outorga 平均 R$0.10/公里;二手:Exame 引司机称 Uber 抽 25%(低可信)。卡 R205-002/006"
+  },
+  "按需服务平台(零工型)|制度": {
+   "结果": "满足",
+   "说明": "一手:圣保罗市政令公告(2016-05-10)与 CMUV 第 10 号决议原文(2016-08-30)。卡 R205-001/002/003"
+  },
+  "按需服务平台(零工型)|用户行为": {
+   "结果": "满足",
+   "说明": "Uber 听证材料用户/司机调查(公司自述)、99 委托女性调查、UnB 568 人问卷。卡 R205-008/010/011"
+  },
+  "货运匹配与物流科技|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 CargoX 2016-11-01 职位与收入进度报道(媒体);ANTT RNTRC 一手统计未取得,setcesp.org.br 转载不可达"
+  },
+  "货运匹配与物流科技|单位经济": {
+   "结果": "查无",
+   "说明": "本轮未找到新的价格/抽成/成本一手数据;检索词见列表"
+  },
+  "数字医疗预约|单位经济": {
+   "结果": "部分",
+   "说明": "新增 MacMagazine 2016-06-21 独立来源(R$58–150、专业人员免费注册);仍无一手来源,saudebusiness 相关文章为 2018 年事后资料未收。卡 R205-018"
+  },
+  "在线教育|规模与采用": {
+   "结果": "满足",
+   "说明": "一手:INEP 2015 普查统计说明(大学站转存 PDF)、Kroton 4T16 公告;另 ABMES 汇编。卡 R205-015/016/017"
+  },
+  "在线教育|单位经济": {
+   "结果": "满足",
+   "说明": "一手:Kroton 4T16 公告(EAD 月票价 R$273.80、EAD 经营利润率 69.3%,事后资料证 2016 数据),加已有 R110-006。卡 R205-013/014"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "市级网约车数据治理与保密(OTTC 数据报送、半年度汇总报告)",
+   "来源": "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/resolucao10_2016-tratamento-dados_1482508715.pdf",
+   "发布日期": "2016-08-30"
+  },
+  {
+   "方向": "网约车女性安全与女性司机需求(细分平台机会)",
+   "来源": "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2016/09/pesquisa-diz-que-mulheres-preferem-taxis-dirigidos-por-outras-mulheres.html",
+   "发布日期": "2016-09-23"
+  },
+  {
+   "方向": "EAD 名额供给远超报名、新生下降,远程高教可能出现价格竞争",
+   "来源": "https://prograd.unespar.edu.br/assuntos/graduacao/base-de-dados/arquivos/notas_estatisticas_censo_superior_2015.pdf",
+   "发布日期": "2016-10(推断)"
+  }
+ ],
+ "检索词": [
+  "Censo da Educação Superior 2015 INEP matrículas educação a distância",
+  "Censo EAD.BR 2015 ABED relatório pdf mensalidade",
+  "prefeitura São Paulo decreto regulamenta aplicativos transporte individual 2016",
+  "Uber Brasil motoristas parceiros usuários 2016 números newsroom",
+  "CargoX Goldman Sachs press release 2016 caminhoneiros",
+  "Kroton 3T16 release de resultados ticket médio EAD alunos",
+  "Kroton Educacional resultados 3º trimestre 2016 EAD tíquete médio receita líquida",
+  "\"Consulta do Bem\" consultas preço clínicas parceiras 2016",
+  "pesquisa usuários aplicativos transporte Uber 2016 motivo uso preço segurança",
+  "ANTT registro transportadores autônomos de cargas frota caminhões 2016",
+  "RNTRC ANTT número de veículos registrados autônomos empresas 2016",
+  "Uber newsroom Brasil 2016 cidades motoristas parceiros anúncio"
+ ],
+ "检索词来源说明": "Kroton、ANTT 取自 cards_all.json 已有卡;RNTRC 取自第 10 次检索结果标题;Consulta do Bem、CargoX、Uber、ABED、INEP 取自任务单已有卡;'Resolução 10'、'Decreto 56.981/2016' 仅出现在打开的原文中,未用作检索词",
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "setcesp.org.br(两篇 ANTT RNTRC 转载均失败)",
+  "monitormercantil.com.br(Kroton 3T16 报道)",
+  "abmes.org.br/blog(不在允许列表)"
+ ],
+ "未收录": [
+  "Uber 新闻室 Resolução 16(2017-12,事后且内容为 2017 事件)",
+  "saudebusiness 2018 Consulta do Bem 文章(事后)",
+  "mundologistica 2026 RNTRC 数据(事后且数据日期不明)",
+  "Kroton 2017 可持续发展报告(2017 数据)"
+ ],
+ "回显参数": {
+  "问题": "站在 2016 年 12 月 31 日……巴西会出现哪些新的商业形态?",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R205.jsonl",
+  "id起始": "R205-001"
+ },
+ "违规自报": "Kroton 4T16 公告发布月(2017-03)为按季报惯例推断,非原文所载;INEP 统计说明发布月据检索结果中 2016-10 报道推断。无其他已知违规。"
+}

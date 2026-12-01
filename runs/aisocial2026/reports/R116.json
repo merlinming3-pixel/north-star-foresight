@@ -1,0 +1,79 @@
+{
+ "格子结果": {
+  "社交电商与带货|主要玩家与格局": "部分:有 eMarketer 转述的 TikTok Shop 近 20% 及其余主要为 Facebook Marketplace、Instagram,但无一手份额,原报告 403",
+  "社交电商与带货|制度": "部分:FTC《消费者评论规则》警告信(一手)覆盖评价与社交影响力指标;未找到专门针对带货红人披露的新条款",
+  "社交电商与带货|参照国对应": "满足:新华网转述白皮书(直播电商 GMV 超 5 万亿)、统计局网上零售数据、《直播电商监督管理办法》",
+  "社交与创作者广告(含 AI 生成广告素材)|制度": "部分:FTC 规则(一手)与纽约州合成表演者法(律所转述,未读法条);联邦层面无 AI 广告素材专门规则",
+  "社交与创作者广告(含 AI 生成广告素材)|参照国对应": "部分:AI 生成合成内容标识办法(网信办官网 403,只见摘要)与直播电商办法对 AI 人物的标识要求",
+  "AI 对话入口与 AI 搜索(含对话内广告与 AI 购物助手)|制度": "部分:OpenAI 广告规则(官网 403,摘要)与 FTC 6(b) 调查等,均为摘要级;未发现专门联邦规则",
+  "AI 对话入口与 AI 搜索(含对话内广告与 AI 购物助手)|参照国对应": "部分:豆包接抖音商城、千问接淘宝(钛媒体原文),AI 原生 App 月活近 5 亿(摘要)"
+ },
+ "新方向": [
+  {
+   "方向": "美国州级 AI 披露立法(纽约合成表演者法已生效,加州聊天机器人披露法案 AB 1609 状态待核)",
+   "来源": "https://www.cooley.com/news/insight/2026/2026-01-29-new-york-enacts-synthetic-performer-disclosure-law-for-advertisements-including-those-using-generative-ai",
+   "发布日期": "2026-01-29"
+  },
+  {
+   "方向": "AI 对话入口的交易抽佣路线(对比广告路线)",
+   "来源": "https://www.huxiu.com/article/4885978.html",
+   "发布日期": "2026(页面打不开,日期待核)"
+  }
+ ],
+ "检索词": [
+  "TikTok Shop US market share social commerce 2026 eMarketer",
+  "FTC rule fake reviews testimonials influencer disclosure endorsement guides enforcement 2026",
+  "中国 直播电商 市场规模 2025 抖音 快手 淘宝直播 GMV 国家统计局 网上零售",
+  "ftc.gov consumer review rule warning letters ten companies December 2025 press release",
+  "AI chatbot advertising disclosure regulation FTC ChatGPT ads sponsored responses 2026",
+  "人工智能生成合成内容标识办法 2025年9月1日施行 国家网信办 平台 标识 抖音 小红书",
+  "OpenAI announces testing ads in ChatGPT Free and Go tiers openai.com",
+  "豆包 夸克 AI搜索 广告 商业化 AI购物助手 淘宝 千问 2026 日活 电商",
+  "New York synthetic performer disclosure law advertisements signed AI-generated ads effective June 2026",
+  "网络直播营销管理办法 电子商务法 直播电商 监管 2025 修订 市场监管总局 虚拟主播 AI数字人带货 规定"
+ ],
+ "具名词出处": [
+  {
+   "词": "TikTok Shop",
+   "出处": "记忆(任务单未列;搜索词自拟)"
+  },
+  {
+   "词": "eMarketer",
+   "出处": "记忆"
+  },
+  {
+   "词": "FTC / 消费者评论规则 / 代言指南",
+   "出处": "记忆"
+  },
+  {
+   "词": "ChatGPT / OpenAI",
+   "出处": "记忆"
+  },
+  {
+   "词": "豆包 夸克 千问 淘宝 抖音 快手 淘宝直播",
+   "出处": "记忆"
+  },
+  {
+   "词": "纽约 合成表演者",
+   "出处": "记忆"
+  },
+  {
+   "词": "人工智能生成合成内容标识办法",
+   "出处": "记忆"
+  },
+  {
+   "词": "2025年9月1日",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 10,
+ "未用满说明": "用 10 次(未满 12 次):已达多数格子 1 个一手或接近,剩余预算有限且多数一手站点(eMarketer、OpenAI、网信办)拒绝程序访问。不可达:emarketer.com、openai.com、cac.gov.cn、arnoldporter.com、eweek.com 返回 403;huxiu.com 500。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

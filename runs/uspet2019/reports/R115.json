@@ -1,0 +1,80 @@
+{
+ "格子结果": {
+  "兽医费用分期与支付金融|规模与采用": "查无:截止日前未找到用户数、交易额;仅见搜索摘要提到 CareCredit 兽医合作诊所数(未打开原文,日期不明)",
+  "兽医费用分期与支付金融|单位经济": "查无:未找到价格、利率、抽成的截止日前一手数字(Synchrony 新闻稿打不开/403)",
+  "兽医费用分期与支付金融|用户行为": "查无:截止日前未找到相关调查,所得均为 2022 年以后研究",
+  "宠物美容|主要玩家与格局": "部分:仅 Woof Gang Bakery 公司自述(卡 R115-002),无份额排名",
+  "宠物美容|制度": "查无:美国无美容专门法规线索,未找到州级美容业法规;未查到相关条文",
+  "宠物寄养、宠物酒店与日托|主要玩家与格局": "部分:Camp Bow Wow、Dogtopia 公司自述门店数与收入(卡 R115-003、005),无独立份额数据",
+  "宠物寄养、宠物酒店与日托|制度": "满足:爱荷华、缅因州执照条款(官方)及英国 2018 条例(官方),卡 R115-007、008、009",
+  "宠物训练|规模与采用": "部分:仅 APPA 含训练的服务大类合计 61.1 亿美元,下降 0.8%(卡 R115-006)",
+  "宠物训练|单位经济": "查无:未找到截止日前价格或成本数字",
+  "宠物训练|用户行为": "查无:所见调查均为 2021 年以后或日期不明",
+  "宠物训练|参照国对应": "查无:英国训练业无法定监管(来自检索摘要,未打开可核对原文);未找到截止日前规模或模式资料"
+ },
+ "新方向": [
+  {
+   "方向": "宠物日托/寄养品牌加盟连锁化(以及在兽医医院旁设店)",
+   "来源": "https://www.franchising.com/news/20190411_camp_bow_wow_strengthens_position_as_leader_in_pet.html",
+   "发布日期": "2019-04-11"
+  },
+  {
+   "方向": "美容业加盟连锁与零售+美容+健康诊所组合",
+   "来源": "https://globalpetindustry.com/article/woof-gang-bakery-us/",
+   "发布日期": "2019-01-17"
+  }
+ ],
+ "检索词": [
+  "veterinary bill financing payment plans pet owners survey 2018",
+  "pet grooming industry market size US 2018 number of salons franchise chains",
+  "pet boarding daycare industry US market size 2018 largest companies licensing regulation state",
+  "dog training services industry US revenue 2018 pet owners survey price per session",
+  "CareCredit veterinary pet owners financing press release 2018 2019 number of veterinary practices accepting",
+  "Camp Bow Wow Dogtopia franchise locations 2018 dog daycare franchise growth",
+  "state law kennel boarding facility license requirements pet care facility regulation statute 2018",
+  "UK dog training pet services market Association of Pet Dog Trainers UK licensing dog boarding regulations 2018 England",
+  "veterinary practices payment plan option third-party financing pet owners unable to afford care study 2018 Access to Veterinary Care Coalition",
+  "APPA National Pet Owners Survey 2019 dog owners training classes grooming boarding spending services 2018 total",
+  "dog training classes demand owners survey puppy classes behavior problems reasons owners hire trainer 2017 2018 study",
+  "UK dog training industry unregulated dog trainers number of trainers pet services market worth 2018 Pet Industry Federation"
+ ],
+ "具名词出处": [
+  {
+   "词": "CareCredit",
+   "出处": "记忆(第 1 次检索结果列表里亦出现 carecredit.com,但检索词在读到之前已使用)"
+  },
+  {
+   "词": "Camp Bow Wow",
+   "出处": "记忆"
+  },
+  {
+   "词": "Dogtopia",
+   "出处": "记忆"
+  },
+  {
+   "词": "APPA / National Pet Owners Survey",
+   "出处": "记忆"
+  },
+  {
+   "词": "Access to Veterinary Care Coalition",
+   "出处": "https://www.humaneworld.org/en/resources/vet-payment-options(第 1 次检索结果列表)"
+  },
+  {
+   "词": "Association of Pet Dog Trainers",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pet Industry Federation",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

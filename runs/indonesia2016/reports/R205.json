@@ -1,0 +1,48 @@
+{
+ "格子结果": {
+  "支付网关|规模与采用": {"结果":"部分","说明":"新增Midtrans公司公告(逾1700家商户,R205-020)为一手来源,但仍无全行业网关交易额/商户数的官方统计;加上已有R108-009/012共≥2来源"},
+  "支付网关|单位经济": {"结果":"部分","说明":"仅Faspay每笔5000盾报价(R205-022,媒体报道)一个来源,无一手来源、无成本与利润数据;Midtrans历史价目页需Wayback,不可达"},
+  "支付网关|主要玩家与格局": {"结果":"满足","说明":"新增Midtrans公司公告(R205-020)一手来源及Faspay/Permata客户规模(R205-023);无份额数字"},
+  "支付网关|制度": {"结果":"满足","说明":"补上18/40/PBI/2016条例原文(peraturan.go.id)的定义、许可、过渡期、外资条款(R205-001/003/004);发现外资上限是否适用网关与Makarim解读冲突"},
+  "支付网关|用户行为": {"结果":"部分","说明":"新增idEA初步数据、APJII 2016调查(ATM付款36.7%)、Midtrans转化率(公司自述,R205-021);用户行为仍无官方统计"},
+  "电子钱包/电子货币|规模与采用": {"结果":"满足","说明":"新增Mandiri FY2015业绩说明会(一手,666万张)、央行月度/年度数据经Kontan、detik、Bareksa转载(R205-010/015/017/019),多处口径冲突已在备注说明"},
+  "电子钱包/电子货币|单位经济": {"结果":"部分","说明":"仅Mandiri沉淀资金3860亿盾与推算单笔约9600盾(R205-012,媒体);央行通函只列可收费项目无费率(R205-008,归制度);无收入/利润率"},
+  "电子钱包/电子货币|主要玩家与格局": {"结果":"满足","说明":"Mandiri份额笔数70%/金额65%(R205-011)及Mandiri一手卡量(R205-010)、e-Cash 300万用户(R205-014)"},
+  "电子钱包/电子货币|制度": {"结果":"满足","说明":"补上一手原文:16/8/PBI/2014、16/11/DKSP(2014)、18/21/DKSP(2016-09,已登记上限升至1000万盾)、18/40/PBI/2016第8条与第22条"},
+  "电子钱包/电子货币|用户行为": {"结果":"部分","说明":"新增Mandiri 80%卡用于收费公路、央行官员称受理点不足(均为媒体转述官方/公司);无一手调查"},
+  "电子钱包/电子货币|参照国对应": {"结果":"部分","说明":"新增中国央行2016Q3非银行网络支付440.28亿笔/26.34万亿元(媒体转述央行报告,R205-026/027);央行原文未打开,无一手"}
+ },
+ "新方向": [
+  {"方向":"监管口径冲突:18/40/PBI/2016外资80%本国持股要求是否适用于支付网关(原文第5条第2款未列网关,Makarim解读称适用)","来源":"https://peraturan.go.id/files/pbi18-40-2016bt.pdf","发布日期":"2016-11-09"},
+  {"方向":"电子货币已登记余额上限2016-09由500万盾升至1000万盾,服务器型钱包空间扩大","来源":"https://www.bi.go.id/elicensing/helps/SE_182116-Emoney.pdf","发布日期":"2016-09-27"},
+  {"方向":"银行系虚拟账户(Permata/Faspay)作为网关替代路线,按笔低价面向小网店","来源":"https://www.thejakartapost.com/news/2015/11/06/faspay-permata-team-online-payments","发布日期":"2015-11-06"}
+ ],
+ "检索词": [
+  "Peraturan Bank Indonesia 18/40/PBI/2016 penyelenggaraan pemrosesan transaksi pembayaran pdf",
+  "statistik sistem pembayaran uang elektronik Bank Indonesia 2016 jumlah uang elektronik beredar volume nominal transaksi",
+  "Telkom Indonesia annual report 2015 TCASH users merchants Telkomsel",
+  "Telkom Indonesia Form 20-F 2015 \"TCASH\" registered users",
+  "biaya payment gateway Indonesia 2016 Midtrans Doku persen per transaksi kartu kredit virtual account",
+  "Bank Mandiri annual report 2015 e-money cards transactions e-cash users pdf",
+  "中国人民银行 2016年第三季度支付体系运行总体情况 非银行支付机构 网络支付业务",
+  "DOKU Veritrans Midtrans jumlah merchant nilai transaksi payment gateway 2016",
+  "tarif payment gateway kartu kredit persen e-commerce Indonesia 2016 biaya transfer virtual account Rp per transaksi",
+  "Peraturan Bank Indonesia uang elektronik registered unregistered batas nilai Rp5.000.000 Rp1.000.000 batas transaksi Rp20.000.000 pdf",
+  "bi.go.id statistik uang elektronik \"Jumlah Uang Elektronik\" beredar volume nominal transaksi tabel",
+  "survei APJII 2016 penetrasi perilaku pengguna internet Indonesia transaksi online pembayaran pdf"
+ ],
+ "检索词来源说明": "18/40/PBI/2016来自R108-014等已有卡;TCASH/Telkom/XL来自R108-006;Mandiri来自R108-004;Midtrans/Veritrans来自R108-010/011;DOKU来自R112-014;500万/2000万盾来自R109-014,100万盾来自R108-004;APJII来自R101等已有卡;中国人民银行与参照国中国来自任务单,'支付体系运行总体情况'为该行季度报告通用标题(检索员自身知识,特此披露)",
+ "检索次数": 12,
+ "打开原文次数": 27,
+ "打开原文说明": "27次WebFetch尝试,其中成功20次;失败:bi.go.id统计页(不在许可列表)、web.archive.org(不在许可列表)、berkas.dpr.go.id两次(站点错误)、finansial.bisnis.com(站点错误);Telkom 2015年报6-K与20-F在SEC可读部分未见TCASH数据(内容截断)",
+ "不可达": [
+  "www.bi.go.id/id/statistik(电子货币统计页,WebFetch不在许可列表;curl被代理拒绝)。但www.bi.go.id/elicensing/helps/下的通函PDF可经WebFetch读取",
+  "jdih.bi.go.id、www.ojk.go.id(curl被代理拒绝)",
+  "web.archive.org(Midtrans 2016价目页存档,不在许可列表)",
+  "berkas.dpr.go.id(议会研究中心Info Singkat 2017-09,站点返回错误)",
+  "finansial.bisnis.com(BRI电子货币2016-11-24报道,站点返回错误)",
+  "peraturan.go.id与sec.gov经curl被代理拒绝,改用WebFetch读取成功(sec.gov文档被截断)"
+ ],
+ "卡数": 27,
+ "回显参数": {"任务":"R205","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","预测时间窗":"2017–2021","模式":"回测","卡片文件":"cards/R205.jsonl","id起始":"R205-001"}
+}

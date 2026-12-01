@@ -1,0 +1,92 @@
+{
+ "格子结果": [
+  {
+   "格子": "[新方向] 便利店与小型超市快速扩张(2012–2014)|规模与采用",
+   "结果": "部分",
+   "说明": "Nielsen(2012–2014门店数、传统渠道下滑)、工贸杂志(Vingroup约650家)、协会(约600家)与 Vingroup 董事会报告(1000家,事后)共5卡;一手仅公司报告且为事后资料,各口径不一。"
+  },
+  {
+   "格子": "[新方向] 货到付款为主的电商支付习惯与信任问题|规模与采用",
+   "结果": "部分",
+   "说明": "VECITA 官员称2015年网购星期五96%货到付款、工贸部2014报告电子支付19%、另一口径64%;均为媒体转述,VECITA 报告原件未取得(Medium 原文403、brandsvietnam 403)。"
+  },
+  {
+   "格子": "[新方向] 外资分销新议定书草案中零售网点ENT的细化指标与豁免(含便利店/迷你超市是否特殊对待)|规模与采用",
+   "结果": "部分",
+   "说明": "律所解读:首家网点和商业中心内<500㎡网点豁免ENT,细化五项指标;未见便利店/迷你超市专门待遇;仅一个来源,草案原文未找到。"
+  },
+  {
+   "格子": "A技术与信息|宏观|公共数字基础设施",
+   "结果": "部分",
+   "说明": "2016年中2G 8400万/3G 3800万、2016年4G发牌、白皮书1.28亿用户、电商规划1563号决定;均为媒体转述官方数据,无一手原件。"
+  },
+  {
+   "格子": "A技术与信息|微观|头部公司技术路线与产品能力",
+   "结果": "部分",
+   "说明": "Viettel 自产4G设备、Tiki 移动端+货到付款、Saigon Co.op 电商+便利店;均为媒体或研究机构,无一手。"
+  },
+  {
+   "格子": "B商业形态|中观|补贴与定价竞争",
+   "结果": "部分",
+   "说明": "Big C 供应商扣点17–20%(上调5点)、外资超市折扣20–25%、Zalora/Lazada 亏损与出售;均为媒体,无一手。"
+  },
+  {
+   "格子": "C人群行为与需求|宏观|人口结构",
+   "结果": "满足",
+   "说明": "统计总局2015年人口调查(劳动年龄68.4%、抚养比46.1%、户规模)和2016年报告(9270万),一手。"
+  },
+  {
+   "格子": "C人群行为与需求|宏观|城乡",
+   "结果": "满足",
+   "说明": "统计总局:2015年城镇33.72%、2016年34.6%、劳动力67.8%在农村,一手多份。"
+  },
+  {
+   "格子": "C人群行为与需求|宏观|收入",
+   "结果": "满足",
+   "说明": "统计总局:2016年人均GDP 2215美元、受雇者月收入城镇576万/农村425万越南盾、零售及餐饮营收,一手。"
+  },
+  {
+   "格子": "C人群行为与需求|中观|各人群在特定场景的使用与付费习惯",
+   "结果": "部分",
+   "说明": "Nielsen 手机购物46%等、选店因素与店内快餐使用率、网购和外卖的城乡/人群分化;无一手,外出就餐分人群数据未找到(DecisionLab 只见方法说明)。"
+  },
+  {
+   "格子": "C人群行为与需求|微观|进入动机",
+   "结果": "部分",
+   "说明": "Central 收购 Big C(现代零售仅25%)、TCC/BJC 收购 Metro(AEC布局)、Lazada CEO 表述;均为媒体,交易方新闻稿未打开。"
+  }
+ ],
+ "新方向": [],
+ "检索词": [
+  "Vietnam e-commerce report 2016 cash on delivery payment percentage Ministry of Industry and Trade",
+  "Báo cáo Thương mại điện tử Việt Nam 2016 Cục TMĐT và CNTT pdf thanh toán khi nhận hàng",
+  "General Statistics Office Vietnam 2016 population urban rural percentage average population socio-economic situation 2016",
+  "Vietnam GSO 2016 GDP per capita USD 2,215 socio-economic report December 2016",
+  "Vietnam Ministry of Information and Communications 2016 internet users broadband subscribers 3G 4G license white book",
+  "Bộ Thông tin và Truyền thông trao giấy phép 4G 10/2016 Viettel VNPT MobiFone mic.gov.vn",
+  "Vietnam 2016 retailers price war discounts promotions e-commerce losses free shipping competition foreign retailers",
+  "Vingroup 2016 Vinmart Vinmart+ number of stores press release annual report 2016",
+  "Nielsen Vietnam 2016 survey consumers reasons shop online convenience store young urban shoppers eating out habits",
+  "dự thảo nghị định hoạt động mua bán hàng hóa doanh nghiệp FDI 2016 kiểm tra nhu cầu kinh tế ENT cửa hàng tiện lợi siêu thị mini dưới 500m2",
+  "Central Group Big C Vietnam acquisition 2016 why invest Vietnam retail market potential young population modern retail share",
+  "Vietnam 2016 survey urban consumers eating out frequency spending food service young people office workers fast food"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 34,
+ "不可达": [
+  "medium.com(Medium 原文,403 拒绝程序访问)",
+  "brandsvietnam.com(403)",
+  "vietnamnews.vn/economy/344688(403)",
+  "english.vtv.vn(404)",
+  "foodnavigator-asia.com(404)",
+  "webarchive.archive.unhcr.org(浏览器验证页)"
+ ],
+ "自查说明": "检索词4里的数字'2,215'在检索前未见于说明或已读资料,属自拟数字,请审核员标记(检索结果与统计总局原文一致,已打开原文核对);检索词6中的 Viettel/VNPT/MobiFone 出自检索5后打开的 DTiNews 2016-07-16 原文;检索词8中的 Vingroup/Vinmart 出自检索7后打开的 Vietstock 2016-08-18 原文;检索词11中的 Central Group/Big C 出自检索7后打开的 DTiNews 2016-05-16 原文。检索10的结果全是截止日以后的资料,没有采用。",
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

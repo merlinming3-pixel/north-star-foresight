@@ -1,0 +1,49 @@
+{
+ "格子结果": {
+  "B商业形态|宏观|经济规模与结构": "满足:NSO一季度官方统计(结构、消费贡献)+全年GDP 6.21%媒体转载",
+  "B商业形态|宏观|消费规模": "部分:零售总额1567亿美元、餐饮184亿美元均为媒体援引统计总局,未取得统计总局原件",
+  "B商业形态|宏观|资本周期与外资": "部分:FDI数据与准入制度均为媒体转述官方,无原件",
+  "B商业形态|中观|行业结构": "部分:现代渠道25%、连锁网点数有两篇媒体,无一手;Nielsen便利店数仅见摘要",
+  "B商业形态|中观|产业链与渠道": "部分:Big C对供应商折扣17-20%,单一来源(供应商一方说法)",
+  "B商业形态|中观|整合并购": "部分:大额并购两篇媒体报道,无公司公告原件",
+  "B商业形态|中观|补贴与定价竞争": "部分:折扣与价格优势见Big C一篇;未查到消费者端补贴/促销价格战的截止日前一手资料",
+  "B商业形态|微观|资本方": "部分:泰国/新加坡/日韩资本方与Vingroup有媒体来源,无公司公告",
+  "B商业形态|微观|战略": "部分:Vingroup 2017年目标与供应商计划为公司自述经媒体转载"
+ },
+ "新方向": [
+  {
+   "方向": "大卖场对供应商高折扣与本土供应商挤出(泰资控制渠道)",
+   "来源": "https://en.vietstock.vn/2016/05/suppliers-protest-big-cs-demands-38-234070.htm",
+   "发布日期": "2016-05-16"
+  },
+  {
+   "方向": "本土集团(Vingroup)以电商Adayroi与家电连锁并行的零售生态",
+   "来源": "https://en.vietstock.vn/2016/05/vingroup-supports-local-producers-in-fierce-competition-38-234163.htm",
+   "发布日期": "2016-05-17"
+  }
+ ],
+ "检索词": [
+  "Vietnam retail sales of goods and services 2016 General Statistics Office",
+  "Vietnam retail market foreign investors M&A 2016 convenience stores supermarkets",
+  "Vietnam GDP growth 2016 FDI disbursed registered capital General Statistics Office socio-economic situation 2016",
+  "Vietnam convenience store chains expansion 2016 Circle K FamilyMart B's mart Vinmart+ number of stores(注:FamilyMart当时未在已读资料中出现,为违规词,结果未采用其内容)",
+  "Vingroup Vinmart plan supermarkets stores 2016 retail strategy Vietnam modern trade traditional markets share",
+  "Vietnam retailers price war discounts promotion supermarkets 2016 Big C Co.opmart Saigon Co.op revenue 2016(注:Saigon Co.op为自拟词)"
+ ],
+ "检索次数": 6,
+ "打开原文次数": 10,
+ "不可达": [
+  "vietnamnews.vn(403)",
+  "english.vov.vn(403)",
+  "amp.vov.vn",
+  "m.hanoitimes.vn",
+  "mckinsey.com(超时)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

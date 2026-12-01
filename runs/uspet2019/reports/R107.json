@@ -1,0 +1,99 @@
+{
+ "格子结果": {
+  "遛狗与上门看护(按需平台)|规模与采用": "部分:Rover 2018 融资 1.55 亿美元、20 万看护者(自述)、Wag 3 亿融资;无用户数或交易额",
+  "遛狗与上门看护(按需平台)|单位经济": "部分:仅 Wag 2015 年 20 美元/30 分钟、抽成 40%;未找到截止日前 Rover 抽成与成本利润",
+  "遛狗与上门看护(按需平台)|用户行为": "部分:Wag 称 95% 新增需求(2015,自述)、信任顾虑、英国 Mintel 渗透率;无美国独立调查",
+  "遛狗与上门看护(按需平台)|参照国对应": "部分:Mintel 英国 10% 请遛狗员/7% 请看护、DogBuddy 2015 合并融资;无英国平台用户或交易规模",
+  "宠物智能设备|规模与采用": "满足:Packaged Facts 5.65 亿美元(+11%)与 CTA 2.33 亿美元两个口径,Petcube 10 万用户自述",
+  "宠物智能设备|单位经济": "部分:CES 2019 零售价带(95-1200 美元);无成本、毛利、订阅收入",
+  "宠物智能设备|用户行为": "满足:CTA 2000 人调查(渠道、使用频率、购买意向)及 Petcube 使用频次",
+  "宠物智能设备|参照国对应": "部分:Sure Petcare 英国联网喂食器 2019-04 发售价 119.99 英镑(事后资料,仅摘要);无英国规模数字"
+ },
+ "新方向": [
+  {
+   "方向": "联网宠物设备的订阅/云服务收入模式",
+   "来源": "https://petcube.com/news/series-a-funding/",
+   "发布日期": "2017-10-25"
+  },
+  {
+   "方向": "宠物 DNA 检测与兽医健康 App(CTA 称 46% 用宠物健康数据 App 直送兽医、29% 用宠物 DNA 家用检测)",
+   "来源": "https://www.cta.tech/press-releases/a-purr-fect-purchase-connected-pet-toys-automated-feeders-are-most-popular-pet-tech-devices-says-cta",
+   "发布日期": "2018-06(推断)"
+  }
+ ],
+ "检索词": [
+  "dog walking app market pet owners survey 2018 2019 on-demand pet services",
+  "pet sitting dog walking commission fee marketplace sitters earnings 2019",
+  "smart pet products connected pet devices market APPA survey 2019 pet owners technology",
+  "UK dog walking pet sitting app market 2018 owners survey",
+  "Wag dog walkers take 40 percent cut walk price $20 30 minute walk app 2018",
+  "Rover Wag dog walking apps funding raised investors users 2018 2019 pet sitting startup",
+  "Consumer Technology Association pet tech 2019 report ownership percent pet owners own connected device",
+  "UK pet tech smart pet feeder camera GPS tracker sales Britain pet owners 2018 2019",
+  "DogBuddy BorrowMyDoggy Pawshake UK launch bookings sitters walkers funding",
+  "pet camera treat-tossing sales units pet tracker startup funding raised Series 2018 2019",
+  "Petcube Bites Furbo dog camera price review $ treat dispenser subscription cloud"
+ ],
+ "具名词出处": [
+  {
+   "词": "Rover",
+   "出处": "记忆(品类通用名;后经 R107-003 所引文章确认)"
+  },
+  {
+   "词": "Wag",
+   "出处": "记忆(后经 R107-001 所引文章确认)"
+  },
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Consumer Technology Association",
+   "出处": "记忆"
+  },
+  {
+   "词": "DogBuddy",
+   "出处": "记忆"
+  },
+  {
+   "词": "BorrowMyDoggy",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pawshake",
+   "出处": "记忆"
+  },
+  {
+   "词": "Petcube",
+   "出处": "记忆"
+  },
+  {
+   "词": "Bites",
+   "出处": "记忆"
+  },
+  {
+   "词": "Furbo",
+   "出处": "记忆"
+  },
+  {
+   "词": "Mintel",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 13,
+ "不可达": [
+  "rover.com(403)",
+  "aaha.org(403)",
+  "petfoodindustry.com(403)",
+  "reviewjournal.com(403)"
+ ],
+ "未用满说明": "检索 11 次;第 12 次未用,因后续结果多为截止日后的联盟评测站点。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "id": 1,
+  "形态": "摩托车网约车演化为出行+外卖+支付的超级应用",
+  "起量": "2017",
+  "结局": "成功",
+  "来源": "https://www.thejakartapost.com/news/2019/04/05/go-jek-becomes-indonesias-first-decacorn",
+  "说明": "2019-04 成为印尼首个估值 100 亿美元的公司"
+ },
+ {
+  "id": 2,
+  "形态": "平台电子钱包与二维码支付",
+  "起量": "2017",
+  "结局": "成功",
+  "来源": "https://www.thejakartapost.com/news/2020/01/13/bi-imposes-fixed-fees-on-qris-transactions-targets-15-million-merchants-in-2020.html",
+  "说明": "2020-01 央行统一二维码标准 QRIS,目标 1500 万商户"
+ },
+ {
+  "id": 3,
+  "形态": "综合电商市场平台(向两三强集中)",
+  "起量": "2017",
+  "结局": "成功",
+  "来源": "https://services.google.com/fh/files/misc/indonesia_e_conomy_sea_2021_report.pdf",
+  "说明": "2021 年印尼互联网经济约 700 亿美元,电商为最大板块"
+ },
+ {
+  "id": 4,
+  "形态": "外卖平台",
+  "起量": "2017",
+  "结局": "成功",
+  "来源": "https://www.thejakartapost.com/news/2021/01/28/indonesias-3-7b-food-delivery-market-largest-in-region.html",
+  "说明": "2020 年市场约 37 亿美元,东南亚最大"
+ },
+ {
+  "id": 5,
+  "形态": "持牌网贷(P2P / 线上借贷)",
+  "起量": "2018",
+  "结局": "成功",
+  "来源": "https://finansial.bisnis.com/read/20211206/563/1474019/utang-di-pinjol-resmi-tembus-rp279-triliun-institusi-masih-jadi-pendana-utama",
+  "说明": "2021 年持牌平台在贷余额约 27.9 万亿印尼盾"
+ },
+ {
+  "id": 6,
+  "形态": "无牌照手机贷款应用",
+  "起量": "2018",
+  "结局": "先热后冷",
+  "来源": "https://kr-asia.com/under-presidential-order-indonesia-is-at-war-with-online-loan-sharks",
+  "说明": "2021 年总统下令全面打击非法网贷"
+ },
+ {
+  "id": 7,
+  "形态": "在线教育",
+  "起量": "2019",
+  "结局": "成功",
+  "来源": "https://katadata.co.id/pingitaria/digital/5ff68c3b68399/tertolong-pandemi-ruangguru-raih-22-juta-pengguna-baru-selama-2020",
+  "说明": "2020 年头部平台新增 2200 万用户"
+ },
+ {
+  "id": 8,
+  "形态": "先买后付 / 线上消费分期",
+  "起量": "2018",
+  "结局": "成功",
+  "来源": "https://www.thejakartapost.com/news/2021/06/10/ever-more-users-click-pay-later-as-e-commerce-heats-up",
+  "说明": "2021 年随电商快速普及"
+ },
+ {
+  "id": 9,
+  "形态": "夫妻店(warung)数字化与代理平台",
+  "起量": "2018",
+  "结局": "成功",
+  "来源": "https://market.bisnis.com/read/20210921/192/1445122/pertumbuhan-mitra-bukalapak-capai-569-persen-pimpin-pasar-o2o",
+  "说明": "2021 年头部平台代理业务增长 56.9%,科技巨头竞相数字化 warung"
+ },
+ {
+  "id": 10,
+  "形态": "外卖驱动的平价现做咖啡连锁(新零售)",
+  "起量": "2018",
+  "结局": "成功",
+  "来源": "https://www.thejakartapost.com/business/2021/12/27/kopi-kenangan-hits-unicorn-status-with-96m-in-series-c-funding.html",
+  "说明": "2021-12 头部品牌成为独角兽"
+ },
+ {
+  "id": 11,
+  "形态": "在线生鲜杂货",
+  "起量": "2020",
+  "结局": "成功",
+  "来源": "https://www.thejakartapost.com/paper/2021/09/10/vcs-pour-funds-into-burgeoning-e-grocery-segment.html",
+  "说明": "2020 年疫情中快速增长,2021 年资本大量涌入"
+ },
+ {
+  "id": 12,
+  "形态": "零售集团自建综合电商",
+  "起量": "2017",
+  "结局": "失败",
+  "来源": "https://market.bisnis.com/read/20190305/192/896576/sayonara-mataharimall",
+  "说明": "2019-03 头部零售集团的综合电商关闭"
+ }
+]

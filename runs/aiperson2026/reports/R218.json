@@ -1,0 +1,75 @@
+{
+ "格子结果": {
+  "[新方向] 国内办公 Agent(腾讯 WorkBuddy、阿里 JVS Claw、'Claw'类)与美国个人 Agent(Instinct、Poke、Meta Muse、OpenAI Dots)的对应|规模与采用": "满足:QuestMobile 2026-09 WorkBuddy 3235.3 万、百度搭子 977 万、千问办公 790.5 万,7 月 JVS Claw PC 端仅 5.7 万;美国侧 a16z(Instinct 10 万、Muse 500 万下载)+ Meta 10-Q 一手确认 Muse;国内办公 Agent 无公司一手用户数",
+  "[新方向] 个人 Agent 按交易抽成变现(Instinct 年化交易额称超10亿美元)|规模与采用": "部分:Instinct 年化交易额超 10 亿美元只有 a16z 转述创始人口径,另有 10 亿美元 C 轮(估值 100 亿)报道;无一手,抽成比例未披露",
+  "[新方向] 终端厂商系统级Agent(华为小艺Claw、小米miClaw、荣耀YOYOClaw)与微信小微、支付宝阿宝等生态办事型Agent,是中国个人Agent入口之争|规模与采用": "部分:QuestMobile 2026-09 系统级 AI 应用 5.92 亿、终端厂商 AI 应用 7.83 亿,手机厂商与微信 A2A;阿宝发布与生态开放、小艺 Claw 定价;小艺 Claw/miClaw/YOYOClaw、小微、阿宝各自用户数均未查到,无一手",
+  "[新方向] 个人 Agent 作为 C 端新形态(Meta Muse、Instinct、OpenAI Dots、Grok Bot 与国内千问任务助理、微信小微、支付宝阿宝、手机厂商 Claw)及其按交易抽佣的商业模式|规模与采用": "满足:Meta 10-Q 一手(Muse);a16z(Muse、Instinct 规模与交易额);QuestMobile 2026-09 豆包 4.19 亿、千问 1.58 亿月活;千问—淘宝闭环(新华网);Muse 经 Stripe 一次性卡支付",
+  "[新方向] Character.ai 破产与 Disney 收购报价:AI 陪伴/角色品类的商业可行性与 IP 路径|规模与采用": "部分:Character.ai 1200 万月活、日均 120 分钟、2026-08 月收入 530 万美元、算力 1–8 月 5610 万美元、Disney 2000 万美元许可报价、12-01 拍卖(PPC Land、TheWrap、Blockchain.News 三源一致);法院案卷原件不可达(cases.stretto.com 403)",
+  "[新方向] 平台拒绝第三方个人智能体接入(Amazon 关闭 Muse 访问),及国内微信/支付宝生态封闭 Agent 的对照|规模与采用": "部分:Amazon 2026-09-20 切断 Muse(PPC Land 引 GeekWire、a16z)、Shopify 等签官方集成;国内阿宝、千问—淘宝为生态内闭环;无一手(Amazon 声明只见媒体转述),无规模数字",
+  "[新方向] 美国个人 AI 代理(Meta Muse、Instinct、Grok Bot、OpenAI Dots)与平台之争(Amazon 切断 Muse),及国内对应的千问任务助理、小微、阿宝|规模与采用": "满足:Meta 8-K/10-Q 一手、a16z、PPC Land、SiliconANGLE(Dots)、QuestMobile 国内对应产品规模",
+  "[新方向] AI 伴侣监管:《人工智能拟人化互动服务管理暂行办法》2026-07-15 施行对星野等的影响|规模与采用": "满足:网信办官方发布(新华网全文转载)一手;星野招股书口径月活 2005 万(历史对照)、MiniMax 2026H1 AI 原生产品收入约 4300 万美元且 ARR 中 ToC 降到约 20%;QuestMobile 称施行后综合平台下架拟人化智能体、需求迁往猫箱/星野;星野施行后的用户数未查到"
+ },
+ "新方向": [
+  {
+   "方向": "手机厂商与微信 A2A 协议(2026-06 达成、三季度大范围推送):终端系统 Agent 借微信流量建立唤醒习惯",
+   "来源": "https://www.tmtpost.com/8175750.html",
+   "发布日期": "2026-10-31"
+  },
+  {
+   "方向": "AI 伴侣用户向本地开源前端(SillyTavern 酒馆)迁移以绕开审核:监管下的灰色替代",
+   "来源": "https://m.jiemian.com/article/14387340.html",
+   "发布日期": "2026-05-15"
+  },
+  {
+   "方向": "腾讯 2026 年三季度业绩(2026-11-18 20:00 发布,晚于本次检索)可能首次披露微信小微、WorkBuddy、元宝数据,下一轮更新数据应取",
+   "来源": "https://www.tencent.com/zh-cn/investors.html",
+   "发布日期": "2026-11-18"
+  }
+ ],
+ "检索词": [
+  "Character.ai bankruptcy auction Disney sale approved November 2026",
+  "人工智能拟人化互动服务管理暂行办法 全文 第一条 国家互联网信息办公室令",
+  "MiniMax 2026年中期业绩 星野 Talkie 月活 付费用户 收入",
+  "QuestMobile 2026 三季度 AI 智能体 月活 WorkBuddy 千问 小微 阿宝 Claw",
+  "支付宝 阿宝 智能体 用户数 2026 微信 小微 上线 用户",
+  "腾讯 2026年第三季度业绩 微信 小微 智能体 WorkBuddy 元宝 马化腾",
+  "Tencent third quarter 2026 results WeChat AI agent Xiaowei Yuanbao WorkBuddy users",
+  "小艺Claw miClaw YOYOClaw 手机系统级智能体 用户规模 发布",
+  "Amazon blocks Meta Muse agent shopping access September 2026",
+  "Instinct iMessage agent Noah Shinn funding users transaction volume",
+  "OpenAI Dots launch agent ChatGPT 2026",
+  "千问 任务助理 办事 用户数 淘宝 下单 2026 阿里 千问 月活 9月"
+ ],
+ "查无角度": {},
+ "可用工具": [
+  "腾讯投资者关系页 https://www.tencent.com/zh-cn/investors/ 可直接取(列出业绩发布日程与公告);SEC EDGAR 取 Meta 2026Q3 8-K 附件 99.1 与 10-Q 原文可直接取;tmtpost.com 可取 QuestMobile 三季度 AI 应用报告授权转载;eu.36kr.com/zh/p/4033570288948355 正文渲染为空;technobezz.com、cases.stretto.com 403;m.c114.com.cn 连接被重置"
+ ],
+ "需协助": [
+  {
+   "来源": "Character Technologies 破产案卷(Stretto 案件网站 / PACER,案号 26-11603,特拉华破产法院)",
+   "网址": "https://cases.stretto.com/chartech",
+   "为什么需要": "取 CEO 宣誓陈述(Doc 18)与竞买程序命令(Doc 106)原件,作 Character.ai 用户、收入、成本的一手来源;12-01 拍卖结果也在此发布",
+   "格子或卡": "[新方向] Character.ai 破产与 Disney 收购报价:AI 陪伴/角色品类的商业可行性与 IP 路径|规模与采用;R218-017 至 R218-022",
+   "阻碍": "网站拒绝程序访问(403);PACER 需账号",
+   "建议": "请用户下载 Doc 18、Doc 106 的 PDF 放入 user_docs/"
+  },
+  {
+   "来源": "MiniMax 2026 年中期报告(港交所披露易)",
+   "网址": "https://www1.hkexnews.hk",
+   "为什么需要": "核对 AI 原生产品收入与是否单列 Talkie/星野月活、付费用户",
+   "格子或卡": "[新方向] AI 伴侣监管:《人工智能拟人化互动服务管理暂行办法》2026-07-15 施行对星野等的影响|规模与采用;R218-015",
+   "阻碍": "本轮检索额度内未定位到原件(非屏蔽)",
+   "建议": "下轮由核实任务在披露易按股票代码检索取原件"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 24,
+ "说明": "一手来源:Meta 2026Q3 8-K 与 10-Q(SEC EDGAR)、网信办发布(新华网转载);国内 Agent 规模主要依赖 QuestMobile(研究机构)。未查到:微信小微、支付宝阿宝、小艺 Claw/miClaw/YOYOClaw 各自用户数;星野 7-15 施行后的用户变化;Instinct 抽成比例。腾讯 2026Q3 业绩定于截止日当天 20:00 发布,检索时尚未发布。Character.ai 法院文件经 PPC Land 引述。钛媒体 QuestMobile 三季度报告页面无日期,发布日期按季后约一个月推断为 2026-10-31。未遇额度拒绝。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 18 日,在 AI(大模型、AI 智能体、多模态与端侧 AI、AI 硬件终端)普及的背景下,2026 年 11 月到 2030 年,中国的个人在工作与职业、学习与能力成长、社交与情感、娱乐与兴趣四个方面(日常生活中的健康、家务、理财、养老不在范围内;生活服务、出行、家庭育儿只看与这四个方面交叉的部分),会出现哪些面向个人(C 端)的新产品、新服务和新的商业形态?哪些会成功、哪些会失败,为什么?分两部分回答:① 已经出现苗头的形态,规模和走向如何;② 炒了多年、一直因技术不成熟没做起来的概念(如智能私人助理、AI 伴侣、数字分身、个性化教育、AR/VR 社交与娱乐、陪伴机器人),哪些会因 AI 在时间窗内真正起量、起量条件是什么,哪些到 2030 年仍起不来、卡在哪里;炒得很热但没成熟的形态本身也作为分析对象。美国不只作对照:美国已出现而中国还没有或形态不同的个人 AI 产品与服务要写清楚,并判断能否、以什么形态进入中国。个人的观念与行为(时间怎么分配、怎么学习和工作、怎么交朋友、对 AI 的信任与依赖)会怎样变化,又怎样反过来影响这些形态?(成败看用户规模与渗透率、实际经济价值——付费意愿、收入与留存,和其他价值——给个人带来的时间节省、能力与收入提升、情感与社会价值;监管与社会接受度作为约束条件)",
+  "地区": "中国",
+  "截止日": "2026-11-18",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

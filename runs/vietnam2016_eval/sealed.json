@@ -1,0 +1,161 @@
+[
+ {
+  "id": 1,
+  "形态": "移动端综合电商平台(C2C/B2C 混合市场,补贴包邮+App 优先)",
+  "起量": "2017",
+  "结局": "成功",
+  "判断依据": "Shopee 2016 年 8 月进入越南后迅速领先:据 iPrice,2020 年全年网站访问量与 App 排名均居第一,Q4 2020 月均访问约 6,860 万,约为 Tiki(月均 2,250 万)的 3 倍;Lazada 月均约 1,980 万。本土的 Tiki、Sendo 列东南亚访问量第 6、8 位。平台整体用户规模做成,亏损不影响判为成功。",
+  "来源": [
+   "https://en.vietstock.vn/2021/03/vietnamese-companies-listed-in-top-10-most-visited-e-commerce-websites-in-sea-38-439362.htm"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://bizhub.vietnamnews.vn/new-customer-to-customer-shopping-platform-launched-post17721.html"
+ },
+ {
+  "id": 2,
+  "形态": "App 外卖平台(网约车/电商系平台自建骑手配送餐饮)",
+  "起量": "2018",
+  "结局": "成功",
+  "判断依据": "GrabFood 2018 年进入后成为市场第一;Foody 的 Now(后改名 ShopeeFood)被 Sea 收购;Baemin 2019 年收购 Vietnammm 入场;GoFood 也参与竞争。2022 年份额:GrabFood 45%、ShopeeFood 41%、Baemin 12%、Gojek 2%;Momentum Works 估计市场规模约 11 亿美元(2023 年 1 月报告)。外卖平台在时间窗内成为城市餐饮的主要渠道,但 Go-Viet/Gojek、Baemin 等后入者份额小。",
+  "来源": [
+   "https://www.vietnam-briefing.com/news/vietnams-food-delivery-services-sector-opportunities-and-challenges.html/",
+   "https://vietnamnet.vn/en/vietnam-food-delivery-hotting-up-E214254.html"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://vir.com.vn/vietnamese-e-commerce-scene-under-reconstruction-43905.html"
+ },
+ {
+  "id": 3,
+  "形态": "社交平台直播带货与个人网店(Facebook/Zalo 卖家、直播间销售)",
+  "起量": "2018",
+  "结局": "成功",
+  "判断依据": "2017 年越南 Facebook 用户约 6,400 万;仅河内和胡志明市就有至少 2.7 万个用 Facebook 卖货的账户(VnExpress 2018-05)。据 Go-Stream,到 2020 年底越南每月约 250 万场直播(Facebook 每天 7–8 万场),5 万多名卖家参与;Brands Vietnam 估计 2018 年直播市场约 2,000 万美元(VIR 2021-03)。",
+  "来源": [
+   "https://e.vnexpress.net/news/business/the-rise-of-social-network-retailers-in-vietnam-3752449.html",
+   "https://vir.com.vn/livestream-commerce-booms-83131.html"
+  ],
+  "类型": "平台之上长出的形态",
+  "截止前苗头": "有",
+  "苗头来源": "https://vietnamnet.vn/en/saigonese-hanoians-prefer-buying-goods-online-via-facebook-E167659.html"
+ },
+ {
+  "id": 4,
+  "形态": "以生鲜为主、替代菜市场的社区小型超市连锁(如 Bách Hóa Xanh)",
+  "起量": "2018",
+  "结局": "成功",
+  "判断依据": "Mobile World 旗下 Bách Hóa Xanh 2015 年试点;前四年开出 1,000 家店,2021 年超过 2,100 家,跻身本土最大零售商之列;2021 年营收约 28.2 万亿越南盾(约 12 亿美元)。仍处亏损,2022 年关闭数百家店重组,但时间窗内规模已经做成。",
+  "来源": [
+   "https://news.tuoitre.vn/hundreds-of-bach-hoa-xanh-minimarts-closed-for-restructuring-10368165.htm"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://vietnamnet.vn/en/mobile-world-to-gain-after-tax-profit-of-717mn-for-2016-E166732.html"
+ },
+ {
+  "id": 5,
+  "形态": "大财团靠并购快速铺开的全国便利/迷你超市网络(VinMart+,后并入 Masan)",
+  "起量": "2017",
+  "结局": "成功",
+  "判断依据": "VinCommerce 通过自建和并购(Fivimart、Shop&Go 的 87 家便利店等)快速扩张,到 2019 年 VinMart/VinMart+ 约 2,600 家店,覆盖 50 个省市,是全国最大的现代零售网络;但税前亏损从 2014 年的 2,790 亿越南盾扩大到 2018 年的 5.1 万亿越南盾。2019 年 12 月并入 Masan,随后关闭数百家低效门店。按规则,规模做成、不赚钱也算成功;所有权易手是本项的风险点。",
+  "来源": [
+   "https://news.tuoitre.vn/why-did-vietnams-largest-conglomerate-sell-off-retail-arm-10352102.htm"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://en.vietnamplus.vn/vinmart-stores-to-reach-1000-by-end-of-2016/99951.vnp"
+ },
+ {
+  "id": 6,
+  "形态": "现代连锁药房(Long Châu、Pharmacity 等规模化扩张)",
+  "起量": "2018",
+  "结局": "成功",
+  "判断依据": "FPT Retail 于 2017 年收购 Long Châu;到 2021 年 5 月已开 222 家,计划年底 350 家。Pharmacity 约 600 家,计划 2021 年底 1,000 家。AmCham 2020 白皮书称现代药房连锁只占 3% 份额,但正快速取代夫妻店。疫情期间扩张加速。",
+  "来源": [
+   "https://www.vir.com.vn/modern-pharmacy-retail-chains-ramp-up-expansion-84177.html"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "不确定",
+  "苗头来源": ""
+ },
+ {
+  "id": 7,
+  "形态": "电子钱包/二维码支付进入线下零售与小商户收款(MoMo、VNPay-QR 等)",
+  "起量": "2019",
+  "结局": "成功",
+  "判断依据": "MoMo 是越南用户最多的电子钱包,2021 年 12 月完成 2 亿美元 E 轮融资,估值超过 20 亿美元;自称用户 3,100 万,14 万个受理点,5 万个商业伙伴。",
+  "来源": [
+   "https://e.vnexpress.net/news/business/mobile-wallet-momo-says-valuation-tops-2-bln-after-funding-4406525.html"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://fintechnews.sg/1715/vietnam/vietnamese-fintech-startup-raises-us28m-goldman-sachs-standard-chartered-private-equity/"
+ },
+ {
+  "id": 8,
+  "形态": "本土咖啡/茶饮连锁规模化扩张(含外带亭、进驻便利店的小店型)",
+  "起量": "2018",
+  "结局": "成功",
+  "判断依据": "Highlands、The Coffee House、Phúc Long 等本土连锁挤压外资品牌。2021 年 5 月,Masan 以 1,500 万美元买入 Phúc Long 20%,对应估值 7,500 万美元,当时有 82 家店,并计划在 2,200 多家 VinMart+ 内开设 Phúc Long 售卖亭;Masan 估计 Highlands、The Coffee House、Starbucks 等品牌连锁约占 23 亿美元茶咖市场的 25%。2020 年疫情期间,Highlands 等推出低成本外带亭。",
+  "来源": [
+   "https://en.vietstock.vn/2021/05/masan-msn-acquires-20-pct-stake-in-phuc-long-tea-chain-113-445457.htm",
+   "https://news.tuoitre.vn/coffee-chains-in-vietnam-tap-into-takeout-business-amid-covid-19-pandemic-10358153.htm"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://bizhub.vietnamnews.vn/foreign-coffee-fast-food-retreat-from-viet-nam-post17967.html"
+ },
+ {
+  "id": 9,
+  "形态": "外来品牌加盟的奶茶专门店连锁热潮",
+  "起量": "2017",
+  "结局": "先热后冷",
+  "判断依据": "2016 年底越南约有 1,500 家奶茶店、100 多个品牌;行业增速从 2016 年的 20% 降到 2019 年的 5.7%,市场饱和。The Coffee House 旗下 Ten Ren 两年开出 23 家店后于 2019 年全部关闭;Heekcaa、Royal Tea 等在胡志明市核心地段关店。高房租和外卖平台补贴战进一步压缩利润。",
+  "来源": [
+   "https://www.vir.com.vn/ten-ren-bubble-tea-stores-close-over-saturated-market-69414.html"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "不确定",
+  "苗头来源": ""
+ },
+ {
+  "id": 10,
+  "形态": "财团自建的综合电商平台(依托集团生态,如 Vingroup 的 Adayroi)",
+  "起量": "2016",
+  "结局": "失败",
+  "判断依据": "Vingroup 于 2015 年 8 月上线 Adayroi 对标 Lazada,但增长平平,季度访问量只有 600–700 万,远低于 Shopee、Tiki 等;一直大额亏损,2019-12-17 停止运营,并入 VinID。同时 VinPro 电器连锁解散,Vingroup 退出零售。",
+  "来源": [
+   "https://www.vir.com.vn/adayroi-closes-following-vinmart-merger-72548.html"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://vir.com.vn/vietnamese-e-commerce-scene-under-reconstruction-43905.html"
+ },
+ {
+  "id": 11,
+  "形态": "外资中型超市连锁快速开店进入(如 Auchan/Simply Mart)",
+  "起量": "2016",
+  "结局": "失败",
+  "判断依据": "Auchan 2015 年进入越南,原计划投资 5 亿美元、开 300 家店,开到 18 家就停了,持续亏损;2019 年 5 月宣布撤出,6 月把业务(含 15 家已关闭的门店)转给 Saigon Co.op。",
+  "来源": [
+   "https://e.vnexpress.net/news/business/companies/french-retailer-auchan-sells-vietnam-operations-to-saigon-co-op-3944998.html"
+  ],
+  "类型": "其他",
+  "截止前苗头": "有",
+  "苗头来源": "https://en.vietstock.vn/2016/02/auchan-vies-for-retail-market-space-38-225801.htm"
+ },
+ {
+  "id": 12,
+  "形态": "国际快时尚品牌大店进入(Zara、H&M、Uniqlo 旗舰店)",
+  "起量": "2017",
+  "结局": "成功",
+  "判断依据": "Zara 2016 年 9 月开出首店;运营方 MAP 2018 年在越南营收 1.973 万亿越南盾,是 2016 年的 6 倍,三年累计 3.1 万亿越南盾,平均毛利率约 40%。H&M 2017 年进入,2018 财年营收 6,530 亿越南盾(7 家店),是 2017 年的 4.3 倍。Uniqlo 2019 年在胡志明市开出东南亚最大门店之一。",
+  "来源": [
+   "https://vietnamnet.vn/en/will-uniqlo-earn-big-money-in-vietnam-like-hm-and-zara-582048.html"
+  ],
+  "类型": "其他",
+  "截止前苗头": "有",
+  "苗头来源": "https://insideretail.asia/2016/07/14/zara-vietnam-flagship-nearly-ready/"
+ }
+]

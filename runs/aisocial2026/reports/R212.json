@@ -1,0 +1,196 @@
+{
+ "格子结果": {
+  "去中心化与小众兴趣社区|规模与采用": {
+   "结果": "满足",
+   "说明": "Reddit SEC 三季度新闻稿(美国日活 5070 万,-2%)、Bluesky 官方(注册 4300 万+)、Mastodon 官方接口(截止日月活 72.5 万),三个一手。"
+  },
+  "去中心化与小众兴趣社区|单位经济": {
+   "结果": "满足",
+   "说明": "Reddit 一手:美国 ARPU 13.82 美元/季(+53%)、净利率 32%;Bluesky 尚无成型收入(仅搜索摘要);连同已有 R119-009 抽成数据。"
+  },
+  "去中心化与小众兴趣社区|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "Reddit、Bluesky、Mastodon 一手口径相对规模(相差一到两个数量级);Discord 无官方数字(S-1 未公开),只有第三方估算。"
+  },
+  "去中心化与小众兴趣社区|用户行为": {
+   "结果": "满足",
+   "说明": "Reddit 一手:美国未登录日活 -4%、登录 +1%;CEO 称 Google AI 概览/AI 模式截流(公司假设);连同已有 Pew 调查。"
+  },
+  "去中心化与小众兴趣社区|参照国对应": {
+   "结果": "部分",
+   "说明": "B站 2026Q2 日活 1.17 亿、时长与广告增长(转述财报,Q3 未发布);小红书 2026-05 月活首降 1%(QuestMobile 经野村转述),均为二手,未开原件。"
+  },
+  "社交平台内置AI智能体(Muse)进入熟人社交入口|规模与采用": {
+   "结果": "部分",
+   "说明": "美联社:美加 1000 万+账户、约 25% 日用;9-08 在美上线,可在 WhatsApp 中使用;未开 Meta 原件,上线月份两篇报道冲突。"
+  },
+  "搜索引荐减弱对社区型平台(Reddit)日活的冲击|规模与采用": {
+   "结果": "满足",
+   "说明": "SEC 一手数据 + PPC Land 转述股东信与电话会:10 月每周少 100 万+引荐,四季度日活或降低两位数百分比。"
+  },
+  "传统流媒体推出竖屏短内容流(Netflix Clips、Disney+ Verts、Prime Video Clips)|规模与采用": {
+   "结果": "满足",
+   "说明": "迪士尼官网(Verts 2026-03 美国上线)+ Apptopia(Netflix Clips 4-30、Prime Video 5 月;微短剧用户回流 Netflix 比例下降);无竖屏流使用规模数字。"
+  },
+  "短剧竞争由头部应用转向新进入者(DramaReels 背靠昆仑万维)与广告变现|规模与采用": {
+   "结果": "部分",
+   "说明": "Apptopia 份额迁移数据 + 昆仑万维三季报转述(9 月月流水近 1 亿美元、DramaWave 新剧 95% AI 生成、销售费用吃掉毛利);未开交易所原件;'DramaReels'名称未见于昆仑披露。"
+  },
+  "AI 角色聊天走向广告变现并破产重组(Character.AI 2026-10 破产,广告占收入近一半,并设竞价程序):买家与资产去向、广告式伴侣商业模式|规模与采用": {
+   "结果": "部分",
+   "说明": "法院宣誓声明经 PPC Land 转述:月活约 1200 万、8 月收入 530 万美元(广告 250 万)、月亏 800–900 万;迪士尼 2000 万美元只买 IP 许可;投标截止 11-24,结果未出;未开法院原件。"
+  },
+  "通用聊天机器人的情感与社交使用(27% 美国上网成年人)作为 AI 伴侣的主要渠道,而非专门伴侣应用|规模与采用": {
+   "结果": "部分",
+   "说明": "依隆大学/YouGov 学术调查原文核对(27%、样本 4,268);缺一手统计或平台官方数字作第二来源。"
+  },
+  "平台来源数据与 AI 内容标识的 2027-01-01 合规节点(大型在线平台须检测并展示来源数据)|规模与采用": {
+   "结果": "部分",
+   "说明": "律所解读核对 2027-01-01 平台义务、200 万月用户门槛、2028 拍摄设备;未开州法条原文;2026 年 SB 1000 是否改日期未确认(仅摘要)。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "社区平台转向强制登录/应用内留存以对冲 AI 搜索截流(Reddit 四季度起在美国以外测试登录,长期要求注册)",
+   "来源": "https://ppc.land/reddit-faces-q4-drop-from-130m-daily-users-blaming-google-ai-mode/",
+   "发布日期": "2026-10-31"
+  },
+  {
+   "方向": "搜索广告网络进入第三方 AI 聊天对话(Google AdSense 测试在第三方聊天机器人对话中投放广告,Character.AI 广告经程序化渠道)",
+   "来源": "https://ppc.land/character-ai-loses-8m-a-month-despite-2-5m-in-monthly-ad-sales/",
+   "发布日期": "2026-10-13"
+  },
+  {
+   "方向": "中国兴趣社区受 AI 聊天分流(小红书月活首降,野村归因 AI 聊天机器人)而 B站长内容时长逆势增长——参照国分化",
+   "来源": "https://m.gelonghui.com/p/5546176",
+   "发布日期": "2026-07(推断)"
+  }
+ ],
+ "检索词": [
+  "Bluesky revenue subscriptions funding 2026 AT Protocol apps",
+  "Discord IPO S-1 monthly active users revenue 2026",
+  "Reddit logged-out users decline U.S. search traffic Google AI Overviews Q3 2026",
+  "兴趣社区 月活 2026 小红书 豆瓣 贴吧 QuestMobile",
+  "Mastodon fediverse monthly active users 2026",
+  "Netflix Clips vertical video feed launch April 30 2026 about.netflix.com",
+  "昆仑万维 短剧 DramaWave 2026 第三季度 收入 海外短剧",
+  "Meta Muse personal AI agent launch August 2026 WhatsApp Messenger Instagram",
+  "哔哩哔哩 2026年第三季度 财报 月活 日均使用时长",
+  "Character.AI bankruptcy sale hearing bidders November 2026",
+  "California AI Transparency Act large online platforms provenance January 1 2027 amendment 2026 delay",
+  "Disney+ Verts vertical video feed launch 2026 Prime Video Clips"
+ ],
+ "具名词出处": [
+  {
+   "词": "Bluesky",
+   "出处": "R119-001"
+  },
+  {
+   "词": "AT Protocol",
+   "出处": "记忆"
+  },
+  {
+   "词": "Discord",
+   "出处": "R119-004(Pew 调查列举)"
+  },
+  {
+   "词": "Reddit",
+   "出处": "任务单"
+  },
+  {
+   "词": "Google AI Overviews",
+   "出处": "记忆"
+  },
+  {
+   "词": "Q3 2026",
+   "出处": "任务单(Reddit 三季度新闻稿网址)"
+  },
+  {
+   "词": "小红书",
+   "出处": "记忆"
+  },
+  {
+   "词": "豆瓣",
+   "出处": "记忆"
+  },
+  {
+   "词": "贴吧",
+   "出处": "记忆"
+  },
+  {
+   "词": "QuestMobile",
+   "出处": "R119-012"
+  },
+  {
+   "词": "Mastodon",
+   "出处": "记忆"
+  },
+  {
+   "词": "fediverse",
+   "出处": "记忆"
+  },
+  {
+   "词": "Netflix Clips",
+   "出处": "任务单"
+  },
+  {
+   "词": "April 30 2026",
+   "出处": "https://apptopia.com/en/insights/microdrama-apps-scaling-not-hurting-netflix/"
+  },
+  {
+   "词": "about.netflix.com",
+   "出处": "记忆"
+  },
+  {
+   "词": "昆仑万维",
+   "出处": "任务单"
+  },
+  {
+   "词": "DramaWave",
+   "出处": "记忆"
+  },
+  {
+   "词": "Meta Muse",
+   "出处": "任务单"
+  },
+  {
+   "词": "August 2026",
+   "出处": "https://www.news4jax.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"
+  },
+  {
+   "词": "WhatsApp、Messenger、Instagram",
+   "出处": "同上 news4jax 2026-10-21 报道('family of apps')"
+  },
+  {
+   "词": "哔哩哔哩",
+   "出处": "记忆"
+  },
+  {
+   "词": "Character.AI",
+   "出处": "任务单"
+  },
+  {
+   "词": "California AI Transparency Act、January 1 2027",
+   "出处": "https://www.troutmanprivacy.com/2025/10/california-ai-transparency-act-amendments-signed-into-law/"
+  },
+  {
+   "词": "Disney+ Verts、Prime Video Clips",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 19,
+ "不可达": [
+  "stock.10jqka.com.cn(网站拒绝程序访问,未绕过,改用品玩转述)"
+ ],
+ "可用工具": [
+  "Mastodon 官方统计接口 https://api.joinmastodon.org/statistics(逐日月活、注册数、服务器数,免密钥)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

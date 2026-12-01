@@ -1,0 +1,137 @@
+{
+ "格子结果": {
+  "兽医全科诊疗(动物医院与诊所)|主要玩家与格局": "部分:有 VCA 自述的行业规模(2.7 万家医院、高度分散)和 VCA/Banfield/NVA 名单,无份额排名;≥1 一手(VCA 10-K)。",
+  "兽医全科诊疗(动物医院与诊所)|制度": "部分:VCA 10-K 提到部分州要求诊所归持照兽医所有,未取到具体州法条文。",
+  "企业化兽医连锁与并购整合|主要玩家与格局": "满足:VCA 795 家(10-K)、Mars/VCA 与 FTC 剥离给 NVA/Pathway/PetVet(FTC 官方)。",
+  "企业化兽医连锁与并购整合|制度": "满足:FTC 新闻稿(10 年通知)与 VCA 10-K 所有权法述及。",
+  "企业化兽医连锁与并购整合|参照国对应": "部分:英国 CVS 491 家、Pets at Home 470 家(均只读搜索摘要,中)、2017 年 32% 企业化(低,原件打不开);英国官方份额数据未找到。",
+  "零售店内兽医诊所|规模与采用": "部分:PetIQ-沃尔玛 20 家(报纸)、Banfield 在 PetSmart 866 家(仅摘要);无渗透率。",
+  "零售店内兽医诊所|单位经济": "部分:基础体检标价 45 美元、PetIQ 以 2.2 亿美元收购 VIP Petcare;无成本、抽成、利润率。",
+  "零售店内兽医诊所|制度": "部分:无专门法规;租户模式隔离责任(分析师说法),公司所有权限制见 VCA 10-K。",
+  "零售店内兽医诊所|用户行为": "查无:未找到用户使用或不用店内诊所的调查;用过检索词见检索词列表(第 5、11 次)。",
+  "兽医远程医疗与线上问诊|主要玩家与格局": "部分:2017 年仅见 LiveVet 一家小创业者(AVMA 新闻);FirstVet 是事后资料;美国具名玩家截止日前无份额数据。"
+ },
+ "新方向": [
+  {
+   "方向": "PetIQ/VIP Petcare 式'租户制'店内诊所(零售商出租空间、专业公司运营)与 PetSmart/Banfield 自营店内诊所两种模式并行",
+   "来源": "https://www.arkansasonline.com/news/2018/aug/12/walmart-trying-out-pet-clinics-as-tenan/",
+   "发布日期": "2018-08-12"
+  },
+  {
+   "方向": "联合采购组织(个体医院加入集体议价)作为独立医院对抗企业化的方式",
+   "来源": "https://www.sec.gov/Archives/edgar/data/817366/000162828017001885/woof-2016x12x31x10k.htm",
+   "发布日期": "2017-02-28"
+  },
+  {
+   "方向": "保险公司与线上问诊平台合作,使问诊对保户免费(英国)——事后资料,仅作线索",
+   "来源": "https://dev.veterinary-practice.com/2019/firstvet-an-on-demand-video-appointment-platform-raises-18-5-million-ahead-of-international-expansion",
+   "发布日期": "2019-11-06(事后)"
+  }
+ ],
+ "检索词": [
+  "VCA Inc 10-K 2018 animal hospitals number of hospitals United States veterinary consolidation Mars acquisition",
+  "veterinary practice act state veterinary board telemedicine veterinarian-client-patient relationship requirement 2018",
+  "CMA UK veterinary services market investigation corporate vet groups share of practices 2019",
+  "UK corporate veterinary groups CVS Group Medivet IVC Evidensia acquisitions independent practices share 2018 annual report",
+  "Banfield Pet Hospital PetSmart in-store veterinary clinics number of hospitals 2018 pet owners visit vet decline",
+  "veterinary telehealth startup pet owners video vet app launches 2018 2019 funding",
+  "FTC requires Mars to divest veterinary clinics VCA acquisition consent order 2017",
+  "CVS Group plc annual results 2018 number of veterinary practices UK acquisitions Vets4Pets Medivet",
+  "Pets at Home annual report 2019 Vets4Pets practices joint venture veterinary group number of practices",
+  "AVMA telemedicine policy veterinarian-client-patient relationship electronic means 2017 2018 JAVMA news pet owners video consultation",
+  "in-store veterinary clinic retailer Petco Walmart low-cost vet clinic pet owners 2018 vaccination clinics cost visit",
+  "Vet Times corporate groups own proportion UK vet practices 2018 RCVS survey consolidation independent practices decline"
+ ],
+ "具名词出处": [
+  {
+   "词": "VCA Inc",
+   "出处": "记忆"
+  },
+  {
+   "词": "Mars",
+   "出处": "记忆"
+  },
+  {
+   "词": "CMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "CVS Group",
+   "出处": "记忆"
+  },
+  {
+   "词": "Medivet",
+   "出处": "记忆"
+  },
+  {
+   "词": "IVC Evidensia",
+   "出处": "记忆"
+  },
+  {
+   "词": "Banfield Pet Hospital",
+   "出处": "记忆"
+  },
+  {
+   "词": "PetSmart",
+   "出处": "记忆"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "记忆"
+  },
+  {
+   "词": "Vets4Pets",
+   "出处": "记忆"
+  },
+  {
+   "词": "AVMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "JAVMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Petco",
+   "出处": "记忆"
+  },
+  {
+   "词": "Walmart",
+   "出处": "记忆"
+  },
+  {
+   "词": "RCVS",
+   "出处": "记忆"
+  },
+  {
+   "词": "Vet Times",
+   "出处": "记忆"
+  },
+  {
+   "词": "2018 / 2019 / 2017(年份)",
+   "出处": "检索年份限定,取自截止日前后的时间窗设想,非事实断言"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 9,
+ "不可达": [
+  "vin.com(请求被拒)",
+  "lse.co.uk(403)",
+  "rcvs.org.uk 演讲 PDF(404)",
+  "petage.com(超时)",
+  "retail-week.com(405)",
+  "cvsukltd.co.uk 年报(404)",
+  "investegate.co.uk(投资者确认墙)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

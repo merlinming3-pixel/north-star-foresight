@@ -1,0 +1,81 @@
+{
+ "格子结果": {
+  "传统宠物食品制造(干粮、罐头、半湿、冷冻)|规模与采用": "满足:APPA 2017 年 290.7 亿、2018 年 303.2 亿与 Packaged Facts 口径(R110-001/002),二手为主",
+  "传统宠物食品制造(干粮、罐头、半湿、冷冻)|单位经济": "部分:仅 Smucker 部门利润率 17.5%(一手),无价格、获客成本",
+  "传统宠物食品制造(干粮、罐头、半湿、冷冻)|用户行为": "部分:APPA 称增长来自涨价与高价食品、Packaged Facts 付费意愿 36%(摘要)",
+  "高端/天然/功能宠物食品|主要玩家与格局": "部分:全球口径各公司销售额、General Mills 收购 Blue Buffalo;无美国份额",
+  "高端/天然/功能宠物食品|制度": "部分:联邦+州+AAFCO 框架(协会转述),未取得法规原文,FDA 页面打不开",
+  "鲜食与冷冻定制宠物食品直送|主要玩家与格局": "部分:The Farmer's Dog、Pet Plate、Freshpet 融资与销售额,无份额",
+  "鲜食与冷冻定制宠物食品直送|制度": "查无:未找到鲜食/人用级宣称的专门规则,仅通用框架(R110-013)",
+  "宠物零食与咀嚼物|规模与采用": "部分:2016 年超 60 亿(Packaged Facts);2018 年 65 亿为事后资料",
+  "宠物零食与咀嚼物|单位经济": "查无:检索词 pet treats chews market sales growth 等未得价格、毛利数字",
+  "宠物零食与咀嚼物|用户行为": "部分:Packaged Facts 2017 调查(安全担忧 59%、清洁标签 30%/17%、30 天购买 72%/57%)"
+ },
+ "新方向": [
+  {
+   "方向": "订阅/电商直送作为宠物食品渠道(APPA 2019-2020 调查新增订阅与线上购买问题)",
+   "来源": "https://www.petage.com/appa-releases-annual-spending-figures-and-national-pet-owners-survey-results/",
+   "发布日期": "2019-03-27"
+  },
+  {
+   "方向": "人用级/非转基因等食品属性宣称(APPA 调查新增问题)",
+   "来源": "https://www.petage.com/appa-releases-annual-spending-figures-and-national-pet-owners-survey-results/",
+   "发布日期": "2019-03-27"
+  }
+ ],
+ "检索词": [
+  "APPA National Pet Owners Survey 2019 pet food spending total industry expenditures 2018",
+  "pet food market share General Mills Mars Nestle Purina premium natural pet food 2018 annual report",
+  "AAFCO pet food labeling regulations FDA pet food regulation model bill",
+  "human-grade fresh pet food subscription delivery startup raises funding 2018 2019",
+  "pet treats chews market sales growth 2018 US natural treats consumer survey pet owners",
+  "pet food gross margin premium versus mainstream price per pound consumers trading up 2019 retailer earnings pet food",
+  "J.M. Smucker fiscal 2019 fourth quarter results pet foods net sales segment profit margin",
+  "Freshpet 2018 annual results net sales gross margin refrigerated pet food fridges",
+  "survey pet owners why buy premium natural pet food ingredients willing to pay more 2018 2019 percent dog owners"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "AAFCO",
+   "出处": "记忆"
+  },
+  {
+   "词": "General Mills",
+   "出处": "记忆"
+  },
+  {
+   "词": "Mars",
+   "出处": "记忆"
+  },
+  {
+   "词": "Nestle Purina",
+   "出处": "记忆"
+  },
+  {
+   "词": "J.M. Smucker",
+   "出处": "记忆(后见 R110-005 所引资料)"
+  },
+  {
+   "词": "Freshpet",
+   "出处": "记忆"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "未用于检索词"
+  }
+ ],
+ "检索次数": 9,
+ "打开原文次数": 11,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "预测时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "检索次数 9(未用满 12):多数格子已有候选来源且多个站点 403(petfoodindustry、packworld、globenewswire、FDA 404)。不可达:petfoodindustry.com、packworld.com、globenewswire.com、fda.gov 页面。"
+}

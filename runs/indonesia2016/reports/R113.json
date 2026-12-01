@@ -1,0 +1,39 @@
+{
+"格子结果":{
+"个人财务管理|规模与采用":"部分 - 仅有2011年NgaturDuit 5,000用户、2016年协会称个人理财规划约占120家fintech的10%、Cermati相邻流量;无2016年记账类PFM用户数",
+"个人财务管理|单位经济":"查无 - 读到的PFM产品均未披露价格/收入/抽成(NgaturDuit无盈利模式;Finansialku订阅文章无发布日期且疑为事后,未采用)",
+"个人财务管理|用户行为":"部分 - FII 2016(事后发布,仅证2016事实)与世行/金融素养数字:现金偏好、手机金融交易仅5%;缺记账App使用/弃用调查",
+"聊天机器人/对话式平台|规模与采用":"部分 - BBM(6,000万月激活/6,400万活跃)、LINE(约9,000万)、TNS 48%使用率;均为公司自述经媒体转述,无官方一手件;机器人本身无规模数字",
+"聊天机器人/对话式平台|单位经济":"部分 - 只有Jakpat的付费贴图转化率41%、BBM每月10亿广告展示;无价格、抽成、收入",
+"聊天机器人/对话式平台|用户行为":"满足 - Jakpat两份调查(n=738、n=310)+TNS;机器人接受度只有专家观点",
+"数据分析|规模与采用":"部分 - McKinsey流量(277→448 PB/月)、Mediatrac人员56→120、Telkomsel/Danamon采用;无市场规模或采用率",
+"数据分析|单位经济":"部分 - Mediatrac单笔3年期合同470万美元、Kazee订阅制但无价格;无利润率/客单价分布",
+"数据分析|用户行为":"查无 - 未找到企业使用/不使用数据分析的调查",
+"中国:网络音乐|规模与采用":"满足 - CNNIC第38次报告:5.02亿用户、70.8%、半年+0.2%;手机4.43亿;子品类报告未列正式细分,仅PC+手机/手机;一手来源1个(官方统计),缺第二独立来源",
+"中国:网上银行|规模与采用":"满足 - CNNIC第38次:网上银行3.41亿(48.0%)、手机网银3.05亿(+10.1%),相邻网上支付4.55亿;一手来源1个",
+"中国:网上外卖|规模与采用":"满足 - CNNIC第38次:1.50亿(21.1%),半年+31.8%,手机1.46亿(+40.5%);另有国家网信办专题页转载印证"
+},
+"新方向":[
+{"方向":"聊天应用内商务:BBM Shopping(与Bukalapak合作)及Emtek把BBM做成内容/电商入口","来源":"https://www.thejakartapost.com/life/2016/12/06/new-mobile-shopping-service-eyes-bbm-users.html","发布日期":"2016-12-06"},
+{"方向":"LINE Pay等聊天应用内支付(2016年内计划在印尼推出)","来源":"https://www.thejakartapost.com/news/2016/10/10/line-push-more-indonesian-content-go-global.html","发布日期":"2016-10-10"},
+{"方向":"媒体/社交舆情分析即服务(订阅制)与电信系ICT商托管大数据","来源":"https://www.indotelko.com/read/1481760932/Lintasarta-Kazee","发布日期":"2016-12-15"},
+{"方向":"金融产品比较/申请平台(Cermati),与个人理财相邻","来源":"https://e27.co/financial-e-commerce-platform-cermati-raises-us1-9m-series-a-round-led-by-east-ventures-20160909/","发布日期":"2016-09-09(URL推断)"}
+],
+"检索词":[
+"Indonesia personal finance management app startup 2016 users",
+"Indonesia chatbot messaging platform 2016 BBM LINE users businesses",
+"Indonesia big data analytics market 2016 startup adoption",
+"CNNIC 第39次中国互联网络发展状况统计报告 网络音乐 网上银行 网上外卖 用户规模 (违规提示:'第39次'是我凭记忆写的版本号,该报告2017-01发布,晚于截止日;结果未采用)",
+"第38次中国互联网络发展状况统计报告 2016年6月 网络音乐用户规模 网上银行用户规模 网上外卖 3.2亿 (违规提示:'3.2亿'来自我自己的印象,不是任务单或截止日前资料;未采用该数字)",
+"Indonesia financial planning app Finansialku OR Cermati OR Cekaja OR Jojonomic 2016 users (品牌名来自上一搜索结果页)",
+"Indonesia chatbot 2016 startup customer service Telegram bot LINE official account brands",
+"LINE Indonesia official account price stickers revenue 2016 users million",
+"Indonesia survey 2016 how Indonesians manage money budgeting savings habits mobile banking usage",
+"Indonesia data analytics startup 2016 pricing customers revenue Mediatrac OR Dattabot OR Bridestory OR Telkomsigma (品牌名来自此前搜索结果页)"
+],
+"检索次数":10,
+"打开原文次数":22,
+"不可达":["www.cac.gov.cn/ztzl/xzt/cnnic38/shuju.htm(会话白名单拒绝)","e27.co jojonomic 2016-09-19(抓取失败)"],
+"排除的事后资料":["dailysocial personal-financial-recording-app(2020年后)","dailysocial Finku seed(2021/22年)","dailysocial Indonesian-chatbot-story(含2019/2020数据)","dailysocial my-finances/Finansialku(无日期,提及IDC FinTech Fast 101,疑事后)","techcrunch 2017-09、KataAI 2017-02(搜索结果中见到标题,未打开)"],
+"回显参数":{"任务":"R113 补查轮1","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","模式":"回测","卡片文件":"cards/R113.jsonl","卡数":22}
+}

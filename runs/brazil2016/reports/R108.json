@@ -1,0 +1,66 @@
+{
+ "格子结果": {
+  "短租住宿|规模与采用": "满足 - 2014/2015/2016 房源与房客数(公司口径为主,Fipe 为事后资料),含 0.65% 渗透率",
+  "短租住宿|单位经济": "部分 - 有渠道佣金(3%/13%/15%)、代运营 15%-50%、房东年收入 R$5-6.7 千、年出租约 15 晚;无夜价与获客成本;来源均非官方一手或为公司自述",
+  "短租住宿|主要玩家与格局": "部分 - 仅有渠道名单(Airbnb、Booking、Expedia、Tripadvisor/FlipKey、Alugue Temporada)与 Airbnb 房源数,无份额排名",
+  "短租住宿|制度": "部分 - 租赁法 Lei 8.245/1991 第 48 条(来源为 2023 事后网页,官方 planalto 原文被白名单拦截,不可达)与 2016-12 众议院旅游委员会研讨,无专门法规;无官方一手原件",
+  "短租住宿|用户行为": "部分 - Datafolha 2016 全国调查(Airbnb 发布,公司自述);缺独立调查与不用的原因",
+  "短租住宿|参照国对应": "满足 - 中国 2015 在线短租 >100 亿元、+163%(官方机构报告转载);美国 Pew 2016 房东占成年人 1%",
+  "按需服务平台(零工型)|规模与采用": "部分 - 巴西仅有个别平台数字(Consulta do Bem、Contabilizei 增速),无总量;美国 Third Way/Pew 属参照",
+  "按需服务平台(零工型)|单位经济": "部分 - 99 出租车抽成 12.99% 改为每单 R$2、支付费 5%;Consulta do Bem 价位 R$58-150;无获客成本和利润率",
+  "按需服务平台(零工型)|主要玩家与格局": "满足 - Forbes 名单与 Mobile Time/Opinion Box 网约车应用占比(Uber 21%、99 45%、Easy Taxi 17%);仅覆盖出行类",
+  "按需服务平台(零工型)|制度": "部分 - 圣保罗 PL 192/2016 提案、美国劳动者分类争议;无巴西联邦层官方文件",
+  "按需服务平台(零工型)|用户行为": "部分 - 99 订单过半在应用外付款(平台被绕过);缺巴西用户调查",
+  "按需服务平台(零工型)|参照国对应": "满足 - 美国 Pew 8% 与 Third Way(3.1%、分类争议);中国分享经济提供者 5000 万、官方预测年增 40%"
+ },
+ "新方向": [
+  {
+   "方向": "订单在应用外付款导致平台被绕过(现金/线下支付),影响抽成与数字支付机会",
+   "来源": "https://www.mobiletime.com.br/noticias/04/07/2016/99-muda-estrategia-e-passa-a-cobrar-r-2-por-corrida-do-taxista/",
+   "发布日期": "2016-07-04"
+  },
+  {
+   "方向": "酒店业协会(ABIH、Fohb)推动对短租平台税收与许可对等,而非另立新规",
+   "来源": "https://www.panrotas.com.br/noticia-turismo/hotelaria/2016/12/comissao-debate-os-impactos-da-economia-colaborativa_142421.html",
+   "发布日期": "2016-12-09"
+  },
+  {
+   "方向": "本土垂直按需平台(会计、货运、诊所号源、宠物寄养、私厨)",
+   "来源": "https://forbes.com.br/negocios/2016/09/uberizacao-a-brasileira-os-apps-que-transformam-pessoas-em-companhias/",
+   "发布日期": "2016-09-24"
+  },
+  {
+   "方向": "短租代运营/管理服务(管理费 15%-50%、软件工具)",
+   "来源": "https://stays.net/blog/wp-content/uploads/2016/10/eBook_guia-aluguel_por_temporada.pdf",
+   "发布日期": "2016-10(推断)"
+  }
+ ],
+ "检索词": [
+  "Brasil aluguel por temporada plataformas online mercado 2016 número de anúncios hóspedes",
+  "Brasil aluguel de curta duração regulamentação lei locação por temporada condomínios 2016",
+  "Brasil economia sob demanda plataformas serviços trabalhadores autônomos 2016 aplicativos",
+  "pesquisa 2016 hóspedes brasileiros por que escolhem aluguel de casa por temporada em vez de hotel",
+  "on-demand economy 2016 report size of gig economy platforms workers survey",
+  "legislação aluguel por temporada prazo máximo dias imóvel residencial plataformas 2016 notícia",
+  "economia compartilhada Brasil 2016 pesquisa serviços sob demanda aplicativos consumidores prestadores",
+  "中国 共享经济 2016 短租住宿 交易额 用户数 国家信息中心 分享经济发展报告",
+  "aplicativos de transporte individual projeto de lei regulamentação Câmara dezembro 2016 motoristas",
+  "aplicativo cobra comissão percentual dos prestadores de serviço sob demanda Brasil 2016 ganho médio",
+  "hotéis pedem regulamentação Airbnb Brasil 2016 FOHB hospedagem alternativa participação mercado"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 14,
+ "不可达": [
+  "planalto.gov.br(白名单拦截)",
+  "folhavitoria.com.br(取页失败)"
+ ],
+ "违规自报": "第 11 次检索词中的 FOHB 来自我自己的记忆,不是任务单或已读截止日前资料,属违规;Airbnb 一词来自前几次检索结果的标题。第 6、10 次检索词中的 'prazo máximo dias'、'comissão percentual' 为自拟的葡语泛称,不属任务单原词。另:第 1 张短租制度卡(Lei 8.245 第 48 条)取自 2023 年网页,已标事后资料。",
+ "回显参数": {
+  "问题": "站在 2016-12-31,巴西 2017-2021 新商业形态",
+  "地区": "巴西;参照国:中国、美国",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "轮次": "补查轮 1",
+  "任务": "R108"
+ }
+}

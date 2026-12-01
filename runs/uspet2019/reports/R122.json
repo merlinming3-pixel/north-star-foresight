@@ -1,0 +1,111 @@
+{
+ "格子结果": {
+  "E制度|宏观|重大法律与政策": "部分:301关税(摘要)、动物食品FSMA规则(FDA一手)、远程兽医VCPR州法(摘要)",
+  "E制度|微观|头部公司的合规状态与牌照": "查无:用过宠物保险监管、牌照、兽医远程医疗合规等检索,未见具名头部公司的牌照或合规披露",
+  "E制度|宏观|央行与财政": "满足:美联储2019-06-19声明一手;税改21%公司税率为摘要",
+  "E制度|宏观|税制": "部分:最高法院Wayfair判决一手;公司税率仅摘要",
+  "E制度|宏观|执政与政策过程": "部分:关税与税改有,缺宠物专项政策过程;NAIC工作组启动为摘要",
+  "E制度|宏观|政府组织": "部分:FDA兽医中心、AAFCO、NAIC均为摘要;NAIC网站不可达"
+ },
+ "新方向": [
+  {
+   "方向": "保险监管者(NAIC)2019年起系统研究宠物保险监管,可能影响宠物保险形态",
+   "来源": "https://content.naic.org/sites/default/files/inline-files/cmte_c_related_pet_ins_whitepaper.pdf(仅搜索摘要)",
+   "发布日期": "2019-03-28(推断)"
+  }
+ ],
+ "不可达": [
+  "content.naic.org(403)",
+  "www.congress.gov(403)",
+  "law.justia.com(403)",
+  "www.supremecourt.gov(404)",
+  "www.fda.gov 产品监管页(404)",
+  "www.federalregister.gov(访问验证页)",
+  "www.skadden.com(403)"
+ ],
+ "检索词": [
+  "FDA Center for Veterinary Medicine pet food regulation Federal Food Drug and Cosmetic Act AAFCO",
+  "veterinary telemedicine state law veterinarian-client-patient relationship requirement 2018",
+  "pet insurance state regulation NAIC model act pet insurance 2019",
+  "Tax Cuts and Jobs Act 2017 corporate tax rate 21% retail sales tax online sellers Wayfair 2018",
+  "Supreme Court opinion 17-494 physical presence sales tax remote sellers June 21 2018 supremecourt.gov OR law.cornell.edu",
+  "NAIC white paper pet insurance regulation 2019 working group state laws only California",
+  "FDA Food Safety Modernization Act preventive controls for animal food final rule September 2015 pet food compliance dates 2018 2019",
+  "tariffs on imports from China 2018 2019 Section 301 list pet products USTR",
+  "Federal Reserve FOMC statement June 19 2019 federal funds rate target range",
+  "AVMA veterinary telemedicine policy state practice act VCPR electronic 2018 states allow",
+  "pet insurance California law 2014 Insurance Code pet insurance disclosures A Regulator's Guide to Pet Insurance NAIC April 2019"
+ ],
+ "具名词出处": [
+  {
+   "词": "Tax Cuts and Jobs Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "Wayfair",
+   "出处": "记忆"
+  },
+  {
+   "词": "17-494",
+   "出处": "记忆"
+  },
+  {
+   "词": "Federal Food Drug and Cosmetic Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "AAFCO",
+   "出处": "记忆"
+  },
+  {
+   "词": "Food Safety Modernization Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "Section 301",
+   "出处": "记忆"
+  },
+  {
+   "词": "USTR",
+   "出处": "记忆"
+  },
+  {
+   "词": "NAIC",
+   "出处": "记忆"
+  },
+  {
+   "词": "AVMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "VCPR",
+   "出处": "记忆"
+  },
+  {
+   "词": "FOMC",
+   "出处": "记忆"
+  },
+  {
+   "词": "California 2014",
+   "出处": "记忆"
+  },
+  {
+   "词": "A Regulator's Guide to Pet Insurance",
+   "出处": "记忆"
+  },
+  {
+   "词": "federal funds rate",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 9,
+ "备注": "检索词含多处来自记忆的具名词(见具名词出处),审核请留意。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "预测时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

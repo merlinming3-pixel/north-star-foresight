@@ -1,0 +1,54 @@
+{
+ "格子结果": {
+  "A技术与信息|宏观|网络覆盖与资费": "部分:MIC稿(2016-09、2016-11)给出用户数、3G、4G牌照进度,但均为部委网站转载新闻,无统计原件;资费查无",
+  "A技术与信息|宏观|终端普及": "部分:4G手机支持率<5%、三星30亿美元工厂,均出自MIC转载;智能手机渗透率原件(皮尤PDF)打不开",
+  "A技术与信息|宏观|电力与基础设施": "部分:仅营商环境获得电力排名(摘要级),未核原文;供电可靠性、农村通电查无",
+  "A技术与信息|宏观|公共数字基础设施": "部分:2545号决定含自动清算所ACH、电子支付基建要求;电子身份、政务平台查无",
+  "A技术与信息|中观|支付": "满足:2545号决定全文(一手)+国家银行卡与POS统计(转引)+COD占比(低可信)",
+  "A技术与信息|中观|物流": "部分:LPI排名64(摘要级,原文404)、送货慢为网购第4难题(摘要级);快递企业与成本数字查无",
+  "A技术与信息|中观|云": "部分:BMI市场1.6亿美元(摘要级,网站401)+人均1.7美元(MIC 2017,事后);企业采用率截止日前查无",
+  "A技术与信息|中观|应用商店与分发": "部分:Appota下载量3.5亿次(摘要级,公司自述);商店格局、份额查无",
+  "A技术与信息|微观|头部公司技术路线与产品能力": "查无:本次未检到具体公司技术路线的截止日前一手资料(检索词见检索词表)",
+  "A技术与信息|微观|个人设备与数字技能": "部分:皮尤代际网民差异(摘要级)、Digital 2016网民数(摘要级,站点403);数字技能调查查无"
+ },
+ "新方向": [
+  {
+   "方向": "号码可携(MNP)2017年引入目标,与4G商用对运营商竞争格局的影响",
+   "来源": "https://english.mic.gov.vn/mobile-market-penetration-hits-147-197133384.htm",
+   "发布日期": "2016-11-28"
+  },
+  {
+   "方向": "2016–2020非现金支付方案(POS普及、商超强制受理刷卡、农村手机支付)",
+   "来源": "https://vietnamlawmagazine.vn/decision-no-2545-qd-ttg-5853.html",
+   "发布日期": "2016-12-30(页面标2017-02-05)"
+  }
+ ],
+ "检索词": [
+  "Vietnam internet users smartphone penetration 2016 mobile subscribers 3G 4G",
+  "Vietnam e-commerce white book 2016 online payment cash on delivery",
+  "Vietnam non-cash payment plan 2016-2020 Prime Minister decision ATM POS number of cards e-wallet",
+  "Vietnam logistics 2016 Logistics Performance Index Vietnam rank ecommerce delivery",
+  "Vietnam electricity access 2016 World Bank Doing Business getting electricity rank; internet users per 100 ITU",
+  "Vietnam E-commerce Index 2016 VECOM report online shoppers percentage internet users buy online smartphone",
+  "Vietnam mobile wallet e-wallet users 2016 mobile payment startups",
+  "Vietnam cloud computing data center market 2016 enterprises adoption",
+  "Vietnam mobile app market 2016 app downloads app store Google Play distribution report",
+  "Pew Research 2016 smartphone ownership Vietnam percent adults internet use"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 6,
+ "不可达": [
+  "vietnamnews.vn(403)",
+  "iris.marketing(403)",
+  "hanoitimes.vn(401)",
+  "legacy.pewresearch.org(连接失败)",
+  "worldbank.org讲话页(404)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "格子结果": [
+  {
+   "格子": "外部冲击|宏观|他国或国际政策突变",
+   "结果": "部分",
+   "说明": "有最高法院推翻 IEEPA 关税、改用 122/301 的搜索摘要、H200 出口管制条件放宽的摘要;10-11 月最新状态与官方原件(USTR、BIS)未取得。"
+  },
+  {
+   "格子": "外部冲击|宏观|与主要邻国及前几大贸易伙伴的双边关系(逐国写)",
+   "结果": "部分",
+   "说明": "中美休战两个月滚动延展、TikTok 合资、北京峰会有多源材料;美方 11 月 9-10 日最终通知与 APEC 深圳会晤结果查无;只覆盖中国,未逐国写。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "中方与美方暂停措施均滚动到 2027-01-10 前后,形成明确的政策决断点(含 AI 芯片出口与算法授权的关联风险)",
+   "来源": "https://www.supplychaindive.com/news/us-china-to-extend-trade-war-truce-by-2-months/831251/",
+   "发布日期": "2026-09-24"
+  }
+ ],
+ "检索词": [
+  "US China trade truce tariffs November 2026",
+  "TikTok divestiture joint venture status 2026 US China",
+  "Section 301 tariffs replace IEEPA Supreme Court ruling China investigation USTR 2026",
+  "Trump Xi Beijing summit what was agreed technology export controls",
+  "Trump Xi APEC Shenzhen meeting November 2026 outcome",
+  "TikTok USDS joint venture algorithm ByteDance licensing Congress review 2026",
+  "China Ministry of Commerce statement extends suspension tariff countermeasures US November 2026",
+  "Nvidia H200 China export license status October 2026 Commerce Department",
+  "USTR Section 301 China maritime logistics shipbuilding suspension November 10 2026 extended"
+ ],
+ "具名词出处": [
+  {
+   "词": "TikTok",
+   "出处": "记忆(品类相关,任务单未列)"
+  },
+  {
+   "词": "Section 301",
+   "出处": "记忆,后经 https://www.supplychaindive.com/news/us-china-to-extend-trade-war-truce-by-2-months/831251/ 印证"
+  },
+  {
+   "词": "IEEPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "APEC / Shenzhen",
+   "出处": "第一次搜索结果摘要(tribune.com.pk 2026-11-09)"
+  },
+  {
+   "词": "Nvidia H200",
+   "出处": "https://china-briefing.com 前一轮搜索摘要(thenextweb 结果)"
+  },
+  {
+   "词": "Section 122 / USTR / 海事造船",
+   "出处": "前一轮搜索结果摘要"
+  },
+  {
+   "词": "Trump Xi Beijing",
+   "出处": "第一次搜索摘要"
+  },
+  {
+   "词": "ByteDance / USDS",
+   "出处": "第二次搜索摘要"
+  }
+ ],
+ "检索次数": 9,
+ "打开原文次数": 6,
+ "说明": "9 次检索而非 12 次:两格各换了政策、平台、芯片、反制公告等角度,后续收益递减,且单子项只需最新状态;摩根路易斯页面 403 未绕过。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "格子结果": {
+  "大卖场/超市|单位经济": {
+   "结果": "部分",
+   "说明": "换角度:由越南媒体改查出售方母公司的法文/英文一手披露(Casino 业绩材料、AMF 备案半年报)。拿到 Big C 越南 2015 年销售 5.86 亿欧元(+18.8%)、32 家大卖场,及 20.4x EBITDA / 34.4x EBIT 倍数可反推 EBITDA 率约 8–9%、EBIT 率约 5%;仍缺 Lotte Mart、Aeon 越南数据、大卖场渠道同店数据,以及收购方 Central 集团截止前公开的扩张计划原文。",
+   "卡": [
+    "R301-001",
+    "R301-002",
+    "R301-003",
+    "R301-004"
+   ]
+  },
+  "大卖场/超市|用户行为": {
+   "结果": "部分",
+   "说明": "换角度:改用越南语检索越南本国家庭样本面板(Kantar FMCG Monitor)。得到 2016 年购物频次下降、单次支出上升、迷你超市/便利店四大城市 +36%、杂货店 >60%、街边小店稳定增长;但 Kantar 官网不可达、brandsvietnam 403,渠道份额时间序列与大卖场客流 2014–2016、生鲜/干货分工调查仍缺,均为二手转述。",
+   "卡": [
+    "R301-005",
+    "R301-006",
+    "R301-007"
+   ]
+  },
+  "E制度|宏观|制度变化候选": {
+   "结果": "部分",
+   "说明": "换角度:从律所/商会评论转向现行法规原文。拿到第 08/2013/TT-BCT 号通知原文(VCCI 全文转载,一手):第一家以外逐店 ENT,已规划商业区内 <500㎡ 免测;2014 年工贸部表态研究调整审批时限;工贸部称外资占便利店份额约 70%、迷你超市约 15%(摘要)。未找到 2016 年草案或征求意见稿、商会对草案 ENT 条款意见、便利店个案审批记录和 Nielsen 原始口径。",
+   "卡": [
+    "R301-008",
+    "R301-009",
+    "R301-010",
+    "R301-011"
+   ]
+  },
+  "E制度|宏观|央行与财政": {
+   "结果": "满足",
+   "说明": "国会第 27/2016/QH14 号决议全文(一手):2017 年赤字 178,300 十亿越南盾、占 GDP 3.5%,要求严控赤字;另有媒体核对同一数字,央行利率/信贷为摘要级。",
+   "卡": [
+    "R301-015",
+    "R301-016",
+    "R301-017"
+   ]
+  },
+  "E制度|宏观|政府组织": {
+   "结果": "部分",
+   "说明": "只得到零售外资审批的组织安排(省级 ENT 委员会构成,一手);全国层面政府机构改组的事实未检索到(检索次数用尽,未专门检索)。",
+   "卡": [
+    "R301-009"
+   ]
+  },
+  "餐饮外送|规模与采用": {
+   "结果": "查无",
+   "说明": "换角度:越南语媒体 + Decision Lab 英文检索。截止前订单量、活跃用户、合作餐厅时间序列、本地用户占比、客单价/配送费均未找到;Decision Lab 可见数据均为 2017 年及以后(未写卡);仅有 2015 年底 Vietnammm 收购 Foodpanda 越南的摘要级事实(归主要玩家面)。vnexpress 原文 404。",
+   "卡": [
+    "R301-018"
+   ]
+  },
+  "便利店/迷你超市连锁|规模与采用": {
+   "结果": "部分",
+   "说明": "换角度:越南语检索本土连锁门店数。得到 VinMart+ 2015 年底 320 家→2016 年 6 月底 825 家、全国约 2,000 家便利店/迷你超市、Saigon Co.op 178 家等,均为搜索摘要(brandsvietnam、moit.gov.vn 403);集团年报原文、跨界生鲜小店试点与关店数据未找到。",
+   "卡": [
+    "R301-006",
+    "R301-012",
+    "R301-013",
+    "R301-014"
+   ]
+  }
+ },
+ "新方向": [],
+ "检索词": [
+  "doanh thu lợi nhuận Big C Việt Nam 2015 siêu thị đại siêu thị",
+  "dự thảo nghị định kiểm tra nhu cầu kinh tế ENT cửa hàng tiện lợi Bộ Công Thương 2016",
+  "đặt đồ ăn trực tuyến Việt Nam 2016 số đơn hàng nhà hàng đối tác",
+  "Casino Group press release 2016 sale Big C Vietnam net sales hypermarkets Vietnam",
+  "Casino \"Big C Vietnam\" Central \"20.4x\" EBITDA 2015 net sales press release 29 April 2016",
+  "Kantar Worldpanel Việt Nam 2016 kênh mua sắm siêu thị đại siêu thị chợ truyền thống tần suất mua sắm người tiêu dùng thành thị",
+  "Ngân hàng Nhà nước 2016 tăng trưởng tín dụng tiêu dùng lãi suất điều hành; Quốc hội dự toán ngân sách 2017 bội chi nợ công",
+  "Nghị quyết Quốc hội dự toán ngân sách nhà nước năm 2017 bội chi ngân sách tỷ lệ GDP chinhphu.vn",
+  "EuroCham Whitebook 2016 Vietnam economic needs test retail outlet convenience store foreign investors Decree 08/2013",
+  "Thông tư 08/2013/TT-BCT cơ sở bán lẻ dưới 500 m2 không phải thực hiện kiểm tra nhu cầu kinh tế",
+  "Decision Lab Vietnam 2016 food delivery online ordering survey consumers percentage",
+  "2016 chuỗi cửa hàng thực phẩm tươi sống siêu thị mini doanh nghiệp Việt mở mới số cửa hàng báo cáo thường niên"
+ ],
+ "自拟检索词标记": [
+  "检索 5 中的 '20.4x' 与 '29 April 2016' 来自检索 4 返回的摘要(非记忆)。",
+  "检索 9 中的 'Decree 08/2013' 来自记忆(当时任务单与已读资料中均未出现),属自拟;随后在 2014-04-03 的 Vietnam Briefing 原文中读到正确名称 'Circular No. 08/2013/TT-BCT',检索 10 的编号即来自该原文。",
+  "检索 4 中的 'Casino' 来自检索 1 读到的 2015-12 越南媒体资料;'Kantar Worldpanel' 来自记忆中的研究机构名,属自拟(任务单未出现),请复盘时评估。"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 24,
+ "不可达": [
+  "market.worldpanelbynumerator.com(Kantar 官网,两页面连接被重置)",
+  "www.brandsvietnam.com(403,多页)",
+  "moit.gov.vn(403)",
+  "div.gov.vn(403)",
+  "vnexpress.net/website-goi-mon-hut-von-dau-tu-3130326.html(404,存档无)"
+ ],
+ "备注": "检索结果摘要中出现截止日以后的信息(2018 年及以后法规、2017 年以后外卖数据),均未写卡、未用于选方向。多个越南媒体页面正文为动态加载,取回正文为空,只能核对标题与日期。",
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

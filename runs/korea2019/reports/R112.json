@@ -1,0 +1,57 @@
+{
+ "格子结果": {
+  "美国:Cashierless Stores|规模与采用": "部分:有2张卡(2017年报道),韩国有自助结账/静脉识别无人店共5家(2017-11),缺拿了就走式和2019年规模,无一手来源",
+  "美国:Social Commerce|规模与采用": "部分:对应品类是Coupang/TMON/WeMakePrice社交电商,有3张卡(2015、2018、2019),缺截止日前规模数字,无一手",
+  "日本:懐古消費(90年代ファッション・タピオカ・レトロ調理家電・カセットプレーヤー・復刻商品)|规模与采用": "部分:仅黑糖珍珠奶茶热1张卡(2019-06),无规模数字;复古/复刻品类查无截止日前资料(检索结果只见2021-2022事后资料,未采用)",
+  "日本:キャッシュレス需要(クレジットカードケース・ミニ財布)|规模与采用": "查无:未专门检索(预算用尽),无卡",
+  "日本:女の時産(自動調理器)|规模与采用": "部分:空气炸锅2018年销量+3389%、电饭煲-11%(转述Lotte Members),无规模绝对值",
+  "日本:2019予測:ミールキット(料理キット)|规模与采用": "部分:HMR已超4万亿韩元(预计)、食材包2024预测7000亿,2015年起步,头部企业入场;实绩规模截止日前未查到",
+  "中国:Catering Services|规模与采用": "部分:2张卡,餐饮销售指数2018降2.0%、外卖15万亿、便利店22万亿;来源均为媒体转述统计厅,未打开统计厅原件",
+  "中国:Online Retail Sales of Physical Goods|规模与采用": "部分:仅Coupang食品网购1张卡;统计厅网购总额未取到原文(搜索摘要有数字但未打开,未入卡)",
+  "中国:Grain, Oil, Foodstuff|规模与采用": "部分:网上食品杂货调查卡+HMR规模卡,无一手",
+  "中国:Garments, Footwear, Hats, Knitwear|规模与采用": "部分:仅1张低可信事后资料卡(2018年时尚市场392亿美元,只看搜索摘要)",
+  "中国:Household Appliances and AV Equipment|规模与采用": "部分:空气净化器、衣物护理柜、空气炸锅共3张卡,均媒体报道,无一手"
+ },
+ "不可达": [
+  "english.etnews.com",
+  "koreaherald.com(403)",
+  "kukinews.com(403)",
+  "imaeil.com"
+ ],
+ "新方向": [
+  {
+   "方向": "最低工资上调(2018年+16.4%)推动零售自动化/无人店",
+   "来源": "https://www.koreatimes.co.kr/amp/business/companies/20171023/unmanned-convenience-stores-become-new-normal",
+   "发布日期": "2017-10-23"
+  },
+  {
+   "方向": "工时与生活平衡、单人家庭增多使公司聚餐减少、餐饮销售下降,消费转向便利店与外卖",
+   "来源": "https://www.koreajoongangdaily.com/business/2018-sales-were-lousy-for-restaurants-and-bars/10788157",
+   "发布日期": "2019-01-13"
+  }
+ ],
+ "检索词": [
+  "Korea cashierless unmanned store convenience store 2019",
+  "Korea social commerce market size 2018 2019",
+  "韓国 レトロ ブーム 復刻商品 タピオカ 2019",
+  "Korea meal kit market size 2018 2019 home meal replacement",
+  "Statistics Korea online shopping transaction value 2018 trillion won mobile share",
+  "Korea restaurant food service industry sales 2018 self-employed closures catering",
+  "Korea household appliances market 2018 air purifier clothes styler retail sales",
+  "Korea fashion apparel market size 2018 online shopping garments footwear",
+  "Statistics Korea \"Online Shopping\" trends May 2019 transactions food delivery grocery apparel",
+  "Korea social commerce Ticket Monster Coupang We Make Price Instagram shopping 2018 2019",
+  "통계청 2018년 연간 온라인쇼핑 거래액 의류 음식서비스 모바일",
+  "가정간편식 HMR 시장 규모 2018 밀키트 신세계푸드 CJ"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "搜索结果摘要中混有截止日后信息(如无人店2019年后数量、2020年后市场规模),均未采用。检索词里的公司名(Ticket Monster、Coupang、WeMakePrice、Instagram、신세계푸드、CJ、밀키트)在第10、12次检索中使用:Coupang等来自我已读到的资料之外,属自拟,请审核标记。 打开原文次数含失败的4次(etnews、Korea Herald、kukinews、imaeil),成功10次。"
+}

@@ -1,0 +1,104 @@
+{
+ "格子结果": {
+  "AI 伴侣与 AI 角色聊天|规模与采用": "部分:新增破产文件中的累计用户约 1.63 亿(多口径冲突)与 Sensor Tower 全球移动端月收入 6.56 亿元(2026-08);均为媒体转述,无一手原件",
+  "AI 伴侣与 AI 角色聊天|单位经济": "部分:新增 Character.AI 破产动议中的现金、人员、工资与 2,000 万美元许可价,以及订阅定价对比(29.99/19.99/9.99 美元)与 ARPU;法院原件未取到",
+  "AI 伴侣与 AI 角色聊天|主要玩家与格局": "满足:FTC 6(b) 官方名单(一手)+ 破产案件官方公告页(一手)+ 2026-08 月活与收入排名",
+  "AI 伴侣与 AI 角色聊天|制度": "满足:FTC 6(b) 新闻稿与纽约州长新闻稿(一手),加州 SB 1119 与纽约生效日期(研究机构);加州、纽约立法官网拒绝程序访问",
+  "AI 伴侣与 AI 角色聊天|用户行为": "部分:Wheatley 研究所调查原文(2,431 人,15% 经常使用)+ 隐瞒比例转述;学术调查,无官方统计",
+  "AI 伴侣与 AI 角色聊天|参照国对应": "满足:中国《人工智能拟人化互动服务管理暂行办法》(新华社通稿,官方立场)+ 中国团队出海产品在美国的规模与定价;办法全文未取",
+  "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|参照国对应": "部分:艾媒 2025 年中国数字人核心市场 480.6 亿元及企业采购结构;只有研究机构来源,无一手",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|主要玩家与格局": "部分:两种口径的流量份额排名(OneLittleWeb 2026-09、SimilarWeb 2026-02)+ HeyGen 公司公告(一手)与 Higgsfield 融资报道",
+  "创作者营销平台与广告中介|制度": "满足:FTC 2025-12-22 消费者评价规则警告信新闻稿(一手),罚款上限 53,088 美元/次",
+  "创作者营销平台与广告中介|参照国对应": "部分:中国演出行业协会 2025 年网络表演营收 2,213.6 亿元(媒体转述);MCN 机构数无 2026 年更新"
+ },
+ "新方向": [
+  {
+   "方向": "AI 伴侣头部公司以'许可 + 挖人'方式被大公司收编(迪士尼 2,000 万美元非独家许可并接收 66/86 名员工),独立 AI 角色聊天公司退出路径",
+   "来源": "https://ppc.land/character-ai-loses-66-of-its-86-staff-to-disney-ahead-of-bankruptcy-sale/",
+   "发布日期": "2026-10-13"
+  },
+  {
+   "方向": "州级 AI 伴侣法从'提示与报告'转向'功能禁止 + 年龄验证 + 独立审计'(纽约 S.9051B 2027-01-01 生效、加州 SB 1119 2027-07-01 起),合规成本可能改变小厂生存",
+   "来源": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby",
+   "发布日期": "2026-10-28"
+  },
+  {
+   "方向": "AI 视频工具从创作者转向企业营销,替代创意代理机构(Higgsfield 年化收入 7 亿美元、美国为最大市场)",
+   "来源": "https://thenextweb.com/news/higgsfield-series-b-400m-5-4bn-valuation-700m-revenue",
+   "发布日期": "2026-08-17"
+  }
+ ],
+ "检索词": [
+  "Character Technologies chapter 11 first day declaration Delaware bankruptcy court",
+  "companion chatbot law signed 2026 state legislature minors AI companion",
+  "Governor Hochul signs legislation AI companion chatbots minors October 2026(限 governor.ny.gov、gov.ca.gov)",
+  "网信办 人工智能 拟人化互动服务 管理 办法 情感陪伴 未成年人 2026",
+  "中国 AI 陪伴 情感陪伴 应用 月活 用户规模 2026年",
+  "AI video generation tools market share ranking 2026 web traffic creators top apps",
+  "FTC 2026 influencer endorsement enforcement action warning letters undisclosed paid promotion AI-generated endorsements",
+  "FTC warns ten companies Consumer Review Rule letters December 2025(限 ftc.gov)",
+  "中国演出行业协会 中国网络表演(直播与短视频)行业发展报告 2026 市场规模 MCN 机构数量",
+  "中国 虚拟数字人 核心市场规模 亿元 2025 数字人直播 带货 报告 2026",
+  "Wheatley Institute Institute for Family Studies 2026 report AI romantic companions young adults 18-30 hide from partner",
+  "Higgsfield HeyGen annual recurring revenue 2026 funding announcement users"
+ ],
+ "具名词出处": [
+  {
+   "词": "Character Technologies",
+   "出处": "R103-003 卡片(及 FTC 6(b) 新闻稿)"
+  },
+  {
+   "词": "Delaware / chapter 11",
+   "出处": "R103-003、R103-005 卡片(特拉华州破产法院、申请破产保护)"
+  },
+  {
+   "词": "Hochul",
+   "出处": "上一次检索结果(纽约州州长签署 AI 伴侣法)"
+  },
+  {
+   "词": "October 2026",
+   "出处": "上一次检索结果(纽约法 2026-10-28 签署)"
+  },
+  {
+   "词": "网信办 / 拟人化互动服务",
+   "出处": "记忆(监管机构名与'拟人化'通用说法);检索后由新华社 2026-04-10 通稿证实"
+  },
+  {
+   "词": "FTC",
+   "出处": "R103-010、R113-015 卡片"
+  },
+  {
+   "词": "Consumer Review Rule / December 2025 / ten companies",
+   "出处": "上一次检索结果(FTC 2025-12-22 警告信)"
+  },
+  {
+   "词": "中国演出行业协会 / 中国网络表演(直播与短视频)行业发展报告 / MCN",
+   "出处": "R113-013 卡片"
+  },
+  {
+   "词": "Wheatley Institute / Institute for Family Studies / 18-30",
+   "出处": "https://www.ithome.com/0/977/200.htm"
+  },
+  {
+   "词": "Higgsfield / HeyGen",
+   "出处": "https://onelittleweb.com/digital-market-intelligence/ai-tools/video-generators/ 与 https://officechai.com/ai/top-ai-video-generation-platforms-by-traffic-2026"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 21,
+ "不可达": [
+  "leginfo.legislature.ca.gov(拒绝程序访问)",
+  "nysenate.gov(拒绝程序访问)",
+  "citybiz.co(拒绝程序访问)",
+  "news.10jqka.com.cn(拒绝程序访问)",
+  "stcn.com(超时)",
+  "Character.AI 破产首席执行官声明原件(Stretto 案件页未提供可直接取的文件链接)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

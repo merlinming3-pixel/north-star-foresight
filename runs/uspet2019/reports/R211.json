@@ -1,0 +1,94 @@
+{
+ "格子结果": {
+  "宠物智能设备|主要玩家与格局": "部分:新增 Petcube 公司新闻稿(融资 1400 万美元、10 万+ 用户、18 国 5000 零售点,一手)与可穿戴品类具名玩家 Whistle Labs、Tractive(研究机构摘要,低);仍无第三方份额或排名",
+  "宠物智能设备|制度": "部分:美国 FDA 动物器械无须上市前审批(一手,但页面为 2026 年版,事后资料)与英格兰电子项圈禁令(英国,一手);美国本土专门针对联网宠物设备的法规查无",
+  "宠物智能设备|参照国对应": "满足:英国 Defra 2018-08-27 宣布禁用遥控电子训练项圈、保留隐形围栏,咨询 7000+ 份回复(官方一手),加已有 R107-014",
+  "宠物健康与营养类应用|规模与采用": "满足(数量):PetDesk 2019-01 有 80 万宠物主人用户、1500+ 诊所,加已有 6 张卡;本卡只有 Pillsbury 律所转引,Business Wire 原稿不可达,不算一手",
+  "宠物健康与营养类应用|单位经济": "查无:PetDesk 对主人免费、向诊所收费但无价格数字;仅已有 R117-005(Fuzzy 每月 39 美元起)",
+  "宠物社交、网红与内容|规模与采用": "满足:Mars Petcare 2016 年 n=2000 调查,六分之一宠物主人为宠物开专属账号、30% 关注名宠(写明样本方法的调查;无官方统计)",
+  "宠物社交、网红与内容|单位经济": "部分:宠物网红单帖报价两种口径(The Dog Agency:10 万粉几百美元、百万级最高 1.5 万;BI/Fast Company:百万粉 1–1.6 万),均只读摘要,无一手",
+  "宠物社交、网红与内容|主要玩家与格局": "部分:The Dog Agency 约 100 客户、自营 Pet Insider 和 PetCon(媒体摘要),加已有 HelloSociety/WAGSociety;无份额数据,无一手",
+  "宠物社交、网红与内容|制度": "满足:FTC 2017-04 逾 90 封披露提醒信与具体格式要求(官方一手),2017-09 第二轮 21 封(律所简报)",
+  "宠物社交、网红与内容|用户行为": "部分:Mars Petcare 2016 调查 65% 每周发宠物内容约 2 次、13% 发宠物多于发家人(写明样本方法,原文核对);公司委托调查不算一手,且缺第二个独立来源",
+  "宠物社交、网红与内容|参照国对应": "查无:英国宠物网红收入与账号调查搜到的都是 2019-12 以后资料(Asda Money、Opinium、Canine Cottages),截止日前无可用来源;检索词 'UK pet influencers Instagram dog brands earnings survey 2019'"
+ },
+ "新方向": [
+  {
+   "方向": "宠物网红线下大会与自营内容网站(经纪公司向大会、媒体延伸)",
+   "来源": "https://www.axios.com/2017/12/13/animal-in-1513013182",
+   "发布日期": "2017-12-13"
+  },
+  {
+   "方向": "宠物健康管理 App 向宠物美容店扩展(诊所—美容—主人三方预约平台)",
+   "来源": "https://www.pillsburylaw.com/en/news-and-insights/petdesk-raises-12million-bridge-technology-gap-veterinary-grooming-software.html",
+   "发布日期": "2019-01-18"
+  }
+ ],
+ "检索词": [
+  "pet influencer Instagram sponsored post earnings per post 2018",
+  "FTC endorsement guides social media influencers letters 2017 disclosure",
+  "electronic training collars ban England government announcement 2018",
+  "survey pet owners post photos of pets on social media percent created account for pet 2018",
+  "\"The Dog Agency\" pet influencer management clients brands 2018",
+  "UK pet influencers Instagram dog brands earnings survey 2019",
+  "Petcube raises funding series A pet camera units sold",
+  "FDA veterinary medical devices premarket approval not required animal devices",
+  "pet wearables market GPS tracker activity monitor dogs leading companies share 2018 report",
+  "pet health app users downloads million veterinary app 2018 pet owners",
+  "PetDesk pet health app users veterinary clinics raises funding 2018",
+  "pet influencer marketing brands spending Instagram pet accounts followers industry 2018 PetCon"
+ ],
+ "具名词出处": [
+  {
+   "词": "Instagram",
+   "出处": "记忆(通用平台名)"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆(美国广告监管机构)"
+  },
+  {
+   "词": "FDA",
+   "出处": "记忆(美国器械监管机构)"
+  },
+  {
+   "词": "England(电子项圈禁令方向)",
+   "出处": "记忆"
+  },
+  {
+   "词": "The Dog Agency",
+   "出处": "第 1 次检索结果摘要(https://www.tubefilter.com/2018/11/07/pet-influencers-15000-on-instagram/)"
+  },
+  {
+   "词": "Petcube",
+   "出处": "R116-009"
+  },
+  {
+   "词": "PetDesk",
+   "出处": "第 10 次检索结果列表(https://www.appbrain.com/dev/PetDesk/)"
+  },
+  {
+   "词": "PetCon",
+   "出处": "第 5 次检索结果摘要(Axios 2017-12-13)及第 1 次检索结果列表(marketplace.org 2018-11-22)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "不可达": [
+  "tubefilter.com(拒绝程序访问)",
+  "marketplace.org(拒绝程序访问)",
+  "apartmenttherapy.com(拒绝程序访问)",
+  "axios.com(拒绝程序访问)",
+  "businessinsider.in(连不上)",
+  "webarchive.library.unt.edu(连不上)",
+  "marketsandmarkets.com(拒绝程序访问)",
+  "businesswire.com(拒绝程序访问)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

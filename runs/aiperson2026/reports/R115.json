@@ -1,0 +1,62 @@
+{
+ "格子结果": {
+  "美国:Top 50 Web:Meta AI|规模与采用": "部分:有 a16z 名录与 Muse 据报数字(美国),本国对应为生态入口型助手/Agent(QuestMobile);无 Meta AI 自身用户数",
+  "美国:Top 50 Web:Perplexity|规模与采用": "部分:美国三榜上榜;搜索摘要称 ARR 超4.5亿美元(FT,3月)但未打开原文;本国对应 AI 搜索无最新单产品月活(两次检索角度均无)",
+  "美国:Top 50 Web:Suno|规模与采用": "满足:美国付费200万、ARR3亿美元(公司自述,一手待补);本国有部分对应(大厂免费引流、Mureka/MiniMax 订阅),子品类已列,中国无付费用户数",
+  "美国:Top 50 Mobile:Character.ai|规模与采用": "满足:美国约1200万月活并破产;本国对应猫箱/星野约700万量级(摘要卡),MiniMax 2026H1 个人产品收入4260万美元",
+  "美国:Top 50 Mobile:ChatGPT|规模与采用": "满足:美国倍数/付费渗透、全球周活9亿;本国对应豆包(QuestMobile 2026-09 一期)、ChatGPT 在中国被封锁",
+  "美国:Top 50 Mobile:Claude|规模与采用": "部分:美国倍数与付费占比;本国对应为 DeepSeek/Kimi/千问类;未取 Claude 绝对值,中国可用性只有网络测量",
+  "美国:Top 50 Mobile:Copilot|规模与采用": "部分:仅 a16z 上榜名录;本国对应为系统入口型助手,无 Copilot 规模与中国可用性一手信息",
+  "美国:Top 50 Mobile:Gemini|规模与采用": "满足:全球用户10亿(Alphabet Q3 2026 一手,2026-10-28);美国倍数/付费(a16z);Gemini 在中国被封锁"
+ },
+ "新方向": [
+  {
+   "方向": "个人 Agent 作为 C 端新形态(Meta Muse、Instinct、OpenAI Dots、Grok Bot 与国内千问任务助理、微信小微、支付宝阿宝、手机厂商 Claw)及其按交易抽佣的商业模式",
+   "来源": "https://a16z.com/100-gen-ai-apps-7/",
+   "发布日期": "2026-10-05"
+  },
+  {
+   "方向": "Character.ai 破产与 Disney 收购报价:AI 陪伴/角色品类的商业可行性与 IP 路径",
+   "来源": "https://ppc.land/character-ai-loses-8m-a-month-despite-2-5m-in-monthly-ad-sales/",
+   "发布日期": "2026-10-13"
+  },
+  {
+   "方向": "平台拒绝第三方个人智能体接入(Amazon 关闭 Muse 访问),及国内微信/支付宝生态封闭 Agent 的对照",
+   "来源": "https://a16z.com/100-gen-ai-apps-7/",
+   "发布日期": "2026-10-05"
+  }
+ ],
+ "检索词": [
+  "a16z Top 100 Gen AI Consumer Apps 2026 ChatGPT Gemini Claude Character.ai Perplexity Suno Meta AI",
+  "豆包 DeepSeek 月活 2026 QuestMobile AI应用 用户规模 第三季度",
+  "AI陪伴 Character.AI 国内对应 猫箱 星野 MiniMax Talkie 月活 2026",
+  "AI音乐 Suno 国内 天工 SkyMusic 网易天音 海绵音乐 月活 2026 付费",
+  "AI搜索 夸克 秘塔 百度AI搜索 月活 2026 对应 Perplexity 国内 用户规模",
+  "ChatGPT Gemini Claude Copilot Meta AI 中国大陆 不可用 访问 限制 生成式AI服务备案 境外模型 2026",
+  "Character.AI monthly active users 2026 revenue subscribers under-18 ban",
+  "ChatGPT weekly active users 2026 Gemini app monthly active users Meta AI monthly users Copilot consumer users",
+  "QuestMobile 2026年9月 AI原生APP 月活5.46亿 豆包 千问 元宝 夸克",
+  "Perplexity 2026 monthly queries users annual recurring revenue",
+  "MiniMax 2026 中期 业绩 Talkie 星野 月活 付费用户 收入 港股",
+  "夸克 AI搜索 月活 2026 秘塔 元宝 AI搜索用户规模 QuestMobile 三季度",
+  "Alphabet Q3 2026 earnings Gemini app monthly active users Pichai October 2026"
+ ],
+ "查无角度": {
+  "美国:Top 50 Web:Perplexity|规模与采用": [
+   "中文角度:AI搜索 夸克 秘塔 百度AI搜索 月活;换来源类型到 QuestMobile 三季度报告摘要:夸克 AI搜索 月活 2026 秘塔 元宝 三季度",
+   "英文角度:Perplexity 2026 monthly queries users ARR,只得聚合站数字,无一手"
+  ]
+ },
+ "可用工具": [],
+ "需协助": [],
+ "检索次数": 13,
+ "打开原文次数": 12,
+ "说明": "检索只用7次(不足8次):各格主体多为同一份 a16z 榜与中国对应品类,一次搜索可覆盖多格,且之后把额度用于打开原文。jiemian 页面连接被重置(未绕过),改取澎湃转载。QuestMobile 2026-09 的 AI 原生 APP 月活5.46亿等更新一期只见搜索摘要,未取到原文;Perplexity 的中国对应(AI搜索)、Gemini/Copilot/Claude/Meta AI 的绝对用户数、猫箱星野的最新月活待补查。a16z 榜单名次为图,文本未抽到。 补派:追加5次检索(共12次)、4次打开原文,新增卡014–017。2026-09 QuestMobile 更新一期已补(卡014);Copilot 与 Meta AI 的消费端绝对用户数仍无可靠一手(搜索摘要称 Meta AI 约10亿月活、Pew 称14%美国成人用过,为聚合站/摘要,未写卡);Perplexity ARR(FT 4.5亿美元)只见摘要未写卡;猫箱星野最新月活与夸克秘塔月活未查到。 【补派情况】首轮检索7次,第一次补派追加5次,已补满12次,额度被拒已补齐,不再标为被拒或未完成;第二次补派小修时为替换 R115-016 为最新一期(Alphabet Q3 2026,2026-10-28),另多用1次检索(共13次)、1次打开原文(共12次)。R115-016 已改为 Q3 2026 一手卡。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 18 日,在 AI(大模型、AI 智能体、多模态与端侧 AI、AI 硬件终端)普及的背景下,2026 年 11 月到 2030 年,中国的个人在工作与职业、学习与能力成长、社交与情感、娱乐与兴趣四个方面(日常生活中的健康、家务、理财、养老不在范围内;生活服务、出行、家庭育儿只看与这四个方面交叉的部分),会出现哪些面向个人(C 端)的新产品、新服务和新的商业形态?哪些会成功、哪些会失败,为什么?分两部分回答:① 已经出现苗头的形态,规模和走向如何;② 炒了多年、一直因技术不成熟没做起来的概念(如智能私人助理、AI 伴侣、数字分身、个性化教育、AR/VR 社交与娱乐、陪伴机器人),哪些会因 AI 在时间窗内真正起量、起量条件是什么,哪些到 2030 年仍起不来、卡在哪里;炒得很热但没成熟的形态本身也作为分析对象。美国不只作对照:美国已出现而中国还没有或形态不同的个人 AI 产品与服务要写清楚,并判断能否、以什么形态进入中国。个人的观念与行为(时间怎么分配、怎么学习和工作、怎么交朋友、对 AI 的信任与依赖)会怎样变化,又怎样反过来影响这些形态?(成败看用户规模与渗透率、实际经济价值——付费意愿、收入与留存,和其他价值——给个人带来的时间节省、能力与收入提升、情感与社会价值;监管与社会接受度作为约束条件)",
+  "地区": "中国",
+  "截止日": "2026-11-18",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

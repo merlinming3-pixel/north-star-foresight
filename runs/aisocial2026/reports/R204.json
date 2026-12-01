@@ -1,0 +1,128 @@
+{
+ "格子结果": [
+  {
+   "格子": "Meta 个人智能体 Muse 与购物(AI 智能体作为新入口)|规模与采用",
+   "结果": "满足",
+   "说明": "Meta Q3 2026 财报讲稿(一手):设置用户超 1,000 万、日用约 25%、购物超 25% 周活、客单价超 200 美元;TechCrunch 独立佐证并说明交易抽成路线。"
+  },
+  {
+   "格子": "AI 视频消费应用 Sora 关闭及 AI 视频格局|规模与采用",
+   "结果": "部分",
+   "说明": "两家独立媒体(The Decoder、Bloomberg 转载)给出关闭时间表与 Sensor Tower 月活/收入/竞品数字;OpenAI 帮助页原文未打开,neowin 403,缺一手来源。"
+  },
+  {
+   "格子": "YouTube 2027-02 起收紧合作伙伴计划门槛(长视频 8000 小时、Shorts 1000 万播放),对新创作者准入与 AI 批量内容的影响|规模与采用",
+   "结果": "满足",
+   "说明": "YouTube 官方博客原文 + PPC Land、9to5Google;更正:Shorts 入门门槛为 2,000 万,1,000 万是滚动维持门槛;官方未提 AI 批量内容。"
+  },
+  {
+   "格子": "平台自营创作者市场开放 API 并用 AI 匹配(YouTube Creator Partnerships API、TikTok One Creator AI Search),对第三方创作者营销平台与代理形成替代或接口化|规模与采用",
+   "结果": "满足",
+   "说明": "YouTube 与 TikTok 官方博客原文、Meta 财报(合作伙伴广告年化超 150 亿美元)、PPC Land 引 IAB 美国创作者广告支出 2026 年 439 亿美元(预测)。对第三方平台替代程度无直接数据。"
+  },
+  {
+   "格子": "AI 对话入口的交易抽佣路线(对比广告路线)|规模与采用",
+   "结果": "部分",
+   "说明": "Forrester(OpenAI 取消原生结账、商家仅十几到 30 家)、36氪(抽佣 + CPM 60 美元广告测试)、Meta 讲稿(Muse 订阅 + 交易路线);OpenAI 原始声明未见,虎嗅原文不可达。"
+  },
+  {
+   "格子": "AI对话入口承载购物交易(豆包'帮你选'、支付宝AI付、AI代下单)|规模与采用",
+   "结果": "部分",
+   "说明": "CBNData、科技日报、第一财经:AI付 2-12 累计 1.2 亿笔、5-26 累计 3 亿笔,京言近 8,000 万用户;均为媒体转述公司披露,无公告原文;'1.2 亿笔'口径有冲突。"
+  },
+  {
+   "格子": "AI数字人直播的平台免费开放与标识要求(搜索摘要,待核原文)|规模与采用",
+   "结果": "部分",
+   "说明": "第一财经、IT之家确认京东数字人直播 2025-12 免费开放、超 7 万商家使用;新华网确认《直播电商监督管理办法》把数字人纳入监管;标识细则与施行日来自搜索摘要;smzdm 所称'4 月起显著标识'无官方佐证;总局官网未尝试(已知拒绝程序访问)。"
+  },
+  {
+   "格子": "YouTube Premium Lite 创作者分成池与 Shorts 门槛提高:订阅池变现与新人门槛|规模与采用",
+   "结果": "满足",
+   "说明": "YouTube 官方博客:Premium Lite 池 60%、Premium 30%,长视频 55%、Shorts 45%;9to5Google、TheDesk 佐证;Premium Lite 订户数未披露。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "Meta 合作伙伴广告与 Creator Marketing Hub(平台自营创作者撮合,年化超 150 亿美元)",
+   "来源": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "大型零售平台对外部 AI 代理的封闭与自建导购助手(亚马逊限制抓取、Rufus)对 AI 对话入口分流的制约",
+   "来源": "https://www.36kr.com/p/3680181800890247",
+   "发布日期": "2026-11-12(页面日期,内容涉 2026 年初)"
+  },
+  {
+   "方向": "AI 视频生成从独立消费应用转向内置于大平台聊天机器人与专业工具(Kling、Runway)",
+   "来源": "https://www.thestar.com.my/tech/tech-news/2026/04/02/the-ai-video-apps-gaining-ground-after-openai-declaredsora-dead",
+   "发布日期": "2026-04-02"
+  }
+ ],
+ "检索词": [
+  "OpenAI shut down Sora app announcement 2026",
+  "YouTube Partner Program 8,000 watch hours February 2027 official update",
+  "Meta Muse personal agent shopping 10 million users",
+  "YouTube Partner Program updates Premium Lite creators 60% pool(限 blog.youtube、support.google.com)",
+  "TikTok One Creator AI Search creator marketplace API",
+  "AI 对话 购物 交易 抽佣 广告 商业化 路线 智能体 2026",
+  "支付宝 AI付 笔数 2026 官方 发布",
+  "京东 数字人直播 免费 京麦 2026年12月31日",
+  "数字人直播 显著标识 规定 网信办 市场监管总局 2026",
+  "OpenAI paused ChatGPT Instant Checkout merchant adoption",
+  "AI video generation consumer apps after Sora shutdown market 2026 downloads competitors"
+ ],
+ "具名词出处": [
+  {
+   "词": "10 million",
+   "出处": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf"
+  },
+  {
+   "词": "8,000;February 2027",
+   "出处": "任务单(G3 格子)与 https://ppc.land/youtube-doubles-monetization-thresholds-and-adds-a-rolling-shorts-test/"
+  },
+  {
+   "词": "60%",
+   "出处": "https://thedesk.net/2026/08/youtube-raises-payment-threshold-for-independent-content-creators/"
+  },
+  {
+   "词": "京麦;2026年12月31日;京东",
+   "出处": "https://post.smzdm.com/p/a95o5v2e/"
+  },
+  {
+   "词": "市场监管总局;显著标识",
+   "出处": "https://post.smzdm.com/p/a95o5v2e/"
+  },
+  {
+   "词": "网信办",
+   "出处": "记忆(机构名)"
+  },
+  {
+   "词": "OpenAI;ChatGPT;Instant Checkout",
+   "出处": "OpenAI 来自任务单 G2 来源网址;ChatGPT、Instant Checkout 来自第 6 次检索结果摘要(36氪、Forrester 等链接)"
+  },
+  {
+   "词": "Sora",
+   "出处": "任务单"
+  },
+  {
+   "词": "Premium Lite;TikTok One Creator AI Search;AI付;豆包",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 24,
+ "不可达": [
+  "neowin.net(403,Sora 关闭报道)",
+  "eweek.com(403)",
+  "huxiu.com/article/4885978.html 与 4882635.html(500 / SSL 连接失败,存档无)",
+  "市场监管总局官网(已知拒绝程序访问,本轮未尝试)"
+ ],
+ "可用工具": [],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

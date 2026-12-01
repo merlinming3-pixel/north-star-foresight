@@ -1,0 +1,50 @@
+{
+ "格子结果": {
+  "网约车/摩托出行(ride-hailing)|规模与采用": "满足——新增Grab官方新闻稿(2016-07:1700万下载、32万司机、30城、GrabBike年内增300%)作一手来源,另有JakPat调查(2015、2016)的使用率;Go-Jek没有找到截止日前的官方原件",
+  "网约车/摩托出行(ride-hailing)|单位经济": "满足——Grab官方稿给出巴厘GrabBike每公里Rp1,800、新客减Rp5,000、每单补贴减半;detik(2016-04)四家价目对比和Jakarta Post(2016-10)uberMOTOR资费为媒体来源;没有利润率或抽成的一手数字",
+  "网约车/摩托出行(ride-hailing)|主要玩家与格局": "满足——Grab-力宝联合新闻稿自称GrabCar、GrabBike份额各逾50%(一手,公司自述);JakPat 2015、2016调查显示Go-Jek使用率更高、评价更好,两者冲突已在备注写明",
+  "网约车/摩托出行(ride-hailing)|用户行为": "满足——JakPat 2015雅加达调查(使用原因、不满、继续使用意愿)、JakPat 2016调查、Grab官方'逾1/4月活用户使用多项服务';没有官方统计意义上的一手来源",
+  "网约车/摩托出行(ride-hailing)|参照国对应": "满足——中国:国家网信办网站转载新华社稿,引官方统计报告(2016上半年网约出租车用户1.59亿、专车1.22亿);美国:皮尤研究中心(15%成年人用过)。官方统计报告全文未打开,所以中国卡标媒体报道",
+  "即时配送(ojek送货)|规模与采用": "查无——没有找到Go-Send或GrabExpress的订单量、用户数等一手数字;Grab巴厘稿只说GrabExpress上线,没有规模",
+  "即时配送(ojek送货)|单位经济": "查无——GrabExpress官方稿没有价格;没有新的单位经济数字",
+  "即时配送(ojek送货)|主要玩家与格局": "部分——只确认GrabExpress于2016-10-22进入巴厘(Grab官方稿,已写进R203-006备注),没有份额或排名数字,所以没有单独写卡",
+  "即时配送(ojek送货)|制度": "满足——一手:PP 74/2014全文(财政部JDIH)第10条摩托运货技术条件,以及第3、4、23、42-45条中摩托车在客运服务里的位置;媒体:hukumonline 2015-06交通部态度",
+  "即时配送(ojek送货)|用户行为": "查无——检索到的电商配送消费者调查都是2018年以后的(事后),不能用",
+  "按需服务(on-demand)|规模与采用": "部分——新增Grab官方'逾1/4印尼月活用户使用多项服务';Go-Jek各项服务的规模没有找到一手来源(detik 2016-07文章不披露数字)",
+  "按需服务(on-demand)|单位经济": "查无——MIT G-Lab GO-PAY报告和Go-Jek相关检索都没有价格、抽成或成本的新数字"
+ },
+ "新方向": [
+  {"方向": "第三方手机面板调查(JakPat)可以作为印尼叫车应用使用率和满意度的持续数据源", "来源": "https://insight.jakpat.net/?p=5600", "发布日期": "2016-04-03"},
+  {"方向": "力宝集团(MatahariMall)与Grab的支付与电商合作:集团系电商与出行平台结盟", "来源": "https://www.grab.com/id/en/press/business/grab-dan-lippo-group-umumkan-kemitraan-strategis-di-indonesia/", "发布日期": "2016-03-21"}
+ ],
+ "检索词": [
+  "GO-JEK blog press release 2016 orders drivers cities announcement",
+  "Grab Indonesia press release 2016 GrabBike GrabExpress siaran pers",
+  "go-jek.com blog 2016 GO-FOOD GO-SEND GO-PAY pengumuman",
+  "survei pengguna ojek online 2016 alasan menggunakan responden persen",
+  "2016 survey Indonesia respondents online transportation app Go-Jek Grab Uber most used percent",
+  "中国互联网络发展状况统计报告 2016年6月 网络预约专车 用户规模 使用率",
+  "2016 survey share of Americans have used ride-hailing apps on-demand economy research",
+  "ojek online payung hukum 2016 undang-undang lalu lintas angkutan jalan sepeda motor bukan angkutan umum pasal",
+  "Peraturan Pemerintah Nomor 74 Tahun 2014 tentang Angkutan Jalan pdf Pasal 10 sepeda motor angkutan barang",
+  "uberMOTOR Jakarta 2016 tarif per km biaya minimum Uber blog Indonesia",
+  "Go-Jek 2016 GO-FOOD GO-MART GO-CLEAN jumlah transaksi pesanan per bulan juta Nadiem Makarim",
+  "survei 2016 konsumen belanja online Indonesia pengiriman same day ojek online Go-Send keluhan ongkos kirim persen"
+ ],
+ "检索词来源说明": "公司名(Go-Jek、Grab、Uber、UberMOTOR、GrabBike、GrabExpress、Go-Send)来自已有卡R103/R104;'PP 74 Tahun 2014'来自截止日前资料hukumonline 2015-06-22;'payung hukum'来自R104-019;中国统计报告名称来自任务单的参照国要求和网约车类别",
+ "检索次数": 12,
+ "打开原文次数": 19,
+ "不可达": [
+  "jdih.kemenkeu.go.id(用curl直接下载时代理返回403;用WebFetch可以读到全文HTML,但只读到第125条)",
+  "uber.com/id/blog(WebFetch client_error)",
+  "ekonomi.bisnis.com 20160714 Grab文章(WebFetch client_error)"
+ ],
+ "弃用资料": [
+  "medium.com/life-at-go-jek Sabang to Merauke(2018-08,事后,内容为事后数字)",
+  "swa.co.id Survei KKI(2019)",
+  "techwireasia 11/2016(链接内容为2020年无关文章)",
+  "dailysocial Go-Car司机招募(无发布日期)",
+  "insight.jakpat.net online ride booking apps preference(2017-04,事后)"
+ ],
+ "回显参数": {"地区": "印度尼西亚", "参照国": ["中国", "美国"], "截止日": "2016-12-31", "预测时间窗": "2017–2021", "模式": "回测", "卡片文件": "cards/R203.jsonl", "卡片id": "R203-001 至 R203-017"}
+}

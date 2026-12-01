@@ -1,0 +1,163 @@
+{
+ "格子结果": [
+  {
+   "格子": "[新方向] 出版商因 AI 答案减少引流而考虑封锁谷歌抓取|规模与采用",
+   "结果": "部分",
+   "说明": "WSJ 报道经两家媒体转述、Chartbeat/Reuters Institute 测量一致(美国谷歌引荐一年降约 38%–40%,头部站 -18% 至 -44%);无一手来源。注意 shopifreaks 引的 USA Today 近 50%、BI 超 85% 是 WSJ 更正前旧数(R306-001/002)。"
+  },
+  {
+   "格子": "[新方向] 海外短剧平台向 Peacock、WWE 供片|规模与采用",
+   "结果": "满足",
+   "说明": "Peacock 官方博客确认上线 ReelShort 制作的微短剧(一手)+ 澎湃称 10 部短期授权、WWE 联合制作;授权金额未披露。"
+  },
+  {
+   "格子": "[新方向] 加州 AI 透明度法平台侧标识义务|规模与采用",
+   "结果": "满足",
+   "说明": "AB 853 条文全文(AGORA 转载):月独立用户超 2,000,000 的平台自 2027-01-01 须检测来源数据并披露,罚 5,000 美元/次/日;Orrick 印证。leginfo 拒绝程序访问。"
+  },
+  {
+   "格子": "[新方向] IP 方行为授权(孩之宝 Sixth Wall)|规模与采用",
+   "结果": "部分",
+   "说明": "2026-06-03 上线、首批 12 个角色、与 ElevenLabs 合作、限时试点,两家媒体印证;孩之宝官网与 Business Wire 原稿拒绝程序访问,无规模数据。"
+  },
+  {
+   "格子": "[关键格子] 外部冲击|宏观|金融",
+   "结果": "部分",
+   "说明": "一手:BEA 实际 GDP 2026 Q2 2.2%、PCE 3.8%(Q3 初值工具未交回);美联储 10 年期国债 2026-11-05 4.84%(9 月以来 4.84%–5.31%)、联邦基金 3.88%。广告预测:WPP 2026-06 全球 +8.9%;Madison and Wall/WARC 2027 年美国 +4.1% 至 +8.4%(仅检索摘要,MediaPost 拒绝访问)。缺:股市波动(VIX)与信用利差、截止日当天利率、各机构秋季最新广告预测原文。"
+  },
+  {
+   "格子": "[新方向] 人口普查局 BTOS 改称'超级智能'|规模与采用",
+   "结果": "部分",
+   "说明": "第三方两家引述普查局说明:2026-10-19 起改措辞、依据 EO 14434,首轮'不知道'由 9.6% 升至 13.9%;一手只取到普查局 2025-12 上一次改口径的说明(另起新序列)。"
+  },
+  {
+   "格子": "[新方向] 中国 AI 微短剧三级备案与 AI 占比标注|规模与采用",
+   "结果": "部分",
+   "说明": "新京报近乎原文刊发管理提示(80 万/30 万元三级,2026-07-01 施行)+ 澎湃政务号(片头标注、红果一周下架 3,522 部、快手下架 900 余部);广电总局官网原文未取。"
+  },
+  {
+   "格子": "[新方向] 智能体协议化交易 vs 大零售平台封堵|规模与采用",
+   "结果": "满足",
+   "说明": "Meta 业绩会实录(一手)确认个人智能体协议与 Sierra、沃尔玛、Stripe、Shopify 共建;TNW 称 v0.1 当月发布、Stripe/Shopify 同时加入 Visa 协议;亚马逊 2026-09-20 封堵 Muse 下单。"
+  },
+  {
+   "格子": "[新方向] 创作者经济融资向 AI 大轮集中|规模与采用",
+   "结果": "部分",
+   "说明": "New Market Pitch:12 个月 41.6 亿美元(+363%)但交易数 87→56、500 万以下轮次 54→19;36氪转述快手公告可灵增资上限 204.47 亿元(约 30 亿美元),与 27.95 亿美元口径不一;港交所原文未取。"
+  },
+  {
+   "格子": "[新方向] Meta 合作伙伴广告与 Creator Marketing Hub|规模与采用",
+   "结果": "满足",
+   "说明": "Meta Q3 讲稿(一手):同比 +97%、年化超 150 亿美元,Hub 全球上线、超 1,000 万创作者可被发现;PPC Land 整理 Q1 为 100 亿。全球口径,未拆美国。"
+  },
+  {
+   "格子": "[新方向] 社交平台个人智能体按交易向商家抽佣|规模与采用",
+   "结果": "满足",
+   "说明": "Meta Q3 讲稿(一手):Muse 超 1,000 万人设置、25% 日用、四分之一以上用于购物、客单价超 200 美元,将按促成交易向商家收费;PPC Land 印证未公布费率与时间。"
+  },
+  {
+   "格子": "[新方向] 网站/电商要求智能体自报身份并按需封禁|规模与采用",
+   "结果": "满足",
+   "说明": "亚马逊卖家协议 Agent Policy(2026-03-04 生效,一手)+ 亚马逊以不表明身份为由封堵 Muse(PPC Land)+ Cloudflare 2026-09-15 默认屏蔽训练与智能体爬虫。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "网络基础设施默认封锁 AI 训练与智能体爬虫(Cloudflare 自 2026-09-15 对新加入的带广告页面默认屏蔽,搜索爬虫放行),出版商封锁成本下降",
+   "来源": "https://ppc.land/reddit-and-usa-today-face-google-exit-as-search-traffic-drops-28/",
+   "发布日期": "2026-07-23"
+  },
+  {
+   "方向": "智能体交互标准竞争:Meta/Sierra 个人智能体协议与 Visa 主导的 Trusted Agent Protocol 并存,Stripe、Shopify 两边都加入",
+   "来源": "https://thenextweb.com/news/personal-agent-protocol-sierra-meta",
+   "发布日期": "2026-10-06"
+  },
+  {
+   "方向": "美国流媒体自制竖屏微短剧(Bravo 无剧本微短剧原创,Peacock 移动端竖屏入口)",
+   "来源": "https://www.f.peacocktv.com/blog/microdramas-are-coming-to-peacock-this-summer-details",
+   "发布日期": "2026-05-19"
+  }
+ ],
+ "检索词": [
+  "publishers Google organic search referral traffic decline AI Overviews 2026 data",
+  "Peacock ReelShort vertical micro-drama deal 2026",
+  "AB 853 California AI Transparency Act large online platforms provenance January 1 2027 leginfo",
+  "Hasbro Sixth Wall behavioral licensing CharacterOS",
+  "Census Business Trends and Outlook Survey \"Super Intelligence\" question wording Executive Order 14434",
+  "广电总局 网络视听司 管理提示 AI微短剧 分类分层标准 2026",
+  "Amazon blocks Meta Muse agent orders Agent Policy 2026",
+  "US advertising forecast 2026 2027 revised Magna WPP Media December 2026 OR September 2026 OR October 2026",
+  "Madison and Wall U.S. advertising forecast 2027 growth fall 2026 update",
+  "可灵 重组 增资 27.95亿美元 2026",
+  "USA Today Politico considering blocking Google crawler AI Overviews Semrush referrals Wall Street Journal 2026",
+  "Meta \"Personal Agent Protocol\" Walmart Shopify Stripe Sierra open standard",
+  "取数工具:gross domestic product United States quarterly;share prices United States;corporate bond yield Baa United States;BEA/NIPA-T10101;FED/H15 10-year / federal funds"
+ ],
+ "具名词出处": [
+  {
+   "词": "Peacock、ReelShort",
+   "出处": "任务单(来源 thepaper.cn/newsDetail_forward_33597485 原文)"
+  },
+  {
+   "词": "AB 853",
+   "出处": "https://infobytes.orrick.com/2025-10-17/california-delays-its-ai-transparency-act-and-passes-new-content-laws/"
+  },
+  {
+   "词": "CharacterOS",
+   "出处": "https://www.jiemian.com/article/14593418.html"
+  },
+  {
+   "词": "Census Business Trends and Outlook Survey / Executive Order 14434",
+   "出处": "任务单;https://startbusinessbystate.com/small-business-ai-use-by-state/"
+  },
+  {
+   "词": "网络视听司、管理提示、分类分层标准",
+   "出处": "https://www.thepaper.cn/newsDetail_forward_33643733"
+  },
+  {
+   "词": "Amazon、Muse、Agent Policy",
+   "出处": "https://sellercentral.amazon.com/seller-forums/discussions/t/84e3f6b1-42f7-4cf3-a189-a5cc8d78d838;https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/"
+  },
+  {
+   "词": "Magna、WPP Media",
+   "出处": "记忆(机构名,用于找截止前最新广告预测)"
+  },
+  {
+   "词": "Madison and Wall",
+   "出处": "第 8 次检索结果摘要(MediaPost 标题 'M&W')"
+  },
+  {
+   "词": "27.95亿美元",
+   "出处": "任务单"
+  },
+  {
+   "词": "Semrush、Wall Street Journal",
+   "出处": "https://www.shopifreaks.com/reddit-weighs-cutting-off-googles-ai-access-as-its-60m-a-year-licensing-deal-nears-renewal-and-search-traffic-collapses"
+  },
+  {
+   "词": "Personal Agent Protocol、Sierra",
+   "出处": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf;https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/"
+  }
+ ],
+ "不可达": [
+  "leginfo.legislature.ca.gov(403)",
+  "sidley.com(403)",
+  "newsroom.hasbro.com、hasbro.gcs-web.com、businesswire.com(403)",
+  "mediapost.com(403)",
+  "emarketer.com(403)",
+  "techspot.com(403)"
+ ],
+ "可用工具": [
+  "AB 853 条文全文可从 ETO AGORA(agora.eto.tech/instrument/5006)取得",
+  "美联储 H.15 日度利率经 DBnomics FED/H15(平台版本只从 2026-09-11 起)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 30,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

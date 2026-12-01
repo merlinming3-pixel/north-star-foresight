@@ -1,0 +1,92 @@
+{
+ "格子结果": [
+  {
+   "格子": "兽医健康计划(订阅式预防保健)|主要玩家与格局",
+   "结果": "部分",
+   "说明": "具名玩家:Banfield(1,000+ 医院、Optimum Wellness Plans)、ExtendCredit/VCP、VPI 等 6+ 家代管商;诊所端渗透率约 5%(2011)→11.5%–20%(2014–2017);业内定位为与宠物险互补(VPI 险企自做健康计划代管);但无份额,Banfield 计划会员数未找到,一手来源仅 Banfield 2019 新闻稿(日期无法确认早于截止日)。"
+  },
+  {
+   "格子": "兽医费用分期与支付金融|规模与采用",
+   "结果": "部分",
+   "说明": "一手:Synchrony 10-K(CareCredit 2018 购买额 101.6 亿美元、利息费用 22 亿、22 万+ 地点,兽医未单列;2018 纳入 AVMA)、2018-12 新闻稿(接入兽医诊所软件);Scratchpay 2,000+ 合作医院、640 万美元 A 轮。宠物主人使用率调查只找到 2019 年 7 月以后的(未用),截止前使用率查无。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "兽医费用互助/众筹共担会员(类保险,事后分摊损失),2018 年获种子融资",
+   "来源": "https://fintech.global/2018/06/20/vet-expense-crowd-sharing-app-eusoh-nets-2m-seed-financing/",
+   "发布日期": "2018-06-20",
+   "备注": "原文 403 打不开,只看了搜索摘要"
+  },
+  {
+   "方向": "宠物险公司做诊所健康计划 B2B 代管(险企从互补端切入预防保健)",
+   "来源": "https://www.avma.org/javma-news/2014-05-01/banking-wellness",
+   "发布日期": "2014-04-16"
+  },
+  {
+   "方向": "分期融资嵌入诊所管理软件(付款环节平台化)",
+   "来源": "https://qwww.synchrony.com/downloads/DentalAndVeterinaryPracticeManagementSoftwareSolutions-2018-12-17.pdf",
+   "发布日期": "2018-12-17"
+  }
+ ],
+ "检索词": [
+  "veterinary wellness plans monthly payment pet insurance complement survey 2018",
+  "veterinary financing pet owners use credit to pay vet bills survey 2018 2019",
+  "Synchrony Financial 2018 annual report 10-K CareCredit veterinary network locations",
+  "veterinary bill payment plan startup raises funding pet owners financing 2018",
+  "Banfield Optimum Wellness Plan number of pets enrolled million 2018",
+  "\"Optimum Wellness Plans\" Banfield clients enrolled 2017 OR 2016 press release",
+  "pet health insurance state of the industry 2019 report wellness plans premiums North America association",
+  "percentage of veterinary practices offering preventive care wellness plans survey 2017 2018 AAHA",
+  "survey pet owners unexpected veterinary bill $1,000 how would pay credit card financing 2018",
+  "American Veterinary Medical Association CareCredit endorsement 2018 veterinary practices accept",
+  "CareCredit veterinary practices enrolled percent 2018 press release pet owners financing Synchrony"
+ ],
+ "具名词出处": [
+  {
+   "词": "Synchrony",
+   "出处": "第 2 次检索结果摘要(称 Synchrony 与 Wells Fargo 把医疗信用卡用于兽医账单)"
+  },
+  {
+   "词": "CareCredit",
+   "出处": "第 2 次检索结果(cross-check.com 'carecredit and other payment services for veterinary offices')"
+  },
+  {
+   "词": "10-K",
+   "出处": "通用文件类型名"
+  },
+  {
+   "词": "Banfield",
+   "出处": "第 1 次检索结果(insurify 'Banfield Optimum Wellness Plan Reviews')及 R603-002 原文"
+  },
+  {
+   "词": "Optimum Wellness Plans",
+   "出处": "第 1 次检索结果标题;R603-002(JAVMA News 2014)"
+  },
+  {
+   "词": "AAHA",
+   "出处": "第 2 次检索结果(aaha.org NEWStat 链接)"
+  },
+  {
+   "词": "American Veterinary Medical Association",
+   "出处": "R603-014(Synchrony 10-K 原文)"
+  },
+  {
+   "词": "$1,000",
+   "出处": "第 2 次检索结果摘要(LendingTree 2019 年 7 月调查,事后资料;只借用金额作检索词,其结论未写卡)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "不可达": [
+  "fintech.global(403,网站拒绝程序访问)",
+  "qwww.synchrony.com 2015 年 Vets First Choice 新闻稿(渲染 403,空页)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

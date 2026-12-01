@@ -1,0 +1,107 @@
+{
+ "格子结果": {
+  "微短剧/竖屏短剧应用|规模与采用": "满足:补一手(昆仑万维半年报:海外单月流水 >6,500 万美元、7 月新剧 AI 占比 >90%)+ CivicScience 美国成年人 25% 观看;美国专属规模数仍只有第三方测算。",
+  "微短剧/竖屏短剧应用|单位经济": "满足:昆仑万维 AI 短剧收入 15.35 亿元、毛利率 67.49%、运营子公司亏 12.14 亿元;ReelShort 运营方一季度净利率约 3.5%;FlareFlow 上半年净利 1.52 亿元;美国真人剧制作成本 15–30 万美元。",
+  "微短剧/竖屏短剧应用|主要玩家与格局": "满足:昆仑万维(MAU 海外第一)、CMS/ReelShort 一季度营收 15.70 亿元两份财报原文;Forrester 称 YouTube Shorts 为美国最主要观看平台。",
+  "微短剧/竖屏短剧应用|制度": "部分:中国第 16 号令第五十二条把境内拍摄的出海短剧纳入审核(一手);美国只查到 SAG-AFTRA 行业协议(媒体报道),未查到美国针对微短剧应用的专门法规或 FTC 执法(检索词见第 6 条)。",
+  "微短剧/竖屏短剧应用|用户行为": "部分:CivicScience(25% 看、44% 没听说)与 Forrester(YouTube Shorts 为主、男女相当、不忠于平台)两个独立研究机构;无官方或学术一手调查。",
+  "微短剧/竖屏短剧应用|参照国对应": "满足:《微短剧发展管理办法》全文(新华网转载):分类许可、AI 标识、禁诱导沉迷算法、出海剧适用。",
+  "AI 生成视频社交应用与 AI 视频信息流|主要玩家与格局": "部分:仅补 TechCrunch(与已有卡同源 Appfigures);2026-02 后无新数据;Meta 三季报新闻稿与纪要不可达,未获一手。"
+ },
+ "新方向": [
+  {
+   "方向": "综合短视频平台(YouTube Shorts、TikTok)自带微短剧栏目分流专门短剧应用;TikTok 与 Pine Drama 合作好莱坞工会微短剧",
+   "来源": "https://www.forrester.com/blogs/microdramas-three-surprisingly-wrong-stereotypes/ ; https://www.thewrap.com/media-platforms/tv/microdramas-verticals-changes-with-sag-aftra-agreement/",
+   "发布日期": "2026-09-03;2026-10-19"
+  },
+  {
+   "方向": "Meta 个人 AI 智能体 Muse(美加开户超 1,000 万,仅见搜索摘要)",
+   "来源": "https://www.ksat.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/",
+   "发布日期": "2026-10-21"
+  }
+ ],
+ "检索词": [
+  "昆仑万维 2026 半年报 短剧 DramaReels 收入",
+  "ReelShort parent company 2026 interim report revenue short drama",
+  "中文在线 2026年半年度报告 全文 枫叶互动 pdf",
+  "昆仑万维 2026年半年度报告全文 AI短剧平台 营业收入 pdf",
+  "micro drama apps survey US adults 2026 percent watched vertical drama",
+  "microdrama app FTC subscription coins deceptive regulation 2026",
+  "国家广电总局 2026 通知 AI 微短剧 管理 标识 nrta.gov.cn",
+  "《微短剧发展管理办法》 国家广播电视总局令 第16号 全文",
+  "AI-generated video app downloads monthly active users 2026 Sora Vibes Appfigures OR Sensor Tower",
+  "actors union microdrama contract vertical series agreement 2026 United States",
+  "Meta third quarter 2026 results Vibes AI video Meta AI app users earnings call",
+  "AI video social app rankings downloads September October 2026 Sora Vibes competitors",
+  "(巨潮资讯网全文检索)昆仑万维 2026年半年度报告",
+  "(巨潮资讯网全文检索)中文在线 2026年半年度报告"
+ ],
+ "具名词出处": [
+  {
+   "词": "昆仑万维",
+   "出处": "R102-004 / R112-002"
+  },
+  {
+   "词": "DramaReels",
+   "出处": "R102-004"
+  },
+  {
+   "词": "ReelShort",
+   "出处": "R102-004"
+  },
+  {
+   "词": "中文在线",
+   "出处": "WebSearch 结果(第 2 次检索,media-partners-asia / 澎湃 33853131)"
+  },
+  {
+   "词": "枫叶互动",
+   "出处": "https://m.thepaper.cn/newsDetail_forward_33853131"
+  },
+  {
+   "词": "国家广电总局",
+   "出处": "R112-005"
+  },
+  {
+   "词": "微短剧发展管理办法、第16号",
+   "出处": "https://www.ithome.com/0/984/306.htm(第 7 次检索结果)"
+  },
+  {
+   "词": "Sora、Vibes",
+   "出处": "R112-007 / R112-008"
+  },
+  {
+   "词": "Appfigures、Sensor Tower",
+   "出处": "R102-001 / R102-008"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆(美国联邦贸易委员会,通用监管机构名)"
+  },
+  {
+   "词": "Meta",
+   "出处": "R112-008"
+  },
+  {
+   "词": "2026、2026年半年度报告",
+   "出处": "任务单截止日年份"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "investor.atmeta.com(403)",
+  "equibles.com(403)",
+  "newsio.com(403)",
+  "marketbeat.com(渲染后空页)"
+ ],
+ "可用工具": [
+  "巨潮资讯网全文检索接口 https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名 报告名> 可用 GET 取得公告 PDF 地址(static.cninfo.com.cn/finalpage/...),适合中国上市公司出海业务一手数据"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

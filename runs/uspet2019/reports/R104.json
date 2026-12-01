@@ -1,0 +1,97 @@
+{
+ "格子结果": {
+  "企业化兽医连锁与并购整合|规模与采用": "满足:AVMA/Brakke 3,500 家、10%/40–50%,另有 VCA 年报(两个来源,一手 1 个)",
+  "企业化兽医连锁与并购整合|单位经济": "部分:VCA 10-K 收入与同店增速(一手),并购门槛与倍数只有口述,无利润率或估值倍数",
+  "企业化兽医连锁与并购整合|用户行为": "部分:只有 AVMA 转述的轶事与专家判断,无抽样调查",
+  "兽医远程医疗与线上问诊|规模与采用": "部分:VetNow 50 位专科医生;未查到用户数、问诊量",
+  "兽医远程医疗与线上问诊|单位经济": "部分:Fuzzy 月费 10 美元只见搜索摘要(403,低可信),无成本与获客数字",
+  "兽医远程医疗与线上问诊|制度": "满足:FDA/州/AAVSB/俄克拉何马(经 AVMA 逐字引用)与 AVMA 峰会;未打开官方原件;加州提案、俄勒冈草案等只在搜索摘要出现,未入卡",
+  "兽医远程医疗与线上问诊|用户行为": "部分:Fuzzy 问诊原因构成与 VIC 2017 问卷(678 人,无百分比);Roca 与 McCarthy 2019 年 12 月论文为事后资料,未入卡",
+  "兽医远程医疗与线上问诊|参照国对应": "部分:RCVS 2018 年咨询(RCVS 原文 404,仅转述)、Joii 英国上线(Bdaily 403,摘要)"
+ },
+ "新方向": [
+  {
+   "方向": "兽医对兽医的远程会诊/专科咨询(VetNow 类)",
+   "来源": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care",
+   "发布日期": "2019-05-29"
+  },
+  {
+   "方向": "AVMA 与 AAVSB 对 VCPR 面诊要求的松动(虚拟医疗峰会、示范法)",
+   "来源": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care",
+   "发布日期": "2019-05-29"
+  }
+ ],
+ "检索词": [
+  "veterinary consolidation corporate practices share of US veterinary clinics 2018 report",
+  "telemedicine veterinary law veterinarian-client-patient relationship state regulations 2019",
+  "pet owners survey veterinary telemedicine online vet consultation 2018 2019",
+  "UK veterinary group consolidation CMA veterinary telemedicine RCVS remote prescribing 2019",
+  "Fuzzy pet health telemedicine price per consult subscription 2018 funding veterinary telehealth startup",
+  "RCVS guidance remote prescribing telemedicine veterinary surgeons under care 2018 2019 Code of Professional Conduct",
+  "veterinary practice acquisitions 2018 private equity IVC Evidensia Medivet CVS Group UK practices number corporate share",
+  "VCA Inc 10-K 2016 annual report animal hospitals revenue per visit same-store revenue number of hospitals",
+  "RCVS review of the use of telemedicine within veterinary practice summary analysis March 2018 respondents",
+  "Vet-AI Joii pet telemedicine UK launch online vet video consultation Pets at Home 2018",
+  "pet owners survey virtual vet visit interest telehealth 2019 percent would use video consult veterinarian"
+ ],
+ "具名词出处": [
+  {
+   "词": "VCA",
+   "出处": "任务单未列;来自 R104-001/002 所读 AVMA 文章,但检索时在读到前用于搜索 10-K,实为记忆"
+  },
+  {
+   "词": "Fuzzy",
+   "出处": "记忆(检索前尚未读到;之后在 AVMA 2019 文章里读到)"
+  },
+  {
+   "词": "RCVS",
+   "出处": "记忆(参照国英国的监管机构)"
+  },
+  {
+   "词": "CMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "IVC Evidensia",
+   "出处": "记忆"
+  },
+  {
+   "词": "Medivet",
+   "出处": "记忆"
+  },
+  {
+   "词": "CVS Group",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "记忆"
+  },
+  {
+   "词": "Vet-AI",
+   "出处": "记忆"
+  },
+  {
+   "词": "Joii",
+   "出处": "记忆"
+  },
+  {
+   "词": "VCPR/veterinarian-client-patient relationship",
+   "出处": "记忆(之后在 AVMA 2019 文章读到)"
+  },
+  {
+   "词": "2018/2019 年份词",
+   "出处": "来自截止日与任务窗"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 5,
+ "备注": "检索 11 次(含补查 1 次搜索共 11 次内);Fuzzy 搜索结果含截止日后的融资信息,均未入卡;多个网站(Subscription Insider、Bdaily、vetsurgeon)403,RCVS PDF 404,按要求未绕过。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

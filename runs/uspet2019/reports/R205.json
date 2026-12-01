@@ -1,0 +1,125 @@
+{
+ "格子结果": [
+  {
+   "格子": "保险公司与线上问诊平台合作,使问诊对保户免费(英国)——事后资料,仅作线索|规模与采用",
+   "结果": "满足",
+   "说明": "截止日前已有一手来源:英国 Direct Line 2017年把 PawSquad 视频问诊纳入全部宠物险保单(新闻稿);瑞典 Sveland 2016年与 FirstVet 合作;TechCrunch 2018:FirstVet 与瑞典全部8家宠物险公司合作、6万用户、月接诊约4,500次。英国侧无保户使用量数字。"
+  },
+  {
+   "格子": "保险行业整合与新进入者(宠物险公司被收购,新进入者增多),可追具名收购方与进入者|规模与采用",
+   "结果": "满足",
+   "说明": "NSM(White Mountains 子公司)2019-04-01 收购 Embrace(公司新闻稿,条款未披露)+ NAPHIA 称'今年数起收购、多家新进入者';缺交易金额等规模数字。"
+  },
+  {
+   "格子": "联网自动猫厕所/智能喂食器(CES 2019 最大的宠物科技类)|规模与采用",
+   "结果": "部分",
+   "说明": "Synced 确认自清洁猫砂盆为 CES 2019 领先类别并列出玩家;Packaged Facts:美国智能宠物产品2018年5.65亿美元、+11%;无一手来源,无猫厕所/喂食器单独规模。"
+  },
+  {
+   "格子": "英国宠物保险未普及:45%宠物主人无保险(猫主人50%),36%认为不划算|规模与采用",
+   "结果": "部分",
+   "说明": "Mintel 原文核实;ABI 2018 数据(430万只投保、猫仅130万/750万、平均保费首降)经转载核实;两源独立,但都非官方/公司一手。"
+  },
+  {
+   "格子": "直营订阅鲜食/定制宠物食品(D2C 鲜食、猫粮)获风投|规模与采用",
+   "结果": "满足",
+   "说明": "The Farmer's Dog A轮810万(2017)、B轮3,900万(2019-01)、PetPlate 种子轮400万(2018),均为公司或投资方原文;英国 Butternut Box 1,740万欧元(2019-05)。未找到猫粮定制的融资。"
+  },
+  {
+   "格子": "宠物保险投保数快速增长(美国 2018 年投保宠物 +18%)|规模与采用",
+   "结果": "部分",
+   "说明": "NAPHIA 原文核实(216万只、+18%、平均保费);只有行业协会单一来源,无第二个独立来源。"
+  },
+  {
+   "格子": "兽医作为宠物食品信息的最可信渠道(兽医推荐驱动品牌购买)|规模与采用",
+   "结果": "部分",
+   "说明": "Packaged Facts 2018 调查(36%狗主人因兽医推荐买干粮)只读到搜索摘要,petfoodindustry.com 403;AVMA 2018:食品仅占诊所收入4%(事后资料转引)。"
+  },
+  {
+   "格子": "保险监管者(NAIC)2019年起系统研究宠物保险监管,可能影响宠物保险形态|规模与采用",
+   "结果": "部分",
+   "说明": "律所博客确认 NAIC 2018年3月组建白皮书起草组;NAIC 原文 403 不可达;该格'规模与采用'面本身不适用,卡片归制度面。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "宠物险附加预防保健(wellness)产品:保险商把常规就诊、疫苗、美容、训练报销作为可选附加",
+   "来源": "https://www.prnewswire.com/news-releases/nsm-insurance-group-acquires-embrace-pet-insurance-300822193.html",
+   "发布日期": "2019-04-01"
+  },
+  {
+   "方向": "英国宠物险单位经济受挤压:10年平均赔付涨75%、保费涨50%,2018年平均保费8年来首降;猫投保率低",
+   "来源": "https://insurance-edge.net/2019/04/22/pet-insurance-claims-payouts-at-record-high-says-industry-association/",
+   "发布日期": "2019-04-22"
+  },
+  {
+   "方向": "线上问诊平台以保险公司为主要分销渠道(B2B2C),目标高保险渗透率市场",
+   "来源": "https://techcrunch.com/2018/06/26/firstvet-swipes-6m-to-expand-its-pet-advice-telehealth-service/",
+   "发布日期": "2018-06-27"
+  }
+ ],
+ "检索词": [
+  "pet insurance company acquired 2019 acquisition announcement",
+  "NAIC pet insurance white paper 2019",
+  "NSM Insurance Group acquires Embrace Pet Insurance April 2019 press release",
+  "FirstVet pet insurer partnership free video vet consultations policyholders 2018 2019",
+  "FirstVet djurförsäkring samarbete kostnadsfritt videosamtal veterinär 2018",
+  "fresh dog food subscription startup raises Series B 2018",
+  "pet owners trust veterinarian most for pet food recommendations survey 2018",
+  "ABI UK pet insurance claims paid 2018 record statistics",
+  "PawSquad pet insurer partnership video vet consultations UK",
+  "self-cleaning litter box smart pet feeder market sales growth 2018 pet tech US",
+  "Packaged Facts veterinarian recommendation pet food 36 percent dog owners"
+ ],
+ "具名词出处": [
+  {
+   "词": "NSM Insurance Group",
+   "出处": "第1次检索结果摘要(warburgpincus/whitemountains 等结果页),随后原文核实"
+  },
+  {
+   "词": "Embrace Pet Insurance",
+   "出处": "第1次检索结果摘要"
+  },
+  {
+   "词": "FirstVet",
+   "出处": "任务单(新方向来源网址)"
+  },
+  {
+   "词": "ABI",
+   "出处": "记忆(英国保险业协会,作为'英国宠物险统计'的通用来源机构)"
+  },
+  {
+   "词": "PawSquad",
+   "出处": "https://techcrunch.com/2018/06/26/firstvet-swipes-6m-to-expand-its-pet-advice-telehealth-service/(R205-003)"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "第7次检索结果摘要;https://globalpetindustry.com/news/pets-are-going-digital-brands-pioneering-565m-market-smart-pet-products/(R205-009)"
+  },
+  {
+   "词": "36 percent",
+   "出处": "第7次检索结果摘要(Petfood Industry 文章)"
+  },
+  {
+   "词": "NAIC",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 23,
+ "不可达": [
+  "investor.whitemountains.com(403)",
+  "content.naic.org 与 www.naic.org(403)",
+  "www.petfoodindustry.com(403,两个网址)",
+  "claimsmag.co.uk(403)",
+  "asmag.com(取回空页)"
+ ],
+ "备注": "检索11次(预算12);第12次未用:剩余缺口为 NAIC 原件与 Petfood Industry 原文,均因 403 不可达,换来源已试。打开原文23次(含403/空页/重定向7次)。Butternut Box、PetPlate 等名称来自第6次检索结果。ABI 一词来自记忆,已如实标注。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

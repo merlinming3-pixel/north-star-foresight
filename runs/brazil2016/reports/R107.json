@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "网约车与共享出行|规模与采用": "部分:有99(1000万用户/8万司机,公司称)与 Uber 增速、司机预期(2016-07 M&M),无独立统计;2017年资料已标事后",
+  "网约车与共享出行|单位经济": "部分:圣保罗官方里程费 R$0.10/公里(官方+Fortune 两源)、Easy Taxi 抽成20%;缺 Uber 巴西抽成/客单价/获客成本",
+  "网约车与共享出行|主要玩家与格局": "部分:具名 Uber、99、Easy Taxi、Cabify,无份额或排名数字",
+  "网约车与共享出行|制度": "满足:圣保罗法令(市政府官方稿+Fortune+Uber)、里约 PL 6.101(Teletime)、联邦 PL 5587/2016(Olhar Digital)",
+  "网约车与共享出行|用户行为": "部分:仅有支付方式对比(现金 vs 信用卡),无用户调查;Datafolha 类检索结果均为截止日后",
+  "网约车与共享出行|参照国对应": "满足:中国滴滴85.3%份额、补贴亏损、2016-08 收购 Uber 中国(CKGSB、Fortune);美国未查",
+  "外卖与按需配送|规模与采用": "部分:iFood 2015-01 月50万单/5000餐厅(Exame);IBOPE 2016 应用下单占38%;无总交易额",
+  "外卖与按需配送|单位经济": "部分:iFood 月费R$79+10-12%佣金、HelloFood 约15%(Exame 2015-01,单源);缺客单价/成本",
+  "外卖与按需配送|主要玩家与格局": "部分:iFood vs HelloFood(订单20倍为竞争者自述),另有 Movile/JustEat/Rocket Internet 投资;无份额百分比",
+  "外卖与按需配送|制度": "查无:外卖/摩托配送制度检索结果几乎全为截止日后资料,未采用",
+  "外卖与按需配送|用户行为": "满足:IBOPE/iFood 2016-07 调查(Meio & Mensagem + 转载),频率、场景、下单理由;公司委托口径",
+  "外卖与按需配送|参照国对应": "部分:中国2016年外卖1761.5亿元、三强份额,仅有事后转载站资料(2017-02);美国未查"
+ },
+ "新方向": [
+  {
+   "方向": "圣保罗按里程收费并设总里程上限(以约5000辆出租车里程为参照)的城市级监管模式,及里约禁止路线的地方分歧",
+   "来源": "https://prefeitura.sp.gov.br/noticia/prefeitura-anuncia-decreto-para-regulamentacao-de",
+   "发布日期": "2016-05-10"
+  },
+  {
+   "方向": "现金/借记支付缺位对叫车应用的影响(Easy Taxi 接受现金,Uber 不接受)",
+   "来源": "https://www.meioemensagem.com.br/home/marketing/2016/07/22/a-reinvencao-dos-aplicativos-de-taxi.html",
+   "发布日期": "2016-07-22"
+  },
+  {
+   "方向": "HelloFood/Rocket Internet 与 Movile/JustEat 等资本推动的外卖平台竞争",
+   "来源": "https://exame.com/tecnologia/a-guerra-online-da-comida/",
+   "发布日期": "2015-01-12"
+  }
+ ],
+ "检索词": [
+  "Brazil ride-hailing users market size 2016",
+  "Brazil online food delivery market 2016 users orders",
+  "Brazil ride-sharing regulation law city council 2016",
+  "iFood Rappi delivery Brazil 2016 investimento pedidos por mês",
+  "Uber Brasil 2016 motoristas usuários milhões 99 Cabify táxi",
+  "China ride-hailing market share 2016 merger Uber China subsidies orders per day",
+  "China online food delivery market share 2016 platforms transaction value users",
+  "Brasil pesquisa Datafolha 2016 usuários aplicativos de transporte por que usam preço motoristas renda",
+  "Câmara dos Deputados projeto de lei regulamenta transporte individual por aplicativo 2016 Uber",
+  "Uber comissão 20% 25% motorista ganhos por mês Brasil 2016 taxa",
+  "aplicativos de delivery de comida mercado brasileiro 2016 iFood Delivery Much comissão restaurantes participação",
+  "regulamentação motoboy entregadores delivery lei motofretista aplicativo entrega restaurante"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "arabnews.com(不在白名单)",
+  "tecnoblog.net(抓取失败)"
+ ],
+ "违规自报": [
+  "第4条检索词含 'Rappi'、第11条含 'Delivery Much'、第4条含 'iFood',这些公司名并非来自任务单或截止日前资料(来自我的记忆),属违规;其中 iFood 后经 Exame 2015 印证,Rappi/Delivery Much 无采用。第5、10条含 '99'、'Cabify'、'Uber' 同样来自记忆而非任务单。",
+  "第8条 'Datafolha'、第9条 'Câmara dos Deputados' 同样来自我的记忆。",
+  "第4/10/12条查出大量2018年后结果,已弃用;卡 R107-014 和 R107-025/026 为事后资料已标注。"
+ ],
+ "回显参数": {
+  "问题": "巴西2017-2021新商业形态成败(移动互联网与数字支付)",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017-2021",
+  "模式": "回测"
+ }
+}

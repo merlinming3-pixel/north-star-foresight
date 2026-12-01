@@ -1,0 +1,97 @@
+{
+ "格子结果": [
+  {
+   "格子": "外部冲击|宏观|他国或国际政策突变",
+   "结果": "满足",
+   "说明": "截止日前美国取消小额包裹免税(行政令 + 立法)、IEEPA 关税被判违法后改用 122 条附加税与 301 调查、中美吉隆坡休战与税委会 2026-11-10 起仅续停 2 个月、欧盟 2026-07-01 起对小包征 3 欧元关税,均有一手原文;另有 CRS 量化中国对美电商出口降 27%"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "跨境电商出海模式由直邮小包转向海外仓 / 本地仓与本地卖家(上半年出口海外仓增长 3.3 倍;Temu 转美国本地仓)",
+   "来源": "https://m.gmw.cn/2026-07/22/content_1304536464.htm ; https://www.everycrsreport.com/files/2026-08-07_IF12891_c01460d13e4142a16bbb301803b1a4f6c049a8a0.html",
+   "发布日期": "2026-07-22 / 2026-08-07"
+  },
+  {
+   "方向": "中国电商出口向未设限市场(如俄罗斯)转移",
+   "来源": "https://www.everycrsreport.com/files/2026-08-07_IF12891_c01460d13e4142a16bbb301803b1a4f6c049a8a0.html",
+   "发布日期": "2026-08-07"
+  },
+  {
+   "方向": "中美贸易理事会下 300 亿对 300 亿美元对等降税框架,及 2026-11-10 起仅 2 个月的关税休战窗口(时间窗初期的冲击条件)",
+   "来源": "https://news.bjd.com.cn/2026/11/09/12023461.shtml",
+   "发布日期": "2026-11-09"
+  }
+ ],
+ "检索词": [
+  "美国 取消 小额包裹 免税 中国 跨境电商 2025 行政令",
+  "whitehouse.gov executive order suspending duty-free de minimis treatment for all countries",
+  "商务部 中美经贸磋商 联合安排 关税 调整 公告 税委会",
+  "吉隆坡经贸磋商联合安排 延期 2026年11月10日 24%对等关税 暂停",
+  "国务院关税税则委员会 继续暂停 加征24% 关税 2026年11月",
+  "欧盟 理事会 取消 低价值包裹 关税豁免 跨境电商 固定关税 2026",
+  "consilium.europa.eu press release customs duty low-value parcels €3 1 July 2026 e-commerce",
+  "whitehouse.gov proclamation February 20 2026 Imposing a Temporary Import Surcharge to Address Fundamental International Payments Problems",
+  "海关总署 2025年 跨境电商进出口 万亿元 增长 新闻发布会",
+  "USTR Section 301 investigations replace IEEPA tariffs 2026 China determination",
+  "USTR initiates Section 301 investigations structural excess capacity March 2026 China",
+  "CBP de minimis shipments volume decline after suspension 2025 statistics million per day"
+ ],
+ "具名词出处": [
+  {
+   "词": "de minimis",
+   "出处": "第 1 次检索结果摘要('最低限度'豁免)与 https://www.whitehouse.gov/presidential-actions/2025/07/suspending-duty-free-de-minimis-treatment-for-all-countries/"
+  },
+  {
+   "词": "吉隆坡经贸磋商联合安排 / 2026年11月10日 / 24%",
+   "出处": "https://www.news.cn/world/20260520/6cfdcda966a5442d85dc2beb26667ede/c.html"
+  },
+  {
+   "词": "国务院关税税则委员会",
+   "出处": "记忆(中国官方机构通称)"
+  },
+  {
+   "词": "€3 / 1 July 2026",
+   "出处": "第 6 次检索结果(虎嗅、vinetur)"
+  },
+  {
+   "词": "Imposing a Temporary Import Surcharge to Address Fundamental International Payments Problems / February 20 2026",
+   "出处": "https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/"
+  },
+  {
+   "词": "IEEPA / Section 301",
+   "出处": "https://www.news.cn/world/20260520/6cfdcda966a5442d85dc2beb26667ede/c.html ; https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/"
+  },
+  {
+   "词": "海关总署",
+   "出处": "记忆(中国官方机构通称)"
+  },
+  {
+   "词": "USTR / structural excess capacity / March 2026",
+   "出处": "第 10 次检索结果(dwt、bakerbotts 等摘要)"
+  },
+  {
+   "词": "CBP",
+   "出处": "https://www.whitehouse.gov/presidential-actions/2025/07/suspending-duty-free-de-minimis-treatment-for-all-countries/(原文提及 CBP)"
+  },
+  {
+   "词": "whitehouse.gov、consilium.europa.eu",
+   "出处": "记忆(官方网站域名)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "不可达": [
+  "consilium.europa.eu(403,用 EACCNY 转载)",
+  "www.cov.com(406)",
+  "www.dwt.com(403)",
+  "m.thepaper.cn(拒绝程序访问)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 11 日,在 AI 技术(推荐算法、自动化、生成式 AI 与 AI 智能体)加速应用的背景下,2026 年 11 月到 2030 年,中国的线上交易方式会出现哪些新的商业形态(范围包括零售电商、内容与直播电商、跨境电商、即时零售与本地生活、企业间贸易的数字化)?哪些会成功、哪些会失败,为什么?人们的购物方式和消费习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "中国",
+  "截止日": "2026-11-11",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "C人群行为与需求|宏观|人口结构": "部分:PNAD 2015(IBGE,一手)给出总人口与年龄结构;仅一个来源",
+  "C人群行为与需求|宏观|城乡": "满足:2010 普查城市化 84.35%(IBGE)、CETIC 2014/2015 城乡上网率、央行接入点报告,均一手",
+  "C人群行为与需求|宏观|收入": "满足:PNAD 2015 人均收入/基尼/区域差异(IBGE)+ CETIC 按阶层上网率,均一手",
+  "C人群行为与需求|中观|各人群在特定场景的使用与付费习惯": "满足:CETIC 设备与用途、PNAD 手机拥有率、央行银行渠道交易、E-bit 电商(事后资料)",
+  "C人群行为与需求|微观|典型用户的时间与预算分配": "部分:仅有 MMA 手机日均 3h14、每周 8 个应用(媒体转述,中);预算/花费分配查无",
+  "C人群行为与需求|微观|进入动机": "部分:CETIC 未接入家庭的障碍原因(一手)+ 数字新闻报告的 WhatsApp/智能手机入口;直接的‘进入动机’调查查无",
+  "D意识形态与观念|宏观|对数字、隐私和外资的态度": "部分:CETIC 未接入家庭 42% 提隐私/安全担忧、电子政务使用 59%(一手);对外资态度查无",
+  "D意识形态与观念|宏观|消费观念": "部分:CNC 家庭负债 56.6%、信用卡占债务 77.1%(Agência Brasil 转述,中);无一手原件",
+  "D意识形态与观念|中观|行业声誉与信任": "部分:央行银行投诉排名(O Imparcial 转述,中)+ EBANX boleto 调查(事后,低)"
+ },
+ "新方向": [
+  {
+   "方向": "boleto 与信用卡分期是线上支付的核心惯例,需单独查消费者为何回避在陌生网站输入卡信息",
+   "来源": "https://www.pagbrasil.com/insights/brazilian-e-commerce-market-2016-highlights/",
+   "发布日期": "2017-03-02(事后资料,仅证 2016 事实)"
+  },
+  {
+   "方向": "银行代理点(correspondentes)网络作为偏远地区的金融接入渠道",
+   "来源": "https://www.bcb.gov.br/Nor/relincfin/RIF2015.pdf",
+   "发布日期": "2015-11(推断)"
+  },
+  {
+   "方向": "电子政务使用率上升(59%),可查公共服务数字化与信任",
+   "来源": "https://www.cetic.br/media/analises/tic_domicilios_2015_coletiva_de_imprensa.pdf",
+   "发布日期": "2016-09-13"
+  }
+ ],
+ "检索词": [
+  "IBGE PNAD Contínua 2015 Brazil population age structure urban rural",
+  "IBGE Brazil household income per capita 2015 PNAD",
+  "CETIC.br TIC Domicílios 2015 Brazil mobile internet users",
+  "Brazil consumers online shopping payment habits boleto credit card 2016 survey",
+  "Brazil unbanked population financial inclusion Banco Central relatório de inclusão financeira 2015",
+  "Brazil consumer confidence 2016 consumer attitudes spending debt household indebtedness CNC",
+  "Brazilians trust in banks institutions privacy concerns internet survey 2016",
+  "Brazil Brazilians time spent online hours per day mobile apps WhatsApp Facebook 2016 report",
+  "Banco Central ranking de reclamações instituições financeiras 2016 bancos",
+  "CETIC.br TIC Domicílios 2015 motivos para não usar internet falta de interesse rural classe DE",
+  "Marco Civil da Internet privacidade pesquisa brasileiros opinião proteção de dados pessoais 2016 Datafolha OR Ibope",
+  "IBGE Censo 2010 população urbana rural grau de urbanização Brasil 84%"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 13,
+ "不可达": [],
+ "回显参数": {
+  "任务": "R119",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测窗": "2017-2021",
+  "模式": "回测",
+  "卡片文件": "cards/R119.jsonl",
+  "卡数": 23
+ },
+ "违规自报": [
+  "检索词中含 'CNC'、'Datafolha OR Ibope'、'Marco Civil da Internet' 等机构/法规名,并非直接来自任务单,而是我基于对巴西背景的常识补充,审核时请留意;未使用任何截止日后的事件作为检索方向。",
+  "收录两张事后资料卡(R119-022 EBANX 2017;R119-023 E-bit 2016 年数据于 2017-03 发布),均已标注。",
+  "部分搜索结果出现 2017 年之后的页面标题,未采用。"
+ ]
+}

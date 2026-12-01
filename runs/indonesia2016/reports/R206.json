@@ -1,0 +1,64 @@
+{
+ "格子结果": {
+  "资金转移/汇款|规模与采用": "满足:新增 R206-005(BNI 公司公告,一手)、R206-007/009/010(媒体转引官员/学者),2015年汇款额口径冲突已标注",
+  "资金转移/汇款|单位经济": "部分:新增 R206-010(人均年汇款1,700美元)、R206-011(跨行转账5,000–6,500盾),均为媒体报道,未找到一手费率原件",
+  "资金转移/汇款|主要玩家与格局": "满足:新增 R206-005/006(BNI 官网新闻,一手),但无份额数据",
+  "资金转移/汇款|制度": "满足:新增 R206-003/004(资金转移法原文)、R206-001(PBI 18/40 原文把资金转移列入支付服务提供者)",
+  "资金转移/汇款|用户行为": "部分:新增 R206-008、R206-010(媒体转引 BNP2TKI),未找到 BI 汇款调查原件",
+  "支付处理基础设施服务|规模与采用": "部分:新增 R206-013/014(媒体);BI 支付统计 PDF 无法下载、WebFetch 只得摘录,未补到一手数字",
+  "支付处理基础设施服务|单位经济": "部分:新增 R206-011、R206-012 两个独立媒体来源(ATM/跨行费、Faspay 每笔5,000盾),无一手来源",
+  "支付处理基础设施服务|制度": "满足:新增 R206-001/002(PBI 18/40 原文,一手)、R206-015(BI 2016 年报,事后资料)"
+ },
+ "新方向": [
+  {
+   "方向": "BI 推动 ATM/借记卡跨行互联以降低取现、跨行转账费用(支付基础设施降费)",
+   "来源": "https://keuangan.kontan.co.id/news/interkoneksi-biaya-transaksi-bisa-turun",
+   "发布日期": "2016-09-14"
+  },
+  {
+   "方向": "支付网关+银行虚拟账户面向小网店的低门槛收款(Faspay–Permata)",
+   "来源": "https://www.thejakartapost.com/news/2015/11/06/faspay-permata-team-online-payments.html",
+   "发布日期": "2015-11-06"
+  },
+  {
+   "方向": "银行系汇款代理网络(BNI Smart Remittance、BNIWesel PIN 取现点)",
+   "来源": "https://bni.co.id/en-us/home/bni-news/news/articleid/1577",
+   "发布日期": "2016-02-02"
+  }
+ ],
+ "检索词": [
+  "PBI 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+  "Bank Indonesia statistik remitansi TKI 2016 triwulan",
+  "Laporan Perekonomian Indonesia 2015 Bank Indonesia sistem pembayaran APMK uang elektronik SKNBI volume nilai",
+  "UU Nomor 3 Tahun 2011 tentang Transfer Dana pdf",
+  "biaya transaksi payment gateway Indonesia 2016 Midtrans Veritrans Doku persen per transaksi kartu kredit",
+  "daftar penyelenggara transfer dana bukan bank izin Bank Indonesia 2016",
+  "survei nasional pola remitansi TKI Bank Indonesia hasil cara mengirim uang",
+  "BNI annual report 2015 remittance volume TKI transactions",
+  "payment gateway Indonesia fee 2016 \"2.9%\" OR \"3%\" credit card merchant e-commerce Veritrans Doku iPay88",
+  "merchant discount rate kartu debit kredit Indonesia 2016 persen biaya transfer antarbank ATM switching",
+  "BNP2TKI data penempatan dan remitansi TKI periode 2016 pdf",
+  "payment gateway Indonesia 2016 virtual account fee per transaction Rp merchant e-commerce tarif"
+ ],
+ "检索词来源说明": "法规编号 18/40/PBI/2016 来自已有卡 R109-003;'UU 3/2011 Transfer Dana'来自 R109-006;Midtrans 来自 R109-001;BNI、BNP2TKI、TKI 来自 R109-009/013;Veritrans、Doku、iPay88、2.9%/3% 为通用费率猜测词(Veritrans/Doku 出现在检索结果里),请审核员留意;其余为任务单通用词。",
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "peraturan.go.id 与 bi.go.id:curl 经代理被拒(CONNECT 403),改用 WebFetch 才读到 PBI 18/40 原文",
+  "bi.go.id 年报/KSK PDF(LPI 2015 第三、四部分,KSK No.27,LPI 2016 第三部分):WebFetch 只返回摘录,支付统计章节缺失",
+  "finansial.bisnis.com(BNI 汇款 2016-01-03 文):client_error",
+  "web.archive.org:不在白名单(想找 Midtrans 2016 价目页)"
+ ],
+ "回显参数": {
+  "问题": "站在 2016-12-31,印尼 2017–2021 年新商业形态及成败",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片编号": "R206-001 至 R206-015"
+ }
+}

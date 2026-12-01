@@ -1,0 +1,79 @@
+{
+ "格子结果": {
+  "AI群聊与AI原生社交(人与多AI角色同在的群聊与社区)|规模与采用": "部分:补微信/QQ社交底盘(腾讯财报,一手)与第三方情绪经济测算;元宝派自身最新用户数仍查无(腾讯2026Q3公告截止日当天发布,未取得)",
+  "AI群聊与AI原生社交(人与多AI角色同在的群聊与社区)|单位经济": "满足:腾讯二季度新AI产品拖累经营利润约105亿元、MiniMax中期AI原生产品收入与毛利率(均一手),Soul ARPPU与付费率、Character.AI算力与亏损(媒体)",
+  "AI群聊与AI原生社交(人与多AI角色同在的群聊与社区)|主要玩家与格局": "满足:腾讯官方确认小微测试、QuestMobile助手格局、MiniMax公告不再提Talkie、Soul申请失效(摘要)",
+  "AI群聊与AI原生社交(人与多AI角色同在的群聊与社区)|用户行为": "部分:QuestMobile元宝人均频次与时长、Soul用户结构与留存;无一手来源(行为数据本身多为第三方监测),无AI群聊专项调查",
+  "AI群聊与AI原生社交(人与多AI角色同在的群聊与社区)|参照国对应": "满足:Stretto官方案件页(Character.AI破产、迪士尼竞购)+AI Weekly转述破产声明财务数字"
+ },
+ "新方向": [
+  {
+   "方向": "微信内智能体'小微'(WeLM模型)小规模测试——可能成为AI代人社交/群聊的最大入口,需跟踪腾讯2026Q3及后续公告",
+   "来源": "https://www.thailand-business-news.com/pr-news/tencent-announces-2026-second-quarter-results",
+   "发布日期": "2026-08-12"
+  },
+  {
+   "方向": "头部AI陪伴厂商重心转向B端(MiniMax中期公告C端占比由69.7%降至36.6%、未提Talkie),AI陪伴/角色社交的独立变现可能在退潮",
+   "来源": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600680.pdf",
+   "发布日期": "2026-08-26"
+  },
+  {
+   "方向": "迪士尼经破产程序收购Character.AI资产——IP方入场AI角色社交,值得看中国IP方(阅文、B站等)是否走同路",
+   "来源": "https://cases.stretto.com/chartech",
+   "发布日期": "2026-11-04"
+  }
+ ],
+ "检索词": [
+  "腾讯 2026年第三季度业绩 元宝 月活 元宝派",
+  "腾讯控股 2026年三季度财报 元宝 日活 马化腾 11月",
+  "Character Technologies chapter 11 first day declaration monthly active users revenue",
+  "\"Character Technologies\" bankruptcy claims agent case 26-11603 Kroll OR Stretto OR Epiq OR Omni",
+  "cases.stretto.com chartech declaration Colin Adams in support of chapter 11 petition first day pleadings pdf",
+  "MiniMax 2026 中期业绩 星野 Talkie 收入 月活 港交所",
+  "hkexnews MiniMax 稀宇 截至2026年6月30日止六个月 中期业绩公告 pdf",
+  "Soul 2026 港股 上市 招股书 AI 社交 收入 月活 平均每付费用户",
+  "Soulgate Inc. Application Proof hkexnews 2025 November AI social Soul X monthly active users",
+  "QuestMobile 2026 三季度 AI原生应用 月活 元宝 AI社交 陪伴 用户规模",
+  "元宝派 最新 数据 用户 群聊 2026年10月 OR 2026年11月",
+  "Tencent results 2026 quarter Yuanbao daily active users \"Yuanbao\" press release static.www.tencent.com",
+  "\"TENCENT ANNOUNCES 2026 THIRD QUARTER RESULTS\""
+ ],
+ "查无角度": {},
+ "可用工具": [],
+ "需协助": [
+  {
+   "来源": "腾讯控股2026年三季度业绩公告",
+   "网址": "https://www.tencent.com/en-us/investors.html 或港交所披露易",
+   "为什么需要": "元宝/元宝派、小微最新用户与投入数据",
+   "格子或卡": "AI群聊与AI原生社交(人与多AI角色同在的群聊与社区)|规模与采用;R213-003",
+   "阻碍": "截止日当天发布,本次检索未取得;technode.global转载页403",
+   "建议": "总控在下一轮派更新数据任务取三季度公告原文"
+  },
+  {
+   "来源": "Character.AI破产首日声明原件(案卷第18号)",
+   "网址": "https://cases.stretto.com/chartech/court-docket/",
+   "为什么需要": "核对月活、收入、算力数字一手原文",
+   "格子或卡": "R213-013、R134-008",
+   "阻碍": "案卷页对程序返回403(未绕过)",
+   "建议": "请用户从Stretto或PACER下载PDF放到user_docs/"
+  },
+  {
+   "来源": "Soul(Soulgate)港股申请资料原件",
+   "网址": "https://www1.hkexnews.hk(申请版本栏)",
+   "为什么需要": "核对ARPPU、付费用户、日活一手原文",
+   "格子或卡": "R213-008、R213-009",
+   "阻碍": "本次检索预算用尽未定位到PDF网址(申请已失效,可能已从披露易下架)",
+   "建议": "下次派核实任务在披露易'申请版本'中查找,或请用户提供PDF"
+  }
+ ],
+ "检索次数": 13,
+ "打开原文次数": 12,
+ "说明": "12次检索已用完。腾讯2026Q3业绩据前瞻于截止日当天发布,未能取得,元宝派最新规模仍缺;Stretto案卷页对程序403未绕过;technode.global、tirto.id转载页403,改用thailand-business-news同稿全文转载。没有额度用尽。 补派(2026-11-18):多用 1 次检索('TENCENT ANNOUNCES 2026 THIRD QUARTER RESULTS',无结果),打开腾讯投资者关系页确认三季度业绩截止日当天尚未发布(日历 2026/11/18 20:00 纽约时间),R213-003/005 写明最新一期即 2026Q2;打开披露易标题检索页(无结果内容)。Soul 两卡改标历史对照,数据期改为 2025-08。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 18 日,在 AI(大模型、AI 智能体、多模态与端侧 AI、AI 硬件终端)普及的背景下,2026 年 11 月到 2030 年,中国的个人在工作与职业、学习与能力成长、社交与情感、娱乐与兴趣四个方面(日常生活中的健康、家务、理财、养老不在范围内;生活服务、出行、家庭育儿只看与这四个方面交叉的部分),会出现哪些面向个人(C 端)的新产品、新服务和新的商业形态?哪些会成功、哪些会失败,为什么?分两部分回答:① 已经出现苗头的形态,规模和走向如何;② 炒了多年、一直因技术不成熟没做起来的概念(如智能私人助理、AI 伴侣、数字分身、个性化教育、AR/VR 社交与娱乐、陪伴机器人),哪些会因 AI 在时间窗内真正起量、起量条件是什么,哪些到 2030 年仍起不来、卡在哪里;炒得很热但没成熟的形态本身也作为分析对象。美国不只作对照:美国已出现而中国还没有或形态不同的个人 AI 产品与服务要写清楚,并判断能否、以什么形态进入中国。个人的观念与行为(时间怎么分配、怎么学习和工作、怎么交朋友、对 AI 的信任与依赖)会怎样变化,又怎样反过来影响这些形态?(成败看用户规模与渗透率、实际经济价值——付费意愿、收入与留存,和其他价值——给个人带来的时间节省、能力与收入提升、情感与社会价值;监管与社会接受度作为约束条件)",
+  "地区": "中国",
+  "截止日": "2026-11-18",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

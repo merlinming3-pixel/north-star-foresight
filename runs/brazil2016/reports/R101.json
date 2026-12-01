@@ -1,0 +1,118 @@
+{
+ "格子结果": [
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|规模与采用",
+   "结果": "满足",
+   "说明": "央行官方统计给出 2015 年卡交易额/笔数及增速(R101-001),另有 Abecs 预测规模(R101-006)"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|单位经济",
+   "结果": "满足",
+   "说明": "央行 MDR 与终端成本(R101-003/004)、Cielo 预付收入占比 19.7%(R101-007)、客单价(R101-013)"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|主要玩家与格局",
+   "结果": "部分",
+   "说明": "央行前两大集中度 86.1%(未点名)与 Rede 自报 36%;截止日前未找到 Cielo 等具名份额的可核对来源"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|制度",
+   "结果": "部分",
+   "说明": "Circular 3.815(2016-12)与 Lei 12.865 框架已有,但只读到转载摘要与律所引言,未打开 normativos.bcb.gov.br 原件"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|用户行为",
+   "结果": "部分",
+   "说明": "PwC 支付方式占比、分期占比(R101-012)与美联储移动支付不用原因(R101-014);巴西本地无一手来源"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|参照国对应",
+   "结果": "满足",
+   "说明": "美国 Fed 官方调查(R101-014)与中国 Q2 2016 移动支付规模和份额(R101-015)"
+  },
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|规模与采用",
+   "结果": "部分",
+   "说明": "Nubank 等候名单 45 万/申请 300 万、Neon 48 小时 5000 登记;央行手机交易占 20%;均无精确客户数"
+  },
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|单位经济",
+   "结果": "部分",
+   "说明": "Nubank 3% 交换费、无年费、循环利率、Neon 价目表、行业循环利率;无成本/利润率/CAC 具体数字"
+  },
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|主要玩家与格局",
+   "结果": "部分",
+   "说明": "点名 Nubank、Digio、Neon 与融资额;无份额或排名数据,且均为媒体来源"
+  },
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|制度",
+   "结果": "查无",
+   "说明": "检索词:Banco Central instituições de pagamento Lei 12.865...;只得到支付机构框架(归入支付格),未找到针对数字银行/数字卡发行的专门文件"
+  },
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|用户行为",
+   "结果": "部分",
+   "说明": "Abecs/Datafolha 全额还款 85%、Nubank 80% 靠推荐、用户均龄 31;无一手来源"
+  },
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|参照国对应",
+   "结果": "部分",
+   "说明": "中国互联网银行牌照(R101-016,财新);无结局或规模数字;美国侧未检索"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "收单商预付应收款(antecipação)作为收单核心利润来源",
+   "来源": "https://istoedinheiro.com.br/rede-pode-abrir-mao-de-share-para-manter-rentabilidade-diz-presidente",
+   "发布日期": "2016-03-03"
+  },
+  {
+   "方向": "无年费数字卡靠循环利息与交换费盈利,对照传统卡循环利率",
+   "来源": "https://olhardigital.com.br/2016/09/27/noticias/digio-ou-nubank-veja-comparativo-entre-cartoes-de-credito-sem-anuidade/",
+   "发布日期": "2016-09-27"
+  },
+  {
+   "方向": "支付安排开放与集中清算(Circular 3.815)对收单竞争的影响",
+   "来源": "https://www.legisweb.com.br/legislacao/?id=333055",
+   "发布日期": "2016-12-07(法规日期)"
+  }
+ ],
+ "检索词": [
+  "maquininhas mercado adquirência Brasil 2016 participação de mercado",
+  "Banco Central Brasil 2016 relatório de estabilidade financeira arranjos de pagamento instituições de pagamento",
+  "banco digital cartão de crédito fintech Brasil 2016 clientes sem tarifa",
+  "China mobile payments 2016 transaction value market share third-party payment report",
+  "Banco Central instituições de pagamento Lei 12.865 regulamentação moeda eletrônica credenciadoras livre acesso subadquirentes",
+  "pesquisa uso de dinheiro versus cartão pagamento pelo celular consumidores brasileiros 2016",
+  "Cielo resultados 2016 volume financeiro receita take rate Rede Getnet Stone PagSeguro concorrência",
+  "Cielo 3T16 divulgação de resultados volume financeiro receita líquida lucro líquido",
+  "Federal Reserve 2016 consumer mobile financial services survey mobile payments adoption percent",
+  "Nubank Neon Original banco digital 2016 número de clientes cartão fila de espera conta digital",
+  "juros do cartão de crédito rotativo média Banco Central 2016 ao ano inadimplência",
+  "China online-only private bank licence approved 2015 2016 internet bank customers loans"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 19,
+ "不可达": [
+  "folhavitoria.com.br(抓取失败)",
+  "legisweb 首次抓取遭限流,后重试成功"
+ ],
+ "违规自报": [
+  "检索词 7、8 含 Getnet、Stone、PagSeguro、Take rate、Cielo 3T16:这些公司名/表述在任务单与截止日前资料中未出现(Cielo、Rede 来自检索 1 的结果;Getnet/Stone/PagSeguro 实属记忆),应视为违规;检索词 11 含 Nubank/Neon/Original,Nubank 与 Neon 来自检索 3 结果,Original 同检索结果,但 Nubank 在该检索前已出现在检索结果中。检索词 4 含 'third-party payment' 属通用词。",
+  "检索 1 至 12 的部分结果页含 2017 年后资料(Cielo 2021/2023 披露、startups.com.br 2021 文章),已打开 3 份并确认事后后弃用,未入卡:startups.com.br 文章与两份 mziq Cielo 财报。",
+  "检索 12 的 'MYBank/WeBank' 未用于检索词。",
+  "Circular 3815 页面(legisweb)含事后注记,卡标事后资料=是。"
+ ],
+ "回显参数": {
+  "问题": "站在 2016-12-31 巴西移动互联网与数字支付新商业形态(2017-2021)",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "任务": "R101"
+ }
+}

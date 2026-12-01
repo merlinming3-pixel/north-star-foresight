@@ -1,0 +1,49 @@
+{
+ "格子结果": {
+  "E制度|宏观|重大法律与政策": "部分 - 2014投资法仅有摘要(中),第106/2016号税法一手性不足;未取到法律原文",
+  "E制度|宏观|税制": "部分 - 106/2016/QH13的生效日与特别消费税变化有律所转述卡,未开法律原文;无零售餐饮直接税目",
+  "E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)": "部分 - 外资分销议定书草案(取代23号)与ENT细化已露头(律所转述,草案原文未取得);另见检索摘要称含糖饮料税2014年起被提议、被否(未开原文,未建卡)",
+  "E制度|中观|行业监管机构与牌照": "部分 - 草案:省工贸厅发小许可证、工贸部批准;电商归工贸部通报登记(摘要)",
+  "E制度|中观|行业规则": "部分 - ENT豁免(首店、商业中心内<500平方米)与指标来自草案转述;餐饮食品安全规则查无可用截止日前资料(vtv 2016-06文章404)",
+  "E制度|微观|头部公司的合规状态与牌照": "查无 - 未检索到截止日前关于具体头部零售/餐饮公司牌照状态的资料",
+  "外部冲击|宏观|金融": "满足 - 2016-12-28汇率创新高、央行行长称贬值1.1-1.2%、信贷18.5%(均为媒体转述央行,非央行原文)",
+  "外部冲击|宏观|他国或国际政策突变": "满足 - 特朗普2016-11-21退TPP表态、越南总理11-17搁置批准,两篇媒体,缺官方原件",
+  "外部冲击|中观|冲击对各行业的传导": "部分 - 仅一篇事后访谈(2017-02),截止日前无零售餐饮传导资料"
+ },
+ "新方向": [
+  {
+   "方向": "外资分销新议定书草案中零售网点ENT的细化指标与豁免(含便利店/迷你超市是否特殊对待)",
+   "来源": "https://conventuslaw.com/report/vietnam-trading-and-distribution-by-foreign/",
+   "发布日期": "2016-08-30"
+  }
+ ],
+ "检索词": [
+  "Vietnam retail law foreign investors economic needs test retail outlets Decree 2016 Ministry of Industry and Trade",
+  "Vietnam special consumption tax law 2016 passed National Assembly effective 2016 sugar beverages value added tax",
+  "Vietnam TPP Trump withdrawal December 2016 Vietnam retail impact",
+  "Vietnam 2016 Law on Investment 2014 conditional business lines Law on Enterprises effective 1 July 2015 retail foreign ownership WTO commitments distribution",
+  "Vietnam Law on Value Added Tax Law on Special Consumption Tax amendments 2016 National Assembly adopted effective 1 July 2016 PwC",
+  "Vietnam e-commerce Decree 52/2013 online trading website registration Ministry of Industry and Trade e-commerce white paper 2016",
+  "Vietnam dong exchange rate State Bank central rate December 2016 US dollar strengthening Fed rate hike pressure",
+  "Vietnam food safety restaurants Law on Food Safety licensing street food regulation 2016 Ministry of Health",
+  "Vietnam Decree 09 draft foreign retailers convenience stores mini-supermarkets ENT 2016 Vietnam Briefing OR VIR OR Saigon Times",
+  "Vietnam Ministry of Industry and Trade December 2016 retail sales 2016 total retail sales of goods and consumer services General Statistics Office",
+  "Trump says will withdraw from Trans-Pacific Partnership day one video November 21 2016 Vietnam reaction National Assembly ratification postponed",
+  "Vietnam Law on Management of Foreign Trade OR Law on Enterprises 2014 OR Decree 108/2015 special consumption tax; Vietnam draft Law on Pharmacy OR Law on Competition retail 2016 Ministry of Industry and Trade draft law supermarkets distribution",
+  "Vietnam EVFTA TPP retail distribution services commitments foreign retailers 2016 Vietnam Briefing"
+ ],
+ "检索次数": 13,
+ "打开原文次数": 9,
+ "不可达": [
+  "english.vtv.vn(404)",
+  "vietnamnews.vn(403 拒绝程序访问)",
+  "tilleke.com e-commerce 页仅返回作者名"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

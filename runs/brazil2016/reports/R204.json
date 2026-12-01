@@ -1,0 +1,85 @@
+{
+ "格子结果": {
+  "网约车与共享出行|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Uber 一手:众议院存档听证演示(2016-05,11城、1万司机)与 Uber 新闻室(2015-09,50万用户);另有 Olhar Digital(月增30%)和 Exame(99 约1000万用户,事后资料)。卡 R204-004/007/008/011。"
+  },
+  "网约车与共享出行|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "有 Uber 一手规模(R204-004)和99的二手规模(R204-010/011),可比相对规模;但没有任何份额或排名数据,Cabify 也无新数字。"
+  },
+  "网约车与共享出行|用户行为": {
+   "结果": "满足",
+   "说明": "Uber 听证演示(一手、公司自述):用户70%为18–34岁、90%晚间使用、90%家中有车;女性司机63%为收入加入、47%唯一收入。卡 R204-005/006。"
+  },
+  "网约车与共享出行|参照国对应": {
+   "结果": "满足",
+   "说明": "中国 CNNIC 第39次报告(官方统计,事后资料):网约出租车2.25亿、专车1.68亿;美国 SFCTA(官方,事后资料):旧金山工作日TNC行程17万次,为出租车的12倍。卡 R204-001/002/012。"
+  },
+  "外卖与按需配送|规模与采用": {
+   "结果": "满足",
+   "说明": "Just Eat RNS 一手:iFood 2015-12 月单逾110万(+150%)、2016Q1 +160%、2016-06 月单逾170万。卡 R204-013/017/018。"
+  },
+  "外卖与按需配送|单位经济": {
+   "结果": "满足",
+   "说明": "Just Eat 2016中报:iFood H1 2016 收入£990万、首次微利;2015 年亏损。卡 R204-014/019(£990万归属待再核上下文,可信度中)。"
+  },
+  "外卖与按需配送|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "Just Eat 公告:IF-JE 为巴西'明确的市场领先者',JE 持股30.2%;2016-02 从 Rocket/foodpanda 收购 hellofood 巴西,2016-07-20 转入 iFood(约1100万美元含墨西哥49%)。卡 R204-013/014/015/016。无具体份额百分比。"
+  },
+  "外卖与按需配送|用户行为": {
+   "结果": "部分",
+   "说明": "未找到新的一手来源;iFood/IBOPE 调查原始新闻稿两处转载站打不开(gironews、monitormercantil)。仍只有已有的研究机构/媒体卡。"
+  },
+  "短租住宿|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "Airbnb 新闻室一手:巴西房源9.5万→10万、奥运8.5万房客;并转引旅游部调查(奥运期间巴西游客21.2%选度假租赁 vs 17.6%酒店)。卡 R204-020/021/022。仍无其他短租平台的具名份额。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "巴西外卖平台向拉美输出:iFood 团队接管 Just Eat 墨西哥日常管理并'有控制地扩张到哥伦比亚和阿根廷'",
+   "来源": "https://www.lse.co.uk/rns/2016-interim-results-bw1iniriz58tvug.html",
+   "发布日期": "2016-07-28"
+  }
+ ],
+ "检索词": [
+  "Uber Brasil 2016 número de usuários motoristas cidades comunicado",
+  "CNNIC 第39次中国互联网络发展状况统计报告 网约专车 网上外卖 用户规模 2016年12月",
+  "iFood 2016 pedidos por mês restaurantes Movile comunicado",
+  "uber.com newsroom pt-BR 2016 motoristas parceiros Brasil cidades uberX",
+  "99Táxis 2016 corridas por mês taxistas 99POP lançamento usuários",
+  "Just Eat annual report 2015 iFood Brazil orders restaurants stake",
+  "Just Eat 2016 interim results IF-JE Brazil orders June 2016",
+  "news.airbnb.com br 2016 Rio hóspedes anfitriões Jogos balanço",
+  "Uber Lyft 2016 annual trips United States official city data taxi comparison report",
+  "pesquisa iFood IBOPE 2016 hábitos delivery brasileiros pedem comida semana release",
+  "99POP motoristas cadastrados 2016 cidades 99 aplicativo balanço dezembro"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 20,
+ "不可达": [
+  "tecnoblog.net(99POP 2016-08-01 文,client_error)",
+  "gironews.com(iFood 调查文,client_error)",
+  "monitormercantil.com.br(iFood/IBOPE 调查文,client_error)"
+ ],
+ "违规自报": [
+  "检索词中的 'Rio 2016 / Jogos' 来自常识背景(里约奥运2016年8月,截止日前事件),'Lyft' 已见于 cards_all.json,'IF-JE'/'99POP' 来自本轮读到的截止日前资料;'Just Eat'/'Movile'/'CNNIC'/'Airbnb' 来自已有卡和源清单。'Just Eat annual report 2015' 中的'annual report'检索方向属常规一手资料类型,非后见。",
+  "Exame 2017-01-04 文(事后资料)只采用其描述的存量状态,未收录其主题事件(截止日后的新融资)。",
+  "R204-019 的£990万收入归属只经 WebFetch 摘要确认,可信度降为中。"
+ ],
+ "回显参数": {
+  "任务": "R204",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R204.jsonl",
+  "卡数": 22
+ }
+}

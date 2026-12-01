@@ -1,0 +1,96 @@
+{
+ "格子结果": {
+  "社交与创作者广告(含 AI 生成广告素材)|主要玩家与格局": "部分:补 Meta 10-Q 一手(全球广告 630.6 亿美元 +26%,美加收入 262.2 亿美元 +33%);未找到 TikTok、YouTube 等在美国社交广告的份额",
+  "社交与创作者广告(含 AI 生成广告素材)|参照国对应": "满足:市场监管总局广告业 20,502 亿元(新华网转载,一手)+ 腾讯、快手、百度 AI 广告收入与 AIGC 素材渗透(媒体转述财报)",
+  "AI 对话入口与 AI 搜索(含对话内广告与 AI 购物助手)|主要玩家与格局": "部分:补 ChatGPT 约 12 亿周用户(DevDay,转述);FTC 拟议政策声明为制度背景;无新的一手份额数据",
+  "AI 回答可见度优化服务(品牌与媒体)|规模与采用": "部分:Fractl 调查 82% 有投入、平均 24% 搜索/内容预算;无官方或公司披露的市场规模",
+  "AI 回答可见度优化服务(品牌与媒体)|单位经济": "部分:Profound 官方 99 美元/月入门价(一手)+ 代理报价区间(服务商自述);无成本、利润率",
+  "AI 回答可见度优化服务(品牌与媒体)|用户行为": "满足:Fractl 343 人调查(术语、平台优先级、选商标准)补充已有 Conductor、Pew 卡",
+  "AI 回答可见度优化服务(品牌与媒体)|主要玩家与格局": "部分:仅有被优化平台优先级;服务商份额查无(已有 Profound、Scrunch 卡)",
+  "AI 回答可见度优化服务(品牌与媒体)|制度": "部分:FTC 2026-07-07 联邦公报拟议政策声明(一手,关于暗中引导 AI 输出,对 GEO 属推论);专门针对 AI 回答内赞助披露的规则查无",
+  "AI 回答可见度优化服务(品牌与媒体)|参照国对应": "部分:中国 GEO 收费 2 万–10 万元/年、3·15 曝光 AI 投毒后自律(均为软文,低可信)",
+  "AI 训练数据与内容授权市场|制度": "部分:第三巡回上诉法院 2026-09-29 Thomson Reuters 诉 ROSS 维持非合理使用(律所与媒体转述,判决书原文未取到)",
+  "AI 训练数据与内容授权市场|用户行为": "满足:IAB 2026-07 对 110 家出版商调查原文(51% 已签授权、35% 谈判中,模式分布)",
+  "AI 训练数据与内容授权市场|参照国对应": "部分:国家数据局等四部门 2026-02 指导意见细节;中国训练数据交易成交额查无"
+ },
+ "新方向": [
+  {
+   "方向": "FTC 拟议'压制 AI 系统准确性'政策声明:暗中引导 AI 输出可能构成欺骗,披露可免责——可能波及 AI 回答内的商业引导与对话广告",
+   "来源": "https://www.govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13628.htm",
+   "发布日期": "2026-07-07"
+  },
+  {
+   "方向": "中国 2026 年 3·15 晚会曝光 GEO'AI 投毒'黑灰产,GEO 进入治理期,可作美国 GEO 操纵风险的参照",
+   "来源": "https://m.jiemian.com/article/14557506.html",
+   "发布日期": "2026(页面未写,推断)"
+  }
+ ],
+ "检索词": [
+  "Meta Platforms third quarter 2026 results advertising revenue press release",
+  "Alphabet third quarter 2026 earnings release Google Search revenue YouTube ads",
+  "Profound AI visibility pricing plans per month GEO agency retainer cost 2026",
+  "ChatGPT weekly active users OpenAI announced October 2026 Gemini monthly users Meta AI monthly users",
+  "survey marketers AI search visibility GEO adoption 2026 percent brands tracking ChatGPT mentions budget",
+  "FTC AI chatbot answers sponsored disclosure generative engine optimization manipulation 2026",
+  "Federal Trade Commission policy statement AI systems Federal Register July 2026",
+  "GEO 生成式引擎优化 服务商 收费 价格 2026 中国 豆包 DeepSeek 品牌 投放",
+  "AI training copyright fair use court ruling 2026 appeal licensing market decision",
+  "publishers AI licensing deals survey 2026 percent of publishers signed AI content licensing revenue",
+  "中国 AI 训练数据 版权 授权 交易 2026 数据交易所 语料 规模 亿元",
+  "2025中国互联网广告数据报告 互联网广告收入 亿元 AIGC 广告素材"
+ ],
+ "具名词出处": [
+  {
+   "词": "Meta",
+   "出处": "R106-005"
+  },
+  {
+   "词": "Alphabet / Google / YouTube",
+   "出处": "R106-013"
+  },
+  {
+   "词": "Profound",
+   "出处": "R117-003"
+  },
+  {
+   "词": "ChatGPT / OpenAI / Gemini",
+   "出处": "R106-010, R106-013, R106-016"
+  },
+  {
+   "词": "Meta AI",
+   "出处": "记忆(由 Meta 推及)"
+  },
+  {
+   "词": "FTC / Federal Trade Commission",
+   "出处": "记忆(美国广告监管机构通用名称)"
+  },
+  {
+   "词": "Federal Register July 2026",
+   "出处": "上一次检索结果(policy statement published in the Federal Register on 7 July 2026,见 influencers-time 等搜索结果)"
+  },
+  {
+   "词": "豆包 / DeepSeek",
+   "出处": "记忆"
+  },
+  {
+   "词": "2025中国互联网广告数据报告",
+   "出处": "记忆(年度报告通用名称)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "investor.atmeta.com(Meta 投资者关系,403,改用 SEC 原文)",
+  "fenwick.com(403)",
+  "niemanlab.org(403)",
+  "scmp.com(403)",
+  "m.jiemian.com/article/14413438.html(404)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

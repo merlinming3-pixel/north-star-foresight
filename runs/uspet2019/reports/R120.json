@@ -1,0 +1,85 @@
+{
+ "格子结果": {
+  "B商业形态|宏观|消费规模": "满足:官方统计(世界银行居民消费 13.29 万亿美元)+APPA 宠物支出 725.6 亿美元(2018)+NAPHIA 宠物保险保费 14.2 亿美元;宠物消费占居民消费约 0.5%。",
+  "B商业形态|宏观|资本周期与外资": "部分:私募/大型资本进入(Sentinel、JAB、Mars、食品大企业并购)有卡,但无宏观资本周期数据,也未找到外资专项。",
+  "B商业形态|中观|补贴与定价竞争": "部分:Packaged Facts、IBISWorld、Renaissance 指出线上降价压力、免运费与亚马逊沃尔玛进入,但皆为摘要或二手,缺一手价格数据。",
+  "B商业形态|微观|资本方": "满足:Sentinel 买 Pet Supplies Plus、JAB 买 Compassion-First(企业价值 12 亿美元)、PetSmart 出售 Chewy 股份、食品大企业并购。",
+  "B商业形态|微观|战略": "满足:Chewy 订阅(Autoship)战略与毛利率改善、Mars 向兽医服务延伸。",
+  "B商业形态|宏观|经济规模与结构": "满足:世界银行 GDP 2014–2017 年,截止日时仅到 2017 年。",
+  "B商业形态|微观|头部公司的组织": "部分:仅 Petco 2018 年更换外部 CEO 一条一手,缺 PetSmart、Chewy 组织细节。",
+  "B商业形态|微观|创始人": "部分:The Farmer's Dog 一手新闻稿,其余 D2C 创始人仅搜索摘要;未找到 Chewy 创始人信息。"
+ },
+ "新方向": [
+  {
+   "方向": "直营订阅鲜食/定制宠物食品(D2C 鲜食、猫粮)获风投",
+   "来源": "https://prnewswire.com/news-releases/the-farmers-dog-raises-81-million-series-a-financing-to-redefine-pet-food-300459797.html",
+   "发布日期": "2017-05-18"
+  },
+  {
+   "方向": "兽医院连锁被大型资本整合(JAB、Mars)",
+   "来源": "https://www.avma.org/News/JAVMANews/Pages/190415f.aspx",
+   "发布日期": "2019-03-27"
+  },
+  {
+   "方向": "宠物保险投保数快速增长(美国 2018 年投保宠物 +18%)",
+   "来源": "https://naphia.org/?p=4613",
+   "发布日期": "2019-06-11"
+  },
+  {
+   "方向": "实体宠物店向美容、日托等服务转型",
+   "来源": "https://www.ibisworld.com/resources/documents/Pet-Stores-in-the-US-Industry-Report.pdf",
+   "发布日期": "2018-12(推断,仅摘要)"
+  }
+ ],
+ "检索词": [
+  "APPA National Pet Owners Survey 2019 pet industry spending 2018 $72 billion",
+  "pet industry private equity acquisition investment 2018 2019 pet care deal",
+  "online pet retailer IPO prospectus filing 2019 founder net sales autoship",
+  "pet specialty retail price competition online discounting pet food margins 2018 2019 retailer earnings",
+  "veterinary hospital consolidation acquisition 2018 2019 corporate veterinary chains investors",
+  "pet company chief executive co-founder interview strategy 2019 pet food startup fresh direct-to-consumer funding round",
+  "largest pet specialty retailer new chief executive appointed 2018 2019 leadership change pet retailer reorganization",
+  "pet insurance market size North America 2018 premiums policies in force annual report",
+  "multinational company acquires U.S. pet food brand 2018 2019 acquisition announced",
+  "data.py 搜 pet expenditure United States",
+  "data.py 搜 personal consumption expenditure United States",
+  "data.py 搜 GDP United States",
+  "data.py 列 WB/WDI GDP current US$ / household final consumption expenditure"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA / National Pet Owners Survey",
+   "出处": "记忆"
+  },
+  {
+   "词": "$72 billion",
+   "出处": "记忆(违规:数字来自记忆,首次检索即用;后续检索已改用通用说法)"
+  },
+  {
+   "词": "Chewy",
+   "出处": "同轮第二次检索结果(pet industry private equity 搜索摘要,截止日前报道)"
+  },
+  {
+   "词": "PetSmart / Walmart / Amazon",
+   "出处": "检索摘要及 R120 卡片(Renaissance 文章)"
+  },
+  {
+   "词": "NAPHIA",
+   "出处": "记忆(检索词为'pet insurance market size North America ... annual report'未含该词,实际未用)"
+  },
+  {
+   "词": "DBnomics WB/WDI",
+   "出处": "数据工具列表输出"
+  }
+ ],
+ "检索次数": 13,
+ "打开原文次数": 9,
+ "说明": "用了 9 次网页检索加 4 次数据工具调用;宏观资本周期与外资、组织两格仍不足。Feedstuffs、Food Business News 打不开(403)记不可达。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

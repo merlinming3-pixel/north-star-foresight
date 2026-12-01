@@ -1,0 +1,121 @@
+{
+ "格子结果": {
+  "高端/天然/功能宠物食品|规模与采用": {
+   "结果": "满足",
+   "说明": "Blue Buffalo 2017 年 10-K(12.75 亿美元,+10.9%,约 7% 份额,CAGR 12% vs 行业 4%)、General Mills 2019 财年 10-K(宠物分部 14.31 亿)、Smucker 2019 财年 10-K(Nutrish 推动高端品类、Natural Balance 下滑)三份一手财报,另有已有卡 APPA/Nielsen 数据。"
+  },
+  "高端/天然/功能宠物食品|单位经济": {
+   "结果": "满足",
+   "说明": "Blue Buffalo 毛利率 46.2%、General Mills 宠物分部经营利润 2.68 亿(约 19%)、Smucker 成本上升与提价、BLS 宠物食品 CPI(2019-04 同比约 +2.2%,2017 年下跌)、Chewy 每活跃客户 334 美元。"
+  },
+  "高端/天然/功能宠物食品|用户行为": {
+   "结果": "满足",
+   "说明": "Chewy 招股书:Autoship 占 66%;引 Packaged Facts 75% 愿为健康粮多付(2015 年 67%);FDA 2019-06-27 DCM 通报(九成以上涉及无谷粮)是可能改变选粮的官方信号。"
+  },
+  "鲜食与冷冻定制宠物食品直送|用户行为": {
+   "结果": "满足",
+   "说明": "Freshpet 2019 年一季度 8-K 附件(Nielsen 家庭面板):家庭渗透率 2.01(+10%),复购率 70 且逐年上升,电商仅占品牌 2.2%;与已有卡 Mintel(R101-013)互为独立来源。订阅直送类(DTC)本身的用户行为数据仍查无一手。"
+  },
+  "非处方药、保健品与安抚类产品|规模与采用": {
+   "结果": "满足",
+   "说明": "PetIQ 2018 年 10-K(公司产品销售 4.50 亿;引 Packaged Facts 宠物用药 2017 年 86 亿、零售渠道份额 12%→20%);Packaged Facts 保健品 2018 年 +5%(媒体转述)。市场总量仍只有研究机构口径,没有官方统计。"
+  },
+  "非处方药、保健品与安抚类产品|单位经济": {
+   "结果": "满足",
+   "说明": "三份一手财报:PetIQ 毛利率 15.8%(低毛利代销拉低)、PetMed 获客成本 47 美元(上年 37)且广告费率升至 7.8%、Central Garden 宠物分部经营利润率 10.5%。缺:保健品或 CBD 单品价格与毛利的直接数字。"
+  },
+  "非处方药、保健品与安抚类产品|用户行为": {
+   "结果": "满足",
+   "说明": "VIN 兽医调查(学术,n=2130):62.6% 的兽医至少每月被客户问 CBD,用途集中在疼痛、焦虑、癫痫、烟花恐惧;PetMed 10-K:驱虫药季节性(季度占比 31/25/21/23%);PetIQ:用药购买向零售迁移。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "FDA 无谷粮与犬扩张型心肌病(DCM)调查:截止日前三天第三次通报并点名品牌,可能冲击无谷高端粮并推动'含谷/兽医背书'配方",
+   "来源": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
+   "发布日期": "2019-06-27"
+  },
+  {
+   "方向": "高端品牌进入大众渠道与宠物超市客流下降:General Mills 称全国性宠物超市客流下降,Chewy 将高端品牌进入超市/大卖场列为风险,Blue Buffalo 2017 年三季度起进 FDM 渠道",
+   "来源": "https://www.sec.gov/Archives/edgar/data/40704/000119312519184675/d725716d10k.htm",
+   "发布日期": "2019-06-28"
+  }
+ ],
+ "检索词": [
+  "Blue Buffalo Pet Products 10-K 2017 annual report net sales sec.gov",
+  "General Mills fiscal 2019 10-K Pet segment net sales Blue Buffalo",
+  "PetIQ 10-K 2018 annual report animal health OTC supplements net sales gross margin sec.gov",
+  "Packaged Facts pet supplements market 2018 dog cat owners give supplements percent survey",
+  "APPA National Pet Owners Survey 2019-2020 dog owners purchased supplements vitamins calming products percent",
+  "Freshpet first quarter 2019 results household penetration Nielsen",
+  "survey veterinarians clients asking about CBD cannabis pets 2018 VIN News",
+  "FDA June 27 2019 update investigation dilated cardiomyopathy diet grain-free reports",
+  "10-K fiscal 2018 pet segment animal health flea and tick products net sales operating income retail channel",
+  "J.M. Smucker fiscal 2019 10-K U.S. Retail Pet Foods segment net sales Nutrish Natural Balance",
+  "取数工具:搜 'pet food CPI United States';搜 'consumer price index BLS';列 BLS/cu 'pet food';列 BLS/cu 'pet';取 BLS/cu/CUUR0000SS61031"
+ ],
+ "具名词出处": [
+  {
+   "词": "Blue Buffalo",
+   "出处": "R110-006、R112-005 卡(globalpetindustry.com、freedoniagroup.com)"
+  },
+  {
+   "词": "General Mills",
+   "出处": "R110-006、R120-017 卡"
+  },
+  {
+   "词": "PetIQ",
+   "出处": "R113-008 卡(arkansasonline.com)"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "R101-012、R111-011 卡"
+  },
+  {
+   "词": "APPA / National Pet Owners Survey",
+   "出处": "R101-001 卡(petage.com)"
+  },
+  {
+   "词": "Freshpet",
+   "出处": "R101-003、R110-009 卡(Freshpet 10-K)"
+  },
+  {
+   "词": "VIN",
+   "出处": "记忆(兽医信息网,作为兽医调查来源的设想);检索结果证实其为 2018 年调查发起渠道"
+  },
+  {
+   "词": "FDA / dilated cardiomyopathy / grain-free / June 27 2019",
+   "出处": "记忆(FDA 已在多张卡中出现,如 R110-014;DCM 调查与 6 月 27 日通报日期来自记忆,取原文核对为截止日前的官方页面)"
+  },
+  {
+   "词": "J.M. Smucker / Nutrish / Natural Balance",
+   "出处": "R120-017、R110-005 卡(Smucker、Rachael Ray Nutrish);Natural Balance 来自记忆"
+  },
+  {
+   "词": "2017 / 2018 / 2019 / 2019-2020(年份)",
+   "出处": "任务单截止日与已有卡的期间"
+  },
+  {
+   "词": "Central Garden & Pet",
+   "出处": "第 9 次检索(通用词)结果中读到,未在检索词中使用"
+  },
+  {
+   "词": "Chewy、PetMed Express",
+   "出处": "未用于检索;直接打开 R111-005、R105-012 卡中的 SEC 原文链接"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 13,
+ "不可达": [
+  "investors.generalmills.com(拒绝程序访问,改用 SEC 10-K)",
+  "petfoodindustry.com(拒绝程序访问)",
+  "pmc.ncbi.nlm.nih.gov(拒绝程序访问,改用 frontiersin.org 全文)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

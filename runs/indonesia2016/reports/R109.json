@@ -1,0 +1,66 @@
+{
+ "格子结果": {
+  "资金转移/汇款|规模与采用": "满足:世行94亿美元(2015)与MicroSave 105亿美元口径冲突,另有BI 2016上半年62万亿盾(媒体转述)",
+  "资金转移/汇款|单位经济": "部分:有MicroSave平均费率4.72%/7.6%及定额费(RM5、HKD25),无各玩家收入利润或获客成本;仅单一来源",
+  "资金转移/汇款|主要玩家与格局": "部分:仅有名单(BNI/BRI/WU/Ria/MoneyGram/WorldRemit/Telkomsel/Indosat等),无份额排名",
+  "资金转移/汇款|制度": "满足:PBI 14/23/2012(律所摘要)与MicroSave转述的钱包限额;未打开BI原件",
+  "资金转移/汇款|用户行为": "满足:MicroSave与世行东龙目叙事;缺全国性调查",
+  "资金转移/汇款|参照国对应": "部分:中国第三方支付Q2 2016份额(口径不含汇款区分)、PayPal/Venmo/Xoom仅定性、Kenya M-Pesa作补充;无中美汇款结局数据",
+  "支付处理基础设施服务|规模与采用": "满足:KPMG增速、Kontan电子货币(事后资料)、RTGS/清算日笔数预测;缺网关交易额",
+  "支付处理基础设施服务|单位经济": "查无:检索网关抽成/费率,结果均为2016年以后页面,未采用",
+  "支付处理基础设施服务|制度": "满足:PBI 18/40/2016 两份律所通告(外资上限适用范围口径冲突)+RTGS门槛(hukumonline);未打开BI原件",
+  "支付处理基础设施服务|用户行为": "满足:DailySocial/JakPat 2015调查、Jakarta Post社交商务20/80说法"
+ },
+ "新方向": [
+  {
+   "方向": "Bank Indonesia FinTech Office(2016-11-14设立)及其对网关/钱包的监管路径",
+   "来源": "https://www.bakermckenzie.com/-/media/files/insight/publications/2016/11/al_jakarta_fintechregulation_nov16.pdf?la=en",
+   "发布日期": "2016-11"
+  },
+  {
+   "方向": "社交商务(即时通讯/社交媒体成交)占网购买家约80%,支付工具覆盖不足",
+   "来源": "https://www.thejakartapost.com/news/2016/11/30/payment-gateways-no-longer-problem-for-e-commerce-players",
+   "发布日期": "2016-11-30"
+  },
+  {
+   "方向": "Laku Pandai(无分行银行服务代理)与电信商代理限制对汇款最后一公里的影响",
+   "来源": "https://www.microsave.net/wp-content/uploads/2016/09/PB16_Unleashing_International_Remittances_Technology_Driven_Solutions_for_Indonesia.pdf",
+   "发布日期": "2016-09"
+  },
+  {
+   "方向": "世行Greenback 2.0 汇款项目(东龙目试点,联合BI/OJK/BNP2TKI)",
+   "来源": "https://www.worldbank.org/en/news/feature/2016/09/20/indonesia-more-transparent-and-efficient-remittance-system-helps-migrant-workers-and-their-families",
+   "发布日期": "2016-09-20"
+  }
+ ],
+ "检索词": [
+  "Indonesia remittance Bank Indonesia money transfer regulation 2016 fund transfer",
+  "Indonesia payment gateway Midtrans DOKU Veritrans 2016 transaction volume(注:Midtrans/DOKU/Veritrans 三个名称非来自任务单或截止日前资料,属违规检索词,审核请留意;结果中仅Midtrans出现在2016-11-30 Jakarta Post,并非因该词挑选)",
+  "Indonesia migrant workers remittances 2016 billion World Bank Bank Indonesia TKI remittance cost",
+  "Global Findex 2014 Indonesia account ownership sent or received domestic remittances(结果未打开)",
+  "Indonesia e-money e-wallet 2016 transaction value Bank Indonesia payment system statistics fund transfer volume",
+  "Indonesia online shoppers payment method bank transfer cash on delivery credit card share survey 2016",
+  "China third-party payment market 2016 Alipay Tenpay transaction value trillion yuan share PBOC non-bank payment(Alipay/Tenpay为我自拟,非来自任务单)",
+  "payment gateway fee per transaction Indonesia credit card 2.9% virtual account bank transfer fee merchant pricing 2016(2.9%为我自拟)",
+  "Safaricom annual report FY2016 M-Pesa customers transaction value revenue(Safaricom/M-Pesa非任务单参照国,自拟)",
+  "Venmo PayPal 2016 total payment volume Venmo $17.6 billion peer-to-peer(含‘$17.6 billion’,来自我对后来资料的记忆,违规;该数字未采用)",
+  "Bank Indonesia SKNBI RTGS volume value 2016 payment system statistics transfer Rp(SKNBI/RTGS为我自拟)"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 16,
+ "不可达": [
+  "webcertain.com(跳转到transperfectdigital.com,未取得);bi.go.id TABEL_5e.pdf 返回2020年后数据,不适用;SEC 10-Q 只读到前100000字符,未到MD&A"
+ ],
+ "回显参数": {
+  "问题": "印尼2017-2021新商业形态",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "任务": "R109 补查轮1",
+  "卡数": 23
+ }
+}

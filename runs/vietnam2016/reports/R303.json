@@ -1,0 +1,104 @@
+{
+ "格子结果": [
+  {
+   "格子": "B商业形态|中观|整合并购",
+   "结果": "部分",
+   "说明": "拿到 Vingroup 2016 零售净收入 9.2 万亿(+115%)和并购借款的一手数字,但一手报告不披露零售板块亏损;第二家券商(BSC)只印证'放弃 3000 家目标、转向整合',无亏损估计;另一亏损数字 1,219 tỷ 只见检索摘要且原文 403;未找到集团对出售传闻的官方回应。"
+  },
+  {
+   "格子": "B商业形态|微观|头部公司的组织",
+   "结果": "查无",
+   "说明": "检索次数用尽,本轮未专门检索。"
+  },
+  {
+   "格子": "B商业形态|微观|创始人",
+   "结果": "查无",
+   "说明": "检索次数用尽,本轮未专门检索。"
+  },
+  {
+   "格子": "A技术与信息|中观|物流",
+   "结果": "部分",
+   "说明": "有北部冷库 2015 年 26,750 托盘、ABA Cooltrans 2016 年运量 54,000 吨(均为事后资料、媒体);全国冷库总容量、线上生鲜订单量与损耗未查到;本国生鲜渠道调查(阿德莱德大学 2016-12 至 2017-03)网站拒绝访问。"
+  },
+  {
+   "格子": "社交网络(Facebook等)作为销售渠道,60%受访者偏好论坛与社交网络|单位经济",
+   "结果": "查无",
+   "说明": "未找到截止前卖家价格、成本、利润率、广告获客成本数字;只有税负框架(见制度卡)可作成本参考,参照国有微商加价个例。"
+  },
+  {
+   "格子": "社交网络(Facebook等)作为销售渠道,60%受访者偏好论坛与社交网络|主要玩家与格局",
+   "结果": "部分",
+   "说明": "仅 Shopee 自述 71% 用户购前与卖家沟通及平台吸纳社交互动;无具名公司份额。"
+  },
+  {
+   "格子": "社交网络(Facebook等)作为销售渠道,60%受访者偏好论坛与社交网络|制度",
+   "结果": "部分",
+   "说明": "事后资料给出年收入 1 亿越盾申报门槛、1%+0.5% 税率与门牌税三档,但条文与生效日期不明;对社交卖家的征管均在 2017 年(截止后)。"
+  },
+  {
+   "格子": "社交网络(Facebook等)作为销售渠道,60%受访者偏好论坛与社交网络|用户行为",
+   "结果": "部分",
+   "说明": "信通部网站 2016-11-30:购物原因(下单方便、价格、讲价、信息更新、21% 因熟悉)和 Shopee 71%;均为媒体转述,无一手。"
+  },
+  {
+   "格子": "社交网络(Facebook等)作为销售渠道,60%受访者偏好论坛与社交网络|参照国对应",
+   "结果": "部分",
+   "说明": "中国微商 2016 年规模超 3500 亿元、卖家超 1000 万、多级代理与监管空白(经济参考报 2016-12-23),单一来源;美国未查。"
+  },
+  {
+   "格子": "C人群行为与需求|宏观|语言",
+   "结果": "查无",
+   "说明": "检索次数用尽,未检索。"
+  },
+  {
+   "格子": "C人群行为与需求|宏观|性别差异",
+   "结果": "查无",
+   "说明": "检索到的 Q&Me 主妇调查为 2017 年 6 月实施(截止后,未收);MasterCard 2014 调查只见检索摘要且出处不明,未收。"
+  },
+  {
+   "格子": "C人群行为与需求|微观|典型用户的时间与预算分配",
+   "结果": "查无",
+   "说明": "只找到 2014 年人均收入与城乡差距(已记为'收入'子项);支出结构与时间分配未查到,统计局 2014 生活水平调查报告与 CEIC 网站拒绝访问。"
+  }
+ ],
+ "新方向": [],
+ "检索词": [
+  "Vingroup báo cáo tài chính hợp nhất quý 3 2016 bộ phận bán lẻ lỗ",
+  "Vingroup VIC 2016 analyst report retail segment loss VinMart+ EBIT",
+  "Vietnam cold chain cold storage capacity pallets 2016 refrigerated trucks fresh food logistics",
+  "Vietnam consumers buy fresh food wet market supermarket survey 2016 percentage traditional market",
+  "kho lạnh Việt Nam 2016 công suất thiếu hụt chuỗi lạnh thực phẩm tươi sống siêu thị xe tải lạnh",
+  "bán hàng qua Facebook 2016 khảo sát chi phí quảng cáo lợi nhuận shop online Việt Nam",
+  "2016 thu thuế người bán hàng qua Facebook mạng xã hội Tổng cục Thuế Nghị định 52/2013 thương mại điện tử",
+  "Vietnam tax authorities Facebook online sellers register business 2016 e-commerce Ministry of Industry and Trade social network sales rules",
+  "微商 2016 市场规模 从业人数 微信朋友圈 卖货 报告",
+  "Vietnam household living standards survey 2014 GSO monthly expenditure per capita share food eating out urban rural",
+  "Vietnam women main grocery shopper household purchase decision survey 2016 female online shoppers percentage"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 30,
+ "打开原文说明": "30 次取原文尝试,其中约 13 次取到正文;403 拒绝:finance.vietstock.vn、adelaide.edu.au(两份)、ckan.ali-sea.org、vietnamnews.vn、sohu.com、ceicdata.com;打不开:trading.vietcap.com.vn、legacy.trade.gov;取回空正文:bsc.com.vn、baodautu.vn、viettimes.vn、tapchicongthuong.vn、vnbusiness.vn、b-company.jp",
+ "不可达": [
+  "finance.vietstock.vn(403)",
+  "www.adelaide.edu.au 城市消费者调查事实单(403)",
+  "ckan.ali-sea.org USDA 食品零售报告转载(403)",
+  "vietnamnews.vn(403)",
+  "www.sohu.com(403)",
+  "www.ceicdata.com(403)",
+  "trading.vietcap.com.vn(400/连接重置)",
+  "legacy.trade.gov 冷链报告(连接失败)"
+ ],
+ "自拟检索词标记": [
+  "'Nghị định 52/2013'(法规编号来自记忆,任务单和已读资料中均无,违反自查规则,应标记;该检索结果未据此写卡)",
+  "'微信朋友圈'(平台名来自记忆,任务单只写 Facebook 等)",
+  "'Vietnam household living standards survey'、'GSO'(调查名来自记忆)",
+  "'Ministry of Industry and Trade'(机构名,已读卡中有'工贸部',可接受)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

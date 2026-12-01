@@ -1,0 +1,36 @@
+{
+"格子结果":{
+"分类信息/二手交易|规模与采用":"满足:OLX 2016Q1 月活2000万/月挂牌480万/月交易160万(DailySocial,二手),2016全年口径(事后资料,两家媒体口径冲突);垂直类 Lamudi 18万挂牌",
+"分类信息/二手交易|单位经济":"部分:仅有 rekber 担保费约1%(KPMG,事后资料)、小微1%最终税(官方)、OLX付费卖家服务+80%(无价格);OLX 收入/抽成/获客成本查无",
+"分类信息/二手交易|主要玩家与格局":"部分:OLX 自称二手市场67%(Millward Brown,公司引用,事后资料)、Google搜索热度OLX居前、Facebook/Kaskus 非正式渠道;无独立第三方份额排名",
+"分类信息/二手交易|制度":"满足(官方1份+转述1份):setkab 第14号经济政策包/电商路线图(2016-11,官方);KPMG 转述 ITE法、GR82/2012、总统令44/2016(事后资料,未核原文);未找到针对分类广告平台的专门条款",
+"分类信息/二手交易|用户行为":"部分:支付方式分布、60%不愿提供卡信息、Kaskus FJB 诈骗与rekber习惯、约50%在Facebook买卖(来源不明);缺OLX用户为什么用/不用的专门调查",
+"分类信息/二手交易|参照国对应":"满足:中国 58/赶集份额与整合、58 FY2015收入结构(20-F,一手);美国 5miles、OfferUp 规模与变现(媒体、公司自述)",
+"线上到线下自提(O2O pickup)|规模与采用":"满足:Alfacart 2016-12 日单约1万/取货点8000(Jakarta Post、Selular、Industry.co.id 三源,均公司口述,无一手公告)",
+"线上到线下自提(O2O pickup)|单位经济":"查无:Alfacart/PopBox 均无价格、佣金、客单价、成本数字(PopBox 仅称按次收费无金额)",
+"线上到线下自提(O2O pickup)|用户行为":"部分:2015 便利店支付仅0.79%、无银行账户63.7%的设计动机、取件柜认知度低(2016-05);缺 2016 使用比例调查"
+},
+"新方向":[
+{"方向":"智能取件柜(PopBox + 通勤铁路KCJ + JNE)作为自提基础设施","来源":"https://www.thejakartapost.com/news/2016/05/12/train-stations-offer-online-shopping-lockers.html","发布日期":"2016-05-12"},
+{"方向":"社区/社交渠道(Kaskus FJB、Facebook)承担大量二手交易,第三方担保(rekber)是核心信任机制","来源":"https://inet.detik.com/security/d-2220379/rayuan-maut-gadget-super-murah-kaskuser-diincar","发布日期":"2013-04-15"},
+{"方向":"O2O 是否可行的业内分歧(Bukalapak CEO 怀疑,Tokopedia 称与便利店合作显示潜力;Alfamart/Indomaret 作取货与付款点)","来源":"https://dailysocial.id/post/the-future-of-o2o-in-indonesias-e-commerce-industry","发布日期":"未标明(推断2015–2016,未核)"}
+],
+"检索词":[
+"Indonesia online classifieds market 2016 users listings",
+"OLX Indonesia Tokopedia Bukalapak C2C marketplace 2016 competition market share",
+"Indonesia online to offline pickup store collection e-commerce 2016 Alfamart Indomaret",
+"Indonesia e-commerce roadmap regulation 2016 Presidential Regulation peta jalan e-commerce marketplace platform liability",
+"58.com Ganji merger 2015 China classifieds Xianyu second-hand 2016 users",
+"Indonesia online classifieds Carousell Lamudi Mobil123 OLX revenue model listing fee 2016",
+"PopBox smart locker Indonesia parcel pickup points fee 2016",
+"Indonesia online shoppers survey 2016 payment method bank transfer convenience store cash on delivery trust barriers",
+"Kaskus FJB Facebook groups jual beli Indonesia second-hand rekening bersama trust fraud classifieds",
+"US mobile classifieds app 2016 Craigslist users funding second-hand local marketplace",
+"Carousell Indonesia launch users listings 2016 mobile classifieds Southeast Asia"
+],
+"检索词说明":"部分检索词含公司名(OLX、Tokopedia、Bukalapak、Alfamart、Indomaret、Carousell、Lamudi、Mobil123、Xianyu、Kaskus、PopBox、58.com、Ganji),这些名字不在任务单中,来自我自己的先验知识,审核员请核查;其中 Kaskus FJB、PopBox 此前未在截止日前资料中读到。Alfamart/Indomaret 在查询时已属先验知识,首轮搜索结果之前未经资料确认。",
+"检索次数":11,
+"打开原文次数":28,
+"不可达":["未遇不可达;sec.gov 20-F 只读到前10万字符(共13.5万)","Think with Google PDF、KPMG PDF、DailySocial 若干页无发布日期"],
+"回显参数":{"问题":"站在2016-12-31,印尼2017–2021新商业形态,成败及原因","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","预测时间窗":"2017–2021","模式":"回测","任务单":"R102","卡片文件":"cards/R102.jsonl","卡数":24}
+}

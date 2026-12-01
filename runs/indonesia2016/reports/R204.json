@@ -1,0 +1,103 @@
+{
+ "格子结果": {
+  "数字广告|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 eMarketer/IAB 2015–2016 估计(R204-001,事后资料)和 LINE 上市招股书引 IDC(R204-002,一手文件);口径与已有卡冲突,已在备注写明"
+  },
+  "数字广告|单位经济": {
+   "结果": "部分",
+   "说明": "有 BukaIklan 价格与 10%→20% 抽成、Facebook 亚太 ARPU、全球 CPM(R204-005~007),一手只有 Telkomsel 数字服务合并收入(R204-009);没有印尼专属 CPM/利润率的一手数字"
+  },
+  "网络/手机游戏|规模与采用": {
+   "结果": "部分",
+   "说明": "新增创意经济局官方口径(R204-014~016,媒体转述、事后资料)和 LINE 招股书引 IDC 付费移动内容(R204-003,不单列游戏);创意经济统计原件(BPS)不可达"
+  },
+  "网络/手机游戏|单位经济": {
+   "结果": "部分",
+   "说明": "一手只有 Telkomsel 数字服务合并收入 Rp2.951 万亿(R204-009),游戏没有单列"
+  },
+  "网络/手机游戏|用户行为": {
+   "结果": "查无",
+   "说明": "本轮检索('kominfo.go.id siaran pers 2016 game online pengembang lokal pasar Indonesia')只得到截止日后的资料,没有新的截止日前用户行为调查"
+  },
+  "新闻聚合/浏览器|规模与采用": {
+   "结果": "查无",
+   "说明": "查到 UC News 在印度和印尼合计 1 亿月活,但那是 2017-04 的事实,超出截止日,不收;BPS 互联网使用目的表不可达"
+  },
+  "视频点播流媒体|规模与采用": {
+   "结果": "满足",
+   "说明": "Telkom FY2016 业绩报告(一手):IndiHome 162.4 万户,捆绑 UseeTV、iflix、CATCHPLAY(R204-010)"
+  },
+  "视频点播流媒体|单位经济": {
+   "结果": "满足",
+   "说明": "Telkom FY2016 业绩报告(一手):IndiHome 四季度 ARPU Rp34.1 万(R204-011)"
+  },
+  "视频点播流媒体|制度": {
+   "结果": "满足",
+   "说明": "通信信息部 OTT 部长条例征求意见稿原件(R204-012)和法规库中 SE 3/2016 的元数据(R204-013)"
+  },
+  "即时通讯/视频通话|规模与采用": {
+   "结果": "满足",
+   "说明": "LINE 招股书(一手):2016-03 台湾、泰国、印尼合计月活 9100 万,印尼没有单列(R204-004)"
+  },
+  "在线教育|规模与采用": {
+   "结果": "查无",
+   "说明": "检索 Kemdikbud 在线学习平台用户数,只找到 2016 年教师在线培训项目的研究文章(3360 名受访者),没有平台规模数字,未收卡"
+  }
+ },
+ "不可达": [
+  "bps.go.id(curl 经代理 403;WebFetch 拿到的出版物页和统计表页靠 JS 渲染、没有数据;2016-12-16 创意经济出版物新闻页 client_error)",
+  "web.kominfo.go.id 的 SE 3/2016 原件 PDF(WebFetch 被 robots 屏蔽,curl 403)",
+  "jdih.komdigi.go.id 正文下载(robots 屏蔽)",
+  "satudata.depok.go.id 的 PDF(Request Rejected)",
+  "sec.gov 上 Telkom 2016 年 20-F 主文件(读到的部分只有定义和风险因素,经营数据没读到;改用 telkom.co.id 业绩报告)"
+ ],
+ "新方向": [
+  {
+   "方向": "电商平台和社交平台联合为中小卖家代投广告并收管理费(BukaIklan)",
+   "来源": "https://www.thejakartapost.com/life/2016/11/24/facebook-bukalapak-launch-advertising-service.html",
+   "发布日期": "2016-11-24"
+  },
+  {
+   "方向": "互联网公司是传统媒体的大广告主:Nielsen 显示 2016 年上半年'在线服务'类电视/平面广告 Rp2.2 万亿(+66%),Traveloka 进入品牌前五(Rp3260 亿);用户换手机的首要理由中'聊天'占 20%",
+   "来源": "https://www.nielsen.com/id/news-center/2016/pertumbuhan-belanja-iklan-menunjukkan-arah-positif/",
+   "发布日期": "2016-08-18"
+  },
+  {
+   "方向": "运营商数字服务板块(移动金融 T-Cash/T-Wallet 与数字生活内容合并)增速约 39%",
+   "来源": "https://telkom.co.id/minio/show/data/lampiran/1576311367096_FY 2016.pdf",
+   "发布日期": "2017-03(事后资料,推断)"
+  }
+ ],
+ "检索词": [
+  "BPS Statistik Telekomunikasi Indonesia 2015 persentase penduduk mengakses internet",
+  "siaran pers kominfo Netflix 2016",
+  "\"Surat Edaran\" Menteri Komunikasi dan Informatika Nomor 3 Tahun 2016 Penyediaan Layanan Aplikasi dan/atau Konten Melalui Internet pdf",
+  "tarif iklan digital Indonesia CPM rupiah 2016",
+  "biaya iklan per klik Indonesia 2016 Facebook Google rupiah rata-rata",
+  "Facebook third quarter 2016 results average revenue per user Asia-Pacific",
+  "data statistik ekonomi kreatif 2016 PDB subsektor aplikasi dan game developer",
+  "kominfo.go.id siaran pers 2016 game online pengembang lokal pasar Indonesia",
+  "LINE Corporation F-1 prospectus 2016 monthly active users Indonesia Japan Taiwan Thailand",
+  "Kemdikbud 2016 jumlah pengguna portal pembelajaran online siswa guru",
+  "Telkom Indonesia 20-F 2016 IndiHome subscribers UseeTV IPTV",
+  "Alibaba quarterly results 2016 UC Browser monthly active users India Indonesia UC News"
+ ],
+ "检索词来源说明": "SE 3/2016 编号来自已有卡 R106-013/R107-010;Netflix、LINE、Telkom、IndiHome、UseeTV、UC Browser、UC News 来自已有卡或截止日前资料;Facebook 来自 selular.id 2016-04-29;'Alibaba' 在已有卡 R101-025、R116-011 中出现,但'UCWeb 属于阿里巴巴'这层关系本轮没在截止日前资料里核实,可能来自记忆,请审核员留意(这次检索得到的 UC News 1 亿月活是 2017-04 的事实,已不收)",
+ "检索次数": 12,
+ "打开原文次数": 26,
+ "回显参数": {
+  "任务": "R204 补查轮 2",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R204.jsonl",
+  "id 起点": "R204-001"
+ },
+ "卡数": 16
+}

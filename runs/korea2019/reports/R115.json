@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "B商业形态|宏观|经济规模与结构": "满足:韩国央行一季度GDP初值与终值(2张,均为媒体转述,无央行原件)",
+  "B商业形态|宏观|消费规模": "部分:产业部13+13家主要流通企业口径的2018全年与2019年3月增速(转述)、一季度私人消费+0.1%;未取得官方2019年月度原件或全社会零售总额",
+  "B商业形态|宏观|资本周期与外资": "部分:Yanolja外资D轮、Coupang软银投资(券商转述);无一手",
+  "B商业形态|中观|行业结构": "满足:产业部新闻稿一手(2018-01口径与业态增速)+Bizhankook转述2019-03线上占41%+Meritz;外卖份额(当事方口径)",
+  "B商业形态|中观|产业链与渠道": "部分:生鲜食品由线下转线上的媒体转述、Kurly冷链模式;无一手",
+  "B商业形态|中观|整合并购": "部分:新世界线上业务分割合并+1万亿引资(2018-10媒体转述);未查到截止日前的行业并购案",
+  "B商业形态|中观|补贴与定价竞争": "部分:线上线下降价竞争、外卖新进入者让利/独家争议(利益相关方口径);无具体补贴金额一手",
+  "B商业形态|微观|头部公司的组织": "部分:新世界线上业务物的分割合并(媒体);乐天等组织材料未取得",
+  "B商业形态|微观|资本方": "部分:Kurly D轮投资者名单(AVCJ)、新世界引入的两家财务投资者;无公司公告原件",
+  "B商业形态|微观|战略": "部分:Kurly融资用途、线下卖场低价/线上奥特莱斯(媒体)"
+ },
+ "新方向": [
+  {
+   "方向": "外卖平台格局与新进入者(独家合同、佣金战)",
+   "来源": "https://www.koreatimes.co.kr/business/companies/20190520/woowa-brothers-reports-coupang-to-antitrust-agency",
+   "发布日期": "2019-05-20"
+  },
+  {
+   "方向": "凌晨配送/冷链生鲜电商获融资",
+   "来源": "https://www.avcj.com/avcj/news/3014460/korean-online-grocery-player-secures-usd88m-series-d",
+   "发布日期": "2019-04-05"
+  },
+  {
+   "方向": "线下大卖场既有店增长疲弱、卖方认为旧流通去估值而租赁/线上方案重估",
+   "来源": "https://file.alphasquare.co.kr/media/pdfs/company-report/메리츠20190604유통.pdf",
+   "发布日期": "2019-06-04"
+  },
+  {
+   "方向": "百货内部分化:海外名牌占比升至22%以上而服装杂货下滑",
+   "来源": "https://bizhankook.com/articles/17745.html",
+   "发布日期": "2019-05-10"
+  }
+ ],
+ "检索词": [
+  "Korea retail sales 2019 department stores discount stores online shopping share Statistics Korea",
+  "South Korea online shopping transaction value 2019 Statistics Korea April online shopping trends",
+  "Korea retail industry restructuring 2019 offline stores closing e-commerce competition mergers private equity",
+  "Korea 2019 Q1 GDP Bank of Korea private consumption growth 2019 first quarter",
+  "Korea Fair Trade Commission 2019 large retail e-commerce platform delivery app commission competition Coupang investment SoftBank(注:Coupang、SoftBank二词来自我的记忆,不在任务单或已读截止日前资料中,违反自查规则,审核请标记)",
+  "Korea e-commerce startup raises funding 2019 foreign investor billion dollars valuation",
+  "Korea discount store operating loss first quarter 2019 earnings department store convenience store online competition",
+  "Korea acquisition retail 2019 online mall sale private equity bidder deal food delivery merger",
+  "산업통상자원부 2018년 유통업체 매출동향 온라인 오프라인 대형마트 백화점 편의점",
+  "산업통상자원부 보도자료 2019년 4월 주요 유통업체 매출 오프라인 온라인 구성비 업태별",
+  "2019년 상반기 유통업계 최저임금 인상 온라인 쇼핑 새벽배송 오프라인 점포 구조조정 롯데쇼핑 이마트 실적 부진(注:롯데쇼핑、이마트为记忆词)",
+  "신세계 SSG.COM 投资诱致 2019 온라인 사업 분할 사모펀드 이마트 롯데쇼핑 온라인 통합 계획 발표(注:신세계、SSG.COM为记忆词,另搜索结果带出的后期资料未采用)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "不可达": [
+  "hankyung.com(403,网站拒绝程序访问,未绕过)",
+  "newstomato.com(返回空文)",
+  "kidd.co.kr(返回空文)"
+ ],
+ "说明": "检索员自查有漏:第5、11、12次检索词含记忆中的公司名;搜索摘要里出现的2020年以后内容一律未入卡。产业部2020-03新闻稿为事后资料,未入卡。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "格子结果": [
+  {
+   "格子": "B商业形态|中观|整合并购",
+   "结果": "部分",
+   "说明": "已有:单体诊所估值7–8x EBITDA(Brakke 2018)、价格为历史2–3倍、公司化率约10%/专科40–50%、平台排名、FOMC 2019-06 点阵图(2020 中位数降至2.1%)、加州2019-04 公司执业立法建议(未成法);缺:截止前年度并购交易数(只查到存量数)、2018–19 平台债务条件一手(只有2014/2017 评级摘要,可信度低)、主人对公司化诊所满意度/价格感知调查(AVMA 明说无此数据)。方向:截止前低利率+利率预期下行,整合仍加速,监管风险仅加州在审议。"
+  },
+  {
+   "格子": "FDA DCM 新方向(两条重复)",
+   "结果": "满足",
+   "说明": "FDA 2019-06-27 第三次通报一手(524 份报告、>90% 无谷、点名品牌)+《财富》2018-08 报道;尚无截止前销量影响数据。"
+  },
+  {
+   "格子": "高端品牌进大众渠道/宠物超市客流下降",
+   "结果": "部分",
+   "说明": "通用磨坊 10-K(PetSmart 36%、Petco 14%、超市客流下降)+Chewy S-1 风险因素,两份一手;Blue Buffalo 2017Q3 进 FDM 及其渠道占比未核实。"
+  },
+  {
+   "格子": "宠物零售商自建线上药房",
+   "结果": "满足",
+   "说明": "Chewy Pharmacy 2018-07-02 上线及各州法规约束(S-1)+PetMed Express FY2019 销售+3.5%、称在线宠物药竞争加剧。"
+  },
+  {
+   "格子": "鲜粮自有冰柜进店",
+   "结果": "部分",
+   "说明": "Freshpet 10-K:19,499 店、回收期<15 个月、2018 销售+26.8%;只有一个独立来源(公司自述)。"
+  },
+  {
+   "格子": "人用级鲜食店内厨房",
+   "结果": "满足",
+   "说明": "Prepared Foods 2019-06 + SDBJ/NBC 2019-05-13(1350 平方英尺、2000 磅/日、4 年再开 4 个);Petco 新闻稿 PDF 不可达。"
+  },
+  {
+   "格子": "宠物险附加 wellness 产品",
+   "结果": "部分",
+   "说明": "NSM/Embrace 新闻稿一手(Wellness Rewards)+Chewy S-1 引 APPA 投保率 10%/5%+Brakke 诊所预防计划;缺保险附加产品的采用率数字。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "加州兽医委员会拟立法限制一般公司控制兽医专业判断并规范管理服务组织(MSO),可能影响公司化诊所和'管理服务'并购结构",
+   "来源": "https://www.vmb.ca.gov/meetings/materials/042019_mdcitem5.pdf",
+   "发布日期": "2019-04-16(推断)"
+  },
+  {
+   "方向": "诊所集团自营按月付费预防保健计划(Brakke 预测成主流;NVA 计划用户就诊次数 3.3→5.5)",
+   "来源": "https://www.avma.org/javma-news/2018-09-01/practice-supplier-consolidations-continue-apace",
+   "发布日期": "2018-08-15"
+  }
+ ],
+ "检索词": [
+  "veterinary clinic acquisitions multiples EBITDA consolidation 2018 private equity",
+  "FOMC summary of economic projections June 2019 federal funds rate median",
+  "veterinary practice consolidation corporate ownership percentage hospitals 2018 VIN News private equity buyers",
+  "National Veterinary Associates term loan Moody's rating leverage 2018 OR 2019",
+  "veterinary hospital group leveraged loan refinancing first-lien term loan acquisitions 2019 Moody's assigns",
+  "California Veterinary Medical Board corporate ownership veterinary practice regulation meeting 2019 premises",
+  "pet owners survey veterinary costs too high corporate practice client satisfaction 2018 study",
+  "Petco JustFoodForDogs in-store kitchen Union Square fresh food 2019 announcement",
+  "grain-free dog food sales share percent 2018 FDA DCM alert impact pet food industry Nielsen",
+  "\"grain-free\" dog food heart disease FDA names brands June 2019 Acana Zignature veterinarians pet owners switch",
+  "PetMed Express annual report fiscal 2019 10-K net sales prescription medications veterinarians online pet pharmacy",
+  "number of veterinary practice acquisitions per year 2017 2018 corporate consolidators deals count Brakke"
+ ],
+ "具名词出处": [
+  {
+   "词": "VIN News",
+   "出处": "记忆"
+  },
+  {
+   "词": "National Veterinary Associates",
+   "出处": "https://www.avma.org/javma-news/2018-09-01/practice-supplier-consolidations-continue-apace(R303-004)"
+  },
+  {
+   "词": "Moody's",
+   "出处": "记忆(通用评级机构名)"
+  },
+  {
+   "词": "Nielsen",
+   "出处": "记忆(通用数据机构名)"
+  },
+  {
+   "词": "Petco、JustFoodForDogs、Union Square",
+   "出处": "https://www.preparedfoods.com/articles/122456-four-trends-influencing-pet-foods"
+  },
+  {
+   "词": "Acana、Zignature",
+   "出处": "记忆(检索时误用,结果只用于确认 FDA 原文,卡片未依赖该词)"
+  },
+  {
+   "词": "PetMed Express",
+   "出处": "记忆"
+  },
+  {
+   "词": "Brakke",
+   "出处": "https://www.avma.org/javma-news/2018-12-01/corporatization-veterinary-medicine(R303-005)"
+  },
+  {
+   "词": "2018、2019、2017 年份",
+   "出处": "任务单截止日附近年份"
+  }
+ ],
+ "不可达": [
+  "petco.gcs-web.com(Petco 新闻稿 PDF,403)",
+  "chainstoreage.com(403)",
+  "petfoodprocessing.net(403)",
+  "petfoodindustry.com(403)",
+  "pubmed.ncbi.nlm.nih.gov(403)",
+  "script.finanzen.at 穆迪公告(404,无存档)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

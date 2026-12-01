@@ -1,0 +1,72 @@
+{
+ "格子结果": {
+  "外部冲击|宏观|金融": "部分:美联储 6 月会议维持 2.25–2.50%(一手),利率走向;信贷层面未查",
+  "外部冲击|宏观|他国或国际政策突变": "部分:对华关税听证、中国对美宠物食品报复性关税(均为媒体转述,无一手)",
+  "外部冲击|中观|冲击对各行业的传导": "部分:关税与洪灾对宠物用品、饲料原料的传导,有圣路易斯联储一手以外研究,其余媒体",
+  "外部冲击|宏观|与主要邻国及前几大贸易伙伴的双边关系(逐国写)": "部分:美加墨钢铝关税与报复取消(中);墨西哥 5 月底关税威胁未找到截止日前来源;英国、中国仅涉关税,未逐国写全",
+  "外部冲击|宏观|疫病": "部分:仅有非洲猪瘟对宠物食品蛋白的行业媒体摘要(低),官方来源未得",
+  "外部冲击|宏观|天气与农业": "满足:圣路易斯联储两张卡(播种进度、价格),来源同一篇",
+  "外部冲击|宏观|地缘政治": "查无:未单独检索,预算用于其他格子;关税线索见他格",
+  "外部冲击|微观|冲击对头部公司与人群的直接影响": "部分:PetSmart、PIJAC 听证证词(摘要)与行业评论(事后)",
+  "宠物运输|规模与采用": "有苗头:截止日前有宠物拼车服务(单城市,月均 5000 单量级,低可信)",
+  "宠物社交、网红与内容|规模与采用": "有苗头:2016 年起已有宠物影响者经纪部门,每月数十个品牌需求",
+  "宠物友好社交俱乐部/共享空间|规模与采用": "有苗头:奥斯汀 Work & Woof 等单点宠物友好共享空间,规模小",
+  "宠物临终、殡葬与纪念|规模与采用": "无苗头:搜到的均为事后市场报告,无截止日前的规模或玩家数据"
+ },
+ "新方向": [
+  {
+   "方向": "宠物友好共享办公/社交空间(单点开业,创始人称需教育市场)",
+   "来源": "https://allwork.space/2019/01/dog-focused-coworking-a-qa-with-work-woof-founder-jillian-dretzka",
+   "发布日期": "2019-01-25"
+  }
+ ],
+ "检索词": [
+  "tariffs imports from China pet products pet supplies industry impact 2019",
+  "swine disease outbreak pet food ingredient supply 2019",
+  "pet transportation service startup pet travel 2019",
+  "pet influencers social media pets following brands 2019",
+  "pet friendly social club coworking space dogs members 2019",
+  "pet cremation memorial aftercare industry growth 2019",
+  "Federal Reserve June 2019 FOMC statement federal funds rate target range",
+  "2019 spring flooding Midwest corn soybean planting USDA crop progress prices",
+  "USMCA Canada Mexico steel aluminum tariffs retaliation agricultural exports June 2019",
+  "White House statement May 30 2019 tariff on all goods from Mexico illegal immigration",
+  "proposed additional tariffs on Chinese imports hearing June 2019 pet supplies testimony pet industry joint advisory council"
+ ],
+ "具名词出处": [
+  {
+   "词": "Federal Reserve / FOMC / federal funds rate",
+   "出处": "记忆"
+  },
+  {
+   "词": "USMCA / Canada / Mexico / steel aluminum",
+   "出处": "记忆(加拿大、墨西哥为美国邻国,任务格子要求逐国)"
+  },
+  {
+   "词": "White House statement May 30 2019 tariff on Mexico",
+   "出处": "记忆(该检索无有效结果)"
+  },
+  {
+   "词": "pet influencers / pet cremation / pet transportation / coworking",
+   "出处": "任务单探针类别名"
+  },
+  {
+   "词": "Pet Industry Joint Advisory Council",
+   "出处": "该检索前已在第一次检索结果中读到(PIJAC 句)"
+  },
+  {
+   "词": "corn soybean USDA crop progress",
+   "出处": "记忆(天气与农业格子的通用品类词)"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 9,
+ "说明": "检索 11 次(预算 12),第 12 次未用;地缘政治格子未单独检索,已在报告中如实写查无。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

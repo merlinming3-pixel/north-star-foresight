@@ -1,0 +1,169 @@
+[
+ {
+  "id": 1,
+  "形态": "新鲜/冷藏、人类食品级宠物食品(直销订阅与商超冷柜),宠物'家人化'观念推动的高端化",
+  "起量": "2020",
+  "结局": "成功",
+  "判断依据": "冷柜鲜食龙头 Freshpet 2022 年净销售额 5.953 亿美元(+39.9%);直销鲜食订阅 Nom Nom 2022 年 1 月被玛氏收购(报道价约 10 亿美元);The Farmer's Dog 2019 年 1 月 B 轮融资 3900 万美元后持续扩张。",
+  "来源": [
+   "https://www.sec.gov/Archives/edgar/data/1611647/000143774923004621/ex_449597.htm",
+   "https://www.petworldwide.net/content-1/news/2022/01/20/mars-shows-appetite-for-d2c-companies.html"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://alleywatch.com/2019/01/the-farmers-dog-raises-another-39m-for-fresh-michelin-worthy-meals-for-your-dog/"
+ },
+ {
+  "id": 2,
+  "形态": "宠物用品电商的自动续订(订阅复购)+线上药房模式,线上渠道份额大幅提升",
+  "起量": "2020",
+  "结局": "成功",
+  "判断依据": "Chewy 2019 年 6 月上市;2022 财年第三季度净销售额 25.3 亿美元,活跃客户 2052 万,Autoship 客户销售占净销售额 73.3%。",
+  "来源": [
+   "https://www.sec.gov/Archives/edgar/data/1766502/000176650222000041/chwyq32022exhibit992.htm"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://www.renaissancecapital.com/IPO-Center/News/63663/Chewy-prices-upsized-IPO-at-$22-above-the-upwardly-revised-range"
+ },
+ {
+  "id": 3,
+  "形态": "宠物 CBD(大麻二酚)保健品与零食,2018 年农业法案后进入宠物专业店和主流零售",
+  "起量": "2019",
+  "结局": "成功",
+  "判断依据": "Brightfield:2019 年宠物 CBD 市场是 2018 年(约 3200 万美元)的 10 倍以上,2020 年消费者花费 4.31 亿美元,预计 2021 年 5.6 亿美元;2022–2023 年整体 CBD 市场萎缩、品牌数量减半,宠物 CBD 2022 年是否下滑未找到专门数据,结局按到 2021 年仍增长判为成功(不确定)。",
+  "来源": [
+   "https://blog.brightfieldgroup.com/pet-cbd-market-size",
+   "https://nutritionaloutlook.com/view/are-cbd-sales-stabilizing"
+  ],
+  "类型": "制度驱动的形态",
+  "截止前苗头": "有",
+  "苗头来源": "https://prnewswire.com/news-releases/pet-parents-embrace-cbd-products-in-growing-pet-supplements-market-reports-packaged-facts-300846610.html"
+ },
+ {
+  "id": 4,
+  "形态": "无谷(grain-free)精品犬粮热退潮:FDA 扩张型心肌病(DCM)调查点名品牌后销量下滑,'含健康谷物'配方替代",
+  "起量": "2018",
+  "结局": "先热后冷",
+  "判断依据": "尼尔森:无谷宠物食品销售 2018 年 9 月同比 +9.6%,2019 年 9 月转为 −0.3%;FDA 2019 年 6 月点名的 16 个品牌在第三次警示后总销售下降 9.7%,宠物专业渠道无谷干粮下降 11%。",
+  "来源": [
+   "https://dvm360.com/view/grain-free-pet-food-sales-declining-after-fda-alerts",
+   "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy"
+  ],
+  "类型": "其他",
+  "截止前苗头": "有",
+  "苗头来源": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy"
+ },
+ {
+  "id": 5,
+  "形态": "疫情期间新增养宠潮带来的宠物消费跃升(新宠物主人涌入,食品与服务支出大增)",
+  "起量": "2020",
+  "结局": "成功",
+  "判断依据": "ASPCA 2021 年 5 月调查:近五分之一家庭在疫情期间新养猫狗,约 2300 万户,约九成仍在养;APPA:2022 年美国宠物行业支出 1368 亿美元(较 2021 年 +10.8%),食品零食 581 亿美元(+16.2%),其他服务(美容、遛狗、寄养)114 亿美元(+20%)。",
+  "来源": [
+   "https://www.aspca.org/about-us/press-releases/new-aspca-survey-shows-overwhelming-majority-dogs-and-cats-acquired-during",
+   "https://goodnewsforpets.com/pet-industry-nears-137-billion-in-sales-across-87-million-pet-owning-u-s-households/"
+  ],
+  "类型": "其他",
+  "截止前苗头": "无",
+  "苗头来源": ""
+ },
+ {
+  "id": 6,
+  "形态": "宠物医疗保险快速普及(含互联网保险新进入者、员工福利渠道)",
+  "起量": "2020",
+  "结局": "成功",
+  "判断依据": "NAPHIA:北美宠物保险保费 2018 年末 14.2 亿美元 → 2022 年 35.1 亿美元,投保宠物 536 万只;美国 2022 年保费 32.2 亿美元(+24.2%);Lemonade 2020 年 7 月推出猫狗健康险。",
+  "来源": [
+   "https://www.pr.com/press-release/886078",
+   "https://www.lemonade.com/investor/news/lemonade-launches-health-insurance-for-cats-and-dogs"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://www.pr.com/press-release/787155"
+ },
+ {
+  "id": 7,
+  "形态": "私募资本推动的兽医诊所连锁并购整合(综合门诊被企业集团收购)",
+  "起量": "2021",
+  "结局": "成功",
+  "判断依据": "2018 年企业约占综合门诊 10%(约 3500 家企业持有);Brakke 估计 2021 年整合方收购 1000–1200 家诊所(IDEXX 称 1550 家),为高峰年,企业持有综合门诊比例 2021 年约 25%、2022 年 25–30%。",
+  "来源": [
+   "https://www.pets.care/corporate-consolidator-ownership-of-veterinary-practices/",
+   "https://www.avma.org/javma-news/2018-12-01/corporatization-veterinary-medicine"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://www.avma.org/javma-news/2018-12-01/corporatization-veterinary-medicine"
+ },
+ {
+  "id": 8,
+  "形态": "兽医远程问诊 / 线上分诊(独立应用与零售商自建,疫情期 FDA 暂缓执法后兴起)",
+  "起量": "2020",
+  "结局": "先热后冷",
+  "判断依据": "FDA 2020 年 3 月暂停对远程诊疗须先面诊的执法;AVMA 调查 2020 年 4–6 月约 32% 诊所使用远程医疗;Chewy 2020 年 10 月推出'Connect with a Vet'(只分诊不开药);加拿大兽医协会称疫情后诊所远程问诊使用已明显回落。",
+  "来源": [
+   "https://www.avma.org/javma-news/2021-03-15/report-offers-insights-covid-impacts-veterinary-practices",
+   "https://canadianveterinarians.net/related-resources/veterinary-telehealth-a-case-study-in-future-preparedness",
+   "https://pet-insight.com/chewy-announces-telehealth-service-connect-with-a-vet/"
+  ],
+  "类型": "制度驱动的形态",
+  "截止前苗头": "有",
+  "苗头来源": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care"
+ },
+ {
+  "id": 9,
+  "形态": "宠物用品零售商转型'健康服务':门店内开设全科兽医医院",
+  "起量": "2019",
+  "结局": "成功",
+  "判断依据": "Petco 2017 年与 Thrive 合资起步,2020 年 9 月开出第 100 家店内兽医医院,2021 年 1 月以'Petco Health and Wellness'上市,兽医等服务占销售约 9%,店内兽医门店增至 105 家。",
+  "来源": [
+   "https://www.renaissancecapital.com/IPO-Center/News/74685/WOOF!-Pet-care-retailer-Petco-sets-terms-for-$744-million-IPO",
+   "https://prnewswire.com/news-releases/petco-opens-100th-in-store-veterinary-hospital-celebrates-rapid-expansion-milestone-301135098.html"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://www.veterinarypracticenews.ca/?p=14423"
+ },
+ {
+  "id": 10,
+  "形态": "会员制、科技化的新式城市兽医诊所(线上预约、会员包年、远程咨询)",
+  "起量": "2021",
+  "结局": "成功",
+  "判断依据": "Small Door 2019 年 4 月种子轮、会员制;Bond Vet 2019 年 6 月开首店,2021 年 10 月获华平 1.7 亿美元投资(8 家诊所);Modern Animal、Small Door 2021–2022 年连续融资扩张。",
+  "来源": [
+   "https://www.builtinnyc.com/articles/bond-vet-raises-170m-warburg-pincus-hiring",
+   "https://techcrunch.com/2019/04/30/small-door-raises-3-5-million-in-seed-funding-to-rethink-veterinary-care"
+  ],
+  "类型": "传统业态的新做法",
+  "截止前苗头": "有",
+  "苗头来源": "https://techcrunch.com/2019/04/30/small-door-raises-3-5-million-in-seed-funding-to-rethink-veterinary-care"
+ },
+ {
+  "id": 11,
+  "形态": "按需遛狗应用(重金补贴扩张的即时遛狗平台)",
+  "起量": "2018",
+  "结局": "先热后冷",
+  "判断依据": "Wag 2018 年 1 月获软银愿景基金 3 亿美元;2019 年多轮裁员、软银 2019 年 12 月低价退出;2020 年总预订额跌 63%、收入跌 52%;2022 年以约 3.5 亿美元估值借 SPAC 上市,远低于此前融资估值。",
+  "来源": [
+   "https://techcrunch.com/2022/02/07/wags-recovery-is-a-bet-on-you-going-back-to-work/",
+   "https://amp.cnn.com/cnn/2019/09/27/tech/wag-dog-walking-softbank"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://techcrunch.com/2018/01/30/on-demand-dog-walking-app-wag-raises-300-million-from-softbank-vision-fund"
+ },
+ {
+  "id": 12,
+  "形态": "宠物寄养/上门照看撮合平台(寄养、日托、上门喂养)",
+  "起量": "2018",
+  "结局": "成功",
+  "判断依据": "Rover 2018 年融资 1.55 亿美元;2021 年借 SPAC 上市;2022 年收入 1.74 亿美元(+58%),总预订额 7.98 亿美元(+53%),全年净利润 530 万美元。",
+  "来源": [
+   "https://globalpetindustry.com/news/online-marketplace-rover-revenues-jumped-58-2022/"
+  ],
+  "类型": "平台本身",
+  "截止前苗头": "有",
+  "苗头来源": "https://techcrunch.com/2018/05/24/dog-sitting-startup-rover-just-raised-155m/"
+ }
+]

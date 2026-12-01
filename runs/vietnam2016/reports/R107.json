@@ -1,0 +1,99 @@
+{
+ "格子结果": [
+  {
+   "格子": "连锁咖啡馆|规模与采用",
+   "结果": "部分",
+   "说明": "仅得星巴克20家、CBTL 15家;Highlands/Trung Nguyen/Phuc Long 2016年门店数与市场规模未取得"
+  },
+  {
+   "格子": "连锁咖啡馆|单位经济",
+   "结果": "部分",
+   "说明": "有星巴克与本地咖啡价差、租金、关税说法、客单价约4万越盾,缺成本与利润率"
+  },
+  {
+   "格子": "连锁咖啡馆|主要玩家与格局",
+   "结果": "部分",
+   "说明": "具名玩家与认知度/到店排名有,缺份额数字(Euromonitor付费)"
+  },
+  {
+   "格子": "连锁咖啡馆|制度",
+   "结果": "查无",
+   "说明": "只在外资快餐制度卡中有加盟登记摘要;咖啡豆进口关税税率未取得"
+  },
+  {
+   "格子": "连锁咖啡馆|用户行为",
+   "结果": "满足",
+   "说明": "Q&Me、DI-Marketing、FT Confidential经媒体转述,两项以上独立调查,但无一手原文"
+  },
+  {
+   "格子": "连锁咖啡馆|参照国对应",
+   "结果": "部分",
+   "说明": "星巴克10-K有中国/亚太分部数字,无中国单列;KFC中国为快餐格"
+  },
+  {
+   "格子": "外资快餐连锁|规模与采用",
+   "结果": "部分",
+   "说明": "Lotteria/KFC/Jollibee/麦当劳具名门店数,仅媒体来源,无一手"
+  },
+  {
+   "格子": "外资快餐连锁|单位经济",
+   "结果": "部分",
+   "说明": "仅Yum China 3%特许权费(摘要)、麦当劳开业两天收入(事后资料);缺店均收入与利润"
+  },
+  {
+   "格子": "外资快餐连锁|主要玩家与格局",
+   "结果": "部分",
+   "说明": "门店数排名有,份额数字未取得(Euromonitor)"
+  },
+  {
+   "格子": "外资快餐连锁|制度",
+   "结果": "部分",
+   "说明": "加盟登记摘要(低可信,未开原文);不可达:hanoitimes.vn(401)、mondaq.com(403)、amchamvietnam.com(404)"
+  },
+  {
+   "格子": "外资快餐连锁|用户行为",
+   "结果": "部分",
+   "说明": "仅记者评论与分析师判断,无调查数据"
+  },
+  {
+   "格子": "外资快餐连锁|参照国对应",
+   "结果": "满足",
+   "说明": "Yum China 10-K一手(KFC中国5200家、自营约90%)加YUM年报3%费率(摘要),均为事后资料证明截止日事实"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "本土平价连锁咖啡(The Coffee House等)以现代空间加折扣挑战外资连锁",
+   "来源": "https://vietnamnet.vn/en/bitter-rivalry-in-vietnams-coffee-shops-E166656.html",
+   "发布日期": "2016-11-09"
+  },
+  {
+   "方向": "外资连锁撤出CBD高租金点位、下沉到低租区",
+   "来源": "https://vietnamnet.vn/en/bitter-rivalry-in-vietnams-coffee-shops-E166656.html",
+   "发布日期": "2016-11-09"
+  }
+ ],
+ "检索词": [
+  "Vietnam coffee chain market 2016 Highlands Coffee Trung Nguyen number of outlets",
+  "Vietnam fast food market 2016 KFC Lotteria Jollibee outlets",
+  "Starbucks Vietnam 2016 stores Highlands Coffee Jollibee Vietnam Trung Nguyen Phuc Long Coffee House expansion 2016",
+  "Vietnam food franchise regulation Decree 35/2006 commercial franchise Ministry of Industry and Trade registration foreign franchisor",
+  "Euromonitor Vietnam cafés bars chains Highlands Coffee value share 2015 consumer foodservice Vietnam fast food sales VND trillion 2015",
+  "Starbucks China 2016 annual report 2,000 stores 5,000 stores China Q4 FY2016 stores count",
+  "Yum Brands 2016 annual report KFC China restaurants 5,000 Pizza Hut China units Yum China spin-off Form 10 October 2016",
+  "Vietnam consumers coffee shop survey 2016 Hanoi Ho Chi Minh City visit frequency spend per visit cafe chains Q&Me OR Nielsen"
+ ],
+ "检索次数": 8,
+ "打开原文次数": 16,
+ "回显参数": {
+  "地区": "越南",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "任务": "R107"
+ }
+}

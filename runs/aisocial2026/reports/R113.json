@@ -1,0 +1,96 @@
+{
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ },
+ "格子结果": {
+  "创作者增长与运营工具|规模与采用": "部分:Epidemic Sound 调查 94% 创作者用 AI(英美合并,中)、2025 年并购 81 宗软件占 25.9%;无美国工具用户数、渗透率官方数",
+  "创作者增长与运营工具|单位经济": "部分:仅有评测博客价格区间(低)和并购估值倍数 5.8x ARR;无厂商官方价目、毛利、获客成本",
+  "创作者增长与运营工具|用户行为": "部分:Epidemic 调查给出披露态度、顾虑、自有渠道;无独立学术调查",
+  "创作者增长与运营工具|主要玩家与格局": "部分:TubeBuddy(被 GameSquare 收购,低)、并购类别份额;无工具商份额或排名",
+  "创作者增长与运营工具|制度": "部分:FTC 2024 虚假评价规则含禁止买卖虚假粉丝与观看量(高);州级 AI 标识法未查到(搜索额度用尽)",
+  "创作者增长与运营工具|参照国对应": "部分:小红书 AI 治理主张(中)、即梦与剪映月活及会员价(低)",
+  "创作者营销平台与广告中介|主要玩家与格局": "部分:YouTube Creator Partnerships、TikTok One(平台自营并开放 API)、Accenture/Whalar、Compound、Later/Mavely、Publicis/Captiv8(低);无份额或排名数字",
+  "创作者营销平台与广告中介|制度": "部分:FTC 虚假评价规则(高);联邦背书指南原件未打开,未写卡",
+  "创作者营销平台与广告中介|参照国对应": "部分:中国 MCN 机构数与规模、星图整合(低,仅搜索摘要);小红书规则"
+ },
+ "新方向": [
+  {
+   "方向": "平台自营创作者市场开放 API 并用 AI 匹配(YouTube Creator Partnerships API、TikTok One Creator AI Search),对第三方创作者营销平台与代理形成替代或接口化",
+   "来源": "https://blog.youtube/news-and-events/youtube-creator-partnerships-newfronts-2026/",
+   "发布日期": "2026-03-26"
+  },
+  {
+   "方向": "咨询与资本并购创作者代理与创作者主导业务(Accenture/Whalar、Compound 2.5 亿美元)",
+   "来源": "https://www.manatt.com/insights/newsletters/client-alert/the-next-phase-of-the-creator-economy-accenture-whalar-and-compound-deals",
+   "发布日期": "2026-07(推断)"
+  },
+  {
+   "方向": "平台对 AI 全自动托管账号的封禁与 AI 内容标识贴条(小红书),对应美国自动化运营工具的治理风险",
+   "来源": "https://www.stdaily.com/web/gdxw/2026-04/27/content_508976.html",
+   "发布日期": "2026-04-27"
+  }
+ ],
+ "检索词": [
+  "creator economy tools market size 2026 creator software adoption survey",
+  "FTC endorsement guides influencer disclosure rule fake reviews 2026 creators",
+  "influencer marketing platform market share US 2026 creator marketplace agencies",
+  "巨量星图 达人 营销平台 2025 规模 MCN 机构 数量 报告",
+  "Pew Research creators use AI tools survey content creators 2026 how they use generative AI",
+  "creator marketing platform acquisition 2026 CreatorIQ Grin Aspire Later Linktree funding revenue",
+  "AI video editing tool pricing subscription creators 2026 CapCut Descript Opus Clip users revenue",
+  "千瓜 小红书 蒲公英 达人 AI 工具 创作者 运营 2026 平台 规则 AI生成内容 标识 办法",
+  "TikTok One Creator Marketplace YouTube BrandConnect Instagram partnership ads creator marketplace AI matching 2026 announcement",
+  "剪映 即梦 抖音 达人 AI 创作工具 月活 用户 2026 字节跳动 AI 视频 付费 会员 价格",
+  "eMarketer US influencer marketing ad spend 2026 forecast billion creator ad spending",
+  "California AI Transparency Act SB 942 effective date 2026 AB 853 platforms provenance disclosure generative AI content(搜索额度用尽,未执行)"
+ ],
+ "具名词出处": [
+  {
+   "词": "CreatorIQ、Grin、Aspire、Linktree、Later",
+   "出处": "记忆"
+  },
+  {
+   "词": "CapCut、Descript、Opus Clip",
+   "出处": "记忆"
+  },
+  {
+   "词": "TikTok One、Creator Marketplace、YouTube BrandConnect",
+   "出处": "记忆"
+  },
+  {
+   "词": "Instagram",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "记忆"
+  },
+  {
+   "词": "eMarketer",
+   "出处": "记忆"
+  },
+  {
+   "词": "巨量星图、千瓜、蒲公英",
+   "出处": "记忆"
+  },
+  {
+   "词": "剪映、即梦、抖音",
+   "出处": "记忆"
+  },
+  {
+   "词": "SB 942、AB 853、California AI Transparency Act",
+   "出处": "记忆(该次搜索未执行)"
+  },
+  {
+   "词": "小红书",
+   "出处": "记忆;后由 https://www.stdaily.com/web/gdxw/2026-04/27/content_508976.html 印证"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 9,
+ "备注": "检索预算 12 次,第 12 次因搜索额度用尽未执行;wmtips.com 返回 403 拒绝程序访问,不可达(未绕过),其声称的 Impact 63.5% 份额仅见搜索摘要,未写卡;eMarketer 美国网红营销支出(2025 年 105.2 亿美元、2026 年增 15.7%、2027 年 137 亿美元)仅见搜索摘要,未打开原文,不在本轮格子内,未写卡。"
+}

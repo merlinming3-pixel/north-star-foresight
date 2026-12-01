@@ -1,0 +1,93 @@
+{
+ "格子结果": {
+  "[新方向] 线上问诊的伦理边界(CFM 第 1643/2002、1958/2010 号决议,伦理守则第 37 条)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到两份一手制度文件:CFM 1643/2002 原文(ABMES 原样转载,R209-001)与 CRM-MG 意见 24/2016(R209-002),均归制度面;截至 2016 年线上问诊规模数字查无;CFM 1958/2010 原件所在 sistemas.cfm.org.br 决议路径不可达(不在白名单)。"
+  },
+  "[新方向] 运营商计费与流量豁免作为数字订阅获客渠道(Deezer-TIM等)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 TELETIME 2015-05-06 Deezer 自述(TIM 约 100 万用户、运营商客户约占巴西活跃用户一半,R209-003),仍为媒体;TIM/Deezer 一手公告查无;tecnoblog 2014-10 原报道不可达。"
+  },
+  "[新方向] Netflix税负(Condecine/ICMS等)与本土内容配额争议|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 TELETIME 2016-12-01 Ancine 主席表态(R209-004,制度面);Ancine 官方'notícia regulatória'PDF 在 gov.br 可见但下载地址不在白名单、curl 经代理 403,不可达;Convergência Digital 关于配额 20%/Condecine 4% 的文章为 2017-05 事件,未收。"
+  },
+  "[新方向] 中国视频平台由广告转订阅并自制内容,内容成本高企|规模与采用": {
+   "结果": "查无",
+   "说明": "本轮检索额度分配给其他格子,未对此格检索;仍只有已有 R111-010(TechNode 媒体)。"
+  },
+  "[新方向] 运营商对 WhatsApp 等应用免流量/限制与阻断的监管与商业博弈|规模与采用": {
+   "结果": "部分",
+   "说明": "补到 STF 官方新闻 ADPF 403 解封裁定(R209-005,一手)与 Conjur 对法令程序空白的分析(R209-006),均为制度面;运营商免流量(零费率)一手资料查无。"
+  },
+  "[新方向] 预付卡经mPOS商户网络分发、面向无银行账户人群(Acesso-PagSeguro)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 Mobile Time 2016-09-05:Acesso 36 万活跃卡、月 140 万笔、2015 收入 1900 万雷亚尔(R209-007,规模数字),但仍为媒体且未提 PagSeguro 渠道;一手公告查无。"
+  },
+  "[新方向] 中国央行2016年7月对非银行支付机构的实名/分级限额/牌照评级规则(参照国监管路径)|规模与采用": {
+   "结果": "满足",
+   "说明": "补到国务院公报所载人民银行公告〔2015〕第43号原文(R209-008,一手)与汉坤律所评论(R209-009),两源独立、数字一致;内容归参照国对应面。"
+  },
+  "[新方向] App成为巴西线上订房主渠道(App占订单12%→54%)|规模与采用": {
+   "结果": "部分",
+   "说明": "打开原文核实 Criteo 数字并标明 54% 为 App 归因口径、全市场移动占 17%(R209-010),另增 PANROTAS 2016-02 OTA App 数据(R209-011);两者同一媒体,Criteo 报告原件未检索到,无一手。"
+  },
+  "[新方向] 功能机销量逆势回升与手机均价上升(购买力下降信号)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 IDC 2016Q3 季度数据(经 TELETIME,R209-012),与已有年度卡共构成多源;IDC 新闻稿原件查无,tecnoblog/monitormercantil 功能机文章不可达(抓取失败)。"
+  },
+  "[新方向] 收单从双寡头向新终端/价格竞争演进(Rede与Poynt终端)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到 Rede-Poynt 2015-10-29 新闻稿原件(R209-013,一手,归主要玩家与格局),无终端数量;份额 36% 仍只有媒体来源;CADE 2017-04 和解为截止日后事件未收;tiinside 2016-06 文章不可达。"
+  },
+  "[新方向] 主要银行拟联合设立信用信息机构(征信),可能影响信贷类新业态|规模与采用": {
+   "结果": "满足",
+   "说明": "补到 CADE 官网 2016-09-30 附条件批准建议(R209-015,一手)与 Agência Brasil 2016-01-21 宣布报道(R209-014),两源独立;归主要玩家与格局/制度,无规模数字。"
+  },
+  "[新方向] boleto 与信用卡分期是线上支付的核心惯例,需单独查消费者为何回避在陌生网站输入卡信息|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 ACI/Aite 2016 卡欺诈调查(巴西 49% 居全球第二,R209-016,媒体转述、用户行为面);boleto 回避原因的一手资料查无,已有 EBANX 调查(R105-022/R119-022)仍为主要依据;monitormercantil 相关文章不可达。"
+  }
+ },
+ "新方向": [],
+ "检索词": [
+  "Resolução CFM 1643/2002 telemedicina texto",
+  "Deezer TIM parceria franquia de dados música 2016",
+  "Ancine notícia regulatória VoD consulta pública dezembro 2016",
+  "非银行支付机构网络支付业务管理办法 2016年7月1日 实名 分类 限额 人民银行",
+  "bloqueio WhatsApp STF decisão julho 2016 Marco Civil",
+  "Acesso cartão pré-pago PagSeguro desbancarizados 2016",
+  "IDC Brasil vendas de celulares 2016 feature phones crescimento smartphones queda",
+  "bancos criam birô de crédito fato relevante 2016 Bradesco Itaú Santander Banco do Brasil Caixa",
+  "Rede Poynt terminal Itaú lançamento 2016 credenciadoras",
+  "panrotas 2016 aplicativo reservas de hotel mobile Brasil 54% pedidos",
+  "中国人民银行公告〔2015〕第43号 非银行支付机构网络支付业务管理办法 全文",
+  "pesquisa 2016 consumidores preferem boleto compras online medo de fraude cartão de crédito"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 27,
+ "不可达": [
+  "sistemas.cfm.org.br 决议 1958/2010 PDF(不在抓取白名单)",
+  "gov.br/ancine 'notícia regulatória' PDF 下载地址(不在白名单;curl 代理 403)",
+  "tecnoblog.net(TIM-Deezer 2014、功能机文章,抓取失败)",
+  "monitormercantil.com.br(抓取失败)",
+  "tiinside.com.br 2016-06 Rede 文章(抓取失败)"
+ ],
+ "违规自报": [
+  "检索词'中国人民银行公告〔2015〕第43号 …'中的公告编号出自本人记忆,违反'法规编号不得来自记忆'规定;所得原文与此前打开的汉坤律所 2016-01-11 评论数字核对一致。",
+  "检索词中五家银行名称来自已有卡 R118-018(Itaú 20-F,事后资料仅作线索,任务单亦引该源);'Marco Civil' 来自已有卡 R117-020;'fraude'为自拟方向词。"
+ ],
+ "回显参数": {
+  "任务": "R209",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R209.jsonl",
+  "卡数": 16
+ }
+}

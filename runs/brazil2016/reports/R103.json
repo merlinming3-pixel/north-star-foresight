@@ -1,0 +1,59 @@
+{
+ "格子结果": {
+  "线上投资理财|规模与采用": "部分:有ANBIMA 2016年存量/零售人数与Tesouro Direto 102.4万投资者,均为协会统计或媒体转述,无一手来源;无线上渠道专项用户数",
+  "线上投资理财|单位经济": "部分:仅有Tesouro最低30雷亚尔门槛和2013年券商固定成本,无费率、获客成本、利润率",
+  "线上投资理财|制度": "部分:仅有Tesouro Direto项目运行规则(转述),未找到法律法规或监管文件原件",
+  "线上投资理财|用户行为": "部分:有2016年零售外流原因(协会人士口径)及2018年两项调查(事后资料),无线上投资专项调查",
+  "众筹与融资(funding)|规模与采用": "部分:有平台累计数据(2015)、EqSeed自述、Cambridge二手转引;无一手来源",
+  "众筹与融资(funding)|单位经济": "部分:有奖励类平台抽成率(10%-35%)和股权众筹单笔额度,无成本、获客成本、利润率,无一手",
+  "众筹与融资(funding)|制度": "部分:有2016-08 CVM草案条款和现行240万上限(媒体与平台自述);CVM草案原件不可达",
+  "众筹与融资(funding)|用户行为": "查无:检索'pesquisa por que brasileiros apoiam projetos crowdfunding perfil do apoiador motivação 2016'仅返回未打开的学术论文列表"
+ },
+ "新方向": [
+  {
+   "方向": "Tesouro Direto官方手机应用与零售国债线上化(政府自建零售投资渠道)",
+   "来源": "https://redenoticia.com.br/noticia/2016/mudancas-podem-facilitar-aplicacoes-no-tesouro-direto/101252",
+   "发布日期": "2016-12-05"
+  },
+  {
+   "方向": "低成本券商模式(固定成本与牌照资本门槛)",
+   "来源": "https://capitalaberto.com.br/empresas/2013/05/corretoras-low-cost",
+   "发布日期": "2013-05-01"
+  }
+ ],
+ "检索词": [
+  "Brazil online investment platform retail investors number 2016",
+  "Brazil crowdfunding regulation CVM 2016 equity crowdfunding",
+  "investimentos online pessoas físicas número de investidores 2016 plataforma digital investimento Brasil",
+  "pesquisa comportamento investidor brasileiro 2016 poupança por que não investe",
+  "Tesouro Direto número de investidores cadastrados dezembro 2016 Tesouro Nacional balanço",
+  "corretagem home broker taxa custódia corretora online investidor pessoa física 2016 custo",
+  "crowdfunding Brasil 2016 plataformas valor arrecadado número de apoiadores taxa cobrada Catarse Kickante",
+  "taxa de administração fundos investimento varejo banco poupança rendimento comparação 2016 custo investidor pequeno",
+  "audiência pública SDM 06/16 CVM investimento coletivo crowdfunding edital minuta instrução",
+  "pesquisa por que brasileiros apoiam projetos crowdfunding perfil do apoiador motivação 2016",
+  "brasileiros investimento celular internet bancária aplicativo investir pesquisa 2016 confiança desconhecimento"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 19,
+ "不可达": [
+  "okai.com.br",
+  "folhavitoria.com.br",
+  "monitormercantil.com.br(两页)",
+  "cvm.gov.br/noticias(不在可取白名单)"
+ ],
+ "违规自报": [
+  "检索词中'CVM'(第2、9条)、'Catarse Kickante'(第7条)、'SDM 06/16'(第9条,编号为猜测)、'Tesouro Direto'(第5条)、'home broker'(第6条)不在任务单或当时已读资料中,来自我的背景知识。",
+  "第5条之后的Tesouro相关内容取自检索结果,非检索词。",
+  "Cambridge数据来源页无发布日期,卡片按事后资料处理。"
+ ],
+ "回显参数": {
+  "问题": "巴西2017-2021新商业形态",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017-2021",
+  "模式": "回测",
+  "任务": "R103 补查轮1"
+ },
+ "卡数": 17
+}

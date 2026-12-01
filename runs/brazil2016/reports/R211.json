@@ -1,0 +1,53 @@
+{
+ "格子结果": {
+  "外部冲击|宏观|金融": "满足:新增Copom第203次声明原文(外部环境收紧、Selic 13.75%)与央行2016管理报告(掉期存量1081→265亿美元,事后资料),叠加已有R120-016/017。",
+  "外部冲击|宏观|政策突变": "满足(限国内政策突变):补到一手——众议院立法库EC 95/2016颁布与DOU出处,加参议院立法简报55号的条文解读与模拟;外部政策突变的巴西侧一手材料仍缺,只有Copom声明提到美国政策方向不确定性。",
+  "外部冲击|中观|冲击对各行业的传导": "满足:IBGE 2016Q3国民账户PDF分行业数据(一手)+Agência Brasil报道IBGE人员对传导机制的解释;IBGE新闻稿页不可达。",
+  "外部冲击|微观|冲击对头部公司与人群的直接影响": "满足:人群侧有IBGE PNAD 2016年9-11月原文(一手);公司侧有Gazeta do Povo 2015Q3零售商亏损报道与Cnova 3Q16公告原文(公告未把下滑归因于宏观,属弱匹配)。"
+ },
+ "新方向": [
+  {
+   "方向": "ICMS改为目的地州征收(2016-01起)对跨州电商销售与定价的影响",
+   "来源": "https://www.cnova.com/wp-content/uploads/2016/10/2016-10-26-Cnova-3Q16-Results-Release-PORT-Final.pdf",
+   "发布日期": "2016-10-26"
+  },
+  {
+   "方向": "衰退期就业由工业/建筑转向住宿餐饮与其他服务、无劳动卡雇佣上升(零工与平台劳动力供给)",
+   "来源": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/2016/pnadc_201611.pdf",
+   "发布日期": "2016-12-29"
+  }
+ ],
+ "不可达": [
+  "agenciadenoticias.ibge.gov.br 新闻稿页(client_error)",
+  "www2.camara.leg.br EC 95 原文全文页(不在允许列表)",
+  "edisciplinas.usp.br PDF(返回登录页)"
+ ],
+ "检索词": [
+  "Copom comunicado novembro 2016 Selic 14,00% bcb.gov.br",
+  "emenda constitucional teto dos gastos públicos promulgada dezembro 2016 Congresso texto Novo Regime Fiscal",
+  "IBGE PIB terceiro trimestre 2016 indústria serviços agropecuária recuo agência de notícias",
+  "PNAD Contínua desocupação trimestre setembro outubro novembro 2016 12,1 milhões IBGE",
+  "Via Varejo resultado 3T16 receita líquida recessão release de resultados",
+  "Magazine Luiza release de resultados 3T16 cenário macroeconômico desemprego crédito ri"
+ ],
+ "检索词来源说明": "Copom、Selic 14,00%、支出上限、Via Varejo、Magazine Luiza、PNAD 均来自 cards_all.json 已有卡与 R120 报告;'12,1 milhões' 系检索前写入、来自记忆的具体数字,违反'具体数字不入检索词'规则,见违规自报;'Novo Regime Fiscal' 来自同次检索前的记忆亦属自报范围。",
+ "违规自报": [
+  "检索词中'12,1 milhões'为本人记忆中的数字,未先在截止日前资料中读到;结果核对为IBGE原文数字,但检索方向受记忆影响。",
+  "检索词'Novo Regime Fiscal'与'Selic 14,00%'中的14,00%出自记忆(14,00%为10月降息后水平),未先见于已读资料。"
+ ],
+ "检索次数": 6,
+ "打开原文次数": 12,
+ "回显参数": {
+  "轮次": "R211",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R211.jsonl",
+  "卡数": 12
+ }
+}

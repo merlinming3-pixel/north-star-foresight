@@ -1,0 +1,86 @@
+{
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "格子结果": {
+  "A技术与信息|宏观|终端普及": "满足:Pew 2019年调查(一手调查)智能手机拥有率81%,另有宽带73%(卡1、2)",
+  "A技术与信息|中观|支付": "部分:仅有一张事后资料卡(Pew Charitable Trusts,只看摘要);截止日前的支付一手数据未找到",
+  "A技术与信息|中观|应用商店与分发": "部分:只有线上零售占比的相邻口径(Census 10.2%,宠物用品线上17%),未找到应用商店本身的数据",
+  "A技术与信息|微观|头部公司技术路线与产品能力": "部分:CTA宠物科技品类规模与渠道(卡7);未查到具名头部公司的技术路线一手资料",
+  "A技术与信息|微观|个人设备与数字技能": "满足:Pew设备与宽带差距(卡2、3)、CTA宠物健康数据应用使用意向(卡8)",
+  "A技术与信息|宏观|网络覆盖与资费": "满足:FCC 19-44一手数据(卡4)+5G起步媒体报道(卡5);资费未查到",
+  "A技术与信息|宏观|电力与基础设施": "查无:检索词见检索词列表,本轮未专门检索电力,预算用于其他格子",
+  "A技术与信息|宏观|公共数字基础设施": "查无:未找到针对该子项的资料(FCC宽带数据只覆盖网络,不算公共数字基础设施)",
+  "A技术与信息|中观|云": "部分:Flexera调查新闻稿(公司自述,样本非美国专属)(卡9);无美国宠物行业的云采用资料"
+ },
+ "新方向": [
+  {
+   "方向": "宠物健康数据直连兽医的应用/远程兽医服务(46%宠物科技使用者表示使用)",
+   "来源": "https://www.cta.tech/press-releases/a-purr-fect-purchase-connected-pet-toys-automated-feeders-are-most-popular-pet-tech-devices-says-cta",
+   "发布日期": "2018-06"
+  },
+  {
+   "方向": "宠物DNA家用检测(29%使用)",
+   "来源": "https://www.cta.tech/press-releases/a-purr-fect-purchase-connected-pet-toys-automated-feeders-are-most-popular-pet-tech-devices-says-cta",
+   "发布日期": "2018-06"
+  }
+ ],
+ "检索词": [
+  "Pew Research smartphone ownership share of Americans 2019 Mobile Fact Sheet",
+  "FCC 2019 Broadband Deployment Report Americans without fixed broadband",
+  "APPA 2019 pet industry online purchase pet owners e-commerce pet supplies",
+  "Pew Research 2019 mobile payments Americans use smartphone to pay",
+  "pet tech connected pet devices smart collar market 2019 pet owners wearables survey",
+  "veterinary telemedicine app pet owners 2019 state veterinarian-client-patient relationship law",
+  "Apple Pay Google Pay mobile wallet users United States 2019 eMarketer proximity mobile payment",
+  "Pew Research 2019 online shopping Americans smartphone apps 2018 survey",
+  "Census Bureau quarterly retail e-commerce sales 1st quarter 2019",
+  "Consumer Technology Association pet tech survey 2019 pet owners use technology",
+  "public cloud adoption United States enterprises 2019 survey RightScale State of the Cloud 2019",
+  "5G rollout United States mobile carriers launch 2019 cities wireless coverage OpenSignal 4G availability"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆(行业协会名,任务单未写)"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "记忆"
+  },
+  {
+   "词": "FCC",
+   "出处": "记忆"
+  },
+  {
+   "词": "Apple Pay / Google Pay / eMarketer",
+   "出处": "记忆"
+  },
+  {
+   "词": "Census Bureau",
+   "出处": "记忆"
+  },
+  {
+   "词": "Consumer Technology Association",
+   "出处": "记忆"
+  },
+  {
+   "词": "RightScale",
+   "出处": "记忆"
+  },
+  {
+   "词": "OpenSignal",
+   "出处": "记忆"
+  },
+  {
+   "词": "VCPR(兽医-客户-患者关系)",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 6
+}

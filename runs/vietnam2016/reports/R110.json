@@ -1,0 +1,104 @@
+{
+ "格子结果": [
+  {
+   "格子": "[参照国无对应] 中国:八、盒马鲜生风生水起|规模与采用",
+   "结果": "部分",
+   "说明": "越南仅有MWG的Bach Hoa Xanh生鲜小店与vuivui线上超市(2016-11,无规模数字),缺线上线下一体的生鲜店;只有1个来源。"
+  },
+  {
+   "格子": "[参照国无对应] 中国:九、大润发19年来首次关闭中国门店|规模与采用",
+   "结果": "部分",
+   "说明": "越南大卖场仍在扩张(Big C 34家、乐天玛特14家),未查到截止日前大卖场关店;大卖场品类存在,缺关店信息。"
+  },
+  {
+   "格子": "[参照国有对应] 美国:Electronics and Appliance Stores: NAICS 443|规模与采用",
+   "结果": "部分",
+   "说明": "对应MWG(1052家店,前三季营收30.8万亿越南盾)与Nguyen Kim等专营连锁;均为媒体转述公司说法,无一手来源。"
+  },
+  {
+   "格子": "[参照国有对应] 美国:Food and Beverage Stores: NAICS 445|规模与采用",
+   "结果": "满足",
+   "说明": "美国农业部报告(一手)+VietnamNet:传统94%/现代6%,Co.opMart 84家超市,现代渠道占零售约25%(口径不同)。"
+  },
+  {
+   "格子": "[参照国部分对应] 美国:Clothing and Clothing Accessories Stores: NAICS 448|规模与采用",
+   "结果": "部分",
+   "说明": "仅有服装类零售增10.6%和Zara 2016-09首店;无服装零售规模绝对值,子品类(鞋、珠宝箱包)未查。"
+  },
+  {
+   "格子": "[参照国有对应] 美国:General Merchandise Stores: NAICS 452|规模与采用",
+   "结果": "满足",
+   "说明": "美国农业部报告+VietnamNet:大卖场/超市数量、Big C与Metro被泰国资本收购、Lotte Mart 14家。"
+  },
+  {
+   "格子": "[参照国有对应] 美国:Nonstore Retailers: NAICS 454|规模与采用",
+   "结果": "部分",
+   "说明": "VECITA:2015年B2C电商40.7亿美元,占零售2.8%;两源均为媒体,无一手原件。"
+  },
+  {
+   "格子": "[参照国有对应] 美国:Full-Service Restaurants: NAICS 7221|规模与采用",
+   "结果": "部分",
+   "说明": "仅有统计总局住宿餐饮口径(搜索摘要,低可信),无正餐单独数字。"
+  },
+  {
+   "格子": "[参照国有对应] 美国:Limited-Service Eating Places: NAICS 7222|规模与采用",
+   "结果": "部分",
+   "说明": "Lotteria 211家店且增速放缓(VietNamNet 2016-07);无行业总规模一手数据。"
+  },
+  {
+   "格子": "[参照国无对应] 美国:2) More Retail Bankruptcies|规模与采用",
+   "结果": "部分",
+   "说明": "越南已有退出案例:Maximark/Citimart/FiviMart退出,电商Lingo/Deca等关闭;均为媒体来源,无一手。"
+  },
+  {
+   "格子": "[参照国部分对应] 美国:5) Old Retail Meets New Retail|规模与采用",
+   "结果": "部分",
+   "说明": "越南有Bach Hoa Xanh+vuivui与外资电商整合(Zalora/Lazada易手),无线上线下一体规模数字。"
+  },
+  {
+   "格子": "[参照国部分对应] 美国:Gilt(flash site)|规模与采用",
+   "结果": "部分",
+   "说明": "Topmot.vn(2016-06上线,唯一闪购站,每周约40档,融资100万美元,Gilt联合创始人投资);无销售规模。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "闪购网站Topmot.vn(Gilt式闪购)",
+   "来源": "https://en.vietstock.vn/2016/08/vietnamese-ecommerce-scene-under-re-construction-38-240641.htm",
+   "发布日期": "2016-08-10"
+  },
+  {
+   "方向": "货到付款占网购95%(支付与信任瓶颈)",
+   "来源": "https://vietnamnet.vn/en/e-commerce-growth-stumbles-as-some-websites-close-E162595.html",
+   "发布日期": "2016-08-31(推断)"
+  },
+  {
+   "方向": "外资收购Big C/Metro与本土零售商退出",
+   "来源": "https://vietnamnet.vn/en/vietnams-retail-sales-leap-to-us118-billion-E170681.html",
+   "发布日期": "2017-01-05(事后资料)"
+  }
+ ],
+ "检索词": [
+  "Vietnam retail market 2016 modern trade supermarkets convenience stores share",
+  "RT-Mart Sun Art closes stores China first time 2016 Hema Fresh Alibaba new retail",
+  "Vietnam electronics retail Nguyen Kim Mobile World 2016 revenue stores",
+  "Vietnam e-commerce 2016 online retail sales e-Business Index VECOM Lazada Tiki Sendo",
+  "Vietnam food service restaurants market 2016 fast food Lotteria KFC Jollibee full-service",
+  "Vietnam fashion apparel retail 2016 Zara H&M Uniqlo department store Parkson closing",
+  "USDA GAIN Vietnam Retail Foods 2016 report supermarkets hypermarkets convenience stores",
+  "Bach Hoa Xanh vuivui.com online supermarket Mobile World 2016 grocery stores fresh food",
+  "Vietnam group-buying flash sale sites Hotdeal Nhommua Cungmua collapse closed e-commerce",
+  "Vietnam restaurant chain 2016 Golden Gate Highlands Coffee Pizza 4P's Gogi House",
+  "Vietnam food and beverage service revenue 2016 General Statistics Office catering restaurants",
+  "Vietnam Zara opens first store 2016 Ho Chi Minh City Vincom fashion retail local brands"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 13,
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

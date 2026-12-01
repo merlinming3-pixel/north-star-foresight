@@ -1,0 +1,133 @@
+{
+ "格子结果": {
+  "外部冲击|宏观|地缘政治": {
+   "结果": "满足",
+   "说明": "一手来源齐:USTR 11-06 读出稿、税委会 11-09 公告(财政部转载)、TikTok 合资公司公告、CRS 2026-08 报告、马基信、众院中国委员会 09-03 新闻稿;休战延至 2027-01-10,深圳 APEC(11-18–19)元首会面在即;算法为字节跳动授权副本、IP 仍归字节;国会审查停在圆桌会被放弃、年底前拟重开;授权协议具体条款未公开。"
+  },
+  "外部冲击|宏观|他国或国际政策突变": {
+   "结果": "满足",
+   "说明": "税委会公告预留对美 301 关税的反制调整;中方对算法授权按技术出口依法审批、2026-01 未公开确认许可;对中国背景应用的限制提案只查到 S.3614 披露法案(1 月提交后无进展),行政方面在评估腾讯游戏持股;未查到截止前新的禁用提案。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "美方拟以 301 关税替代被判失效的 IEEPA 关税,中方表示将相应调整反制,2027-01-10 休战到期是下一节点",
+   "来源": "https://m.gmw.cn/2026-11/09/content_1304584098.htm",
+   "发布日期": "2026-11-09"
+  },
+  {
+   "方向": "合资公司只管数据、算法安全与内容审核,电商、广告和营销由 TikTok 全球美国实体运营——变现环节仍与字节相连",
+   "来源": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en",
+   "发布日期": "2026-01-23"
+  }
+ ],
+ "检索词": [
+  "US China trade talks schedule November 2026 official statement",
+  "US joint venture algorithm license agreement Chinese short video app congressional review 2026",
+  "TikTok USDS Joint Venture ByteDance algorithm Congress select committee letter October 2026",
+  "newsroom.tiktok.com TikTok USDS Joint Venture established announcement algorithm retrain",
+  "商务部 新闻发言人 TikTok 协议 算法 技术出口 2026",
+  "bill foreign adversary controlled applications Chinese apps ban introduced Congress 2026 RedNote Temu DeepSeek",
+  "APEC Shenzhen leaders meeting November 2026 Trump Xi dates",
+  "apec.org 2026 APEC Economic Leaders' Meeting Shenzhen date",
+  "TikTok USDS joint venture Moolenaar hearing algorithm retraining status September October November 2026",
+  "selectcommitteeontheccp.house.gov TikTok withdraws hearing Will Farrell August 2026",
+  "\"App ID Act\" S.3614 2026 foreign adversary ownership disclosure app stores",
+  "国务院关税税则委员会 继续暂停 24% 加征关税 2026年11月 公告"
+ ],
+ "具名词出处": [
+  {
+   "词": "TikTok",
+   "出处": "第 2 次检索结果(fdd.org、americanprogress.org 等,2026-01)"
+  },
+  {
+   "词": "TikTok USDS Joint Venture",
+   "出处": "第 2 次检索结果(wtop.com 2026-01 等)"
+  },
+  {
+   "词": "ByteDance",
+   "出处": "第 2 次检索结果(fdd.org 2026-01-23)"
+  },
+  {
+   "词": "newsroom.tiktok.com",
+   "出处": "记忆(域名);检索方向来自第 2 次检索读到的合资公司公告"
+  },
+  {
+   "词": "商务部",
+   "出处": "任务单'双方官方表态'对应的中方机构;记忆"
+  },
+  {
+   "词": "RedNote",
+   "出处": "记忆"
+  },
+  {
+   "词": "Temu",
+   "出处": "记忆"
+  },
+  {
+   "词": "DeepSeek",
+   "出处": "记忆"
+  },
+  {
+   "词": "APEC Shenzhen",
+   "出处": "第 1 次检索结果(asianews.network、gcaptain.com 2026-11-09)"
+  },
+  {
+   "词": "Trump",
+   "出处": "第 1 次检索结果(gcaptain.com 2026-11-09)"
+  },
+  {
+   "词": "Xi",
+   "出处": "第 1 次检索结果(gcaptain.com 2026-11-09)"
+  },
+  {
+   "词": "apec.org",
+   "出处": "记忆(域名)"
+  },
+  {
+   "词": "Moolenaar",
+   "出处": "第 3 次检索结果(meritalk.com 2026-01-26)"
+  },
+  {
+   "词": "selectcommitteeontheccp.house.gov",
+   "出处": "记忆(域名)"
+  },
+  {
+   "词": "Will Farrell",
+   "出处": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en"
+  },
+  {
+   "词": "App ID Act",
+   "出处": "第 6 次检索结果(broadbandbreakfast.com、congress.wiki)"
+  },
+  {
+   "词": "S.3614",
+   "出处": "第 6 次检索结果(congress.wiki)"
+  },
+  {
+   "词": "国务院关税税则委员会",
+   "出处": "https://gcaptain.com/china-extends-us-trade-truce-by-two-months/ ('China's state council ... tariffs commission')"
+  },
+  {
+   "词": "24%",
+   "出处": "https://gcaptain.com/china-extends-us-trade-truce-by-two-months/"
+  },
+  {
+   "词": "2026/2026年11月/October/September/August",
+   "出处": "截止日与任务单时间窗;August 2026 来自第 9 次检索结果"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "scmp.com(网站拒绝程序访问,403)",
+  "lg.gov.cn 深圳龙岗区政府英文页(连接被重置)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "格子结果": {
+  "E制度|宏观|重大法律与政策": "满足——总统令44/2016(电商外资49%/100%)、第14号配套电商路线图;均为媒体/律所转述,无政府原件",
+  "E制度|宏观|央行与财政": "满足——BI利率4.75%及六次降息共150bp、2017年预算赤字2.41%;均为媒体来源,未取得BI/财政部原件",
+  "E制度|宏观|税制": "部分——税收大赦进度(JP)、路线图中小微电商1%最终所得税;无税务总局或财政部一手件",
+  "E制度|宏观|执政与政策过程": "部分——12/13个经济配套的节奏(OBG、JP);仅两个来源,无官方原件",
+  "E制度|中观|行业监管机构与牌照": "满足——BI 18/40/PBI/2016牌照、BI金融科技办公室、OJK 77/POJK.01/2016(事后资料,证明2016-12-28颁布);均为律所稿",
+  "E制度|中观|行业规则": "满足——电子钱包30万用户门槛、交换/清算80%本国持股、网约车交通部32/2016规章",
+  "E制度|微观|头部公司的合规状态与牌照": "部分——仅有P2P小平台对草案的反应、网约车公司受32号规章影响;未查到头部公司(电商、网约车、钱包)具体牌照状态",
+  "外部冲击|宏观|金融": "满足——美国大选后2016-11-11 JCI -4%、卢比13,865/13,383、11月外储减35亿美元;均为媒体",
+  "外部冲击|宏观|政策突变": "部分——仅一张低可信度卡(2016-03交通部拟禁Uber/Grab,只看标题);未查到宏观层面政策突变的原文",
+  "外部冲击|中观|冲击对各行业的传导": "查无——未找到截止日前有关大选冲击传导到具体行业(电商、支付、网约车)的资料;用词:Bank Indonesia rupiah outflows after US election..."
+ },
+ "新方向": [
+  {
+   "方向": "网约车合作社/所有权转让要求与出租车行业抗议(行业准入政策反复)",
+   "来源": "https://www.thejakartapost.com/news/2016/10/07/ride-hailing-apps-saga-begins-another-confusing-episode",
+   "发布日期": "2016-10-07"
+  },
+  {
+   "方向": "电商路线图中的初创企业补贴/税收优惠及后续总统令的落地(第14号配套)",
+   "来源": "https://www.thejakartapost.com/news/2016/11/11/indonesia-wants-to-lead-the-region-in-e-commerce.html",
+   "发布日期": "2016-11-11"
+  },
+  {
+   "方向": "电力补贴削减带来的通胀风险(BI 2016-12 会议提及)",
+   "来源": "https://www.thejakartapost.com/news/2016/12/17/bi-plays-safe-expects-to-see-lower-bank-lending-rate",
+   "发布日期": "2016-12-17"
+  }
+ ],
+ "检索词": [
+  "Indonesia economic policy package 2016 e-commerce roadmap negative investment list foreign ownership",
+  "Bank Indonesia regulation e-money payment system 2016 fintech licensing",
+  "OJK regulation peer-to-peer lending fintech Indonesia December 2016",
+  "Indonesia tax amnesty 2016 results total declared assets repatriation",
+  "Bank Indonesia rupiah outflows after US election November 2016 foreign investors bonds sold",
+  "Bank Indonesia 7-day reverse repo rate cut 2016 benchmark rate December 2016 decision",
+  "Indonesia e-commerce roadmap presidential regulation 2016 tax online merchants Ministry of Finance Communication and Information",
+  "Indonesia 2017 state budget approved deficit tax revenue shortfall 2016 Sri Mulyani",
+  "Bank Indonesia e-money licence Go-Jek Grab ride-hailing regulation Ministry of Transportation 2016 online taxi rules",
+  "Bank Indonesia National Payment Gateway GPN 2016 e-money issuers licensed list non-bank Telkomsel T-Cash Rp 10 million limit"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 16,
+ "不可达": [
+  "legal500.com(WebFetch白名单拒绝)",
+  "mondaq.com(重定向)"
+ ],
+ "回显参数": {
+  "问题": "2017-2021印尼新商业形态成败",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "任务": "R118 补查轮1",
+  "卡片": "cards/R118.jsonl",
+  "卡数": 19
+ }
+}

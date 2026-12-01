@@ -1,0 +1,72 @@
+{
+ "格子结果": {
+  "美国:Poke|规模与采用": "部分:有上线、融资估值3亿美元,无用户数;中国对应见千问卡",
+  "美国:Tomo|规模与采用": "部分:仅摘要卡(500万美元种子轮),无用户数",
+  "美国:Lindy|规模与采用": "部分:有形态与定价,无用户数/收入",
+  "美国:Town|规模与采用": "满足:融资、增速自述;中国无直接对应(偏职场)",
+  "美国:DoorDash iMessage下单智能体|规模与采用": "满足:试点候补,属早期;中国对应为千问生态内点外卖",
+  "美国:ChatGPT广告(年化10亿美元)|规模与采用": "部分:二手转述,官方页被拒;中国无对应ChatGPT广告",
+  "美国:Meta AI电子宠物(AI tamagotchi)与Muse眼镜|规模与采用": "部分:美国一手发布信息;中国对应AI陪伴/AI玩具仅摘要卡",
+  "美国:AI聊天机器人使用(49%成年人,2026年2月)|规模与采用": "满足:Pew原文+中国CNNIC/QuestMobile",
+  "美国:每日使用聊天机器人(约四分之一成年人)|规模与采用": "满足:Pew原文;中国QuestMobile月人均使用次数",
+  "美国:用聊天机器人获取新闻(13%)|规模与采用": "部分:Pew原文;中国对应用途占比未查到",
+  "美国:用聊天机器人获得情感支持(约十分之一)|规模与采用": "部分:Pew原文;中国仅摘要卡市场规模",
+  "美国:聊天机器人帮助生产力、知识与创造力|规模与采用": "满足:Pew + CNNIC 76.0%问答 + QuestMobile办公1.42亿"
+ },
+ "新方向": [
+  {
+   "方向": "Apple Messages for Business向第三方AI智能体开放(Poke首个获批)——IM渠道准入决定智能体能否绕开App,对照微信小微/小程序对AI智能体的开放",
+   "来源": "https://www.techwyse.com/news/platform-updates/apple-messages-for-business-first-ai-agent-poke-approved",
+   "发布日期": "2026-06"
+  },
+  {
+   "方向": "Muse Charm(Meta钥匙扣式AI陪伴设备)对照中国AI玩具/陪伴硬件",
+   "来源": "https://www.macrumors.com/2026/09/24/meta-did-a-one-more-thing-and-its-an-ai-tamagotchi/",
+   "发布日期": "2026-09-24"
+  }
+ ],
+ "检索词": [
+  "Poke AI assistant iMessage Interaction Company funding users 2026",
+  "Pew Research AI chatbot use adults 49% 2026 daily use news emotional support",
+  "ChatGPT ads annualized revenue $1 billion 2026",
+  "DoorDash ChatGPT iMessage agent order Lindy Tomo Town AI assistant 2026",
+  "Meta AI tamagotchi virtual pet Muse glasses",
+  "Lindy AI assistant Town AI assistant Tomo AI iMessage personal assistant startup launch",
+  "中国 AI 聊天 情感陪伴 用户规模 2026 豆包 AI陪伴 日活 报告",
+  "千问 豆包 AI 智能体 点外卖 订票 微信 即时通讯 个人助理 2026 用户",
+  "CNNIC 生成式人工智能应用发展报告(2026) 用户超7亿 使用场景 情感陪伴 比例",
+  "QuestMobile 2026 三季度 AI 应用 报告 豆包 4.19亿 千问",
+  "OpenAI ChatGPT ads $1 billion annualized run rate Dugan announcement",
+  "Town AI assistant startup iMessage text assistant launch funding"
+ ],
+ "查无角度": {},
+ "可用工具": [],
+ "需协助": [
+  {
+   "来源": "OpenAI 官网 openai.com/index/building-chatgpt-ad-stack/",
+   "网址": "https://openai.com/index/building-chatgpt-ad-stack/",
+   "为什么需要": "ChatGPT广告10亿美元的一手原文",
+   "格子或卡": "美国:ChatGPT广告 / R138-007",
+   "阻碍": "网站拒绝程序访问(403)",
+   "建议": "请用户提供该页面文本"
+  },
+  {
+   "来源": "CNNIC 报告原件",
+   "网址": "cnnic.cn",
+   "为什么需要": "情感陪伴、办公等用途分项占比",
+   "格子或卡": "R138-014",
+   "阻碍": "本轮只取到新华网转述",
+   "建议": "请用户提供《生成式人工智能应用发展报告(2026)》PDF"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 10,
+ "说明": "检索12次用尽;Tomo、中国AI陪伴、千问为摘要卡;Dealroom称Poke被Cognition收购仅单一来源未采信;皮尤'工作约20%'标签未逐项核对;未查到中国AI用于新闻的占比。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 18 日,在 AI(大模型、AI 智能体、多模态与端侧 AI、AI 硬件终端)普及的背景下,2026 年 11 月到 2030 年,中国的个人在工作与职业、学习与能力成长、社交与情感、娱乐与兴趣四个方面(日常生活中的健康、家务、理财、养老不在范围内;生活服务、出行、家庭育儿只看与这四个方面交叉的部分),会出现哪些面向个人(C 端)的新产品、新服务和新的商业形态?哪些会成功、哪些会失败,为什么?分两部分回答:① 已经出现苗头的形态,规模和走向如何;② 炒了多年、一直因技术不成熟没做起来的概念(如智能私人助理、AI 伴侣、数字分身、个性化教育、AR/VR 社交与娱乐、陪伴机器人),哪些会因 AI 在时间窗内真正起量、起量条件是什么,哪些到 2030 年仍起不来、卡在哪里;炒得很热但没成熟的形态本身也作为分析对象。美国不只作对照:美国已出现而中国还没有或形态不同的个人 AI 产品与服务要写清楚,并判断能否、以什么形态进入中国。个人的观念与行为(时间怎么分配、怎么学习和工作、怎么交朋友、对 AI 的信任与依赖)会怎样变化,又怎样反过来影响这些形态?(成败看用户规模与渗透率、实际经济价值——付费意愿、收入与留存,和其他价值——给个人带来的时间节省、能力与收入提升、情感与社会价值;监管与社会接受度作为约束条件)",
+  "地区": "中国",
+  "截止日": "2026-11-18",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

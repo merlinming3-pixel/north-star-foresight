@@ -1,0 +1,96 @@
+{
+ "格子结果": {
+  "人才经纪、MCN 与创作者媒体公司|规模与采用": {
+   "结果": "满足",
+   "说明": "IZEA 10-Q、GameSquare 8-K 给出头部上市公司最新收入;IAB/PwC 给出创作者广告盘子 370→440 亿美元;Quartermast 给出并购数量。缺:全美经纪 / MCN 机构数量与行业总收入估计(查无)。"
+  },
+  "人才经纪、MCN 与创作者媒体公司|单位经济": {
+   "结果": "部分",
+   "说明": "有 IZEA 创作者费用占比约 45%、毛利率约 38%,GameSquare 毛利率 49%,并购估值倍数,经纪门槛与人力上限;佣金率只有搜索摘要(15%–20%);平台自营撮合压缩费率的直接证据与 AI 经纪人定价查无。"
+  },
+  "人才经纪、MCN 与创作者媒体公司|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "Accenture/Whalar、CAA+TPG Compound、Publicis(季报不单列创作者业务、收购 Point d'Orgue)、Night、Underscore、No Logo AI 经纪、Khaby Lame 数字分身授权;中国遥望、交个朋友半年报作参照(AI 素材工厂、自有品牌、矩阵直播)。多语种配音出海与 WPP / Omnicom 收购后口径查无。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "AI 公司与圈外买家收购创作者媒体(OpenAI 收购 TBPN、HubSpot 收购 Futurepedia),创作者媒体成为 AI 公司的分发与品牌资产",
+   "来源": "https://www.netinfluencer.com/creator-economy-ma-hits-record-70-deals-in-h1-2026-media-overtakes-software-as-top-target/",
+   "发布日期": "2026-07-07"
+  },
+  {
+   "方向": "经纪公司与私募合设创作者控股平台(CAA + TPG 2.5 亿美元 Compound Creative Holdings),创作者从被代理转为被投资的企业主",
+   "来源": "https://www.manatt.com/insights/newsletters/client-alert/the-next-phase-of-the-creator-economy-accenture-whalar-and-compound-deals",
+   "发布日期": "2026-07"
+  },
+  {
+   "方向": "AI 人才经纪人服务年收入 5 万美元以下的长尾创作者(No Logo 的 Lola)",
+   "来源": "https://www.netinfluencer.com/the-state-of-talent-management-in-the-creator-economy-2026/",
+   "发布日期": "2026-06-27"
+  },
+  {
+   "方向": "中国 MCN 把自研大模型 / 世界模型接入直播全链路(遥望 CarryGo,复盘 48 小时压到 15 分钟)",
+   "来源": "https://www.caiwennews.com/article/1516890.shtml",
+   "发布日期": "2026-11(页面标题,未打开原文)"
+  }
+ ],
+ "检索词": [
+  "IZEA Worldwide 10-Q 2026 quarterly results revenue managed services",
+  "GameSquare Holdings second quarter 2026 results revenue agency creator",
+  "creator economy M&A 2026 influencer agency acquisitions talent management consolidation report",
+  "talent manager commission 20% creator brand deals agencies squeezed platform creator marketplace TikTok One Meta 2026",
+  "TikTok One OR \"Creator Marketplace\" OR BrandConnect 2026 brands bypass agencies direct creator partnerships platform tools",
+  "Publicis Influential Captiv8 influencer revenue 2026 third quarter OR WPP influencer Omnicom creator acquisition 2026",
+  "Publicis Groupe Q3 2026 revenue press release Influential creator",
+  "creator agency AI digital twin likeness licensing deal 2026 talent management multilingual AI dubbing creators revenue",
+  "遥望科技 2026年半年度报告 营业收入 净利润 AI数字人",
+  "IAB Creator Economy Ad Spend Strategy Report 2026 billion US creator ad spend",
+  "交个朋友控股 2026 中期业绩 收入 AI 数字人直播 MCN 转型"
+ ],
+ "具名词出处": [
+  {
+   "词": "Influential",
+   "出处": "记忆(派发说明未写;在本轮 TechCrunch 页面 R601-016 中后来读到)"
+  },
+  {
+   "词": "Captiv8",
+   "出处": "记忆(随后在 Digiday 原文 R601-012 中读到)"
+  },
+  {
+   "词": "BrandConnect",
+   "出处": "记忆(说明写的是 YouTube Creator Partnerships)"
+  },
+  {
+   "词": "Creator Marketplace",
+   "出处": "记忆(说明写 Meta 创作者营销中心,英文名来自记忆)"
+  },
+  {
+   "词": "20%",
+   "出处": "说明中'10%–30% 各档'范围内的取值"
+  },
+  {
+   "词": "IAB Creator Economy Ad Spend Strategy Report",
+   "出处": "记忆(随后在 Net Influencer 原文中读到 IAB 调查)"
+  },
+  {
+   "词": "Q3 2026 / second quarter 2026",
+   "出处": "按截止日推算的最新期次,非具名词"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 17,
+ "不可达": [
+  "m.mp.oeeee.com(南方都市报 App 页,返回 493)"
+ ],
+ "可用工具": [
+  "SEC EDGAR data.sec.gov/submissions 可查 IZEA(CIK 0001495231)、GameSquare(CIK 0001714562)文件列表"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

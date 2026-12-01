@@ -1,0 +1,91 @@
+{
+ "格子结果": {
+  "流媒体与数字内容订阅|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Cetic TIC Domicílios 2015 官方统计(R206-001:网民64%看在线视频、59%听在线音乐),加已有 R111 二手卡,≥2独立来源且有一手。"
+  },
+  "流媒体与数字内容订阅|单位经济": {
+   "结果": "部分",
+   "说明": "新增 ISS 税率2%–5%(R206-013,媒体、事后资料);未找到新的巴西一手价格/收入原件,LC 157/2016 原文(planalto)未能打开;现有一手仅 Netflix 10-K(R111-009)。"
+  },
+  "流媒体与数字内容订阅|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "新增 Anatel 付费电视分运营商用户数(R206-006),但为 TELETIME 转述,Anatel 原表未打开;仍无一手。"
+  },
+  "流媒体与数字内容订阅|用户行为": {
+   "结果": "满足",
+   "说明": "新增 Cetic C7 分阶层使用率(R206-002,官方统计),加已有 R111-007/011。"
+  },
+  "流媒体与数字内容订阅|参照国对应": {
+   "结果": "满足",
+   "说明": "新增 CNNIC 第38次报告原文(R206-007,官方统计)及网信网解读(R206-008)。"
+  },
+  "移动游戏|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Cetic C7 '在线玩游戏'31%(R206-003,官方统计),但口径不限手机;加已有 R112 卡。"
+  },
+  "中小企业 SaaS(线上会计)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 Sebrae 2015 微小企业61%用管理软件(R206-009,研究机构);官方 MEI 总数页(Receita 统计)只有导航无数字,TIC Empresas 2015 云端指标未取到,仍缺一手。"
+  },
+  "中小企业 SaaS(线上会计)|单位经济": {
+   "结果": "部分",
+   "说明": "新增 ContaAzul 2015 价格 R$29–199、2013 价格 R$19.90–195(R206-010/011,媒体转述公司自述);无一手财务原件。"
+  },
+  "即时通讯与视频通话|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Cetic C5 官方统计(R206-004/005:即时消息85%、语音视频通话54%)。"
+  },
+  "在线旅游|规模与采用": {
+   "结果": "查无",
+   "说明": "MTur/FGV《消费者意向调查》和《旅游经济形势年度调查》报道均无线上渠道数字;Cetic 2015 按商品类别的网购表(H2)不在抓取白名单;未新增巴西卡,仅补参照国 CNNIC 在线旅行预订(R206-015)。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "流媒体纳入 ISS 征税(LC 157/2016,服务清单1.09项),影响 Netflix/Spotify 类订阅的税负与定价",
+   "来源": "https://www.conjur.com.br/2016-dez-20/betina-grupenmacher-iss-streaming-inconstitucional//?print=1",
+   "发布日期": "2016-12-20"
+  },
+  {
+   "方向": "付费电视用户持续流失(12个月-47.1万)与流媒体替代",
+   "来源": "https://teletime.com.br/02/12/2016/tv-paga-volta-apresentar-retracao-em-outubro/",
+   "发布日期": "2016-12-02"
+  }
+ ],
+ "检索词": [
+  "TIC Domicílios 2015 Cetic.br indicadores atividades internet mensagens instantâneas assistir vídeos jogos",
+  "cetic.br TIC Domicílios 2015 usuários de internet por tipo de produtos e serviços adquiridos pela internet viagens",
+  "Ministério do Turismo Sondagem do Consumidor intenção de viagem 2016 internet compra de pacotes percentual",
+  "Ministério do Turismo pesquisa 2016 brasileiros compram viagem pela internet percentual agência de viagens",
+  "cetic.br tics domicilios 2015 individuos proporção de usuários de internet que compraram produtos e serviços pela internet por tipo de produto viagens hospedagem passagens",
+  "TIC Empresas 2015 cetic.br empresas software em nuvem serviço de computação em nuvem percentual pequenas empresas",
+  "Portal do Empreendedor total de microempreendedores individuais MEI optantes SIMEI Receita Federal estatística 2016",
+  "Anatel TV por assinatura assinantes outubro 2016 Net Sky participação de mercado",
+  "CNNIC 第38次中国互联网络发展状况统计报告 网络视频用户规模 网络音乐 手机网络游戏 2016年6月",
+  "ContaAzul planos preço mensal 2016 assinatura software gestão pequenas empresas R$",
+  "ISS Netflix streaming tributação dezembro 2016 sancionada lista de serviços alíquota"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 28,
+ "不可达": [
+  "cetic.br/en/tics/domicilios/2015/individuos/H2/(两种域名写法均不在抓取白名单)",
+  "planalto.gov.br LC 157/2016 原文(不在白名单)",
+  "poder360.com.br(站点屏蔽)",
+  "tecmundo.com.br(robots 禁止)",
+  "receita.fazenda.gov.br 简易税统计(仅导航页,无数字)"
+ ],
+ "违规自报": "LC 157/2016 编号来自检索结果(jornalcontabil 标题),非检索词;检索词中'ISS''Netflix'来自已有卡 R111-002;'Anatel''Net''Sky'来自 R111-001;'ContaAzul'来自 R113-002;'CNNIC'为参照国中国官方统计机构名,来自通用知识而非事后记忆,自报供审核。",
+ "回显参数": {
+  "任务": "R206",
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "卡片文件": "cards/R206.jsonl"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "格子结果": [
+  {
+   "格子": "[新方向] 中国监管扶持真人微短剧(平台开设'真人剧'专区、资金扶持),AI 剧须标注并守肖像与声音授权底线|规模与采用",
+   "结果": "满足",
+   "说明": "广电总局发布会两份独立报道+11-05 新华社重申:前 8 月上线 43 万部、AI 剧超九成、2025 规模破千亿;真人剧专区与资金、算法扶持,AI 剧标注与授权;扶持金额未披露;官方媒体全文报道视作一手转述,广电总局官网原文未查。"
+  },
+  {
+   "格子": "[新方向] Meta 多州和解中约 53 亿美元有条件付款,取决于 YouTube、TikTok 等同行是否采取同等青少年保护措施(行业性监管成本外溢)|规模与采用",
+   "结果": "满足",
+   "说明": "加州总检察长公告(一手)确认最多 170 亿美元与'同行跟进则条款加严';Meta 官网声明点名呼吁 TikTok、YouTube;53 亿美元有条件付款数字来自 PPC Land 转述 10-Q,10-Q 原文未取到(Meta 投资者网站拒绝程序访问)。"
+  },
+  {
+   "格子": "[新方向] 网文平台 AI 翻译出海贡献收入(WebNovel AI 翻译作品贡献 40% 小说收入)|规模与采用",
+   "结果": "满足",
+   "说明": "阅文港交所中期公告(一手)确认 3 万部 AI 翻译作品、贡献 WebNovel 40% 小说收入、小语种收入 +160%;华尔街见闻一致。"
+  },
+  {
+   "格子": "[新方向] 伊利诺伊、犹他广告税 2027-01-01 生效,影响美国平台广告成本|规模与采用",
+   "结果": "满足",
+   "说明": "犹他 S.B. 287 法案原文(一手):2027-01-01 起按销售税率(4.85%)征定向广告税,门槛 100 万/1 亿美元;伊利诺伊 10% 定向广告税+社交平台按用户收费,2027-01-01 起;马里兰 8-14 被判违法,伊、犹面临法律挑战。伊利诺伊法规原文 ilga.gov 不可达。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "伊利诺伊社交媒体平台按州内用户数收费(超 100 万用户每月 16.5 万美元加每用户 0.5 美元),2027-01-01 起——按用户计费的新型平台监管成本",
+   "来源": "https://ppc.land/illinois-passes-10-targeted-ad-tax-and-social-media-fees-in-55-9b-budget/",
+   "发布日期": "2026-06-02"
+  },
+  {
+   "方向": "中国广电总局对 AI 微短剧'稳量提质'、'全量人审',扶持真人剧给予算法流量倾斜(AI 剧数量可能受控)",
+   "来源": "https://www.news.cn/culture/20261106/94e0bc07e3df47dbb71c99798c5970bd/c.html",
+   "发布日期": "2026-11-06"
+  }
+ ],
+ "检索词": [
+  "Utah targeted advertising tax January 1, 2027 State Tax Commission rate",
+  "Illinois digital advertising tax January 1, 2027 Department of Revenue",
+  "tax.illinois.gov targeted advertising services tax informational bulletin 2027",
+  "Meta 10-Q September 30 2026 \"industry peers such as YouTube and TikTok\" teen protections conditional payments",
+  "attorney general press release Meta settlement 52 attorneys general August 2026 billion contingent TikTok YouTube Snap",
+  "广电总局 真人微短剧 扶持 专区 AI微短剧 标识 2026",
+  "阅文集团 2026年中期业绩公告 WebNovel AI翻译 40% 小说收入 小语种 160%",
+  "China Literature 2026 interim results announcement WebNovel AI-translated works 40% revenue hkexnews",
+  "NetChoice lawsuit Utah targeted advertising tax SB 287 complaint 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "Meta 10-Q / September 30 2026",
+   "出处": "https://ppc.land/meta-books-reserve-for-25bn-new-mexico-penalty-quarterly-filing-shows/"
+  },
+  {
+   "词": "52 attorneys general / August 2026 / Snap",
+   "出处": "https://ppc.land/meta-books-reserve-for-25bn-new-mexico-penalty-quarterly-filing-shows/"
+  },
+  {
+   "词": "阅文集团 / 小语种 160% / China Literature",
+   "出处": "https://wallstreetcn.com/articles/3779189"
+  },
+  {
+   "词": "hkexnews",
+   "出处": "记忆(港交所披露网站名,通用来源类型)"
+  },
+  {
+   "词": "tax.illinois.gov / Department of Revenue / informational bulletin",
+   "出处": "上一轮检索结果(Illinois digital advertising tax 检索结果摘要提到 Department of Revenue 与 Informational Bulletin)"
+  },
+  {
+   "词": "State Tax Commission",
+   "出处": "记忆(犹他州税务机构通用名);后经 le.utah.gov SB0287 原文确认"
+  },
+  {
+   "词": "NetChoice",
+   "出处": "Illinois digital advertising tax 检索结果摘要(NetChoice filed suit against the State of Illinois)"
+  },
+  {
+   "词": "SB 287",
+   "出处": "Utah targeted advertising tax 检索结果(le.utah.gov SB0287)"
+  }
+ ],
+ "检索次数": 9,
+ "打开原文次数": 16,
+ "不可达": [
+  "www.ilga.gov(伊利诺伊 Public Act 104-0468 原文,连接失败)",
+  "investor.atmeta.com(Meta 2026 Q3 财报新闻稿,网站拒绝程序访问 403)",
+  "local10.com 和解报道(404)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ },
+ "备注": "检索 9 次;4 个格子均已满足(各有一手来源且两源独立),剩余预算未用,继续检索边际价值低。"
+}

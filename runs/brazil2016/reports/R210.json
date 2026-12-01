@@ -1,0 +1,93 @@
+{
+ "格子结果": {
+  "[新方向] 银行代理点(correspondentes)网络作为偏远地区的金融接入渠道|规模与采用": {
+   "结果": "满足",
+   "说明": "R210-001~004 央行 RIF2015 原件(代理点2010–2014逐年数、交易笔数、小市镇密度、355个市仅靠代理点/PAE、BB经邮政增4000+点)+R210-005/006 CMN第3,954号决议原文;两份独立一手。"
+  },
+  "[新方向] 央行对51个待审支付安排的审批进度与三方安排R$200亿交易额上限的实际影响|规模与采用": {
+   "结果": "部分",
+   "说明": "补到央行2015-11研讨会幻灯(R$200亿三方上限、免授权门槛、门槛下调与申请时限)、第3,815号通函原件(不论授权是否在审须2017-09-04前集中结算)、MercadoLibre 10-K(2014-12申请、2016-02仍未获授权);截止日前未找到央行公布的2016年已批/待审数量更新。"
+  },
+  "A技术与信息|宏观|电力与基础设施": {
+   "结果": "满足",
+   "说明": "EPE《BEN 2017》原件(2016年电力消费520.0TWh,-0.9%,事后资料)+FGV Energia 2016-08简报(发电结构、PLD、东北水库);一手一份为事后资料。"
+  },
+  "A技术与信息|微观|头部公司技术路线与产品能力": {
+   "结果": "满足",
+   "说明": "伊塔乌2015财年20-F(67%交易经互联网/手机、94家数字分行、新数据中心)+Febraban所载伊塔乌演示(App发布次数、3000人数字团队)。两者同属公司自述。"
+  },
+  "A技术与信息|微观|个人设备与数字技能": {
+   "结果": "部分",
+   "说明": "新增Cetic C16A原表(35%网民只用手机,D/E阶层69%);加已有R111-006/R117-002/R110-008;数字技能类指标(如电脑技能)未查到。"
+  },
+  "E制度|宏观|重大法律与政策": {
+   "结果": "满足",
+   "说明": "已有R120-001 Lei 12.865官方原件;新增Agência Brasil支出上限细则(R210-023,媒体);修正案原文(planalto)不可达。"
+  },
+  "E制度|宏观|央行与财政": {
+   "结果": "满足",
+   "说明": "新增央行《2016年管理报告》(Selic路径、IPCA 6.29%、储备与掉期,事后资料官方);已有R120-004/005。财政一手(参议院Monitor Fiscal)仅打开导航页。"
+  },
+  "E制度|宏观|税制": {
+   "结果": "满足",
+   "说明": "新增LC 157/2016参议院立法库文本(ISS最低2%、签署人、否决条款);已有R206-012/013、R120-006媒体卡。planalto原件被拦截。"
+  },
+  "E制度|宏观|执政与政策过程": {
+   "结果": "满足",
+   "说明": "新增众议院官方新闻(特别委员会23:7通过PEC 241)+Agência Estado(二读359:116);已有R120-007/008。"
+  },
+  "E制度|中观|行业监管机构与牌照": {
+   "结果": "满足",
+   "说明": "已有R120-009/010/011官方卡;新增CMN 3,954号决议(代理点)、第3,815号通函原件、MercadoLibre 10-K授权申请。"
+  },
+  "E制度|中观|行业规则": {
+   "结果": "满足",
+   "说明": "已有R120-012/014/015;新增第3,815号通函原件(中立、开放参与、集中结算期限)、央行2015研讨会幻灯门槛规则、代理点业务规则。"
+  },
+  "E制度|微观|头部公司的合规状态与牌照": {
+   "结果": "部分",
+   "说明": "新增MercadoLibre 10-K原件(2014-12申请支付机构授权,2016-02仍未获批);另有R102-007(Nubank申请在办,媒体);其他头部公司(Cielo、PagSeguro等)授权状态未查。"
+  }
+ },
+ "新方向": [],
+ "检索词": [
+  "Resolução CMN 3.954 2011 correspondentes no País texto",
+  "Circular 3.815 Banco Central arranjos de pagamento dezembro 2016",
+  "EPE Anuário Estatístico de Energia Elétrica 2016 consumo residencial número de consumidores",
+  "Itaú Unibanco 2015 annual report digital channels mobile transactions share digital branches",
+  "cetic.br TIC Domicílios 2015 indivíduos que possuem telefone celular habilidades computador indicador",
+  "Lei Complementar 157 de 29 de dezembro de 2016 planalto ISS",
+  "Agência Senado PEC 55 aprovada segundo turno teto de gastos promulgação dezembro 2016",
+  "MercadoLibre 10-K 2015 Brazil regulation payment institution Central Bank authorization MercadoPago Law 12,865",
+  "Copom 30 de novembro de 2016 comunicado Selic 13,75% Banco Central",
+  "camara.leg.br notícias Câmara aprova PEC 241 segundo turno votos 2016",
+  "Banco Central autoriza funcionamento instituições de pagamento arranjos 2016 primeiras autorizações",
+  "Tesouro Nacional resultado primário Governo Central novembro 2016 déficit acumulado meta"
+ ],
+ "检索词来源说明": "3.954 来自 RIF2015 脚注;3.815 来自 R101-009;LC 157 来自 R206-013;PEC 55/241、Temer 来自 R120 卡;13,75%/30 de novembro 来自 R120-004;MercadoLibre/MercadoPago、Itaú 来自已有卡;Lei 12.865 来自 R120-001。",
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "planalto.gov.br(LC 157/2016、Decreto 8.771 原文:访问被拦截/不在白名单)",
+  "bcb.gov.br/pre/normativos/res/2011/pdf/res_3954_v1_O.pdf(不在白名单,改用 v3_L)",
+  "www2.camara.leg.br/legin(LC 157 页面报错)",
+  "folhavitoria.com.br(报错)",
+  "senado.leg.br Monitor Fiscal 2016-11 PDF(只返回导航页)"
+ ],
+ "违规自报": [
+  "检索词'Copom 30 de novembro de 2016 ... 13,75%'中的日期与利率取自已有卡 R120-004,非记忆;'Tesouro Nacional resultado primário'为通用词。legismap 一篇 2018 文章被打开但未采用(事后事件)。无其他已知违规。"
+ ],
+ "回显参数": {
+  "任务": "R210",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R210.jsonl",
+  "卡数": 24
+ }
+}

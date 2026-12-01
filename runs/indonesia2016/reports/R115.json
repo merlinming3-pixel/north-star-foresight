@@ -1,0 +1,56 @@
+{
+ "格子结果": {
+  "A技术与信息|宏观|网络覆盖与资费": "部分:有APJII 1.327亿、Telkomsel用户/4G城市、入门价格与区域价差(二手/研究机构);无运营商一手财报、无分运营商份额与每GB资费",
+  "A技术与信息|宏观|终端普及": "部分:有IDC 2016Q3品牌份额、Freedom House手机签约132%、Mastel/APJII线上样本;无绝对出货量和官方普及率",
+  "A技术与信息|宏观|电力与基础设施": "部分:ESDM官方电气化率88%(目标2019年97%);第二来源未取得(Statistik Ketenagalistrikan 2016仅出现在搜索结果,未打开)",
+  "A技术与信息|宏观|公共数字基础设施": "部分:Palapa Ring投资/进度(JP、Freedom House);无Kominfo官方原件(Laptah 2017为事后资料未打开);e-KTP未取得",
+  "A技术与信息|中观|支付": "部分:电子货币限额、GPN四行协议、电商支付结构;无BI官方电子货币交易量一手数字(BI/Tempo搜索结果未打开)",
+  "A技术与信息|中观|物流": "部分:仅A.T. Kearney专栏的时效与单件成本估计;无物流公司一手数据,JNE 2015报道未打开",
+  "A技术与信息|中观|应用商店与分发": "部分:App Annie Google Play下载/收入排位(2015数据);无iOS/运营商计费/本地分发渠道数据",
+  "A技术与信息|微观|头部公司技术路线与产品能力": "部分:Go-Jek GO-PAY与司机规模、Telkom/Telkomsel业绩转述;无公司公告原件,无Tokopedia/Bukalapak/Traveloka技术路线",
+  "A技术与信息|微观|个人设备与数字技能": "部分:APJII年龄性别、Mastel/APJII线上样本使用习惯;无数字技能/识字官方调查"
+ },
+ "新方向": [
+  {
+   "方向": "Palapa Ring东段资格预审与私人投资依赖(融资/PPP模式对基础设施进度的影响)",
+   "来源": "https://www.thejakartapost.com/news/2016/03/06/palapa-ring-project-bring-faster-internet-indonesia.html",
+   "发布日期": "2016-03-06"
+  },
+  {
+   "方向": "OTT监管通告3/2016(本地实体、合法监听)对数字平台运营的约束",
+   "来源": "https://freedomhouse.org/sites/default/files/FOTN%202016%20Indonesia.pdf",
+   "发布日期": "2016-11(推断)"
+  },
+  {
+   "方向": "服务器式电子货币与社交/即时通讯合作(Mandiri-Line)",
+   "来源": "https://www.thejakartapost.com/life/2016/11/07/what-you-should-know-about-e-money-growth-in-indonesia.html",
+   "发布日期": "2016-11-07"
+  }
+ ],
+ "检索词": [
+  "Indonesia internet users 2016 survey APJII penetration",
+  "Indonesia 4G LTE coverage mobile data tariff 2016 Kominfo",
+  "Bank Indonesia e-money transactions 2016 unique electronic money number of instruments",
+  "Indonesia electrification ratio 2016 PLN rasio elektrifikasi",
+  "Indonesia smartphone shipments 2016 IDC Samsung Oppo market share",
+  "Indonesia e-commerce logistics delivery 2016 JNE cash on delivery Tokopedia Lazada",
+  "Palapa Ring broadband project 2016 Kominfo progress",
+  "Go-Jek app GO-PAY launch 2016 drivers orders technology",
+  "Indonesia national payment gateway GPN Bank Indonesia 2016 e-KTP",
+  "Indonesia Google Play app downloads 2016 Android share app store carrier billing",
+  "Indonesia digital literacy 2016 smartphone ownership internet users APJII survey device behavior",
+  "Indonesia mobile data price per GB 2016 Telkomsel Indosat XL 4G subscribers"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 13,
+ "不可达": [],
+ "回显参数": {
+  "任务": "R115",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "地区": "印度尼西亚",
+  "卡片": "cards/R115.jsonl",
+  "卡数": 20
+ },
+ "备注": "检索词中 e-KTP、Tokopedia、Lazada、JNE、Go-Jek/GO-PAY 来自任务单所述范畴与已读资料之外的常识性专名,审核请比对;GO-PAY一词出现于检索结果标题后再读。2张卡发布日期为2017-01-11,已标事后资料:是。"
+}

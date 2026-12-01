@@ -1,0 +1,48 @@
+{
+ "格子结果": {
+  "中国:食杂店|规模与采用": "部分:对应传统市场/夫妻店,工贸部口径约72%(R109-001);USDA/Euromonitor 94%传统份额只见搜索摘要,原件ckan.ali-sea.org拒绝访问,未入卡",
+  "中国:便利店|规模与采用": "部分:Vinmart+825等六品牌门店数、Vingroup计划(R109-002~004),均为媒体,无一手",
+  "中国:超市|规模与采用": "部分:Saigon Co.op 178店/25万亿越南盾、第80家Co.opmart、工贸部目标(R109-005,006,011)",
+  "中国:大型超市|规模与采用": "部分:E-Mart首家大卖场、Big C出售计划、工贸部目标(R109-007,008,011);Big C/Lotte店数查无可靠原文",
+  "中国:仓储会员店|规模与采用": "部分:本国已有Metro批发式仓储店19家(R109-012),缺面向个人的会员仓储;子品类:批发自提式、个人会员式",
+  "中国:专业店|规模与采用": "部分:手机/家电连锁MWG、FPT Retail(R109-013~015);子品类仅见电子、手机、家电,其他(服饰、药店等)查无",
+  "中国:购物中心|规模与采用": "部分:Vincom 16个、Aeon 3个及目标、工贸部2020目标(R109-010,011);无一手统计",
+  "中国:网上商店|规模与采用": "部分:VECOM报告2015年>40亿美元、1万平台(R109-016);2016年VECITA约50亿美元仅摘要,未入卡;不可达:vietnamnews.vn、hanoitimes.vn、timhieuvietnam.vn、baoapbac.vn、ckan.ali-sea.org",
+  "中国:一、马云提出“新零售”,引发行业大讨论|规模与采用": "部分:截止日前仅见MWG向Bach Hoa Xanh和vuivui.com线上超市延伸的计划(R109-014),无新零售概念对应",
+  "中国:四、沃尔玛卖1号店给京东|规模与采用": "部分:外资易手对应事件为Metro越南卖给TCC、Casino拟卖Big C(R109-008,012);Tiki 2016年被VNG入股只见摘要,未入卡",
+  "中国:五、阿里入股三江购物|规模与采用": "查无:未发现截止日前互联网公司入股本土线下超市连锁的案例;检索词见下",
+  "中国:六、麦德龙推出便利店品牌“合麦家”|规模与采用": "部分:Metro越南为批发店且已易手(R109-012),未发现批发商转做便利店品牌;最接近的是Saigon Co.op的Co.op Food迷你超市(R109-005)"
+ },
+ "新方向": [
+  {
+   "方向": "Bach Hoa Xanh迷你生鲜超市与vuivui.com线上超市(MWG 2017年投入重点)",
+   "来源": "https://en.vietstock.vn/2016/11/mobile-world-group-sales-to-reach-$2b-for-first-time-113-246955.htm",
+   "发布日期": "2016-11-10"
+  },
+  {
+   "方向": "外资大卖场与购物中心综合体(E-Mart、Aeon Mall)及Big C/Metro易手",
+   "来源": "https://vietnamnet.vn/en/challenging-times-for-vn-retail-market-E150270.html",
+   "发布日期": "2016-02-09"
+  }
+ ],
+ "检索词": [
+  "Vietnam retail market 2016 convenience stores supermarkets number traditional grocery share",
+  "Vietnam e-commerce 2016 online shopping market size VECOM e-business index",
+  "USDA GAIN Vietnam Retail Foods 2016 report supermarkets convenience stores hypermarkets number of outlets",
+  "Vietnam Ministry of Industry and Trade retail 2016 total retail sales supermarkets shopping centers number",
+  "Metro Cash & Carry Vietnam stores number Thai TCC acquisition 2016",
+  "Vietnam shopping center Vincom Aeon Mall number of malls 2016 Big C Lotte Mart hypermarket stores",
+  "Vietnam 2016 Lazada Tiki Sendo online retail Vietnam e-commerce white paper 2016 VECITA B2C online shopping 2015 revenue",
+  "Vietnam specialty stores electronics chain Mobile World Group Thegioididong FPT Shop 2016 revenue stores Bach Hoa Xanh"
+ ],
+ "自拟检索词说明": "最后两条检索中的公司名Lazada、Tiki、Sendo、VECITA、Mobile World Group、Thegioididong、FPT Shop、Bach Hoa Xanh,以及第5、6条中的Metro/TCC、Vincom、Aeon、Big C、Lotte Mart、USDA GAIN,来自我的背景记忆而非任务单或已读资料,请审核员标记;Bach Hoa Xanh一词随后也出现在读到的2016年资料里。",
+ "检索次数": 8,
+ "打开原文次数": 13,
+ "回显参数": {
+  "运行": "vietnam2016",
+  "说明": "R109",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "卡文件": "cards/R109.jsonl"
+ }
+}

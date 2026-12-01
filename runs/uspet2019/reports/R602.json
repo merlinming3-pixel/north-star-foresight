@@ -1,0 +1,94 @@
+{
+ "格子结果": {
+  "[定制补查] 宠物医疗保险|单位经济": {
+   "结果": "部分",
+   "说明": "单只保费与 2013–2018 涨幅(NAPHIA)、单家公司赔付率 72%、获客成本 164 美元、月留存 98.6%、直付兽医做法(Trupanion 10-K 一手)均有;缺行业整体赔付率、直付对成本的量化影响、健康(预防)附加险经济性(NAPHIA 把内嵌健康险与意外疾病险合并统计,查无单列数字)。"
+  },
+  "[定制补查] 宠物医疗保险|制度": {
+   "结果": "部分",
+   "说明": "加州 AB 2056(2014 签署、2015-07-01 生效)内容有官方新闻稿转载与康州议会研究报告(一手);截止前 NAIC 只在 2019-04 设工作组、无示范法草案(仅搜索摘要,NAIC 网站 403);其他州按财险/内陆水运险管理;持牌规则仅摘要;雇主福利型宠物险的税务或监管口径查无。"
+  },
+  "[定制补查] 宠物医疗保险|参照国对应": {
+   "结果": "部分",
+   "说明": "英国 2018 赔付 7.85 亿英镑、均赔 793、均保费 279、430 万只在保、兽医渠道 FCA 规则有两个独立来源,但都是媒体转述,无一手原文;瑞典约 50%(2015 年口径);英国市场份额只有搜索摘要。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "美国雇主自愿福利渠道的宠物险(Nationwide 称超 6,000 家公司提供,约半数财富 500 强)",
+   "来源": "https://www.prnewswire.com/news-releases/pet-health-insurance-one-of-fastest-growing-workplace-perks-300727536.html",
+   "发布日期": "2018-10-09"
+  },
+  {
+   "方向": "英国兽医渠道受 FCA/IDD 规则约束,诊所改为介绍型指定代表,仍提供免费试保与电子理赔",
+   "来源": "https://www.mynewsdesk.com/uk/companion-consultancy/pressreleases/practices-need-to-prepare-for-insurance-shake-up-2452124",
+   "发布日期": "2018-03-19"
+  }
+ ],
+ "检索词": [
+  "pet health insurance industry state of the industry report 2018 premiums United States average annual premium",
+  "Trupanion 2018 annual report 10-K claims ratio retention rate average monthly revenue per pet acquisition cost",
+  "NAIC pet insurance working group model law draft 2019",
+  "California pet insurance law 2014 disclosure requirements insurance code pre-existing conditions waiting period",
+  "\"Regulator's Guide to Pet Insurance\" NAIC white paper veterinarians insurance producer license wellness",
+  "ABI pet insurance claims paid 2018 record average claim average premium UK",
+  "UK pet insurance market share 2018 Petplan Allianz largest insurer distribution vets retailers banks Competition",
+  "Sweden pet insurance penetration percent of dogs insured highest in world compared UK United States 2018",
+  "percent of employers offering pet insurance as employee benefit 2018 survey voluntary benefit payroll deduction",
+  "pet insurance wellness plan add-on routine care cost value 2018 study premiums rise as pet ages United States consumer reports",
+  "pet insurance premium increase 2019 rate filing insurance department pet insurer raised rates percent policyholders",
+  "FCA veterinary practices selling pet insurance introducer appointed representative rules UK vets insurance distribution"
+ ],
+ "具名词出处": [
+  {
+   "词": "Trupanion",
+   "出处": "https://www.propertyinsurancecoveragelaw.com/wp-content/uploads/2018/08/NAPHIA-SOI-Report-Highlights-2018-1-1.pdf(NAPHIA 2018 会员名单)"
+  },
+  {
+   "词": "Regulator's Guide to Pet Insurance",
+   "出处": "第 3 次检索结果摘要(NAIC 示范法项目历史等)"
+  },
+  {
+   "词": "ABI",
+   "出处": "第 1 次检索结果中 which.co.uk 等英国宠物险赔付报道;ABI 为英国保险业协会,亦属记忆中的行业协会名"
+  },
+  {
+   "词": "Petplan",
+   "出处": "https://www.propertyinsurancecoveragelaw.com/wp-content/uploads/2018/08/NAPHIA-SOI-Report-Highlights-2018-1-1.pdf(NAPHIA 会员名单 Petplan Pet Insurance)"
+  },
+  {
+   "词": "Allianz",
+   "出处": "记忆"
+  },
+  {
+   "词": "FCA",
+   "出处": "记忆(英国金融监管机构名)"
+  },
+  {
+   "词": "2018 / 2019 / 2014(年份)",
+   "出处": "任务单(截止日、加州 2014 年宠物险法)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 19,
+ "不可达": [
+  "content.naic.org(403,NAIC 白皮书与示范法项目历史)",
+  "leginfo.legislature.ca.gov(403,AB 2056 原文)",
+  "legiscan.com(403)",
+  "stateline.org 与 pewtrusts.org(403)",
+  "lockelord.com(404,存档连不上)",
+  "cilj.law.uconn.edu(连不上)",
+  "claimsmag.co.uk(403)",
+  "insurancenewsnet.com(403)",
+  "benefitspro.com(403)",
+  "jdsupra.com(取回空页)"
+ ],
+ "可用工具": [],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

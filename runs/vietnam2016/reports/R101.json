@@ -1,0 +1,62 @@
+{
+ "格子结果": {
+  "便利店/迷你超市连锁|规模与采用": "满足:2014年Nielsen门店数、2016年中各连锁门店数、Vinmart+董事会报告(事后)",
+  "便利店/迷你超市连锁|单位经济": "查无:无单店收入/成本/利润率/客单价;检索词见检索词列表",
+  "便利店/迷你超市连锁|主要玩家与格局": "满足:2016年6-7月各连锁门店数、7-Eleven进入计划(均为媒体,一手来源缺)",
+  "便利店/迷你超市连锁|制度": "部分:08/2013通函与2016年草案仅有媒体/律所转述,未见官方文本",
+  "便利店/迷你超市连锁|用户行为": "满足:Nielsen 2015、2016调查(媒体转述)",
+  "便利店/迷你超市连锁|参照国对应": "部分:中国、美国规模仅来自搜索摘要,未打开原文,无结局信息",
+  "大卖场/超市|规模与采用": "部分:2013超市数638、2016初现代零售25%、Saigon Co.op 178店,多为媒体转述官方/券商数字",
+  "大卖场/超市|单位经济": "部分:仅Big C 2015收入5.86亿欧元/33店及交易价9.2亿欧元,无利润率",
+  "大卖场/超市|主要玩家与格局": "满足:Co.opmart、Big C、Fivimart等门店数与Big C并购",
+  "大卖场/超市|制度": "部分:ENT、2015年100%外资放开、境外投资许可限制,均为媒体转述",
+  "大卖场/超市|用户行为": "部分:Nielsen 渠道光顾比例与选店属性",
+  "大卖场/超市|参照国对应": "部分:仅中国等现代零售占比对比,无业态结局;美国超市查无"
+ },
+ "新方向": [
+  {
+   "方向": "7-Eleven 2017年进入越南(CP All合作)及便利店向用餐区/快餐复合转型",
+   "来源": "https://insideretail.asia/2016/07/21/vietnam-retail-on-brink-of-c-store-boom/",
+   "发布日期": "2016-07-21"
+  },
+  {
+   "方向": "Vingroup 并购+自建的零售整合(Vinmart/Vinmart+/Vinlinks配送/Adayroi)",
+   "来源": "https://dtinews.dantri.com.vn/print/20160208100011310.htm",
+   "发布日期": "2016-02-08"
+  },
+  {
+   "方向": "外资零售分店许可制度改革(取代23号政令的新草案,ENT标准明确化)",
+   "来源": "https://conventuslaw.com/report/vietnam-trading-and-distribution-by-foreign/",
+   "发布日期": "2016-08-30"
+  }
+ ],
+ "检索词": [
+  "Vietnam convenience store chains number of stores 2016 Circle K Vinmart+ Family Mart B's Mart",
+  "Vietnam supermarkets hypermarkets Big C Co.opmart Saigon Co.op revenue 2016 market share",
+  "Vietnam retail 2016 Decree 54/2016 OR Circular 08/2013 economic needs test supermarket convenience store licence foreign retailers",
+  "Vietnam convenience store 2016 Nielsen consumers survey shoppers convenience stores average spend per visit margin Circle K Vietnam",
+  "Vingroup 2016 annual report Vinmart+ revenue stores supermarkets Vinmart 2016 retail revenue",
+  "Big C Vietnam Casino sale Central Group 2016 hypermarkets number revenue Metro Cash & Carry BJC Vietnam sale TCC",
+  "China convenience stores number 2015 2016 Easyhome Lawson China Family Mart China stores growth chain convenience store market size",
+  "Vietnam convenience store losses 2016 Circle K Vietnam break-even per store revenue per day gross margin minimart Vinmart+ profit",
+  "NACS 2016 U.S. convenience store count 154,000 stores industry sales $549 billion in-store sales",
+  "Saigon Co.op 2016 revenue Co.opmart stores nationwide market share modern retail Vietnam Euromonitor supermarkets hypermarkets 2016",
+  "(注:检索词中'Decree 54/2016''154,000 $549 billion'为我自拟,非来自任务单/截止日前资料,复盘请留意;'Euromonitor'、'Easyhome Lawson Family Mart China'同为自拟)"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 14,
+ "不可达": [
+  "brandsvietnam.com(403)",
+  "vietnamnews.vn(403)",
+  "convenience.org(404)",
+  "chinadaily.com.cn kindle页(404)"
+ ],
+ "回显参数": {
+  "问题": "越南零售餐饮 2017-2021 新业态",
+  "地区": "越南",
+  "参照国": "中国、美国",
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

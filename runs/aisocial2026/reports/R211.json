@@ -1,0 +1,152 @@
+{
+ "格子结果": {
+  "内容真实性、深度伪造识别与 AI 内容标识服务|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 C2PA 6,000+ 家上线(行业组织)与 Reality Defender 客户季度翻倍(公司自述),仍无可靠的美国市场总规模一手数字。"
+  },
+  "内容真实性、深度伪造识别与 AI 内容标识服务|单位经济": {
+   "结果": "满足",
+   "说明": "Reality Defender(399 美元/月 1,000 次)与 Resemble AI(按秒/按张)两家官网标价,均为公司一手。"
+  },
+  "内容真实性、深度伪造识别与 AI 内容标识服务|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "有具名公司与增速自述、第三方营收估计(差距大),无份额或排名。"
+  },
+  "内容真实性、深度伪造识别与 AI 内容标识服务|制度": {
+   "结果": "满足",
+   "说明": "FTC 原文:TAKE IT DOWN Act 2026-05-19 起执行、48 小时删除、致函 15 家平台。"
+  },
+  "内容真实性、深度伪造识别与 AI 内容标识服务|用户行为": {
+   "结果": "部分",
+   "说明": "Pew 原文 76% 认为重要、53% 无信心辨别;为抽样调查,无官方或公司一手的使用数据。"
+  },
+  "UGC 游戏与虚拟世界社交|制度": {
+   "结果": "部分",
+   "说明": "COPPA 修订 2026-04-22 合规、州应用商店问责法生效时间表;均为律所转述,原件(Federal Register、州法)未打开。"
+  },
+  "UGC 游戏与虚拟世界社交|用户行为": {
+   "结果": "满足",
+   "说明": "Roblox 官方 2026-01 年龄核验 45%,媒体报道 Q3 达 64%(美国 75%)、聊天用户环比 +24%、成人占比上升。"
+  },
+  "UGC 游戏与虚拟世界社交|参照国对应": {
+   "结果": "部分",
+   "说明": "游戏工委 2025 年市场 3,507.89 亿元(新华社)、蛋仔派对 5,000 万创作者 / 70% 分成 / AI 创作工具采用(媒体援引官方),无一手原件。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "UGC 平台上的 AI 辅助创作(自然语言生成代码、AIGC 3D 资产)降低开发门槛,参照国已有规模化使用数据",
+   "来源": "https://www.donews.com/article/detail/6399/104353.html",
+   "发布日期": "2026(推断)"
+  },
+  {
+   "方向": "强制年龄核验让平台获得可靠的成年用户画像,带动面向成年人的广告与获客(Roblox 18+ 增长最快、变现高 50%)",
+   "来源": "https://www.gaming.net/roblox-q3-revenue-rises-16-as-bookings-fall-12-to-1-7-billion/",
+   "发布日期": "2026-10-30"
+  }
+ ],
+ "检索词": [
+  "Take It Down Act FTC enforcement May 2026 platforms 48 hours removal compliance",
+  "Reality Defender revenue customers pricing deepfake detection 2026",
+  "Roblox age check Persona facial age estimation chat percentage users completed 2026",
+  "中国游戏产业报告 2025 UGC 创作者 规模 游戏工委",
+  "Pew Research Americans confident detect AI-generated content survey 2025",
+  "Roblox Q3 2026 shareholder letter age-checked daily active users percent chat",
+  "C2PA content credentials adoption members 2026 Google Pixel camera LinkedIn Cloudflare",
+  "2025中国游戏产业报告 全文 蛋仔派对 创作者 5000万 绿洲启元 UGC",
+  "FTC COPPA rule amendments compliance deadline April 22 2026 online games children",
+  "deepfake detection API pricing per image per minute audio video",
+  "蛋仔派对 创作者 5000万 原创地图 网易 UGC 激励 2025",
+  "App Store Accountability Act Utah Texas effective 2026 age verification parental consent apps games injunction"
+ ],
+ "具名词出处": [
+  {
+   "词": "Take It Down Act",
+   "出处": "R118-007"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆(美国联邦贸易委员会,Take It Down Act 执法机构的通用名称)"
+  },
+  {
+   "词": "Reality Defender",
+   "出处": "R118-014"
+  },
+  {
+   "词": "Roblox",
+   "出处": "R118-015"
+  },
+  {
+   "词": "Persona",
+   "出处": "R118-019"
+  },
+  {
+   "词": "游戏工委",
+   "出处": "记忆(中国游戏产业报告发布机构的通用名称)"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "R118-012"
+  },
+  {
+   "词": "C2PA",
+   "出处": "R118-003"
+  },
+  {
+   "词": "Google Pixel",
+   "出处": "记忆"
+  },
+  {
+   "词": "LinkedIn",
+   "出处": "记忆"
+  },
+  {
+   "词": "Cloudflare",
+   "出处": "记忆"
+  },
+  {
+   "词": "蛋仔派对",
+   "出处": "R118-020"
+  },
+  {
+   "词": "绿洲启元",
+   "出处": "R118-020"
+  },
+  {
+   "词": "5000万",
+   "出处": "第 4 次检索结果摘要(https://www.news.cn/20251219/... 检索返回的摘要)"
+  },
+  {
+   "词": "网易",
+   "出处": "记忆(蛋仔派对开发商)"
+  },
+  {
+   "词": "COPPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "April 22 2026",
+   "出处": "记忆"
+  },
+  {
+   "词": "App Store Accountability Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "Utah / Texas",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 15,
+ "不可达": [
+  "Roblox Q3 2026 股东信 PDF(s27.q4cdn.com,按旧网址规律推测的地址返回 404,存档无)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

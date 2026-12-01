@@ -1,0 +1,41 @@
+{
+ "格子结果": {
+  "贷款撮合/比价市场|规模与采用": "部分:Cermati月访问250万、促成贷款600亿盾(公司自述),UangTeman放款320亿盾;无行业总量",
+  "贷款撮合/比价市场|单位经济": "部分:仅有Cermati向机构收申请佣金的模式与UangTeman通过率25-30%,无佣金率、获客成本、利率数字",
+  "贷款撮合/比价市场|制度": "满足:OJK规则草案原件(资本、外资85%、利率上限、牌照)、OJK 2017-01新闻稿(事后)、detik(事后);草案与定稿口径冲突已标注",
+  "贷款撮合/比价市场|用户行为": "部分:UangTeman 60%桌面端、50%复借、80%集中雅加达;Cermati目标人群;无专门调查",
+  "在线投资理财|规模与采用": "满足:KSEI投资者886,574(+104.88%)、基金SID约38万、行业AUM 3150万亿盾、DOKU 130万用户;无Bareksa自身用户或交易额",
+  "在线投资理财|单位经济": "部分:起购10万盾、8.5%对6-7%定存;无手续费、获客成本",
+  "在线投资理财|制度": "部分:Bareksa APRD牌照、SID/S-INVEST、OJK设工作组;未取得牌照或条文原件",
+  "在线投资理财|用户行为": "部分:投资者画像(80%爪哇、30-40岁)、100%在线开户流程;无使用动机调查",
+  "互联网保险|规模与采用": "部分:寿险渗透2%、智能手机基数、银行账户36%;无线上保险销量或保费",
+  "互联网保险|单位经济": "部分:FWD投入5000亿盾、流程16步→6步;无价格、佣金、赔付率",
+  "互联网保险|制度": "部分:2016-10报道OJK拟出台数字销售规则和托管数据库,无条文;检索到POJK 23/2015、RSEOJK销售渠道草案等未打开",
+  "互联网保险|用户行为": "查无:仅有OJK整体素养29.66%(事后发布),无保险线上购买的调查。检索词:Indonesia consumers insurance buy online survey 2016 reasons trust agents..."
+ },
+ "新方向": [
+  {"方向":"保险销售渠道监管草案(RSEOJK 销售渠道/银保、微型保险)","来源":"https://ojk.go.id/id/regulasi/otoritas-jasa-keuangan/rancangan-regulasi/Documents/RSEOJK%20Saluran%20Pemasaran%20Produk%20Asuransi_Permintaan%20Tanggapan.pdf","发布日期":"未核实(搜索结果列出,未打开)"},
+  {"方向":"电子钱包+基金捆绑:通过钱包用户分销理财产品(Bareksa与DOKU)","来源":"https://www.thejakartapost.com/news/2016/11/03/bareksa-doku-team-up-to-promote-mutual-fund-savings.html","发布日期":"2016-11-03"},
+  {"方向":"监管科技/数字保单托管数据库(OJK拟设托管银行存数字数据)","来源":"https://www.indotelko.com/read/1476922949/OJK-atur-penjualan-asuransi-digital","发布日期":"2016-10-20"},
+  {"方向":"SID/S-INVEST制度推动投资者数翻倍,需区分制度性增长与自然增长","来源":"https://www.bareksa.com/berita/berita-ekonomi-terkini/2016-12-30/inilah-rekor-rekor-pasar-modal-yang-dipecahkan-di-2016","发布日期":"2016-12-31"}
+ ],
+ "检索词": [
+  "Indonesia peer-to-peer lending OJK regulation 77/POJK.01/2016 layanan pinjam meminjam berbasis teknologi informasi",
+  "Indonesia online loan comparison marketplace 2016 users",
+  "Indonesia online mutual fund investment platform 2016 users Bareksa",
+  "Indonesia online insurance 2016 penetration insurtech",
+  "Indonesia fintech lending 2016 UangTeman Modalku KoinWorks borrowers interest rate users",
+  "OJK 2016 rancangan peraturan fintech pinjam meminjam konsultasi publik Agustus 2016",
+  "OJK investor reksa dana 2016 jumlah investor KSEI penetrasi asuransi OJK 2016 statistik",
+  "Cekaja OR Cermati OR Moneysmart Indonesia loan credit card comparison site 2016",
+  "asuransi online 2016 OJK peraturan penjualan asuransi secara elektronik POJK pemasaran produk asuransi",
+  "Indonesia survey 2016 financial literacy inclusion OJK survei nasional literasi keuangan asuransi reksa dana persen",
+  "Bareksa jumlah pengguna transaksi reksa dana online 2016 nilai transaksi investor baru",
+  "Indonesia consumers insurance buy online survey 2016 reasons trust agents peer-to-peer lending borrowers interest rates per month"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 21,
+ "不可达": ["thejakartapost.com/news/2016/03/04 (微贷启动文章,WebFetch提示不在允许清单,未取得)"],
+ "说明": "检索词说明:第1条含'77/POJK.01/2016'、第3条含'Bareksa'、第5条含'UangTeman Modalku KoinWorks'等具名词,并非直接来自任务单,而是我在搜索前凭记忆加入,审核时请按此处理;其余词来自任务单格子名。事后资料(发布日晚于截止日)的卡:R112-002,003,004,010,011,022。",
+ "回显参数": {"任务":"R112 补查轮1","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","预测时间窗":"2017–2021","模式":"回测","卡片文件":"cards/R112.jsonl","卡数":22}
+}

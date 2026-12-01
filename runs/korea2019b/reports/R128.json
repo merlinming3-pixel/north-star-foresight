@@ -1,0 +1,53 @@
+{
+ "格子结果": {
+  "B商业形态|宏观|经济规模与结构": "部分:有2019Q1 GDP与消费走弱、央行下调增长预期的媒体转述,无央行/统计厅原件",
+  "B商业形态|中观|整合并购": "部分:新世界线上业务分拆合并并引入财务投资者(2018-01),便利店开店放缓;一手来源缺",
+  "B商业形态|微观|头部公司的组织": "部分:仅有新世界郑氏二代主导的一篇报道,无公司公告",
+  "B商业形态|微观|资本方": "部分:BRV与Affinity入股新世界电商、Kurly D轮(仅摘要),一手缺",
+  "B商业形态|微观|战略": "部分:新世界线上整合目标2023年销售10万亿韩元、收购Casamia;媒体转述",
+  "B商业形态|微观|创始人": "查无:创始人个人材料未得,仅有财阀二代扩张报道;外卖平台检索结果全为截止日后资料",
+  "C人群行为与需求|宏观|城乡": "查无:未取得首都圈人口占比或城乡分布数字(统计厅官网未试通);仅有单人家庭占比",
+  "C人群行为与需求|宏观|收入": "部分:2019Q1分位收入与可支配收入下降,媒体转述统计厅;统计厅原件未取得",
+  "C人群行为与需求|微观|典型用户的时间与预算分配": "部分:单人家庭HMR摄入研究仅见摘要;时间使用调查未取得",
+  "C人群行为与需求|微观|进入动机": "查无:未找到截止日前直接材料",
+  "C人群行为与需求|宏观|语言": "查无:未找到相关材料,未专门检索成功",
+  "C人群行为与需求|宏观|性别差异": "查无:检索结果均为2022-2024年数据,无截止日前材料"
+ },
+ "新方向": [
+  {
+   "方向": "最低工资上调与自营业者就业受损对线下零售餐饮的冲击",
+   "来源": "https://www.koreatimes.co.kr/amp/economy/20190523/income-gap-narrows-as-top-20-earnings-drop",
+   "发布日期": "2019-05-23"
+  },
+  {
+   "方向": "便利店开店放缓与夜间停业(成本、间距限制、饱和)",
+   "来源": "https://insideretail.asia/2019/01/07/south-korean-convenience-store-openings-drop/",
+   "发布日期": "2019-01-07"
+  }
+ ],
+ "检索词": [
+  "Korea retail industry consolidation mergers acquisitions department store discount store online",
+  "household income Korea(取数工具)",
+  "Statistics Korea household income expenditure survey quintile income gap first quarter",
+  "single-person households Korea solo dining convenience store meal kit survey",
+  "Korea online shopping e-commerce startup raises funding investors delivery",
+  "Shinsegae e-commerce unit investment",
+  "Statistics Korea time use survey consumption expenditure single-person household share urban population Seoul metropolitan area",
+  "urban population percent Korea(取数工具)",
+  "gender wage gap Korea(取数工具)",
+  "Korea gender wage gap OECD women employment rate female consumers spending",
+  "Korea private consumption GDP growth forecast Bank of Korea services share retail sales",
+  "Korea convenience store chain number of stores dining out sales small business closures",
+  "Korea food delivery app founder CEO interview market share online food delivery"
+ ],
+ "检索次数": 13,
+ "打开原文次数": 6,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "预测时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "检索13次(含3次取数工具查询,取数工具只返回无关序列);打开原文6次,其中2次被拒(affinityequity.com 403、avcj.com 429),不可达。外卖平台一次检索全是截止日后资料,未采用。"
+}

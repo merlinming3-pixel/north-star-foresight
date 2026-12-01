@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "即时通讯/视频通话|规模与采用": "部分:有 TNS 48% 使用率、BBM 6000 万月激活(公司自述)、APJII 网民 1.327 亿;缺各应用权威 MAU,Statista 付费墙不可见",
+  "即时通讯/视频通话|单位经济": "部分:有 LINE 仅贴图变现、BBM 广告展示 10 亿/月与 capex、Telkom 数据 +37.2% 对语音短信 +4.6%;缺价格/ARPU/抽成/获客成本",
+  "即时通讯/视频通话|主要玩家与格局": "部分:Jakpat 排序 BBM>WhatsApp>LINE、视频通话 LINE>Skype、XL 称 WhatsApp 70%,口径互相冲突;无第三方市占份额",
+  "即时通讯/视频通话|制度": "满足:通告 3/2016(律所转述)与 OTT 条例草案条文(detik 转述);均非原件,一手原件未取得",
+  "即时通讯/视频通话|用户行为": "满足:LINE 738 人调查、视频通话 307 人调查、ATSI 短信减少 60%",
+  "即时通讯/视频通话|参照国对应": "满足:腾讯公告微信 8.461 亿月活(一手)、Messenger 10 亿月活及机器人;美国 WhatsApp 数字未取",
+  "在线教育|规模与采用": "部分:Ruangguru 15 万用户、Kelase 10.2 万用户;无市场规模数字(Statista、Ken Research 页面为付费墙或事后资料,弃用)",
+  "在线教育|单位经济": "查无:检索词 edtech Indonesia 2016 startup pendidikan online pengguna berbayar harga les privat online;Indonesia online education market size 2016 e-learning users revenue;仅得模式描述,无价格、收入、获客成本",
+  "在线教育|用户行为": "部分:仅 DailySocial 的需求偏好归纳(无数字)"
+ },
+ "新方向": [
+  {
+   "方向": "运营商与 OTT 的关系、数据收入替代语音短信",
+   "来源": "https://www.thejakartapost.com/news/2016/12/09/ott-services-play-vital-role-driving-telcom-growth-experts",
+   "发布日期": "2016-12-09"
+  },
+  {
+   "方向": "聊天应用内的品牌官方账号/商业对话(LINE Business Connect 客户含 Go-Jek、Elevenia、SaleStock)",
+   "来源": "https://e27.co/ongki-kurniawan-line-to-become-the-no-1-smart-portal-in-indonesia-by-2019-20160905/",
+   "发布日期": "2016-09-05(推断)"
+  },
+  {
+   "方向": "BBM 由 Emtek 接手后转为内容/应用平台的尝试",
+   "来源": "https://www.thejakartapost.com/news/2016/12/17/emtek-revitalize-bbm-messaging-app-digital-platform.html",
+   "发布日期": "2016-12-17"
+  },
+  {
+   "方向": "在线教育的政府关系获客(与地方政府签约锁定学校)与 LMS 转付费",
+   "来源": "https://e27.co/government-relations-crucial-user-acquisition-strategy-edtech-startup-20160817/",
+   "发布日期": "2016-08-17(推断)"
+  }
+ ],
+ "检索词": [
+  "Indonesia messaging app users 2016 WhatsApp BBM LINE market share survey",
+  "Indonesia online education startup Ruangguru users 2016",
+  "Indonesia OTT regulation Kominfo 2016 draft circular over-the-top WhatsApp Skype",
+  "Indonesia 即时通讯 视频通话 用户 2016 messaging video call app users Indonesia",
+  "Indonesia online education market size 2016 e-learning users revenue",
+  "WeChat monthly active users 2016 Q3 Tencent results revenue value-added services",
+  "APJII survei pengguna internet Indonesia 2016 layanan chatting aplikasi pesan instan persen",
+  "edtech Indonesia 2016 startup pendidikan online pengguna berbayar harga les privat online",
+  "Indonesia messaging 2016 LINE users Indonesia million Telegram BBM monthly active users announcement",
+  "Facebook Messenger 1 billion monthly users WhatsApp 1 billion users 2016 monetization Messenger business",
+  "Indonesia mobile data price per GB 2016 operators Telkomsel average revenue per user messaging OTT impact SMS voice revenue"
+ ],
+ "检索词合规说明": "诚实披露:任务单未出现 WhatsApp、BBM、LINE、Skype、Kominfo、Ruangguru、WeChat、Tencent、Telegram、Telkomsel、APJII、Facebook Messenger 等词,这些检索词来自我自己的背景知识而非任务单或截止日前资料,审核员应据此判定;其中 Ruangguru 一词尤其不合规。检索结果里的事后资料(Ken Research 2026、Statista 预测、2018/2019 文章)已弃用,未入卡。",
+ "检索次数": 11,
+ "打开原文次数": 19,
+ "不可达": [
+  "Statista 统计页(付费墙,数值被遮蔽)"
+ ],
+ "回显参数": {
+  "问题": "印尼 2017–2021 新商业形态(回测)",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "任务": "R107"
+ }
+}

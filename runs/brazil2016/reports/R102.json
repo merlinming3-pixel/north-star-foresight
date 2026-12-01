@@ -1,0 +1,97 @@
+{
+ "格子结果": {
+  "个人与小企业财务管理|规模与采用": {
+   "结果": "满足",
+   "说明": "GuiaBolso 2015-08 用户破100万(公司自述)、ZeroPaper 45万小企业客户;无一手官方统计"
+  },
+  "个人与小企业财务管理|单位经济": {
+   "结果": "部分",
+   "说明": "仅知GuiaBolso 2014年免费无收入、不做广告和信用卡推荐;无价格/成本/ARPU 数字"
+  },
+  "个人与小企业财务管理|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "GuiaBolso(自称唯一聚合者;IFC一手披露)、ZeroPaper/Intuit;无份额数字"
+  },
+  "个人与小企业财务管理|制度": {
+   "结果": "部分",
+   "说明": "央行2016-05成立fintech工作组,称客户数据属客户;无专门规则,仅媒体转述"
+  },
+  "个人与小企业财务管理|用户行为": {
+   "结果": "满足",
+   "说明": "82%自称不会管钱、1/3开支为分期、A/B阶层采用、负债率56.6%(CNC)"
+  },
+  "个人与小企业财务管理|参照国对应": {
+   "结果": "部分",
+   "说明": "Mint/Intuit收购、Intuit收购ZeroPaper;无美国用户规模数字"
+  },
+  "线上借贷|规模与采用": {
+   "结果": "满足",
+   "说明": "130家fintech、Lendico首3月4.2万申请、Nubank 700万申请;无平台放款总额"
+  },
+  "线上借贷|单位经济": {
+   "结果": "满足",
+   "说明": "央行利率(信用卡循环431.4%)、P2P年利率20%-80%、Geru拒绝90%、Nubank 1.5%交易费;无坏账/获客成本独立数据"
+  },
+  "线上借贷|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "Lendico/BMG、Biva、Geru、f(x)、Nubank、Digio;无份额,银行集中度数据为事后资料"
+  },
+  "线上借贷|制度": {
+   "结果": "满足",
+   "说明": "信贷限于金融机构、平台须作银行代理(Capital Aberto、Finsiders转述)、CVM 400众筹规则(ITA一手)、Fairplace被关停;未取到央行法规原件"
+  },
+  "线上借贷|用户行为": {
+   "结果": "满足",
+   "说明": "家庭债务以信用卡为主、Nubank 90%客户全额还款、SME因银行高利率转向线上"
+  },
+  "线上借贷|参照国对应": {
+   "结果": "满足",
+   "说明": "中国2016-08 P2P规则与4127家平台、LendingClub 2016Q4发放额-23%(财报发布于截止日后)"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "银行代理(correspondente bancário)作为fintech放贷的合规通道",
+   "来源": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/bc-abre-os-olhos",
+   "发布日期": "2016-06-12"
+  },
+  {
+   "方向": "数字信用卡(无年费、App管理)作为线上借贷的邻近形态",
+   "来源": "https://techcrunch.com/2016/12/07/dst-leads-80m-round-in-brazils-nubank-to-take-on-the-big-boys-in-financial-services",
+   "发布日期": "2016-12-07"
+  },
+  {
+   "方向": "账户聚合/征信数据缺失(无银行API、无FICO式评分)",
+   "来源": "https://techcrunch.com/2014/09/01/guiabolso-brings-mint-style-financial-management-to-brazil/",
+   "发布日期": "2014-09-01"
+  },
+  {
+   "方向": "股权众筹与奖励型众筹(Kickante、Broota、EqSeed)",
+   "来源": "https://legacy.trade.gov/topmarkets/pdf/Financial_Technology_Brazil.pdf",
+   "发布日期": "2016-01(推断)"
+  }
+ ],
+ "检索词": [
+  "Brazil online lending fintech 2016 market size",
+  "Brazil personal finance app small business financial management 2016",
+  "Brazil central bank regulation fintech lending platforms 2016 correspondente bancário interest rate",
+  "Brazil credit card interest rate revolving 2016 household debt SPC Serasa defaulters survey",
+  "China online peer-to-peer lending 2016 regulation outstanding loans platforms CBRC",
+  "Brazil small businesses SMEs credit access online lending marketplace startup 2016 loans",
+  "US online marketplace lending 2016 originations LendingClub Prosper personal finance Mint users",
+  "Nubank 2016 customers credit card fees interest rate waiting list Brazil",
+  "Lendico Brazil BMG peer-to-peer lending launch interest rates",
+  "Brazil cloud accounting software small business management startup funding 2016 MEI micro entrepreneurs"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 19,
+ "不可达": [],
+ "违规自报": "检索词中 'correspondente bancário'、'LendingClub Prosper Mint'、'Nubank'、'MEI'、'CBRC'、'SPC Serasa' 未直接出现在任务单;其中 Nubank、Lendico、BMG、Mint、LendingClub、BC 术语来自已读截止日前资料(Investe SP 2016-04-26、PYMNTS 2016-07-04、GuiaBolso/TechCrunch 2014),'correspondente bancário'、'Prosper'、'MEI'、'SPC Serasa'、'CBRC' 来自我的背景知识,无法证明来自截止日前资料,请审核员留意。",
+ "回显参数": {
+  "问题": "站在2016-12-31,巴西移动互联网与数字支付普及,2017-2021新商业形态成败",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "任务": "R102 补查轮1"
+ }
+}

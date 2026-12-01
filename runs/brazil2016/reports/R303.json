@@ -1,0 +1,93 @@
+{
+ "格子结果": {
+  "众筹与融资(funding)|用户行为": {
+   "结果": "部分",
+   "说明": "补到早期单项目投资者数(28人、14人、辛迪加38人间接参投)与2012年天使投资者基线6300人(R303-008/009/010);未查到平台总投资者数、复投率、2015/16年天使数据及 CVM 定稿(截止前未定稿,草案已在 R103-011)。"
+  },
+  "A技术与信息|中观|物流": {
+   "结果": "部分",
+   "说明": "补到2015年电商配送 Correios 73.1%/私营21.5%(事后资料)与2015-12邮政资费8.89%上调不含包裹(R303-005/006);Correios 包裹运价与时效的官方数据未查到。"
+  },
+  "A技术与信息|中观|云": {
+   "结果": "查无",
+   "说明": "TIC Empresas 2015 电子书可见部分无云采用率表(文末截断);只查到 TIC Empresas 2017 数据(事后事实,不可用);无截止前云/SaaS 实际支出数据。检索词:'TIC Empresas 2015 computação em nuvem pequenas empresas cetic'。"
+  },
+  "跨境电商|制度": {
+   "结果": "部分",
+   "说明": "补到 TNU 2016-07-20 判 50 美元免税上限违法及政府研究收紧(R303-004),与 R106-013 方向相反;CJF 官方原文不可达(robots);国内零售商游说动向未查到。"
+  },
+  "即时通讯与视频通话|用户行为": {
+   "结果": "查无",
+   "说明": "Sebrae 2016 年终调查(6617家,2016-10/11)无 WhatsApp/社交渠道接单比例,检索结果中相关 Sebrae 数据均为2020年后;检索词:'Sebrae pesquisa pequenos negócios WhatsApp vendas atendimento 2016'。"
+  },
+  "网约车与共享出行|制度": {
+   "结果": "满足",
+   "说明": "众议院官方新闻(11-23 comissão geral、分歧与表决时间表)+Gazeta do Povo(12-13 改设特别委员会至2017-03-30)+Uber 整理的司法判决(里约 LC 159/2015 被判违宪、BH 逾50项禁令)(R303-001/002/003);里约2016-11新法的司法结果及其他城市立法未查到。"
+  },
+  "短租住宿|规模与采用": {
+   "结果": "部分",
+   "说明": "仅补到奥运期间酒店价格(Kayak)与协会估计入住率(R303-011);旅游部或第三方数据商的房源/入住独立数据、平常期对酒店入住率影响均未查到。"
+  },
+  "短租住宿|制度": {
+   "结果": "查无",
+   "说明": "检索到的公寓与 Airbnb 判例均为2017年后,无截止前法案编号;检索词:'condomínio proibir Airbnb decisão judicial 2016 projeto de lei aluguel por temporada Câmara Airbnb'。"
+  },
+  "按需服务平台(零工型)|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "Easy Carros 订单1.5万/月、复购50%、600服务者、2016预测R$700万(公司口径)与辛迪加融资R$80万(R303-007/008);Chefex/DogHero 只有名单无数据(R303-012,与 Forbes 名单不独立);关停记录未查到。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "股权众筹'在线投资辛迪加'(领投人+SPV)模式,CVM 草案中被视为主要新意",
+   "来源": "https://capitalaberto.com.br/opiniao/colunistas/frederico-rizzo/2016/10/sindicatos-de-investimento-on-line-sao-alternativa-de-acesso-as-startups-vencedoras",
+   "发布日期": "2016-10-21"
+  },
+  {
+   "方向": "小额包裹免税额司法争议(TNU 判 100 美元)与政府研究全面征税的反向政策风险",
+   "来源": "https://www.conjur.com.br/2016-jul-29/produto-importado-abaixo-us-100-nao-taxado-tnu//?print=1",
+   "发布日期": "2016-07-29"
+  }
+ ],
+ "检索词": [
+  "Sebrae pesquisa pequenos negócios WhatsApp vendas atendimento 2016",
+  "PL 5587/2016 Uber Câmara comissão especial votação dezembro 2016",
+  "TIC Empresas 2015 computação em nuvem pequenas empresas cetic",
+  "Receita Federal remessa postal internacional isenção 50 dólares 100 dólares STJ TRF decisão 2016",
+  "Correios reajuste tarifas Sedex PAC 2016 prazo de entrega e-commerce transportadoras privadas",
+  "equity crowdfunding Brasil 2016 número de investidores Broota EqSeed Anjos do Brasil investimento anjo 2016",
+  "Anjos do Brasil pesquisa investimento anjo 2015 número de investidores anjo volume",
+  "Airbnb taxa de ocupação hoteleira Rio 2016 FOHB impacto hotéis aluguel por temporada",
+  "Easy Carros Chefex DogHero Le Chef aplicativo usuários investimento 2016",
+  "Justiça liminar lei municipal proíbe Uber inconstitucional 2016 Tribunal de Justiça",
+  "condomínio proibir Airbnb decisão judicial 2016 projeto de lei aluguel por temporada Câmara Airbnb"
+ ],
+ "检索词来源说明": "均取自任务单(Sebrae、PL 5587/2016、CVM、Correios、Receita Federal、旅游部等)与已有卡/截止前资料中的名称(Broota、EqSeed、Easy Carros、Chefex、DogHero、Le Chef、FOHB、ABIH、TIC Empresas/cetic、50/100 美元见 R106-013、Anjos do Brasil 为任务单'天使投资协会'的葡语名称)。",
+ "检索次数": 11,
+ "打开原文次数": 26,
+ "打开成功次数": 19,
+ "不可达": [
+  "https://www.cjf.jus.br/cjf/noticias/2016-1/julho/limite-de-isencao-de-u-50-dolares-para-importacoes-via-postal-por-pessoa-fisica-e-ilegal(robots 禁止)",
+  "coad.com.br 87860(Sebrae 社交网络调查)",
+  "tecnoblog.net(两篇)",
+  "folhavitoria.com.br",
+  "monitormercantil.com.br",
+  "blogs.correiobraziliense.com.br"
+ ],
+ "违规自报": [
+  "'Anjos do Brasil' 为'天使投资协会'的具名化,来自本人对该机构名称的认知而非截止前资料,特此说明;'Le Chef' 来自 R108-018。打开了一篇 2026 年 Anjos do Brasil 报道和 2019 年报道(检索结果中出现),未据以写卡。",
+  "TIC Empresas 2017 云数据(2018 发布)读到但未采用。"
+ ],
+ "回显参数": {
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R303.jsonl",
+  "卡数": 12
+ }
+}

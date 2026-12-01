@@ -1,0 +1,113 @@
+{
+ "格子结果": {
+  "B商业形态|中观|产业链与渠道": {
+   "结果": "部分",
+   "说明": "代理费率:ANA 首期报告平均 30% 归代理、70% 归创作者(一手调查+媒体转述,但同一调查,无时间序列);Meta 伙伴广告年化超 150 亿美元、Creator Marketing Hub 全面上线;Meta 计划按 Muse 促成交易向商家收费但无费率,亚马逊阻止外部智能体下单。零售商与智能体分成费率具体数字、控股集团创作者业务收入查无。"
+  },
+  "B商业形态|宏观|经济规模与结构": {
+   "结果": "满足",
+   "说明": "IAB 2026-09 更新(2026 年 +12.3%,社交 +16.5%、CTV +15.6%、商务媒体 +13.6%),eMarketer 2027 年放缓至 +9.4%(摘要),WARC 2027 年 4794 亿美元(摘要);BEA 实际 GDP 2026Q3 初值 +3.4%、PCE +3.8%。信贷与股市波动指标查无(DBnomics 无 VIX)。"
+  },
+  "E制度|微观|头部公司的合规状态与牌照": {
+   "结果": "部分",
+   "说明": "TikTok USDS 合资公司 2026-01 成立、第三方审计认证 NIST/ISO 安全项目(声明转述,政府批准与审计文件原文查无);司法部 2026-08 与 TikTok 就 COPPA 和解 4 亿美元。中国背景短剧应用在美执法记录查无,仅自动续费诉讼风险与用户投诉。"
+  },
+  "C人群行为与需求|微观|典型用户的时间与预算分配": {
+   "结果": "满足",
+   "说明": "Deloitte 2026 秋季(n=3,518):订阅家庭 SVOD 月均 76 美元、退订率 43%、每日约 6 小时媒体;DCN Q2 2026 家庭数字订阅月均 169.70 美元;Attest 2026-06 按年龄媒体时间(Z 世代 13.5 小时 vs 婴儿潮 8.6 小时)。创作者订阅与打赏支出查无。"
+  },
+  "长视频与联网电视端创作者内容|单位经济": {
+   "结果": "部分",
+   "说明": "YouTube 2026Q3 广告 112.1 亿美元 +9%、美国电视收看份额 15.8%、高端 CTV CPM 升至 43 美元;WARC:美国 YouTube 收看 45% 在 CTV 但广告增长未跟上;MediaPost 客厅广告约 170 亿美元/年估计不可达(403,只见摘要)。联网电视购物交易量或转化率查无。"
+  },
+  "长视频与联网电视端创作者内容|用户行为": {
+   "结果": "查无",
+   "说明": "Netflix Clips 2026-04 底上线、Disney+ Verts 2026-03 上线,但使用率、观看时长无公司或第三方数据;Prime Video 竖屏流信息查无。检索词:Netflix vertical video feed usage engagement 2026。"
+  },
+  "AI 训练数据与内容授权市场|单位经济": {
+   "结果": "部分",
+   "说明": "Prebid 指南(经 PPC Land 原文核对):ProRata 分成 50%、Perplexity Comet Plus 出版商 80%/初始池 4250 万美元、Google 试点约 100 家、Cloudflare 按抓取最低 0.001 美元/页且不公布抽成;中介抽成 15%–30%、OpenAI 约 35 家仅见摘要。面向个人创作者的付费计划金额查无,均为二手来源。"
+  },
+  "[新方向] Meta 与 52 州检察长和解|规模与采用": {
+   "结果": "满足",
+   "说明": "Meta Q3 财报一手:最高约 185.9 亿美元、Q3 计提 98.9 亿;媒体:约 171 亿多州+得州 10 亿、未成年人默认 2 小时上限、隐藏点赞、独立审计 5 年;另新墨西哥 250 亿美元判决(2026-10-21)。"
+  },
+  "[新方向] Meta Muse 购物与交易收费|规模与采用": {
+   "结果": "部分",
+   "说明": "逾 1000 万人设置、日活约 25%、购物为首要用途(客单价超 200 美元)、计划按交易向商家收费(无费率)、亚马逊 9 月阻止下单、个人智能体协议(Walmart、Stripe、Shopify 等);仅一个来源(电话会转述)。"
+  },
+  "[新方向] Meta Creator Marketing Hub|规模与采用": {
+   "结果": "部分",
+   "说明": "全球向所有广告主上线、可发现创作者逾 1000 万、伙伴广告年化超 150 亿美元;ANA 调查显示品牌自做创作者营销比例在增长,但无直接替代证据。"
+  },
+  "[新方向] Meta One 统一订阅|规模与采用": {
+   "结果": "部分",
+   "说明": "订阅与试用合计超 1500 万(未拆分),2026-09 全球扩展;单一来源。"
+  },
+  "[新方向] 零售平台对外部 AI 代理的封闭|规模与采用": {
+   "结果": "部分",
+   "说明": "亚马逊 2026-09 阻止 Muse 在其网站下单(PPC Land 转述),Meta CFO 承认部分商家保护客户关系;未另行检索 Rufus。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "州级执法对社交平台的巨额判决:新墨西哥州法院判 Meta 就 Facebook 隐私声明支付 250 亿美元并按年 15% 计息",
+   "来源": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "AI 爬虫按次付费基础设施(Cloudflare Pay Per Crawl、x402 稳定币微支付)作为内容授权的新结算方式",
+   "来源": "https://ppc.land/prebid-maps-4-ai-payment-models-for-publishers-from-0-001-a-page/",
+   "发布日期": "2026-11-02"
+  },
+  {
+   "方向": "品牌把创作者营销从代理收回自做(ANA:主要自做的一类在增长,其中三分之一此前用代理)",
+   "来源": "https://www.marketingdive.com/news/influencer-pay-lacks-transparency-heres-what-the-numbers-say/813822/",
+   "发布日期": "2026-03-06"
+  }
+ ],
+ "检索词": [
+  "US advertising forecast 2026 2027 update December social media creator",
+  "Meta settlement 52 state attorneys general teen mental health",
+  "Netflix vertical video feed usage engagement 2026",
+  "YouTube connected TV ad revenue estimate 2026 living room screen share",
+  "AI company licensing payments publishers creators program 2026 revenue share marketplace",
+  "US joint venture short video app national security agreement approval independent audit 2026",
+  "Chinese-owned short drama app United States data privacy lawsuit FTC enforcement 2026",
+  "short drama app US class action subscription auto-renewal or attorney general 2026 vertical drama",
+  "US consumers monthly subscription spending survey 2026 streaming creators tipping paid",
+  "2026 time spent with media by age group Gen Z social video hours per day US survey",
+  "advertising holding company creator influencer marketing revenue 2026 agency fee percentage creator marketing",
+  "取数工具:real GDP United States quarterly;personal consumption expenditures United States;VIX volatility index"
+ ],
+ "具名词出处": [
+  {
+   "词": "FTC",
+   "出处": "记忆(通用监管机构名,用于品类检索)"
+  },
+  {
+   "词": "Gen Z",
+   "出处": "记忆(通用人群称谓)"
+  },
+  {
+   "词": "VIX",
+   "出处": "记忆(通用指标名,仅用于取数工具,查无)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "mediapost.com(403,网站拒绝程序访问)",
+  "cmotech.news(403)"
+ ],
+ "可用工具": [
+  "DBnomics BEA/NIPA-T10101 系列已含 2026Q3 初值(数据集 LastRevised 2026-10-29),取数工具按常规时滞会丢弃,可用平台收录时间核实"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

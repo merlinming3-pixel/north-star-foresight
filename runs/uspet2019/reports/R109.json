@@ -1,0 +1,75 @@
+{
+ "格子结果": [
+  {
+   "格子": "E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)",
+   "结果": "满足",
+   "说明": "有两个一手/二手来源:加州兽医委员会2019年拟议规章(线下建立VCPR)、2018年公司执业备忘录与2019-04小组委员会;AVMA 2019-04峰会显示协会口风松动。"
+  },
+  {
+   "格子": "E制度|中观|行业监管机构与牌照",
+   "结果": "部分",
+   "说明": "仅覆盖加州兽医委员会与加州保险法;未取得其他州兽医委员会、保险监管者或联邦FDA/药房监管的截止前一手资料;美国兽医协会州法追踪页与AAHA页被拒或打不开。"
+  },
+  {
+   "格子": "E制度|中观|行业规则",
+   "结果": "满足",
+   "说明": "AVMA 2017政策(VCPR须线下)、加州宠物险披露法(2014)、华盛顿州宠物食品规则(2018)、加州大麻讨论法(2018),含≥2个一手来源。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "连锁公司收购兽医诊所引发的公司执业与场所登记监管",
+   "来源": "https://www.vmb.ca.gov/meetings/materials/112018item12.pdf",
+   "发布日期": "2018-02-02"
+  },
+  {
+   "方向": "远程兽医诊疗对VCPR线下要求的放宽讨论(AVMA虚拟诊疗峰会)",
+   "来源": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care",
+   "发布日期": "2019-05-29"
+  }
+ ],
+ "检索词": [
+  "veterinary telemedicine state law veterinarian-client-patient relationship requirement 2019",
+  "pet insurance regulation state insurance regulators model law 2019",
+  "California veterinary telehealth bill AB 2019 Veterinary Medical Board telemedicine",
+  "pet food regulation state feed control officials ingredient definitions labeling federal rule 2018",
+  "state veterinary medical board corporate practice veterinary hospital ownership licensing rules",
+  "pet insurance state law California 2014 pet insurance disclosure requirements insurance code",
+  "AVMA policy veterinary telemedicine VCPR state laws 2018 online pet prescriptions",
+  "hemp cannabis products for pets regulation state law veterinarians 2019",
+  "state pharmacy board rules online pet pharmacy veterinary prescriptions written prescription requirement",
+  "veterinary practice act state legislature bill 2019 telemedicine allow VCPR established electronically"
+ ],
+ "具名词出处": [
+  {
+   "词": "California / AVMA / AB 2019(检索词)",
+   "出处": "记忆(这些词属通用或机构名,非截止日后事实;其中'AB 2019'实指年份)"
+  },
+  {
+   "词": "NAIC 未用于检索词",
+   "出处": "未使用"
+  },
+  {
+   "词": "AAFCO(检索词中仅以 'feed control officials' 出现)",
+   "出处": "记忆"
+  },
+  {
+   "词": "2014 加州宠物险(检索词'California 2014')",
+   "出处": "记忆"
+  },
+  {
+   "词": "hemp cannabis pets",
+   "出处": "通用品类说法"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 13,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "检索10次(用不满12次:搜索结果大多为截止日后资料,可用的截止前原文已全部取回)。不可达:aaha.org(403)、atwork.avma.org(连接失败)、justia.com(403)、lexblog.com(403)、isvma.org(404)。"
+}

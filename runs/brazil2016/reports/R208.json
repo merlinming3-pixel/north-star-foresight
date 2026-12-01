@@ -1,0 +1,98 @@
+{
+ "格子结果": {
+  "低成本券商模式(固定成本与牌照资本门槛)|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 BM&FBovespa 2014 运营总结一手(R208-012:个人投资者成交占比13.7%、账户564116个),加已有 R103-007(Capital Aberto);但无低成本券商本身的客户数,2016年交易所数据转载页打不开。"
+  },
+  "无经纪人线上保险与保险经纪人联合会的司法冲突(Youse 禁令)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 SUSEP 2016-10-24 澄清声明全文转载(R208-003,官方文件),加已有 R104-009/010;但仍无 Youse 用户或保单规模数字。"
+  },
+  "线上保险获客成本高、早期项目(Seguro Barato)关闭、Thinkseg 等新进入者|规模与采用": {
+   "结果": "部分",
+   "说明": "未新增卡;Thinkseg 检索结果均为2017年以后事件,未收;仍只有 legismap 研讨会二手报道(R104-006)。"
+  },
+  "跨境电商:外国平台(AliExpress等)占巴西访问量前列,国内零售商抱怨|规模与采用": {
+   "结果": "部分",
+   "说明": "未新增卡;Correios/Receita 检索结果多为截止日后,无一手;已有 Ebit 研究(R106-002)与媒体卡。"
+  },
+  "社交媒体商品发现与电商(71%常在社交媒体发现商品)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 Cetic TIC 2015 社交网络使用率77%官方统计(R208-015,与R206-004同源),加已有 IAB 研究(R105-018);无一手的社交商品发现/社交电商规模数据。"
+  },
+  "手机购物占比上升与移动端支付(2016年12月移动占网购26%)|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Cetic TIC 2015 官方统计(R208-013:89%用手机上网、35%仅用手机)与 WebShoppers 35 原件(R208-014:2016年12月移动占26%,事后资料)。"
+  },
+  "圣保罗按里程收费并设总里程上限(以约5000辆出租车里程为参照)的城市级监管模式,及里约禁止路线的地方分歧|规模与采用": {
+   "结果": "部分",
+   "说明": "新增圣保罗市政府新闻稿原文两张(R208-001/002,官方文件);未找到第二个独立来源,里约禁令部分未查到。"
+  },
+  "现金/借记支付缺位对叫车应用的影响(Easy Taxi 接受现金,Uber 不接受)|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Uber 官方博客(R208-004,2016-07 东北三城试点现金)与 Olhar Digital(R208-005,超60%东北用户因只能刷卡放弃注册),加已有 R107-012;注意已有卡'Uber不接受现金'需按城市修正。"
+  },
+  "HelloFood/Rocket Internet 与 Movile/JustEat 等资本推动的外卖平台竞争|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Movile/JUST EAT 2015-06 新闻稿(R208-007:70万单/月)与 JUST EAT 2016-07 RNS(R208-008:hellofood Brazil 并入 iFood 合资),加已有 Exame 卡。"
+  },
+  "订单在应用外付款导致平台被绕过(现金/线下支付),影响抽成与数字支付机会|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 Mobile Time 2016-02(R208-006:只对应用内支付抽成、提费引发抵制),与已有 R108-020 同一媒体;无一手。"
+  },
+  "货运平台与 2016 年货运需求下滑(CNT:上半年 -10%)和 1930 年代以来最严重衰退的关系|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 CNT Economia em Foco 原件(R208-009/010:IBGE PMS 陆路运输上半年-9.7%、卡车上牌-31%);IBGE 原表未打开,仍缺一手;衰退程度部分未查。"
+  },
+  "预约平台以 SaaS 诊所管理工具(电子病历、排班、计费)变现,而非向患者收费|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Practo 新闻稿原样转载(R208-011:对患者免费、Practo Ray 约200美元/月、圣保罗5500名医生),加已有 Mobile Time R109-011/012。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "SUSEP 对数字保险品牌的授权审查与误导性广告监管(授权前即开卖的合规风险)",
+   "来源": "https://revistaapolice.com.br/2016/10/susep-divulga-nota-de-esclarecimento/",
+   "发布日期": "2016-10-25"
+  },
+  {
+   "方向": "出租车应用上调应用内支付费率引发司机抵制、推动现金/自带POS收款(平台抽成与支付绑定的矛盾)",
+   "来源": "https://www.mobiletime.com.br/noticias/04/02/2016/apps-de-taxi-aumentarao-a-tarifa-cobrada-dos-motoristas/",
+   "发布日期": "2016-02-04"
+  }
+ ],
+ "检索词": [
+  "Youse SUSEP autorização seguradora Caixa 2016",
+  "BM&FBovespa pessoas físicas participação volume 2016 número de investidores",
+  "BM&FBovespa balanço de operações 2016 pessoas físicas contas",
+  "Correios encomendas internacionais 2016 aumento compras sites estrangeiros China",
+  "TIC Domicílios 2015 comércio eletrônico compras pela internet telefone celular cetic.br",
+  "Uber pagamento em dinheiro Brasil 2016 anuncia",
+  "Just Eat annual report 2015 iFood Brazil Movile stake",
+  "CNT demanda transporte rodoviário de cargas queda primeiro semestre 2016 sondagem",
+  "99 táxi pagamento fora do aplicativo R$ 2 por corrida taxista comunicado",
+  "Practo Brazil launch press release Sao Paulo Practo Ray clinics 2016",
+  "Thinkseg corretora digital seguros 2016 lançamento",
+  "BMFBOVESPA Balanço de Operações 2016 pdf pessoas físicas participação"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 21,
+ "不可达": [
+  "okai.com.br(BM&FBovespa 2016年6月、9月运营总结转载页,client_error)",
+  "cetic.br/en/tics/domicilios/2015/individuos/H2/(不在允许列表)"
+ ],
+ "违规自报": "检索词 'Movile stake'、'annual report' 中 Movile 来自任务单;'Practo Ray' 来自已有卡 R109-012(源于2016-03资料);'TIC Domicílios'、'Thinkseg'、'BM&FBovespa' 来自任务单或已有卡源。检索词'Correios'/'Receita'和'China'系依任务单参照国与跨境主题自拟,非来自截止日后记忆。打开的 TRF-2(2017-04)与 Thinkseg(2017-04)资料属截止日后事件,已读但未收卡。",
+ "回显参数": {
+  "任务": "R208",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R208.jsonl",
+  "卡数": 15
+ }
+}

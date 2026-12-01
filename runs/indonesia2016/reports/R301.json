@@ -1,0 +1,61 @@
+{
+ "格子结果": {
+  "B商业形态|中观|补贴与定价竞争": "部分:新增 Go-Jek 司机日奖金 Rp140,000 及门槛(JP)、单次促销单均补贴约 Rp50,000(detik)、Grab 2015Q3 支出 1.11 亿美元对 2015 净收入约 3100 万美元(二手转述,东南亚口径)、双方高管对补贴的表态;补贴占 GMV、补贴下调后订单量、单位贡献利润的独立/一手数据仍查无(Grab 印尼高管明确拒答补贴)",
+  "B商业形态|中观|整合并购": "部分:新增 Rakuten 印尼 2016-03-01 关闭及持股史(JP)、LPPF 买 MatahariMall 运营方 GEI 10% 共约 Rp1,798 亿、GEI 截至 2015-07 亏损 Rp594 亿(IDX 披露经 Kontan/Antara 转述)与券商蚕食观点;IDX 披露原件未取得,2016 年完整并购退出清单未成",
+  "B商业形态|宏观|资本周期与外资": "部分:新增 Google–淡马锡 2015 年东南亚 VC 11 亿美元、印尼金额 16%/交易数 47%;Tech in Asia 2016H2 印尼金额较上年同期 ×26(事后资料);软银领投 Grab 7.5 亿美元并指向印尼与 GrabPay;阿里/腾讯/滴滴对印尼的公开投入计划未找到新证据(阿里-Lazada 已有卡)",
+  "B商业形态|微观|头部公司的组织": "部分:Go-Jek 2015 年中约 300 员工、五名持股董事;2016-11 四笔印度工程团队人才收购、14 个垂直业务;班加罗尔工程中心(日期不确定);均为媒体转述,无一手",
+  "B商业形态|微观|创始人": "部分:Nadiem Makarim 履历(JP 2015)、自筹三年起步与表态(AVCJ 2016-11);仅覆盖 Go-Jek 一家,无一手",
+  "A技术与信息|中观|物流": "部分:仅新增 JNE 预付箱价格点(Rp22,000/≤3kg、Rp40,000/≤5kg);单件成本、协会数据、外岛与爪哇分区成本对比查无;bisnis.com 两篇相关 2016 报道不可达",
+  "A技术与信息|中观|云": "部分:Gartner 印尼云市场约 2.87 亿美元→2018 年 4.3 亿(detik 转述)、Telkomsigma 机柜 2.2 万美元/年及约 20% 价格战、DCD 面积预测、GTN Cikarang Rp4,000 亿数据中心;均为媒体报道,无一手",
+  "社交商务(即时通讯/社交媒体成交)占网购买家约80%,支付工具覆盖不足|规模与采用": "查无新证据:Tech in Asia 原调查未找到;JakPat 2016 社交媒体趋势报告(1,033 人)公开页无购物数据;DailySocial 社交商务文章数据为 2017–2019 年(截止日后),未收卡;已有卡 R211-001~004/R212-019 仍是全部",
+  "便利店(Indomaret/Alfamart)线下付款通道对无银行账户人群网购的作用|规模与采用": "部分:仅新增 Indomaret 2015 年代收每笔 Rp2,500 手续费、代收约占交易 10%(非电商、数字有矛盾,可信度低);便利店电商代收笔数/金额的第三方或年报数据查无;Kontan 2018 年'近 500 万笔/月'为截止日后事实未收"
+ },
+ "新方向": [
+  {
+   "方向": "数据中心本地化供给与价格战(Telkomsigma vs 新进入者),及数字企业因国内容量不足使用境外服务器——与数据本地化要求交叉影响云/平台成本",
+   "来源": "https://www.thejakartapost.com/news/2016/08/06/indonesia-s-largest-data-center-be-opened-cikarang.html",
+   "发布日期": "2016-08-06"
+  },
+  {
+   "方向": "大集团内部电商对线下门店的'蚕食'担忧被资本市场定价(Matahari 百货因 MatahariMall 低价 30–50% 被下调评级)",
+   "来源": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2016-01-26/potensi-kanibalisasi-saham-matahari-department-store-anjlok-8-dalam-3-hari",
+   "发布日期": "2016-01-26"
+  }
+ ],
+ "检索词": [
+  "Tech in Asia social commerce Indonesia survey 2016 Instagram Facebook sellers",
+  "Indomaret pembayaran e-commerce jumlah transaksi 2016",
+  "Go-Jek driver bonus cut 2016 orders drop incentives Grab Indonesia subsidy",
+  "Indonesia e-commerce startups shut down acquired 2016 list",
+  "Southeast Asia startup funding 2016 total deals Indonesia venture capital report",
+  "Grab funding 2016 SoftBank Didi Indonesia investment plan $700 million",
+  "JNE tarif ongkos kirim kenaikan 2016 per kilogram Jakarta luar Jawa",
+  "MatahariMall kerugian 2016 Lippo laporan keuangan e-commerce investasi",
+  "Jakpat survei belanja online 2016 media sosial Instagram Facebook pembelian",
+  "cloud computing Indonesia 2016 pasar data center investasi Telkom",
+  "Nadiem Makarim Go-Jek jumlah karyawan engineer 2016 organisasi",
+  "Go-Jek Grab bakar uang promo diskon 2016 rugi subsidi tarif"
+ ],
+ "检索词自查": "第 6 条检索词中的'$700 million'不是来自任务单或截止日前资料,属违规混入的记忆数字;该次检索结果只采用了 2016-09 的 Grab 7.5 亿美元融资报道(Fortune、THE BRIDGE),与该数字无关,收卡时未使用它。'Telkom' 来自 cards_all.json 已有卡中的 Telkomsel/IndiHome 等条目,'Matahari/Lippo/Nadiem' 均见已有卡。",
+ "检索次数": 12,
+ "打开原文次数": 27,
+ "不可达": [
+  "https://ekonomi.bisnis.com/read/20160204/98/516138/surat-muatan-udara-smu-bebani-tarif-jasa-kurir",
+  "https://ekonomi.bisnis.com/read/20161122/98/605281/rayakan-ulang-tahun-jne-gratiskan-biaya-pengiriman",
+  "https://e27.co/closed-for-business-sukamart-to-shut-down-online-supermarket-platforms-20160530/",
+  "https://tirto.id/gila-belanja-di-dunia-maya-b9tj"
+ ],
+ "回显参数": {
+  "任务": "R301",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R301.jsonl",
+  "卡数": 24
+ }
+}

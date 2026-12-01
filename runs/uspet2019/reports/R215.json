@@ -1,0 +1,87 @@
+{
+ "格子结果": {
+  "[链条×层次] E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)": "满足:FDA 2019-06-27 第三次 DCM 调查进展点名品牌(官方原文);AVMA 虚拟诊疗峰会与 AAVSB 范本显示远程 VCPR 松动讨论;NAIC 2019 年 3–4 月设宠物保险工作组(NAIC 站 403,仅摘要)。",
+  "[链条×层次] E制度|宏观|执政与政策过程": "部分:2019-06 对华加税听证中 PIJAC、PetSmart 作证游说(新华社);州层面远程 VCPR 立法分化(仅摘要);缺政府原件。",
+  "[链条×层次] E制度|微观|头部公司的合规状态与牌照": "部分:PetMed Express 2019 财年 10-K 原文(50 州药房执照、DEA 登记、行政投诉风险);仅一个来源。",
+  "[链条×层次] A技术与信息|宏观|电力与基础设施": "部分:仅世界银行人均用电量(官方统计,到 2014 年),与行业关联弱;无第二来源。",
+  "[链条×层次] A技术与信息|宏观|公共数字基础设施": "满足:世界银行互联网普及率 87.3%、宽带与移动订户(官方统计)+ FCC 2019 宽带部署报告转述(2130 万人无 25/3 宽带,城乡差距)。",
+  "[链条×层次] D意识形态与观念|宏观|国家叙事": "部分:APPA 2018 年支出 725.6 亿美元、67% 家庭养宠、'宠物即家人'表述(经 JAVMA 转引);关税听证中的'pet-friendly'叙事;缺一手官方来源。",
+  "[链条×层次] 外部冲击|宏观|地缘政治": "满足(偏媒体):对华 25% 加税拟议清单涵盖宠物玩具、服装、碗等(新华社 2019-06-22);中方对美宠物食品关税 4%→29%(摘要)。缺 USTR 原件。",
+  "[探针] 传统宠物食品制造(干粮、罐头、半湿、冷冻)|规模与采用": "有苗头:2018 年猫狗粮约 271.5 亿美元、+4.3%,冷冻冷藏狗粮 +30%、湿粮增速高于干粮。",
+  "[探针] 宠物零食与咀嚼物|规模与采用": "无苗头:只查到食品加零食合计 327 亿美元、+5%,没有零食单列的增速或新玩家。",
+  "[探针] 大众、杂货、一元店渠道的高端宠物品类|规模与采用": "有苗头:高端品牌 2017–2018 年进入 Target、Kroger 等大众与杂货渠道('大众高端化');一元店无专门数据。",
+  "[探针] 兽医检测与诊断|规模与采用": "有苗头:IDEXX 2018 年美国伴侣动物收入 +13.5%,检测量增长为主(10-K 原文)。",
+  "[探针] 兽医健康计划(订阅式预防保健)|规模与采用": "无苗头:只有 2014 年 11.5% 诊所提供的旧数,截止日前无新规模或增速数据。"
+ },
+ "新方向": [
+  {
+   "方向": "无谷/豆类配方宠物食品与心肌病监管调查(可能引发配方转向与品牌格局变化)",
+   "来源": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-provides-third-status-report-investigation-potential-connection-between-certain-diets-and-cases",
+   "发布日期": "2019-06-27"
+  },
+  {
+   "方向": "州保险监管者统一宠物保险规则(示范法起草)",
+   "来源": "https://content.naic.org/sites/default/files/model-law-project-history-633.pdf",
+   "发布日期": "2019-03-28(工作组授权,摘要所述)"
+  },
+  {
+   "方向": "冷冻/冷藏鲜食宠物食品高速增长",
+   "来源": "https://prnewswire.com/news-releases/packaged-facts-27-billion-us-pet-food-market-facing-major-headwinds-as-e-commerce-upends-traditional-retail-300871113.html",
+   "发布日期": "2019-07-01(事后资料,内容为截止日前数据)"
+  }
+ ],
+ "检索词": [
+  "veterinary telemedicine veterinarian-client-patient relationship state legislation 2019",
+  "FDA Center for Veterinary Medicine pet food investigation update June 2019",
+  "pet insurance model law state insurance regulators working group 2019",
+  "tariffs on Chinese imports pet products pet industry comments 2019",
+  "online pet pharmacy prospectus 2019 state pharmacy licenses veterinary prescription risk factors SEC filing",
+  "2019 broadband deployment report Americans lacking access fixed broadband 25/3 Mbps",
+  "survey 2019 Americans consider pets part of the family pet parents poll",
+  "US dog and cat food and pet treats sales 2018 growth dry wet frozen fresh new brands",
+  "premium pet food grocery dollar stores mass channel 2018 2019 expansion",
+  "companion animal veterinary diagnostics recurring revenue growth 2018 annual report",
+  "veterinary wellness plans monthly subscription preventive care pet clinics 2018 2019",
+  "U.S. pet industry expenditures 2018 record billion national pet owners survey 2019 households own a pet",
+  "取数工具:internet users United States;WB/WDI IT.NET.USER.ZS / IT.NET.BBND.P2 / IT.CEL.SETS.P2 / EG.USE.ELEC.KH.PC(USA)"
+ ],
+ "具名词出处": [
+  {
+   "词": "FDA / Center for Veterinary Medicine",
+   "出处": "记忆(美国兽药监管机构的通用名称)"
+  },
+  {
+   "词": "SEC",
+   "出处": "记忆(美国证券监管机构通用名称)"
+  },
+  {
+   "词": "25/3 Mbps",
+   "出处": "记忆(美国宽带标准口径)"
+  },
+  {
+   "词": "PetMed Express(EDGAR 查询代码 PETS)",
+   "出处": "第 5 次检索结果(quiverquant / 1800petmeds 页面)"
+  },
+  {
+   "词": "IDEXX(打开 10-K)",
+   "出处": "第 10 次检索结果"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "content.naic.org(403)",
+  "petfoodindustry.com(403)",
+  "aaha.org(403)",
+  "atwork.avma.org(连接失败,改用 avma.org 同文)",
+  "production.jdsupra.com(连接失败;www.jdsupra.com 取回空页)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "食品与零食两个探针合用一次检索(第 8 次),以把总检索数控制在 12 次。检索词中的机构名 FDA、SEC 及 25/3 Mbps 标准口径来自记忆,已如实标注。"
+}

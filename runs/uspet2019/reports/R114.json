@@ -1,0 +1,92 @@
+{
+ "格子结果": {
+  "兽医检测与诊断|规模与采用": "满足:IDEXX 10-K 参考实验室收入7.47亿美元(+13.1%),全球口径;缺第二个独立来源(R114-008)",
+  "兽医检测与诊断|单位经济": "查无:未找到价格/客单价/毛利数字(换了诊断收入与送检费角度,未命中)",
+  "兽医检测与诊断|用户行为": "部分:只有IDEXX风险披露称宠主可能拒绝检测,无调查比例;2018年以前调查未检到(R114-009)",
+  "兽医检测与诊断|参照国对应": "部分:仅证明英国有参考实验室网络,无规模(R114-010)",
+  "宠物处方药与线上药房|主要玩家与格局": "部分:PetMed 具名规模与线上竞争加剧(一手);2018年线上占宠物药品15%为事后资料;无份额排名(R114-011/012/013)",
+  "宠物处方药与线上药房|参照国对应": "查无:英国相关检索结果均为2024年后CMA资料(事后),未采用;截止日前英国线上兽药资料未检到",
+  "兽医健康计划(订阅式预防保健)|规模与采用": "查无:无用户数或渗透率;只检到2019-11实践端调查(事后,未建卡)",
+  "兽医健康计划(订阅式预防保健)|单位经济": "查无:仅得2025年第三方价格列表,事后不采用",
+  "兽医健康计划(订阅式预防保健)|用户行为": "查无:2018年前宠主端调查未检到(Bayer就诊调查无年份,未打开)",
+  "宠物医疗保险|主要玩家与格局": "部分:Trupanion 52.1万只具名规模(一手),行业整合与新进入者无具名;无其他公司份额(R114-003/006/007)",
+  "宠物医疗保险|参照国对应": "部分:英国约430万只投保、保费约12亿英镑、增长停滞,仅搜索摘要(R114-014)"
+ },
+ "新方向": [
+  {
+   "方向": "保险行业整合与新进入者(宠物险公司被收购,新进入者增多),可追具名收购方与进入者",
+   "来源": "https://naphia.org/news/naphia-news/naphia-announces-pet-insurance-market-reaches-1-42b-in-north-america/",
+   "发布日期": "2019-06-11"
+  },
+  {
+   "方向": "线上药房价格竞争加剧压缩毛利(PetMed自述)",
+   "来源": "https://www.1800petmeds.com/who-we-are/press-releases/PR-05062019.html",
+   "发布日期": "2019-05-06"
+  }
+ ],
+ "检索词": [
+  "pet insurance North America market size 2018 NAPHIA state of the industry",
+  "veterinary wellness plans preventive care subscription pet owners survey 2018",
+  "online pet pharmacy veterinary prescriptions market share 2018 pet medications",
+  "UK pet insurance market 2018 gross written premium Association of British Insurers pets insured",
+  "veterinary diagnostics in-clinic reference laboratory revenue growth 2018 annual report companion animal",
+  "UK veterinary prescriptions online pharmacy CMA veterinary market 2018 pet owners",
+  "1-800-PetMeds 10-K fiscal 2019 net sales prescription pet medication competition online",
+  "Trupanion 2018 annual report 10-K total enrolled pets subscription revenue pet insurance competitors",
+  "Banfield Optimum Wellness Plans members preventive care pet health plans UK vet practices monthly membership",
+  "UK vets pet health plans monthly preventive membership practice owners survey 2017 percentage clients",
+  "pet owners declined veterinary diagnostic tests cost survey 2018 blood work recommended vets",
+  "UK online vet medicines retailers written prescription fee vets 2018 Competition and Markets Authority Royal College of Veterinary Surgeons"
+ ],
+ "具名词出处": [
+  {
+   "词": "NAPHIA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Willis Towers Watson",
+   "出处": "https://naphia.org/news/naphia-news/naphia-announces-pet-insurance-market-reaches-1-42b-in-north-america/(检索后读到)"
+  },
+  {
+   "词": "Association of British Insurers",
+   "出处": "记忆"
+  },
+  {
+   "词": "IDEXX",
+   "出处": "记忆(第5次检索词里未直接用,搜索结果返回)"
+  },
+  {
+   "词": "1-800-PetMeds",
+   "出处": "记忆"
+  },
+  {
+   "词": "Trupanion",
+   "出处": "记忆"
+  },
+  {
+   "词": "Banfield Optimum Wellness Plans",
+   "出处": "记忆"
+  },
+  {
+   "词": "CMA / Competition and Markets Authority",
+   "出处": "记忆"
+  },
+  {
+   "词": "Royal College of Veterinary Surgeons",
+   "出处": "记忆"
+  },
+  {
+   "词": "Bayer",
+   "出处": "记忆(未使用)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 8,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

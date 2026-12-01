@@ -1,0 +1,251 @@
+<title>推演证据库</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: analyst workbench — run picker and view tabs on top, the selected view fills the page,
+   evidence opens in a side drawer so the table you are reading stays in place. */
+:root{
+  --bg:#f5f6f8; --panel:#ffffff; --ink:#18212f; --muted:#5b6678; --line:#dde2ea; --soft:#eef1f5;
+  --accent:#2f5bd3; --accent-soft:#e3eafc;
+  --ok:#1f7a4d; --ok-bg:#dcf1e5; --warn:#a86207; --warn-bg:#fbecd2; --none:#8a93a3; --none-bg:#eceff3;
+  --bad:#b4372f; --bad-bg:#f8e1df; --low-bg:#f1eef6; --low:#6a5a8c;
+  --f-text:"Noto Sans SC","Noto Sans KR","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11161f; --panel:#18202c; --ink:#e6ebf3; --muted:#9aa5b6; --line:#2a3443; --soft:#1e2734;
+  --accent:#7d9cf5; --accent-soft:#22305a;
+  --ok:#6fd3a0; --ok-bg:#163a2a; --warn:#f0b866; --warn-bg:#3b2c14; --none:#7f8899; --none-bg:#232b37;
+  --bad:#f08a80; --bad-bg:#3d1f1d; --low-bg:#2a2538; --low:#b9a6e3; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161f; --panel:#18202c; --ink:#e6ebf3; --muted:#9aa5b6; --line:#2a3443; --soft:#1e2734;
+  --accent:#7d9cf5; --accent-soft:#22305a;
+  --ok:#6fd3a0; --ok-bg:#163a2a; --warn:#f0b866; --warn-bg:#3b2c14; --none:#7f8899; --none-bg:#232b37;
+  --bad:#f08a80; --bad-bg:#3d1f1d; --low-bg:#2a2538; --low:#b9a6e3; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-text);font-size:14px;line-height:1.55}
+.wrap{max-width:1280px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:22px;margin:0;font-weight:700;letter-spacing:.01em}
+h2{font-size:16px;margin:0 0 10px;font-weight:700;text-wrap:balance}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;margin-bottom:14px}
+.runs{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:inherit;cursor:pointer}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 12px;font-size:13px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#0f1420}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0f1420}}
+.chip:focus-visible,.tab:focus-visible,.cellbtn:focus-visible,.row:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.summary{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:10px;margin-bottom:14px}
+.q{margin:0;max-width:75ch}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
+.facts b{font-weight:500}
+.scoretbl{border-collapse:collapse;font-size:13px}
+.scoretbl th,.scoretbl td{padding:4px 12px 4px 0;text-align:left;white-space:nowrap}
+.scoretbl th{color:var(--muted);font-weight:500}
+.tabs{display:flex;flex-wrap:wrap;gap:2px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.tab{border:0;background:none;padding:8px 12px;border-bottom:2px solid transparent;color:var(--muted)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent);font-weight:500}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table.grid{border-collapse:separate;border-spacing:0;width:100%;font-size:13px}
+table.grid th,table.grid td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.grid thead th{position:sticky;top:0;background:var(--panel);color:var(--muted);font-weight:500;white-space:nowrap;z-index:1}
+table.grid th.cat{position:sticky;left:0;background:var(--panel);font-weight:500;min-width:180px;max-width:260px}
+table.grid tbody tr:hover td,table.grid tbody tr:hover th.cat{background:var(--soft)}
+.cellbtn{border:0;border-radius:6px;padding:3px 8px;min-width:58px;font-size:12px;display:inline-flex;gap:6px;align-items:center;justify-content:space-between;white-space:nowrap}
+.st-满足{background:var(--ok-bg);color:var(--ok)}
+.st-不足,.st-部分{background:var(--warn-bg);color:var(--warn)}
+.st-空{background:var(--none-bg);color:var(--none)}
+.st-低相关未补{background:var(--low-bg);color:var(--low)}
+.st-查无,.st-不可达{background:var(--bad-bg);color:var(--bad)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:12px}
+.legend span{padding:2px 8px;border-radius:6px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+input[type=search],select{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:6px 10px}
+input[type=search]{flex:1 1 240px;min-width:0}
+.list{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:start;text-align:left;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.row:hover{border-color:var(--accent)}
+.row .nm{font-weight:500;min-width:0}
+.row .meta{grid-column:2/4;font-size:12px;color:var(--muted)}
+.pill{font-size:12px;border-radius:999px;padding:1px 9px;white-space:nowrap}
+.o-成功,.o-部分成功{background:var(--ok-bg);color:var(--ok)}
+.o-失败{background:var(--bad-bg);color:var(--bad)}
+.o-先热后冷{background:var(--warn-bg);color:var(--warn)}
+.o-不确定{background:var(--none-bg);color:var(--none)}
+.sec{margin-top:18px}
+.plain{margin:0;padding-left:18px;display:grid;gap:4px;max-width:90ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:6px;min-width:0}
+.card .hd{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;color:var(--muted)}
+.card .fact{margin:0;overflow-wrap:anywhere}
+.card .src{font-size:12px;overflow-wrap:anywhere}
+.card .src a{color:var(--accent)}
+.tag{font-size:11px;border-radius:5px;padding:1px 6px;background:var(--soft);color:var(--muted)}
+.tag.primary{background:var(--accent-soft);color:var(--accent)}
+.tag.post{background:var(--bad-bg);color:var(--bad)}
+.cells{display:flex;flex-wrap:wrap;gap:4px}
+.cells .tag{cursor:pointer;border:0}
+.hit{font-size:16px;text-align:center}
+.h2{color:var(--ok)} .h1{color:var(--warn)} .h0{color:var(--none)}
+.more{justify-self:start}
+/* drawer */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(600px,100%);background:var(--bg);border-left:1px solid var(--line);
+  box-shadow:-8px 0 24px rgba(0,0,0,.12);z-index:20;display:flex;flex-direction:column;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-right:env(safe-area-inset-right,0px)}
+.drawer header{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+.drawer header h2{margin:0;font-size:15px;min-width:0;overflow-wrap:anywhere}
+.drawer .body{overflow:auto;padding:14px 16px;display:grid;gap:10px;align-content:start}
+.close{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:4px 10px;flex:none}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px}
+.kv dt{color:var(--muted)} .kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.empty{color:var(--muted);padding:20px 0}
+@media (max-width:640px){.row{grid-template-columns:1fr}.row .meta{grid-column:1}.drawer{width:100%}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <h1>推演证据库</h1>
+    <span class="muted">每次回测的证据卡、覆盖表、推演结论和打分,点格子或形态看依据</span>
+  </div>
+  <div class="runs" id="runs" role="group" aria-label="选择回测"></div>
+  <div id="main" class="sec"><p class="empty">正在读取…</p></div>
+</div>
+<aside class="drawer" id="drawer" hidden aria-modal="false" role="dialog" aria-labelledby="dtitle">
+  <header><h2 id="dtitle"></h2><button class="close" id="dclose" type="button">关闭</button></header>
+  <div class="body" id="dbody"></div>
+</aside>
+
+<script>
+const RUNS=[["uspet2019","回测七 美国宠物"],["korea2019b","回测六重跑 韩国"],["korea2019","回测六 韩国"],["vietnam2016","回测五 越南"],["brazil2016","回测四 巴西"],["indonesia2016","回测三 印尼"]];
+const FACES=["规模与采用","单位经济","主要玩家与格局","制度","用户行为","参照国对应"];
+const PRIMARY=new Set(["官方文件","官方统计","公司公告或财报"]);
+const VIEWS=[["cover","类别 × 面"],["chain","链条 × 层次"],["forms","推演结论"],["sealed","封存对照"],["cards","证据卡"]];
+const cache={}; let D=null, CM=null, view="cover", ver=null, cardsShown=80;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl=u=>/^https?:\/\//.test(u||"");
+
+function parseHash(){const h=(location.hash||"").slice(1);const m=h.match(/^([a-z0-9]+)(?:-([a-z]+))?$/);
+  return {run:m&&RUNS.some(r=>r[0]===m[1])?m[1]:RUNS[0][0], v:m&&m[2]&&VIEWS.some(x=>x[0]===m[2])?m[2]:"cover"};}
+function setHash(){const h=`#${D.run}-${view}`; if(location.hash!==h) history.replaceState(null,"",h);}
+
+async function load(run){
+  if(!cache[run]){const r=await fetch(`data/${run}.json`); if(!r.ok) throw new Error(r.status); cache[run]=await r.json();}
+  D=cache[run]; CM=new Map(D.cards.map(c=>[c.id,c]));
+  const vs=Object.keys(D.vers); ver=vs.find(v=>v.includes("反方后"))||vs[0]||null; cardsShown=80;
+}
+function renderRuns(){ $("#runs").innerHTML=RUNS.map(([r,l])=>`<button class="chip" type="button" data-run="${r}" aria-pressed="${D&&D.run===r}">${esc(l)}</button>`).join(""); }
+
+function scoreTable(){
+  const s=D.scores||{}; const ks=Object.keys(s); if(!ks.length) return "";
+  return `<div style="overflow-x:auto"><table class="scoretbl"><thead><tr><th>版本</th><th>主分</th><th>校准分</th><th>截止前有苗头的项命中</th></tr></thead><tbody>${
+    ks.map(k=>`<tr><td>${esc(k)}</td><td class="mono">${s[k].主分} / ${s[k].满分}</td><td class="mono">${s[k].校准分}</td><td class="mono">${esc(s[k].截止前有苗头的项命中)}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function renderMain(){
+  setHash(); renderRuns();
+  const nOk=D.cats.reduce((a,c)=>a+FACES.filter(f=>c.cells[f]&&c.cells[f].s==="满足").length,0);
+  const nCells=D.cats.reduce((a,c)=>a+Object.keys(c.cells).length,0);
+  const nPrim=D.cards.filter(c=>PRIMARY.has(c.k)&&!c.post).length, nPost=D.cards.filter(c=>c.post).length;
+  $("#main").innerHTML=`
+  <section class="summary" aria-label="这次回测">
+    <p class="q">${esc(D.q)}</p>
+    <div class="facts"><span>地区 <b>${esc(D.region)}</b></span><span>截止日 <b class="mono">${esc(D.cutoff)}</b></span><span>时间窗 <b class="mono">${esc(D.window)}</b></span>
+      <span>参照国 <b>${esc((D.refs||[]).join("、"))}</b></span><span>证据卡 <b class="mono">${D.cards.length}</b>(一手 ${nPrim},事后 ${nPost})</span>
+      <span>类别 × 面达标 <b class="mono">${nOk} / ${nCells}</b></span></div>
+    ${scoreTable()}
+  </section>
+  <div class="tabs" role="tablist">${VIEWS.map(([k,l])=>`<button class="tab" role="tab" type="button" data-view="${k}" aria-selected="${view===k}">${l}</button>`).join("")}</div>
+  <div id="view"></div>`;
+  renderView();
+}
+function renderView(){ setHash(); ({cover,chain,forms,sealed,cards})[view](); }
+
+function legend(){return `<div class="legend">${["满足","不足","空","低相关未补"].map(s=>`<span class="st-${s}">${s}</span>`).join("")}<span class="muted">数字是卡片数;点格子看卡</span></div>`;}
+function cover(){
+  $("#view").innerHTML=legend()+`<div class="scroll"><table class="grid"><thead><tr><th class="cat">类别(${D.cats.length})</th>${FACES.map(f=>`<th>${f}</th>`).join("")}</tr></thead><tbody>${
+    D.cats.map((c,i)=>`<tr><th class="cat" scope="row">${esc(c.name)}</th>${FACES.map(f=>{const x=c.cells[f]; if(!x) return "<td></td>";
+      return `<td><button class="cellbtn st-${esc(x.s)}" type="button" data-cell="${i}|${f}" title="${esc(x.s)} · 独立来源 ${x.src??0} · 一手 ${x.p??0} · 尝试 ${x.a??0}">${esc(x.s)}<span class="mono">${x.c.length}</span></button></td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function chain(){
+  $("#view").innerHTML=legend()+`<div class="scroll"><table class="grid"><thead><tr><th class="cat">链条 | 层次</th><th>整格</th><th>子项</th></tr></thead><tbody>${
+    D.chains.map((c,i)=>`<tr><th class="cat" scope="row">${esc(c.name)}</th><td><button class="cellbtn st-${esc(c.s)}" type="button" data-chain="${i}">${esc(c.s)}<span class="mono">${c.c.length}</span></button></td>
+      <td><div class="cells">${Object.entries(c.subs||{}).map(([k,v])=>`<button class="tag st-${esc(v)}" type="button" data-sub="${i}|${esc(k)}">${esc(k)} · ${esc(v)}</button>`).join("")}</div></td></tr>`).join("")}</tbody></table></div>`;
+}
+function oc(o){const k=["部分成功","先热后冷","成功","失败","不确定"].find(x=>String(o||"").startsWith(x))||"不确定";return `<span class="pill o-${k}">${esc(o||"—")}</span>`;}
+function forms(){
+  const vs=Object.keys(D.vers); if(!vs.length){$("#view").innerHTML='<p class="empty">这次回测没有保存推演结果。</p>';return;}
+  const V=D.vers[ver];
+  $("#view").innerHTML=`<div class="toolbar" role="group" aria-label="版本">${vs.map(v=>`<button class="chip" type="button" data-ver="${esc(v)}" aria-pressed="${v===ver}">${esc(v)}</button>`).join("")}</div>
+  ${V.core?`<p class="q" style="margin:0 0 12px"><b>核心判断</b> ${esc(V.core)}</p>`:""}
+  <h2>形态(${V.forms.length})</h2>
+  <div class="list">${V.forms.map((f,i)=>`<button class="row" type="button" data-form="${i}"><span class="mono muted">${esc(f.id)}</span><span class="nm">${esc(f.name)}</span>${oc(f.o)}
+    <span class="meta">起量 ${esc(f.y||"—")} · 可信度 ${esc(f.cf||"—")} · 依据卡 ${f.cards.length}${f.br?" · 分支 "+esc(f.br):""}${f.src?" · "+esc(f.src):""}</span></button>`).join("")}</div>
+  ${V.shock.length?`<div class="sec"><h2>冲击条件形态(${V.shock.length})</h2><ul class="plain">${V.shock.map(s=>`<li>${s.id?`<span class="mono muted">${esc(s.id)}</span> `:""}<b>${esc(s.shock)}</b> → ${esc(s.name)} ${s.o?oc(s.o):""}</li>`).join("")}</ul></div>`:""}
+  ${V.watch.length?`<div class="sec"><h2>观察名单(${V.watch.length})</h2><ul class="plain">${V.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}
+  ${V.possible.length?`<div class="sec"><h2>可能形态(${V.possible.length})</h2><ul class="plain">${V.possible.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`:""}`;
+}
+function sealed(){
+  if(!D.sealed.length){$("#view").innerHTML='<p class="empty">这次回测没有封存清单。</p>';return;}
+  const vs=Object.keys(D.hits); const mark=h=>h==null?"":`<span class="h${h}" title="${["无","部分","命中"][h]}">${["○","◐","●"][h]}</span>`;
+  $("#view").innerHTML=`<p class="muted" style="margin:0 0 10px">封存清单是事后写的标准答案,运行期间系统看不到。● 命中 ◐ 部分 ○ 无</p>
+  <div class="scroll"><table class="grid"><thead><tr><th>#</th><th class="cat">封存形态</th><th>起量</th><th>结局</th><th>截止前苗头</th>${vs.map(v=>`<th class="hit">${esc(v)}</th>`).join("")}</tr></thead><tbody>${
+    D.sealed.map(s=>`<tr><td class="mono">${s.id}</td><th class="cat" scope="row">${esc(s.form)}</th><td class="mono">${esc(s.year)}</td><td>${oc(s.end)}</td><td>${esc(s.sprout||"")}</td>${vs.map(v=>`<td class="hit">${mark(D.hits[v][String(s.id)])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function cardHTML(c){
+  const prim=PRIMARY.has(c.k)&&!c.post;
+  return `<article class="card"><div class="hd"><span class="mono">${esc(c.id)}</span><span class="tag${prim?" primary":""}">${esc(c.k||"未标")}</span>${c.post?'<span class="tag post">事后资料</span>':""}
+    <span>发生 <span class="mono">${esc(c.t)}</span> · 发布 <span class="mono">${esc(c.d)}</span></span>${c.cf?`<span>初评 ${esc(c.cf)}</span>`:""}</div>
+    <p class="fact">${esc(c.f)}</p>
+    <div class="src">${esc(c.n||"")} ${okUrl(c.u)?`<a href="${esc(c.u)}" target="_blank" rel="noopener noreferrer">${esc(c.u.length>70?c.u.slice(0,70)+"…":c.u)}</a>`:esc(c.u)}</div>
+    ${c.g.length||c.sub?`<div class="cells">${c.g.map(g=>`<span class="tag">${esc(g)}</span>`).join("")}${c.sub?`<span class="tag">${esc(c.sub)}</span>`:""}</div>`:""}
+    ${c.note?`<div class="muted" style="font-size:12px">备注:${esc(c.note)}</div>`:""}</article>`;
+}
+function cards(){
+  const kinds=[...new Set(D.cards.map(c=>c.k).filter(Boolean))];
+  const rounds=[...new Set(D.cards.map(c=>(c.id.match(/^[A-Z]+\d?/)||[""])[0]))].sort();
+  $("#view").innerHTML=`<div class="toolbar"><input type="search" id="q" placeholder="搜事实、来源、格子、卡片 id" aria-label="搜索证据卡">
+    <select id="fk" aria-label="来源类型"><option value="">全部来源类型</option>${kinds.map(k=>`<option>${esc(k)}</option>`).join("")}</select>
+    <select id="fr" aria-label="轮次"><option value="">全部轮次</option>${rounds.map(r=>`<option>${esc(r)}</option>`).join("")}</select>
+    <select id="fp" aria-label="事后资料"><option value="">含事后资料</option><option value="pre">只看截止前</option><option value="post">只看事后资料</option></select></div>
+    <p class="muted" id="cnt" style="margin:0 0 8px"></p><div class="list" id="clist"></div>`;
+  const run=()=>{const q=$("#q").value.trim().toLowerCase(),k=$("#fk").value,r=$("#fr").value,p=$("#fp").value;
+    const L=D.cards.filter(c=>(!k||c.k===k)&&(!r||c.id.startsWith(r))&&(!p||(p==="post")===c.post)&&(!q||(c.id+c.f+c.n+c.g.join(" ")+c.sub+c.note).toLowerCase().includes(q)));
+    $("#cnt").textContent=`${L.length} 张`;
+    $("#clist").innerHTML=L.slice(0,cardsShown).map(cardHTML).join("")+(L.length>cardsShown?`<button class="chip more" id="moreb" type="button">再显示 80 张</button>`:"");};
+  ["q","fk","fr","fp"].forEach(id=>$("#"+id).addEventListener("input",()=>{cardsShown=80;run();}));
+  $("#view").addEventListener("click",e=>{if(e.target.id==="moreb"){cardsShown+=80;run();}});
+  run();
+}
+function openDrawer(title,html){ $("#dtitle").textContent=title; $("#dbody").innerHTML=html; $("#drawer").hidden=false; $("#dbody").scrollTop=0; $("#dclose").focus(); }
+function cardsFor(ids){const L=ids.map(id=>CM.get(id)).filter(Boolean); const miss=ids.length-L.length;
+  return (L.length?L.map(cardHTML).join(""):'<p class="empty">这个格子没有卡片。</p>')+(miss?`<p class="muted">另有 ${miss} 张卡不在合并库里(如反方新增卡)。</p>`:"");}
+function cardsByKey(key){return D.cards.filter(c=>c.g.includes(key)).map(c=>c.id);}
+
+document.addEventListener("click",async e=>{
+  const b=e.target.closest("button"); if(!b) return;
+  if(b.dataset.run){ try{ await load(b.dataset.run);}catch(err){$("#main").innerHTML=`<p class="empty">读取失败:${esc(err.message)}</p>`;return;} $("#drawer").hidden=true; renderMain(); return;}
+  if(b.dataset.view){ $("#drawer").hidden=true; view=b.dataset.view; document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.view===view)); renderView(); return;}
+  if(b.dataset.ver){ $("#drawer").hidden=true; ver=b.dataset.ver; forms(); return;}
+  if(b.dataset.cell){ const [i,f]=b.dataset.cell.split("|"); const c=D.cats[+i], x=c.cells[f];
+    openDrawer(`${c.name} | ${f}`,`<dl class="kv"><dt>状态</dt><dd>${esc(x.s)}</dd><dt>独立来源</dt><dd class="mono">${x.src??0}</dd><dt>一手来源</dt><dd class="mono">${x.p??0}</dd><dt>尝试次数</dt><dd class="mono">${x.a??0}</dd>${x.chk?`<dt>内容检查</dt><dd>${esc(x.chk)}</dd>`:""}</dl>`+cardsFor(x.c)); return;}
+  if(b.dataset.chain){ const c=D.chains[+b.dataset.chain]; openDrawer(c.name,`<dl class="kv"><dt>状态</dt><dd>${esc(c.s)}</dd></dl>`+cardsFor(c.c)); return;}
+  if(b.dataset.sub){ const [i,s]=b.dataset.sub.split("|"); const c=D.chains[+i]; const key=`${c.name}|${s}`;
+    const ids=D.cards.filter(x=>x.g.includes(key)||(x.sub===s&&x.ch.some(ch=>c.name.startsWith(ch))&&c.name.endsWith(x.lv||"#"))).map(x=>x.id);
+    openDrawer(key,`<dl class="kv"><dt>状态</dt><dd>${esc(c.subs[s])}</dd></dl>`+cardsFor(ids)); return;}
+  if(b.dataset.form){ const f=D.vers[ver].forms[+b.dataset.form];
+    const cells=f.cells.map(k=>{const n=cardsByKey(k).length;return `<button class="tag" type="button" data-key="${esc(k)}">${esc(k)} · ${n}</button>`}).join("");
+    openDrawer(`${f.id} ${f.name}`,`<dl class="kv"><dt>成败</dt><dd>${oc(f.o)}</dd><dt>预计起量</dt><dd>${esc(f.y||"—")}</dd><dt>可信度</dt><dd>${esc(f.cf||"—")}</dd>${f.br?`<dt>分支</dt><dd>${esc(f.br)}</dd>`:""}
+      ${f.why?`<dt>假设</dt><dd>${esc(f.why)}</dd>`:""}${f.unc?`<dt>不确定性</dt><dd>${esc(f.unc)}</dd>`:""}</dl>
+      ${cells?`<div><h2 style="font-size:14px;margin:6px 0">依赖格子</h2><div class="cells">${cells}</div></div>`:""}
+      <h2 style="font-size:14px;margin:6px 0 0">依据卡片(${f.cards.length})</h2>`+cardsFor(f.cards)); return;}
+  if(b.dataset.key){ openDrawer(b.dataset.key,cardsFor(cardsByKey(b.dataset.key))); return;}
+});
+$("#dclose").addEventListener("click",()=>{$("#drawer").hidden=true;});
+document.addEventListener("keydown",e=>{if(e.key==="Escape") $("#drawer").hidden=true;});
+async function boot(){ const h=parseHash(); view=h.v; try{await load(h.run);}catch(err){$("#main").innerHTML=`<p class="empty">读取失败:${esc(err.message)}</p>`;renderRuns();return;} renderMain(); }
+window.addEventListener("hashchange",()=>{const h=parseHash(); if(!D||h.run!==D.run||h.v!==view) boot();});
+boot();
+</script>

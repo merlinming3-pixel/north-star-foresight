@@ -1,0 +1,145 @@
+{
+ "格子结果": {
+  "AI 视频生成从独立消费应用转向内置于大平台聊天机器人与专业工具(Kling、Runway)|规模与采用": {
+   "结果": "满足",
+   "说明": "Sora 独立应用关停、累计收入仅 140 万美元(媒体转 Sensor Tower);可灵二季度收入超 8.5 亿元、同比 +200%(快手公告);YouTube、Meta 把生成/剪辑功能内置进创作与广告工具(一手)。大平台聊天机器人内视频功能无使用量披露"
+  },
+  "推荐算法向类大模型'生成式召回'迁移,内容新鲜度提升(45%被推荐Reels发布不足一天)——AI推荐改变短视频供给节奏|规模与采用": {
+   "结果": "部分",
+   "说明": "Meta 三季度发言稿一手给出生成式召回覆盖面、45% 新鲜度、时长增幅;第二来源只有电话会摘要(同源转述),缺独立第三方测量"
+  },
+  "Instagram进军电视端长视频(争夺YouTube客厅广告收入)|规模与采用": {
+   "结果": "满足",
+   "说明": "Instagram for TV 已覆盖 Fire TV、Google TV、Samsung、Apple TV 并推长视频/分集/直播(媒体);YouTube 客厅贡献超三分之一广告收入、季度广告 112 亿美元(一手)。缺 Instagram 电视端用户与收入数字"
+  },
+  "综合短视频平台(YouTube Shorts、TikTok)自带微短剧栏目分流专门短剧应用;TikTok 与 Pine Drama 合作好莱坞工会微短剧|规模与采用": {
+   "结果": "满足",
+   "说明": "Forrester 调查:YouTube Shorts 是美国微短剧首要观看平台,超过专门应用;YouTube 推出 Shorts 分季分集(一手);SAG-AFTRA 竖屏协议一年批准数十部,Issa Rae 剧为 TikTok/PineDrama 创纪录。缺具体份额数字"
+  },
+  "AI 伴侣头部公司以'许可 + 挖人'方式被大公司收编(迪士尼 2,000 万美元非独家许可并接收 66/86 名员工),独立 AI 角色聊天公司退出路径|规模与采用": {
+   "结果": "部分",
+   "说明": "法院文件转述(PPC Land 两篇)确认迪士尼 2,000 万美元非独家许可、66/86 员工转入、1,200 万月活与月亏 800–900 万美元;未直接取得法院文件原件,第二家独立媒体原文 403"
+  },
+  "AI 生成的冒牌店铺与品牌冒充诈骗抑制社交电商信任与广告点击(品牌保护/打假服务需求)|规模与采用": {
+   "结果": "部分",
+   "说明": "BrandShield 厂商调查:31.6% 遭冒充后不再点击品牌广告;FTC 2025 年社交媒体诈骗损失 21 亿美元(转述)。均为转述,未打开 FTC 原文"
+  },
+  "FTC 拟议'压制 AI 系统准确性'政策声明:暗中引导 AI 输出可能构成欺骗,披露可免责——可能波及 AI 回答内的商业引导与对话广告|规模与采用": {
+   "结果": "满足",
+   "说明": "联邦公报原文(一手)+ 律所解读;但声明针对未披露的意识形态目标,未提及对话广告,'波及商业引导'无证据支持"
+  },
+  "搜索广告网络进入第三方 AI 聊天对话(Google AdSense 测试在第三方聊天机器人对话中投放广告,Character.AI 广告经程序化渠道)|规模与采用": {
+   "结果": "部分",
+   "说明": "Character.ai 法院声明转述:程序化广告 2026-08 达 250 万美元/月、占收入 47%;Google AdSense 进入第三方 AI 对话仅有 2025 年 Bloomberg 转述,缺 2026 年一手规模数据"
+  },
+  "Meta 与州总检察长和解中约 53 亿美元的或有付款挂钩 YouTube、TikTok 等同业是否实施同类青少年保护——治理标准可能外溢到全行业|规模与采用": {
+   "结果": "满足",
+   "说明": "Meta 10-Q 一手:多州协议最多 185.9 亿美元,其中约 53 亿美元挂钩 YouTube、TikTok 等同业跟进、未计提;业绩发言稿计提 99 亿美元"
+  },
+  "新墨西哥州法院判 Meta 250 亿美元民事罚款(2026-10-21),州级单案判赔规模超过多州和解|规模与采用": {
+   "结果": "满足",
+   "说明": "Meta 10-Q 一手 + TheDesk:2026-10-21 判罚 250 亿美元(逾 4,300 万次违法);注意此案源自剑桥分析隐私/内容审核陈述,非青少年案"
+  },
+  "亚马逊加入 YouTube 购物,美国创作者可在视频、Shorts、直播中标记亚马逊商品(联盟带货)|规模与采用": {
+   "结果": "满足",
+   "说明": "YouTube 官方博客 2026-08-27 + Alphabet 电话会:亚马逊加入 YouTube 购物联盟,130 万频道加入 YouTube 购物;缺 GMV"
+  },
+  "纽约州广告合成表演者披露法(2026 年 6 月生效)|规模与采用": {
+   "结果": "部分",
+   "说明": "两家律所原文一致:2025-12-11 签署、2026-06-09 生效、罚 1,000/5,000 美元;未打开州议会法案原文,无执法案例"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "Meta 生成式推荐扩展到广告召回(Meta Generative Recommender,Facebook Feed 转化 +2%)与合作广告(Partnership Ads)同比增 97%——创作者 × 广告主合作广告产品规模化",
+   "来源": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "YouTube Shorts 分季分集与按主题自定义信息流(custom feeds)——推荐由算法单向转为用户可指定主题",
+   "来源": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+   "发布日期": "2026-10-28"
+  },
+  {
+   "方向": "Google AI 模式变现低于传统搜索并拖累搜索增速,Google 扩大 AI 概览 / AI 模式内多轮对话广告——对话入口分流对搜索广告的量化影响",
+   "来源": "https://www.thewrap.com/industry-news/business/alphabet-earnings-q3-2026/",
+   "发布日期": "2026-10-28"
+  }
+ ],
+ "检索词": [
+  "Instagram TV app longform living room launch 2026",
+  "Pine Drama TikTok microdrama app 2026",
+  "New York synthetic performer advertising disclosure law effective June 2026",
+  "Kuaishou Kling AI revenue 2026 quarter results",
+  "Character.AI chapter 11 Disney license employees",
+  "New Mexico judge Meta $25 billion civil penalty October 2026",
+  "Amazon joins YouTube Shopping creators tag Amazon products",
+  "FTC proposed policy statement suppression of accuracy artificial intelligence systems",
+  "Google AdSense ads in AI chatbot conversations third-party",
+  "Gemini app Veo videos generated millions 2026",
+  "Meta third quarter 2026 earnings call Reels fresher content generative retrieval",
+  "AI-generated fake storefront brand impersonation scams social commerce report 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "Instagram TV app",
+   "出处": "https://www.thewrap.com/industry-news/business/alphabet-earnings-q3-2026/ (Instagram 进入客厅)"
+  },
+  {
+   "词": "Pine Drama / TikTok",
+   "出处": "任务单"
+  },
+  {
+   "词": "Kuaishou / Kling AI",
+   "出处": "任务单;https://www.thestar.com.my/tech/tech-news/2026/04/02/the-ai-video-apps-gaining-ground-after-openai-declaredsora-dead"
+  },
+  {
+   "词": "Character.AI / Disney",
+   "出处": "任务单"
+  },
+  {
+   "词": "New Mexico / $25 billion / Meta",
+   "出处": "任务单"
+  },
+  {
+   "词": "Amazon / YouTube Shopping",
+   "出处": "任务单"
+  },
+  {
+   "词": "FTC suppression of accuracy",
+   "出处": "任务单;https://www.govinfo.gov/content/pkg/FR-2026-07-07/html/2026-13628.htm"
+  },
+  {
+   "词": "Google AdSense",
+   "出处": "任务单"
+  },
+  {
+   "词": "Gemini / Veo",
+   "出处": "记忆(The Star 原文只写'Google 聊天机器人内置视频生成',未写 Gemini、Veo 名称)"
+  },
+  {
+   "词": "Meta third quarter 2026 / generative retrieval",
+   "出处": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf"
+  },
+  {
+   "词": "New York synthetic performer",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "tubefilter.com(403,网站拒绝程序访问)",
+  "channelinsider.com(403)",
+  "letsdatascience.com(403)",
+  "searchengineland.com(403)"
+ ],
+ "可用工具": [],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

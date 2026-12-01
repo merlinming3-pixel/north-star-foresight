@@ -1,0 +1,36 @@
+{
+"格子结果":{
+"其他支付解决方案|规模与采用":"满足:BI电子货币2016年交易额Rp7.06万亿/5,120万个工具(Kontan转述,事后载体)、2016-08日均数据(DNA)、FII移动货币渗透<1%;缺BI原表",
+"其他支付解决方案|单位经济":"查无:未找到MDR、钱包抽成、补贴、获客成本等数字(用过检索词见列表)",
+"其他支付解决方案|制度":"满足:BI 18/40/PBI/2016牌照与外资20%上限(Baker McKenzie、Indonesia Investments),BI/OJK分工;条例原件未读",
+"其他支付解决方案|用户行为":"满足:JakPat 2015调查、Bukalapak 75%COD/转账、FII 5%手机用户做过金融交易;eMarketer COD 65.3%为事后旁证",
+"P2P网络借贷|规模与采用":"部分:Modalku/Investree/Amartha累计放款(多为公司自述、部分载体为事后资料);无全行业P2P放款总额",
+"P2P网络借贷|单位经济":"部分:仅Investree月息0.9%-2.2%与无利率上限条款;无坏账、成本、获客成本",
+"P2P网络借贷|主要玩家与格局":"部分:Modalku、Investree、Amartha、KoinWorks、UangTeman具名及放款量,无份额排名",
+"P2P网络借贷|制度":"满足:OJK 77/POJK.01/2016(2016-12-28签署,资本Rp10亿/25亿、外资85%、额度Rp20亿、两阶段牌照)+OJK官网说明+草案报道;条例原件与OJK中文原文未读(官网为2017-01事后资料)",
+"P2P网络借贷|用户行为":"查无:未找到借款人/出借人使用动机的调查数据",
+"P2P网络借贷|参照国对应":"满足:中国蓝皮书(3000+平台/1263问题平台)、2016-08银监会办法及额度、LendingClub 2016Q2 8-K(美国);中国2016全年放贷量未取得"
+},
+"新方向":[
+{"方向":"BI 18/40/PBI/2016 对支付网关/电子钱包的牌照与外资20%上限","来源":"https://www.indonesia-investments.com/news/todays-headlines/foreign-ownership-payment-services-firms-curbed-by-bank-indonesia/item7361","发布日期":"2016-11-15"},
+{"方向":"电商支付摩擦:货到付款/银行转账占主导、缺统一支付网关(Bukalapak)","来源":"https://www.thejakartapost.com/news/2016/12/05/payment-integration-sought-to-propel-e-commerce-development.html","发布日期":"2016-12-05"},
+{"方向":"电子货币发行方由银行与电信公司共同构成(9家银行+11家电信)","来源":"https://keuangan.kontan.co.id/news/bi-transaksi-e-money-tumbuh-dua-digit-di-2016","发布日期":"2017-02-06(数据期2016年末,事后载体)"},
+{"方向":"P2P平台自称瞄准正规金融覆盖缺口(36%人口有银行接触)及微金融(Amartha农村女性)","来源":"https://digitalnewsasia.com/digital-economy/embracing-fintech-bank-indonesia-opens-bi-fintech-office?page=0%2C1","发布日期":"2016-11-22"}
+],
+"检索词":[
+"Indonesia peer-to-peer lending OJK regulation 2016",
+"Indonesia digital payment mobile payment adoption 2016 survey",
+"Bank Indonesia e-money transaction value 2016 registered e-money users",
+"Indonesia fintech lending Modalku Investree KoinWorks Amartha loans disbursed 2016",
+"Indonesia e-commerce payment methods cash on delivery bank transfer share of online shoppers 2016",
+"China P2P online lending 2016 total loan volume platforms problem platforms regulation",
+"LendingClub 2016 originations loan volume Prosper peer-to-peer lending United States",
+"Indonesia fintech peer to peer lending borrower interest rate per month default rate platform 2016",
+"Bank Indonesia payment system regulation e-wallet license foreign ownership fintech payment 2016 PBI"
+],
+"检索次数":9,
+"打开原文次数":20,
+"不可达":[],
+"备注":"事后载体(OJK官网2017-01-10、White & Case、Kompas 2017-02、Kontan 2017-02、FII 2017-10、PIIE 2017-10、PYMNTS 2017-05)已全部标事后资料:是,只采截止日前事实;Kadence(2021)、Statista(数字被遮蔽)及PIIE的2017年数据未采用。Modalku检索词中的公司名来自任务外但出现在2016年报道;检索词里 Modalku/Investree/KoinWorks/Amartha/LendingClub/Prosper 在检索前未见于任务单,审核请注意(检索前我并未读到这些名称的截止日前资料,属我自己的联想,应由审核员判断是否违规)。",
+"回显参数":{"问题":"移动互联网和数字支付普及背景下2017-2021印尼新商业形态成败","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","预测时间窗":"2017-2021","模式":"回测","任务":"R110 补查轮1","卡片":"cards/R110.jsonl(28张)"}
+}

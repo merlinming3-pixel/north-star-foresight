@@ -1,0 +1,62 @@
+{
+ "格子结果": {
+  "C|宏观|人口结构": "部分:有 2016 人口 2.58 亿(BPS 推算转述)与网民 1.327 亿,缺年龄结构具体占比与 BPS 原件",
+  "C|宏观|城乡": "部分:仅世界银行城镇化增速与 2025 预测 68%,无 2016 当期城乡占比及城乡网络/支付差异",
+  "C|宏观|收入": "部分:有 Findex 账户率 36%、最穷 40% 为 22%(官方)及司机收入分布;人均 GDP 与中产预测均为事后资料",
+  "C|中观|各人群在特定场景的使用与付费习惯": "满足:APJII 付款方式与品类、Tokopedia 便利店付款;均为转述,APJII 原报告未取得",
+  "C|微观|典型用户的时间与预算分配": "部分:手机日均 136 分钟(Google 转述)、司机工时分布;预算分配仅有事后资料",
+  "C|微观|进入动机": "部分:仅有网约摩的司机的入行动机(205 人样本);消费者侧动机查无",
+  "D|宏观|民族主义与本土替代": "部分:有外资上限、外资/本土玩家进退、千家创业运动;无明说的民族主义表述或民调",
+  "D|宏观|对数字、隐私和外资的态度": "部分:外资上限有;隐私态度查无(仅学术论文列表)",
+  "D|宏观|消费观念": "部分:Manulife 调查与储蓄倾向,均为事后发布",
+  "D|中观|行业声誉与信任": "部分:APJII 69.4% 认为网上交易安全;Go-Jek 司机团体投诉;缺纠纷/诈骗数据"
+ },
+ "不可达": [
+  "https://www.bps.go.id/en/publication/2016/12/29/9d7ac6dba1fbf8bbb00792b8/statistik-kesejahteraan-rakyat-2016.html(fetch 报 client_error)"
+ ],
+ "新方向": [
+  {
+   "方向": "便利店(Indomaret/Alfamart)作为线上订单的线下付款节点",
+   "来源": "https://www.thejakartapost.com/news/2016/11/18/online-shopping-now-habit-indonesians",
+   "发布日期": "2016-11-18"
+  },
+  {
+   "方向": "网约摩的司机劳资与合作协议规则",
+   "来源": "https://www.thejakartapost.com/news/2016/10/28/go-jek-drivers-calls-on-govt-to-create-fair-regulations.html",
+   "发布日期": "2016-10-28"
+  },
+  {
+   "方向": "社交媒体上的购物(social commerce)",
+   "来源": "https://www.thejakartapost.com/news/2017/02/14/fintech-talk-how-fintech-shapes-millennials-financial-behavior.html",
+   "发布日期": "2017-02-14(事后资料,仅作线索)"
+  }
+ ],
+ "检索词": [
+  "Indonesia population 2016 BPS age structure urban rural share",
+  "APJII 2016 survey internet users Indonesia 132.7 million penetration behaviour",
+  "Indonesia GDP per capita 2016 middle class income World Bank",
+  "Indonesia consumers mobile online shopping payment habits survey 2016 cash on delivery",
+  "Indonesia e-commerce roadmap foreign investment negative investment list 2016 Presidential Regulation",
+  "Indonesia consumer trust online shopping fraud concerns 2016 survey privacy data protection",
+  "Indonesia urban population 53 percent 2016 urbanization rural unbanked smartphone ownership",
+  "Indonesia millennials consumer spending habits 2016 Nielsen savings credit card attitudes",
+  "Gerakan Nasional 1000 Startup Digital Kominfo 2016 Ministry of Communications local startups",
+  "Global Findex Indonesia account ownership 36 percent 2014 World Bank",
+  "Go-Jek ojek drivers earnings motorcycle taxi users reasons Jakarta 2016",
+  "Indonesia 2010-2035 population projection BPS 2016 population 258 million working age demographic bonus"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 13,
+ "回显参数": {
+  "任务": "R117",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ },
+ "备注": "检索词中含 53 percent、132.7 million、36 percent、258 million 等数字,系来自搜索结果摘要或上一检索结果(截止日前资料)的回填;第 7 条'53 percent'与第 2 条'132.7 million'此时尚未读到来源,属检索词来源瑕疵,请审核员留意。"
+}

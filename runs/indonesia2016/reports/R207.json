@@ -1,0 +1,79 @@
+{
+ "格子结果": {
+  "P2P网络借贷|规模与采用": {
+   "结果": "满足",
+   "说明": "OJK新闻稿(一手,事后资料)给出P2P初创51→135家;Kontan、Selular给Investree/UangTeman放款额;Amartha年报给2016出借人数。"
+  },
+  "P2P网络借贷|单位经济": {
+   "结果": "部分",
+   "说明": "Kontan、CNN、Jakarta Post给出日费率0.7%、借贷利率15–20%、回报12–18%/17.4%、客单价与期限,均为媒体转述,无一手来源。"
+  },
+  "P2P网络借贷|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "Kontan同文给出Investree(Rp439亿)与UangTeman(Rp250亿)的2016年相对规模,但无市场份额或排名,也无一手来源。"
+  },
+  "P2P网络借贷|制度": {
+   "结果": "满足",
+   "说明": "取得POJK 77/2016原文(BPK JDIH)与OJK新闻稿,补齐资本、外资、时限、托管、数据本地化、利率、处罚条款编号。"
+  },
+  "P2P网络借贷|用户行为": {
+   "结果": "部分",
+   "说明": "有UangTeman复借率50%、Investree活跃出借人570/1000、Amartha借款人收入画像(公司报告)、DailySocial金融科技认知度28.34%;缺少'为什么用/不用'的专门调查。"
+  },
+  "众筹|规模与采用": {
+   "结果": "部分",
+   "说明": "Selular、IndoTelko、detik三个媒体源给出Kitabisa累计Rp300–360亿、2,000–2,200项目、800%增长;无一手来源,无行业总量。"
+  },
+  "众筹|单位经济": {
+   "结果": "部分",
+   "说明": "仅Selular一源给出Kitabisa抽成5%;其他检索未找到第二来源。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "消费型线上短期现金贷(日费率0.7%、10–30天)由资产负债表放贷转向P2P模式",
+   "来源": "https://keuangan.kontan.co.id/news/pembiayaan-fintech-diyakini-tumbuh-pesat-di-2017",
+   "发布日期": "2016-12-20"
+  },
+  {
+   "方向": "P2P平台与银行合作(银行托管/转介银行拒贷客户)及经雇主的员工贷款",
+   "来源": "https://www.cnnindonesia.com/ekonomi/20161023214552-78-167367/mengenal-bisnis-pinjam-meminjam-berbasis-daring",
+   "发布日期": "2016-10-24"
+  }
+ ],
+ "检索词": [
+  "POJK 77/POJK.01/2016 Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi pdf",
+  "crowdfunding Indonesia 2016 platform donasi online jumlah donatur",
+  "Investree 2016 total pinjaman tersalurkan tingkat bunga NPL siaran pers",
+  "Amartha 2016 mitra perempuan pembiayaan Rp miliar peer to peer lending laporan",
+  "survei peminjam pinjaman online fintech Indonesia 2016 alasan meminjam",
+  "Kitabisa 2016 total donasi kampanye donatur biaya 5 persen",
+  "Modalku 2016 penyaluran pinjaman UKM Rp miliar bunga",
+  "situs crowdfunding Indonesia 2016 potongan biaya platform persen kampanye urunan"
+ ],
+ "检索词来源说明": "POJK编号来自已有卡R110-006/008;Investree、Amartha、Modalku来自已有卡R110-004/010;Kitabisa及'5 persen'来自本轮第2次检索结果中的Selular 2016-09-16原文。",
+ "检索次数": 8,
+ "打开原文次数": 17,
+ "不可达": [
+  "tirto.id(membantu-sesama-lewat-situs-urunan-dana)",
+  "e27.co(Kitabisa 2016-10-07)",
+  "finansial.bisnis.com(Bank Sinarmas–Modalku 2016-09-19)"
+ ],
+ "未采用": [
+  "OJK–ADB 2017年7月研讨会Investree幻灯片(ojk.go.id):数字均为2017年,超出截止日",
+  "Crowdfund Insider与DailySocial众筹文章:无日期或无数字"
+ ],
+ "回显参数": {
+  "任务": "R207",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片": "cards/R207.jsonl",
+  "卡数": 22
+ }
+}

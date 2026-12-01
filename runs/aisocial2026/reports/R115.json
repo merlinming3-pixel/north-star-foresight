@@ -1,0 +1,132 @@
+{
+ "格子结果": {
+  "订阅、会员与直接面向粉丝平台(含付费社群、知识付费)|规模与采用": {
+   "结果": "满足",
+   "说明": "Substack 500万付费订阅(官网,一手)、Patreon 2025播客6.29亿美元/25M+付费会员关系(二手摘要);无最新全平台付费会员数"
+  },
+  "订阅、会员与直接面向粉丝平台(含付费社群、知识付费)|单位经济": {
+   "结果": "部分",
+   "说明": "Substack 10%抽成、Patreon分档5/8/12%(第三方,官方页未开),Beehiiv月费中位10美元、转化0.62%;无获客成本/利润率"
+  },
+  "订阅、会员与直接面向粉丝平台(含付费社群、知识付费)|用户行为": {
+   "结果": "部分",
+   "说明": "Beehiiv转化与流失、Substack AI调查(公司自调)、美国新闻付费16%(路透);缺付费社群与知识付费用户调查"
+  },
+  "订阅、会员与直接面向粉丝平台(含付费社群、知识付费)|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "Substack、Patreon、Beehiiv有规模数字,无份额或排名;Ghost、Kit等及付费社群未查到"
+  },
+  "订阅、会员与直接面向粉丝平台(含付费社群、知识付费)|制度": {
+   "结果": "部分",
+   "说明": "FTC一键取消规则被撤销、ANPRM、ROSCA,加州/纽约州/纽约市规则;均为律所通报,未核对Federal Register原件"
+  },
+  "订阅、会员与直接面向粉丝平台(含付费社群、知识付费)|参照国对应": {
+   "结果": "部分",
+   "说明": "艾媒中国知识付费预测(低可信);得到/小报童/知识星球平台数据查无"
+  },
+  "新闻通讯与付费订阅写作|规模与采用": {
+   "结果": "满足",
+   "说明": "Substack 500万付费订阅、增长放缓迹象、Beehiiv 2025付费订阅收入1900万美元(自述);无美国通讯付费读者总数"
+  },
+  "新闻通讯与付费订阅写作|单位经济": {
+   "结果": "满足",
+   "说明": "10%抽成与Beehiiv 0%抽成并存、价格中位10美元、品类均价、转化与流失;Substack ARR 4500万美元(二手)"
+  },
+  "新闻通讯与付费订阅写作|用户行为": {
+   "结果": "满足",
+   "说明": "转化率、流失与存续期、AI类通讯高流失、路透美国新闻付费16%、Substack AI调查"
+  },
+  "新闻通讯与付费订阅写作|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "Substack(500万、C轮估值11亿美元)与Beehiiv规模有,无份额/排名数据"
+  },
+  "新闻通讯与付费订阅写作|制度": {
+   "结果": "部分",
+   "说明": "同订阅类:FTC撤销与重启、州市规则;未查到AI生成内容标识对通讯的专门规定"
+  },
+  "新闻通讯与付费订阅写作|参照国对应": {
+   "结果": "查无",
+   "说明": "中国付费通讯同类形态未查到(搜索预算用尽,只做了一次中文检索:'知识付费 用户规模 2026 付费用户 得到 小报童 知识星球')"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "平台间抽成差异化(Substack 10% vs Beehiiv 0%+月费)与创作者平台迁移/定价战",
+   "来源": "https://pressgazette.co.uk/newsletters/newsletters-2026-prices-retention-churn/ 及搜索摘要",
+   "发布日期": "2026-06-22"
+  },
+  {
+   "方向": "AI 主题付费通讯高流失(月流失13.33%),免费 AI 内容侵蚀付费层",
+   "来源": "https://pressgazette.co.uk/newsletters/newsletters-2026-prices-retention-churn/",
+   "发布日期": "2026-06-22"
+  }
+ ],
+ "检索词": [
+  "Substack paid subscriptions number 2026",
+  "Patreon creators earnings fans paying members 2026",
+  "creator subscription platform fee take rate newsletter 10% paid subscribers 2026",
+  "Patreon 2025 year in review creators earned $2 billion paid memberships update",
+  "Substack 2025 funding round $1.1 billion valuation paid subscriptions writers earned",
+  "AI chatbots newsletter writers paid subscribers generative AI impact creator subscription survey 2026",
+  "知识付费 用户规模 2026 付费用户 得到 小报童 知识星球",
+  "FTC click-to-cancel rule subscriptions 2026 negative option rule status; state automatic renewal laws",
+  "Reuters Institute Digital News Report 2026 United States pay for online news percent",
+  "Patreon Substack Beehiiv Ghost creator platforms 2026 paid subscriptions market share Beehiiv paid subscriptions milestone"
+ ],
+ "具名词出处": [
+  {
+   "词": "Substack",
+   "出处": "记忆"
+  },
+  {
+   "词": "Patreon",
+   "出处": "记忆"
+  },
+  {
+   "词": "Beehiiv",
+   "出处": "记忆"
+  },
+  {
+   "词": "Ghost",
+   "出处": "记忆"
+  },
+  {
+   "词": "Stripe",
+   "出处": "记忆"
+  },
+  {
+   "词": "FTC / click-to-cancel",
+   "出处": "记忆"
+  },
+  {
+   "词": "Reuters Institute Digital News Report",
+   "出处": "记忆"
+  },
+  {
+   "词": "得到",
+   "出处": "记忆"
+  },
+  {
+   "词": "小报童",
+   "出处": "记忆"
+  },
+  {
+   "词": "知识星球",
+   "出处": "记忆"
+  },
+  {
+   "词": "1.1 billion / 2025 / 5 million 等数字",
+   "出处": "R115-001、搜索结果摘要"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 8,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ },
+ "备注": "第11次检索因共享搜索预算用尽未能执行(拟查中文付费社群/爱发电);Patreon、Axios、Tubefilter、Jones Day、Beehiiv博客均拒绝程序访问,未绕过。"
+}

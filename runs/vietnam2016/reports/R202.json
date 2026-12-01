@@ -1,0 +1,89 @@
+{
+ "格子结果": {
+  "传统湿货市场与夫妻店|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 Kantar 2016 传统通路近 80%(媒体转述)和工贸部 8660 个市场(仅摘要,原文拒绝访问);仍无可打开的一手原文。"
+  },
+  "传统湿货市场与夫妻店|单位经济": {
+   "结果": "查无",
+   "说明": "未找到湿货市场/夫妻店价格、毛利、客单价数字;检索词:Kantar Worldpanel Vietnam 2016 wet market grocery shopping trips spend per trip traditional trade;Nielsen Vietnam 2016 traditional trade grocery stores number shoppers trips per month wet market decline。Kantar 官网不可达。"
+  },
+  "传统湿货市场与夫妻店|用户行为": {
+   "结果": "部分",
+   "说明": "新增 Kantar 专家关于店主关系、摩托车出行的观点;无一手调查原文。"
+  },
+  "商贸中心/购物中心|规模与采用": {
+   "结果": "满足",
+   "说明": "Vingroup 董事会报告与财务报告(一手):2016 年 Vincom 32 座、100 万平方米、多座开在省级城市;另有工贸部 2020 目标与已有卡。"
+  },
+  "商贸中心/购物中心|单位经济": {
+   "结果": "满足",
+   "说明": "AEON MALL 季报(一手)东盟分部收入与亏损、三座转盈;加已有 Savills 租金卡 R102-006。"
+  },
+  "商贸中心/购物中心|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "Vingroup、AEON MALL 一手公告给出门店数与新店构成。"
+  },
+  "商贸中心/购物中心|用户行为": {
+   "结果": "部分",
+   "说明": "本轮未找到购物中心客流/消费调查;仅有已有卡 R102-018。"
+  },
+  "现购自运批发|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 19 店、100 万专业客户、3300 员工及 6.55 亿欧元估值(媒体转述 Metro 公告);公告原件转载站拒绝访问。"
+  },
+  "自营电商网站|规模与采用": {
+   "结果": "部分",
+   "说明": "VECITA 报告(部委网站转载转述)网站营收 11.6 万亿越盾;Thế Giới Di Động 一季度在线 6800 亿越盾占 7%;无一手原文。"
+  },
+  "自营电商网站|单位经济": {
+   "结果": "部分",
+   "说明": "人均年网购 160 美元、主流价格 10–50 万越盾、Tiki 按季亏损与仓储成本、仓库/广告/补贴成本;均为媒体转述。"
+  },
+  "自营电商网站|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "VECITA 营收前十网站名单、Euromonitor 称 Thế Giới Di Động 份额 10% 居首;均为转述。"
+  },
+  "自营电商网站|用户行为": {
+   "结果": "部分",
+   "说明": "VECITA 2015 调查:91% 现金付款、服装鞋类化妆品 64%;转述。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "线下电器/手机连锁的自营网站是自营电商主力(营收前十多为线下连锁网站,Thế Giới Di Động 在线销售占 7%、被称最大网上零售商)——全渠道(线下连锁+自营网站)可作单独候选形态",
+   "来源": "https://english.mic.gov.vn/e-commerce-sales-surge-37-to-4-billion-in-2015-197131508.htm",
+   "发布日期": "2016-04-21"
+  },
+  {
+   "方向": "购物中心向省级城市扩张(Vincom Plaza 在边和、太平、邦美蜀等地开业)",
+   "来源": "https://ircdn.vingroup.net/storage/uploads/0_Tai lieu phuc vu co dong _ VIC/2017/Tieng Anh/07 2017 04 26 VIC-Financial reports-EN_3.pdf",
+   "发布日期": "2017-04-01(事后资料,证明 2016 年事实)"
+  }
+ ],
+ "检索词": [
+  "General Statistics Office Vietnam number of markets supermarkets trade centres 2015 statistical yearbook",
+  "nso.gov.vn \"Số chợ\" \"siêu thị\" \"trung tâm thương mại\" 2015 niên giám thống kê thương mại",
+  "Vingroup 2016 annual report Vincom shopping centers gross floor area leasing revenue",
+  "Vietnam E-commerce Report 2015 VECITA Ministry of Industry and Trade pdf website survey enterprises",
+  "thegioididong.com online sales share of revenue 2016 Mobile World Investment",
+  "mwg.vn investor relations business results 2016 online sales thegioididong dienmayxanh",
+  "Kantar Worldpanel Vietnam 2016 wet market grocery shopping trips spend per trip traditional trade",
+  "METRO GROUP press release sale Metro Cash & Carry Vietnam TCC 655 million euros 19 wholesale stores",
+  "AEON MALL fiscal 2016 Vietnam operating revenue malls Tan Phu Celadon Binh Duong Long Bien results",
+  "CBRE Vietnam Q3 2016 retail market shopping centre vacancy asking rent Ho Chi Minh City Hanoi new supply",
+  "Nielsen Vietnam 2016 traditional trade grocery stores number shoppers trips per month wet market decline",
+  "Tiki.vn revenue loss 2015 2016 VNG stake e-commerce Vietnam financial"
+ ],
+ "检索词备注": "Vingroup、Vincom、Metro、TCC、6.55 亿欧元、19 家、Tiki、VNG、Kantar、Nielsen、AEON(Aeon)、CBRE 均见于已有卡片(截止日前资料);thegioididong、dienmayxanh 来自本轮读到的 2016-04 VECITA 报告转载(网站名单);'Tan Phu Celadon、Binh Duong、Long Bien'商场名为自拟(来自记忆,未在已读资料中出现),标记供复盘;'Q3 2016'为时间限定。",
+ "检索次数": 12,
+ "打开原文次数": 28,
+ "打开原文备注": "28 次尝试,成功 14 次;不可达:ceicdata.com(403)、trungtamwto.vn(403)、moit.gov.vn(403)、vov.vn(403)、vccinews.com(403)、hanoitimes.vn(401)、ckan.ali-sea.org(403)、adelaide.edu.au(403)、kantarworldpanel.com / market.worldpanelbynumerator.com(连接被重置)、mic.gov.vn print 页(连接失败)、mwg.vn 券商报告 PDF(404)。nso.gov.vn 页面可打开但只有表名、无数据。",
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

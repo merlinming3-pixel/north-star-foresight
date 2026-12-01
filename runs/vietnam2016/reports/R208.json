@@ -1,0 +1,105 @@
+{
+ "格子结果": [
+  {
+   "格子": "本土平价连锁咖啡(The Coffee House等)以现代空间加折扣挑战外资连锁|规模与采用",
+   "结果": "部分",
+   "说明": "两份独立媒体(VietNamNet/VIR、Inside Retail)给出Highlands 130家、The Coffee House 30家、Highlands占连锁销售38%等;无公司一手来源。"
+  },
+  {
+   "格子": "外资连锁撤出CBD高租金点位、下沉到低租区|规模与采用",
+   "结果": "部分",
+   "说明": "Coffee Bean & Tea Leaf计划迁出CBD(VietNamNet/VIR)与早年因租金关大店(Inside Retail)两源;只有计划表态、无迁店数量,无一手来源。"
+  },
+  {
+   "格子": "外资咖啡/甜品连锁在越南退出而本土连锁扩张|规模与采用",
+   "结果": "部分",
+   "说明": "NYDC 2016年7月全部关店、Gloria Jean's 6→3家、Burger King 16家等,两独立媒体;无一手来源。"
+  },
+  {
+   "格子": "电子钱包的牌照与备付规则(第80/2016号令)|规模与采用",
+   "结果": "满足",
+   "说明": "第80/2016号令原文(1:1备付、发牌主体)+媒体报道16家非银行持牌;注册资本门槛未在可见条文中找到。"
+  },
+  {
+   "格子": "Bach Hoa Xanh迷你生鲜超市与vuivui.com线上超市(MWG 2017年投入重点)|规模与采用",
+   "结果": "部分",
+   "说明": "仅有MWG高层在投资者会上的表态(经bizhub转载两篇,同源);未找到MWG公告原件,Bach Hoa Xanh门店数无可靠截止日前数字。"
+  },
+  {
+   "格子": "外资大卖场与购物中心综合体(E-Mart、Aeon Mall)及Big C/Metro易手|规模与采用",
+   "结果": "满足",
+   "说明": "Casino新闻稿(一手)+VietNamNet、Inside Retail报道Emart、Aeon开店与Metro易手。"
+  },
+  {
+   "格子": "闪购网站Topmot.vn(Gilt式闪购)|规模与采用",
+   "结果": "部分",
+   "说明": "只有Vietstock(转载VIR)一源;e27和Viet Nam News两个独立来源拒绝程序访问。"
+  },
+  {
+   "格子": "货到付款占网购95%(支付与信任瓶颈)|规模与采用",
+   "结果": "部分",
+   "说明": "95% COD仅VietNamNet一源;科技部网转载报道给出17%电商网站支持电子支付、电子支付占电商5%;无一手统计。"
+  },
+  {
+   "格子": "外资收购Big C/Metro与本土零售商退出|规模与采用",
+   "结果": "满足",
+   "说明": "Casino新闻稿(一手)+Inside Retail(Metro)+VietNamNet 2017-01-05(事后资料,本土零售商退出名单)。"
+  },
+  {
+   "格子": "2016–2020非现金支付方案(POS普及、商超强制受理刷卡、农村手机支付)|规模与采用",
+   "结果": "部分",
+   "说明": "第2545号决定全文(一手)给出全部量化目标;第二个独立来源只有基线数据(科技部网转载报道),未找到对该决定的独立报道。"
+  },
+  {
+   "格子": "大卖场对供应商高折扣与本土供应商挤出(泰资控制渠道)|规模与采用",
+   "结果": "部分",
+   "说明": "两篇bizhub报道(经Vietstock转载)给出Big C折扣17–20%、Metro越南商品份额降至1–2%;同一转载源且数字来自供应商一方,无一手来源。"
+  },
+  {
+   "格子": "本土集团(Vingroup)以电商Adayroi与家电连锁并行的零售生态|规模与采用",
+   "结果": "部分",
+   "说明": "Vingroup门店规模与2015年四季度零售收入(媒体引财报)、Adayroi上线时间,来源有bizhub和VIR;未打开Vingroup财报原件。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "外资便利店连锁(Circle K、Shop & Go、FamilyMart、Ministop)各数百家门店",
+   "来源": "https://vietnamnet.vn/en/vietnams-retail-sales-leap-to-us118-billion-E170681.html",
+   "发布日期": "2017-01-05(事后资料,描述2016年情况)"
+  },
+  {
+   "方向": "Aeon参股本土超市链(Citimart 49%、Fivimart 30%)",
+   "来源": "https://insideretail.asia/2016/06/21/aeon-vietnam-opening-second-hcmc-mall/",
+   "发布日期": "2016-06-21"
+  }
+ ],
+ "检索词": [
+  "Casino Group Big C Vietnam sale Central Group press release 2016",
+  "Bach Hoa Xanh Mobile World 2016 stores annual report",
+  "Vietnam e-commerce report 2015 VECITA cash on delivery percentage",
+  "Vingroup 2015 annual report Vinmart Adayroi VinPro retail",
+  "Aeon Mall Vietnam opening 2016 press release Binh Tan",
+  "Metro Cash & Carry Vietnam sale TCC BJC completion 2016 announcement",
+  "16 companies enter e-payment service market Vietnam State Bank licence e-wallet",
+  "Topmot flash sales Vietnam 2016",
+  "The Coffee House Highlands Phuc Long local cafe chains Vietnam 2016 outlets Starbucks",
+  "METRO GROUP press release completes sale METRO Cash & Carry Vietnam TCC January 2016",
+  "mwg.vn investor relations 2016 monthly business results Bach Hoa Xanh stores",
+  "foreign coffee chains Vietnam close outlets high rent 2016 local chains expand"
+ ],
+ "检索词备注": "VECITA、Metro/TCC/BJC、Topmot、Phuc Long、Highlands、Starbucks、Aeon、Binh Tan、Adayroi、VinPro、'16 companies'等均来自任务单或已读截止日前资料(Big C/Vingroup/电商/永旺报道、科技部网相关新闻标题)。",
+ "检索次数": 12,
+ "打开原文次数": 23,
+ "不可达": [
+  "vietnamnews.vn(两篇:COD信任报道、Topmot周年促销)",
+  "vccinews.com(Metro/TCC新闻稿转载)",
+  "e27.co(Topmot上线报道)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

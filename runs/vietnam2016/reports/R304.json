@@ -1,0 +1,68 @@
+{
+ "格子结果": {
+  "D意识形态与观念|宏观|国家叙事": {
+   "结果": "满足",
+   "说明": "两份一手官方文件(第35/NQ-CP号决议全文、总理2016-07对国会报告全文):'建构型政府、以私营企业与创业为中心、本国企业在现代零售中份额有限'"
+  },
+  "D意识形态与观念|微观|家庭与社群观念": {
+   "结果": "部分",
+   "说明": "尼尔森(媒体转述)显示储蓄优先76%、健康为首要担忧;统计总局普查(一手、事后发布)显示农村户均人口下降、集市仍是交易中心;缺直接测量家庭/社群观念的一手调查"
+  },
+  "外部冲击|宏观|疫病": {
+   "结果": "部分",
+   "说明": "卫生部460号决定(一手)确认寨卡防控与风险;登革热约11万例、寨卡152例只来自搜索摘要,原文未能打开,各口径冲突"
+  },
+  "外部冲击|宏观|天气与农业": {
+   "结果": "满足",
+   "说明": "总理报告(一手):上半年农业-0.18%、冬春稻减产134万吨;农业部长总结损失39.7万亿越盾;湄公河咸水入侵损失4.7万亿越盾、农户收入减半"
+  },
+  "外部冲击|微观|冲击对头部公司与人群的直接影响": {
+   "结果": "满足",
+   "说明": "总理报告(一手)确认台塑河静项目造成海洋环境事故、中部4省旅游服务受损;路透/Tuoi Tre:中部禁售非活体水产、海鲜市场冷清;年末政府例会确认受冲击人群生活困难"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "海洋环境事故引发的水产食品安全信任危机:中部海鲜市场冷清,可能推动对可追溯/有来源保证的水产渠道需求",
+   "来源": "https://news.tuoitre.vn/vietnam-grappling-with-mass-fish-deaths-clamps-down-on-seafood-sales-1031678.htm",
+   "发布日期": "2016-04-28"
+  }
+ ],
+ "检索词": [
+  "Vietnam 2016 drought saltwater intrusion Mekong Delta rice losses",
+  "Vietnam 2016 mass fish deaths central coast seafood consumption impact",
+  "Vietnam Ministry of Health 2016 epidemic dengue cases outbreak",
+  "General Statistics Office Vietnam socio-economic situation 2016 agriculture drought salinity rice output decreased",
+  "gso.gov.vn \"socio-economic situation in 2016\" press release December 2016",
+  "\"tình hình kinh tế - xã hội năm 2016\" hạn hán xâm nhập mặn sản lượng lúa giảm thiên tai thiệt hại",
+  "Nghị quyết 35/NQ-CP 2016 hỗ trợ phát triển doanh nghiệp 1 triệu doanh nghiệp 2020 năm quốc gia khởi nghiệp",
+  "2016 survey Vietnamese households food safety concern family meals traditional markets supermarkets consumer attitudes",
+  "Bộ Y tế 2016 sốt xuất huyết số ca mắc tử vong cả nước Zika ca nhiễm đầu tiên Việt Nam",
+  "Điều tra biến động dân số 1/4/2016 quy mô hộ bình quân người/hộ Tổng cục Thống kê",
+  "Vietnam consumers 2016 survey family priorities health savings children education spending attitudes report"
+ ],
+ "检索词备注": "第7条中的'35/NQ-CP'和'1 triệu'来自已读到的总理报告(提及第35号决议)与前一条搜索摘要;'Zika'为疾病名;其余为通用说法",
+ "检索次数": 11,
+ "打开原文次数": 32,
+ "不可达": [
+  "vietnamnews.vn(403,两篇)",
+  "thuvienphapluat.vn(403)",
+  "adelaide.edu.au(403)",
+  "thediplomat.com(403)",
+  "temas.sld.cu(连接重置)",
+  "english.vtv.vn 登革热报道(404)",
+  "amp.vov.vn(连接失败)",
+  "vir.com.vn(410)",
+  "vnexpress.net 2016年卫生事件(404)",
+  "nso.gov.vn 2016年社会经济情况新闻稿等页面(可打开但正文为空,JS渲染)",
+  "en.qdnd.vn、thanhtra.com.vn、sggp.org.vn、baodauthau.vn(正文为空)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ },
+ "打开原文备注": "含1次误猜网址(vanban.chinhphu.vn,内容无关未采用)"
+}

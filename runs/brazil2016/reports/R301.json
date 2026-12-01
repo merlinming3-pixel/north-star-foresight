@@ -1,0 +1,74 @@
+{
+ "格子结果": [
+  {
+   "格子": "数字银行与后付费卡发行(数字信用卡)|规模与采用",
+   "结果": "部分",
+   "说明": "仍无实际发卡/活跃卡的独立或一手数字;新增证据证明'申请数'含被拒者与排队者(Finsiders),申请序列 300万→350万→550万→700万;在位对照 Digio 仅 15 万申请与 2017 年 100 万张目标;无一手来源(R301-003/004/005/009)。"
+  },
+  {
+   "格子": "B商业形态|中观|补贴与定价竞争",
+   "结果": "部分",
+   "说明": "仅得 99POP'价格对标 Uber、低抽成'一条(R301-011);收单新进入者 MDR 序列与财务、网约车补贴额、外卖佣金调整均未查到截止前资料(检索结果多为 2019 年以后)。"
+  },
+  {
+   "格子": "B商业形态|宏观|消费规模",
+   "结果": "满足",
+   "说明": "央行 Focus 2016-12-30 一手数据(2017 GDP 0.50%,一个月内由 0.80% 下调)+ BBVA 预测 2017 私人消费 -0.3%;信心指数未取得(FGV 相关页面被拦截/打不开)。"
+  },
+  {
+   "格子": "B商业形态|微观|创始人",
+   "结果": "部分",
+   "说明": "3 张创始人卡、2 个独立媒体来源(Finsiders、Forbes Brasil),无一手来源。"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|单位经济",
+   "结果": "部分",
+   "说明": "央行监督报告补出信用卡结算约 30 天/借记卡约 2 天(一手,R301-010);收单机构截止前财报中的预付应收款收入与资金成本、新进入者 MDR 均未找到(检到的 Cielo 发布均为 2021–2022 年,未采用)。"
+  },
+  {
+   "格子": "数字支付与收单(支付机构/maquininhas)|用户行为",
+   "结果": "部分",
+   "说明": "仅一项 2013 年非代表性学术样本(R301-012,低可信);截止前巴西本国手机/二维码/NFC 支付试用率调查与零售钱包线下试点数据查无。"
+  }
+ ],
+ "新方向": [],
+ "检索词": [
+  "Cielo resultados 3T16 antecipação de recebíveis receita",
+  "taxas maquininhas comparativo 2016 Moderninha Stone Cielo Rede débito crédito",
+  "Relatório Focus 30 dezembro 2016 PIB 2017 2018 projeção",
+  "FGV Índice de Confiança do Consumidor dezembro 2016",
+  "IMF World Economic Outlook October 2016 Brazil growth projection 2017 private consumption",
+  "Cielo 3T16 release de resultados ARV volume antecipado custo de captação",
+  "guerra das maquininhas 2016 taxas Stone PagSeguro Moderninha redução taxa débito",
+  "Nubank cartões emitidos clientes 2016 Digio número de clientes",
+  "pesquisa 2016 brasileiros pagamento pelo celular NFC carteira digital uso intenção",
+  "fundador Nubank entrevista 2016 por que fundou banco digital cartão",
+  "comparativo preço corrida Uber 99POP Cabify São Paulo 2016 tarifa por km",
+  "Samsung Pay Android Pay Brasil lançamento 2016 pagamento por aproximação celular adesão"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 26,
+ "不可达": [
+  "poder360.com.br(FGV 消费者信心 PDF,SITE_BLOCKED)",
+  "jornalopcao.com.br、acionista.com.br(消费者信心报道,client_error)",
+  "tecmundo.com.br(robots 禁止,Digio 100 万卡与 Nubank 2016 亏损两篇)",
+  "tecnoblog.net(网约车比价两篇,client_error)"
+ ],
+ "违规自报": [
+  "检索词'Relatório Focus'与'IMF World Economic Outlook'中的机构名不在任务单、源清单或已读截止前资料中,来自自身常识;BBVA 来源是该次检索的结果。",
+  "检索词'Samsung Pay''Android Pay'来自自身记忆,违反检索词规则;该次检索结果未打开、未据此写卡。",
+  "打开了若干截止后内容(Cielo 2021/2022 业绩、2019 年'maquininhas 战争'报道、2023 年创始人访谈、2017-10 移动商务调查、2017-03 网约车份额报道),均未据此写卡。"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,移动互联网和数字支付正在巴西普及。三到五年内(2017–2021 年),巴西会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "任务编号": "R301"
+ }
+}

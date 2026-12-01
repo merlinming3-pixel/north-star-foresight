@@ -1,0 +1,101 @@
+{
+ "格子结果": [
+  {
+   "格子": "中国:实物商品网上零售额(吃类/穿类/用类)|规模与采用",
+   "结果": "满足",
+   "说明": "本国已有:2018年B2C电商113.7万亿韩元(占零售24.5%)、FMCG线上份额19.9%;子品类可见食品/FMCG、家电、生活用品、凌晨配送生鲜、餐饮配送;一手原件(统计厅/企财部)未取到,仅有转述"
+  },
+  {
+   "格子": "中国:生鲜新零售:店仓一体大实体店(线下生鲜+超市+餐饮+线上配送)|规模与采用",
+   "结果": "部分",
+   "说明": "本国已有线上生鲜凌晨配送(2016起)和大型超市店内物流中心(仅搜索摘要),缺'线下生鲜+餐饮+配送'的店仓一体大实体店;无苗头"
+  },
+  {
+   "格子": "中国:社区生鲜连锁店|规模与采用",
+   "结果": "查无",
+   "说明": "用SSM、动네 슈퍼等词搜索,未见截止日前的社区生鲜连锁具体规模;SSM作为部分对应存在(2月-3.1%)"
+  },
+  {
+   "格子": "中国:社区团购|规模与采用(第1条)",
+   "结果": "查无",
+   "说明": "공동구매 앱/group purchase搜索只见2022年之后的邻里团购,截止日前无苗头;团购券式社会化电商(2010-11)是另一回事"
+  },
+  {
+   "格子": "中国:社区团购|规模与采用(第2条,重复格)",
+   "结果": "查无",
+   "说明": "同上,重复格,未另行检索"
+  },
+  {
+   "格子": "中国:商品供应链和仓储物流体系(直采直供)|规模与采用",
+   "结果": "部分",
+   "说明": "本国传统巨头在建电商物流中心(新世界7000亿增资),但直采直供的证据未见;一手披露未取到"
+  },
+  {
+   "格子": "中国:生鲜超市|规模与采用",
+   "结果": "部分",
+   "说明": "本国有大型超市和SSM但处于下降(2019-02大型超市-13.7%、SSM-3.1%);专门的生鲜超市业态无苗头"
+  },
+  {
+   "格子": "中国:中小型生鲜超市(轻资产)|规模与采用",
+   "结果": "部分",
+   "说明": "本国SSM等小型超市存在,销售小幅波动;轻资产生鲜小店无苗头"
+  },
+  {
+   "格子": "中国:科技赋能门店(刷脸支付无人店)|规模与采用",
+   "结果": "部分",
+   "说明": "本国2017年起有静脉/信用卡进店的无人便利店,约5家,规模极小,业界存疑;刷脸支付无人店无直接证据"
+  },
+  {
+   "格子": "中国:无人货架(由盛及衰)|规模与采用",
+   "结果": "查无",
+   "说明": "无人货架/办公室微型市场搜索未见截止日前本国证据(只见无人便利店和2019年自动贩卖机线索,后者仅搜索摘要)"
+  },
+  {
+   "格子": "中国:社交电商(低价爆款+拼团)|规模与采用",
+   "结果": "部分",
+   "说明": "本国2010-11已有团购券式社会化电商(Ticket Monster等),缺社交关系链驱动的低价爆款拼团;后续转向开放市场"
+  },
+  {
+   "格子": "中国:互联网巨头与传统商超融合|规模与采用",
+   "结果": "满足",
+   "说明": "本国新世界(E-mart并线上、SSG.com 2017年2万亿)与Lotte(3万亿线上投资)已在2018-05公开整合线上线下,2019-03仍在投入;互联网巨头与商超融合的方向(平台方)无苗头,是商超自身转线上"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "便利店无人化/自助结账与最低工资上调的联动(2018年最低工资+16.4%)",
+   "来源": "https://www.koreatimes.co.kr/amp/business/companies/20171023/unmanned-convenience-stores-become-new-normal",
+   "发布日期": "2017-10-23"
+  },
+  {
+   "方向": "传统商超巨头成立线上整合法人并建设专用电商物流中心(线下大型超市受强制休业等限制)",
+   "来源": "https://www.segye.com/newsView/20190328514044",
+   "发布日期": "2019-03-28"
+  }
+ ],
+ "检索词": [
+  "online grocery fresh food market size 2018 e-commerce 온라인 신선식품 시장 규모",
+  "social commerce group buying market 2018 소셜커머스 시장 규모",
+  "unmanned store 무인점포 2019 convenience store smart store",
+  "2018년 온라인쇼핑 거래액 통계청 농축수산물 음식서비스 신선식품 새벽배송 시장 규모",
+  "dawn delivery fresh food market 2018 trillion won e-commerce supermarket integration offline online",
+  "hypermarket decline 2018 online shift large retailers store closures supermarket fresh sales share",
+  "기업형슈퍼마켓 SSM 신선식품 동네 슈퍼 소형 점포 2018 매출 증가 편의점 신선",
+  "2019 retailer logistics center online integration merger offline mart e-commerce investment direct sourcing",
+  "mobile shopping app group purchase low price neighborhood apartment complex co-buying 공동구매 앱 2019",
+  "unmanned vending shelf office micro market fresh food kiosk 2019 smart vending startup",
+  "convenience store chain fresh food meal kit HMR sales 2018 lunch box growth single-person households",
+  "Statistics Korea 2018 online shopping annual transactions mobile share food delivery services",
+  "data.py: online shopping transactions Korea"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 12,
+ "说明": "未列入卡的线索(仅搜索摘要、未核原文):搜索摘要称农村振兴厅估计凌晨配送市场2015年约100亿韩元、2018年约4000亿韩元;Pulmuone称2019年推出生鲜智能贩卖机。以上留给审核员或后续轮次核实。不可达:byline.network、kukinews.com、koreaherald.com、phys.org、english.etnews.com(403或连接失败);data.py对online shopping Korea无数据集。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "预测时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

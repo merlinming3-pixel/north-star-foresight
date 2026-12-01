@@ -1,0 +1,103 @@
+{
+ "格子结果": {
+  "线上宠物零售(电商)|规模与采用": "满足:Chewy 招股书(一手)电商份额 2017 年 14%、2018 财年销售 35 亿美元、活跃客户 1060 万;Packaged Facts 转述线上约 100 亿美元",
+  "线上宠物零售(电商)|单位经济": "满足:Chewy 招股书毛利率 17.5%→20.2%、营销占比 8–12%、人均 334 美元、Autoship 占 65.7%(单一一手来源加媒体转述)",
+  "线上宠物零售(电商)|用户行为": "部分:Packaged Facts 40%/37% 线上购买者比例(仅转述),Chewy 复购约 90%;未找到 APPA 线上购买细分原文(petfoodprocessing 拒绝程序访问)",
+  "线上宠物零售(电商)|参照国对应": "部分:英国 Pets at Home 全渠道收入 7350 万英镑增 43%(仅媒体转述);英国线上份额的截止日以前数据未找到,Mintel 页面只有目录",
+  "兽医全科诊疗(动物医院与诊所)|规模与采用": "满足:APPA 兽医护理 181.1 亿美元、AVMA 报道公司诊所约 3500 家/占一般诊所约 10%、Mars 收购 VCA 91 亿美元",
+  "兽医全科诊疗(动物医院与诊所)|单位经济": "部分:仅有诊所出让价定性(两三倍历史价);单次就诊客单价、毛利率截止日前未找到(AVMA 经济报告 PDF 打不开)",
+  "兽医全科诊疗(动物医院与诊所)|用户行为": "部分:Bayer/Brakke 2011 年 2000 人调查(较旧);2018 年以后的就诊频次数据未找到",
+  "兽医全科诊疗(动物医院与诊所)|参照国对应": "部分:Pets at Home 兽医集团收入 1.064 亿英镑、470 家诊所(后者仅见搜索摘要);英国公司化比例的截止日以前数据未找到"
+ },
+ "新方向": [
+  {
+   "方向": "线上渠道进入宠物处方药与处方粮(线上宠物药房)与兽医渠道争夺药品收入",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1766502/000119312519124430/d665122ds1.htm",
+   "发布日期": "2019-04-22"
+  },
+  {
+   "方向": "实体宠物连锁以服务(美容、寄养、训练)和小型门店、全渠道对抗电商",
+   "来源": "https://www.supermarketnews.com/foodservice-retail/40-percent-of-pet-owners-purchase-pet-products-from-online-retailers",
+   "发布日期": "2018-03-01(推断)"
+  },
+  {
+   "方向": "大型综合商家(电商平台、大卖场)进入宠物食品,并带动自有品牌",
+   "来源": "https://globalpetindustry.com/article/e-commerce-and-internet-things-turn-us-pet-market-upside-down/",
+   "发布日期": "2019-03(推断)"
+  }
+ ],
+ "检索词": [
+  "online pet supplies sales share e-commerce APPA 2019 survey pet owners buy online",
+  "veterinary practice revenue per visit average client spending veterinary clinic survey 2018",
+  "UK pet food online sales share Mintel pet market report 2019",
+  "CMA veterinary services market UK vets consolidation corporate groups number of practices 2019",
+  "online pet retailer files for IPO S-1 net sales active customers autoship 2019",
+  "pet food ecommerce share of US pet food sales 2018 online channel petfoodindustry",
+  "veterinary hospital consolidation corporate-owned practices share of US vet clinics 2018 average gross margin practice benchmark",
+  "Chewy S-1 sec.gov prospectus 2019 \"pet\" market size $ billion online penetration",
+  "Pets at Home annual report 2019 online sales vet group practices number revenue growth",
+  "dog owners vet visits decline 2018 survey reasons cost pet owners skip veterinary care Bayer Veterinary Care Usage Study",
+  "PDSA Animal Wellbeing report 2019 UK pet owners buy pet food online vets registration",
+  "APPA pet industry spending 2018 vet care and product purchases $ billion industry statistics",
+  "UK pet owners buying pet supplies online percent survey 2018 pet food online share grocery pet specialist"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Mintel",
+   "出处": "记忆"
+  },
+  {
+   "词": "CMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "记忆"
+  },
+  {
+   "词": "Bayer Veterinary Care Usage Study",
+   "出处": "记忆"
+  },
+  {
+   "词": "PDSA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Chewy",
+   "出处": "https://247wallst.com/services/2019/06/03/chewy-announces-potential-pricing-for-massive-ipo/(第 5 次检索结果,第 8 次检索词起用)"
+  },
+  {
+   "词": "sec.gov",
+   "出处": "第 5 次检索结果中的 S-1 说明"
+  },
+  {
+   "词": "petfoodindustry",
+   "出处": "记忆"
+  },
+  {
+   "词": "2019/2018 年份与 $ billion",
+   "出处": "任务单截止日/泛称"
+  }
+ ],
+ "检索次数": 13,
+ "打开原文次数": 20,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "不可达": [
+  "petfoodprocessing.net",
+  "petfoodindustry.com",
+  "lse.co.uk",
+  "investegate.co.uk(需确认身份)",
+  "petgazette.biz",
+  "atwork.avma.org / avma.org 2016-2017 经济报告 PDF"
+ ]
+}

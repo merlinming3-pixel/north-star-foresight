@@ -1,0 +1,60 @@
+{
+ "格子结果": {
+  "OTA|规模与采用": "部分:有线上渗透率预测(2012年9%→2017年25%)、移动占71%、2016年线上旅游收入13.4亿美元(Statista转引),但无官方统计与OTA总预订额,均为转引。",
+  "OTA|单位经济": "查无:只找到定性判断(元搜索佣金叠在OTA佣金之上、利润薄),无佣金率、客单价、获客成本数字。",
+  "OTA|主要玩家与格局": "部分:Traveloka、tiket.com、Pegipegi、Nusatrip具名并有合作伙伴数量及'本地赢家'判断,无市场份额(找到的份额数字均为2023年资料且指向2017年,按截止日规则未收)。",
+  "OTA|制度": "部分:仅找到电商路线图草案(外资100%持股、Rp 200亿门槛),非OTA专属,未找到旅行社牌照/旅游部规章。",
+  "OTA|用户行为": "部分:有价格敏感、售后不便、移动化、银行转账占70%等,但缺2016年的正式调查,支付数据为约2013年旧数据。",
+  "OTA|参照国对应": "部分:有携程与Priceline/Expedia 2016Q2财报转述及亚太线上渗透率32%,无携程份额与国内同类渗透路径对比。",
+  "网约车|规模与采用": "满足:Go-Jek 20万司机、2000万订单请求/月、日均25.6万完成单(TechCrunch,公司/内部数据);无Grab/Uber印尼数字,无官方统计。",
+  "网约车|单位经济": "部分:有GrabBike资费(Rp1,500/公里、起步Rp10,000)、促销补贴Rp4,000/单、Go-Jek烧钱约7300万美元/6个月;无抽成比例与单位利润。",
+  "网约车|主要玩家与格局": "部分:Go-Jek、Grab、Uber及估值对比,无市场份额。",
+  "网约车|制度": "满足:PM 32/2016官方原件(peraturan.go.id)+交通部2016-03-23立场报道。",
+  "网约车|用户行为": "部分:仅有司机抗议、价格补贴下的用户倾向、轻度银行覆盖85%;无2016年之前的用户调查(Jakpat调查为2017-04,事后资料未收)。",
+  "网约车|参照国对应": "部分:有滴滴并购优步中国(补贴战与监管),缺美国对应(仅有Uber估值)。"
+ },
+ "新方向": [
+  {
+   "方向": "GoPay等电子钱包与出行补贴绑定(Go-Ride用GoPay五折)",
+   "来源": "https://www.thejakartapost.com/news/2016/06/18/ojek-apps-can-increase-loyalty",
+   "发布日期": "2016-06-18"
+  },
+  {
+   "方向": "本地分销代理网络(tiket.com约4000个sub-agents)服务网络差、现金支付地区",
+   "来源": "https://www.ttgasia.com/2016/09/08/indonesian-otas-ride-on-wave-of-mobile-adopters/",
+   "发布日期": "2016-09-08"
+  },
+  {
+   "方向": "传统司机抗议与出行监管冲突(2016-03-22,逾1万名司机)",
+   "来源": "https://www.thejakartapost.com/news/2016/03/23/app-based-taxi-services-are-illegal-transportation-ministry-insists",
+   "发布日期": "2016-03-23"
+  }
+ ],
+ "检索词": [
+  "Indonesia online travel agency market size 2016 OTA bookings",
+  "Indonesia ride-hailing motorcycle taxi regulation 2016 Ministry of Transportation online transport",
+  "Go-Jek Grab Uber Indonesia 2016 drivers downloads daily orders market share",
+  "Traveloka Tiket.com Pegipegi commission hotel airline ticket margin Indonesia 2016",
+  "PM 32 Tahun 2016 angkutan orang dengan kendaraan bermotor umum tidak dalam trayek taksi online(注:'PM 32 Tahun 2016'来自我对此前搜索结果的预期/记忆,而非任务单或已读资料,审核请留意)",
+  "Go-Jek 2016 funding drivers 200,000 orders per day Grab Indonesia Uber Indonesia drivers(注:数字'200,000'来自此前读到的资料前的预设,请审核留意)",
+  "Didi Chuxing Uber China merger 2016 ride-hailing subsidies",
+  "Ctrip Priceline Expedia online travel agency China United States share 2016 results",
+  "Go-Jek driver commission 20% fare per km Rp GrabBike tariff promo cost Indonesia 2016",
+  "Indonesia online travel agent regulation Ministry of Tourism travel agency law online OTA foreign ownership e-commerce roadmap 2016",
+  "Indonesia survey 2016 consumers use ride-hailing apps why safety price; online travel booking survey credit card payment convenience store",
+  "Indonesia online travel booking payment convenience store bank transfer credit card penetration Traveloka Tiket.com 2016"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 18,
+ "不可达": [
+  "e27.co(client_error)",
+  "thinkwithgoogle.com(重定向至business.google.com)"
+ ],
+ "回显参数": {
+  "任务": "R103",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "卡片": "cards/R103.jsonl",
+  "卡数": 25
+ }
+}

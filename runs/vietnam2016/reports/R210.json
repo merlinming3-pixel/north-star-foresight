@@ -1,0 +1,78 @@
+{
+ "格子结果": [
+  {
+   "格子": "D意识形态与观念|宏观|民族主义与本土替代",
+   "结果": "部分",
+   "说明": "VOA 2014(VCCI 优先用越南货、不全面抵制中国货)、VIR 2016(HUBA 称运动对外资渠道效果有限)、VnExpress 2016 工贸部表态,均为媒体;运动组织方 2016 年调查原文(vietnamnews、baodanang)拒绝程序访问,缺一手。"
+  },
+  {
+   "格子": "D意识形态与观念|宏观|对数字、隐私和外资的态度",
+   "结果": "满足",
+   "说明": "《网络信息安全法》2016-07-01 施行、个人信息同意原则(官方法律英译全文,R210-003/004);Nielsen 移动购物 46% 与安全顾虑(R210-005);工贸部对外资并购的开放加保障表态(R210-007)。"
+  },
+  {
+   "格子": "D意识形态与观念|宏观|消费观念",
+   "结果": "部分",
+   "说明": "Nielsen 2016Q2:储蓄 76% 全球最高、度假/服装/娱乐升级意愿、健康首要(VIR 转述,R210-013/014);只有一个独立来源且非一手。"
+  },
+  {
+   "格子": "D意识形态与观念|中观|行业声誉与信任",
+   "结果": "部分",
+   "说明": "2016-10 鱼露砷超标风波及卫生部、工贸部回应(DTiNews,R210-015/016);政府公告原文未打开,河内蔬菜消费者调查页面 404,只有一个来源。"
+  },
+  {
+   "格子": "E制度|宏观|执政与政策过程",
+   "结果": "满足",
+   "说明": "第 35/NQ-CP 号决议原文(100 万家企业、私营部门 48–49% GDP,R210-017/018)+ VIR:HUBA 建议→总理要求调查外资零售并购(R210-009)。"
+  },
+  {
+   "格子": "E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)",
+   "结果": "部分",
+   "说明": "2016-08 取代第 23 号令的外资分销议定草案(ENT 明细化、<500㎡ 豁免、三层审批,律所转述,R210-001/002)+ 工贸部制定国内零售战略至 2020(R210-008);草案原文未找到。"
+  },
+  {
+   "格子": "E制度|微观|头部公司的合规状态与牌照",
+   "结果": "部分",
+   "说明": "竞争管理局审查 Metro 收购案、HUBA 指控 Lotte/Big C/Circle K/Metro 违规分销受限商品(VIR,R210-009/010);只有一个来源,无监管结论原文。"
+  },
+  {
+   "格子": "外部冲击|宏观|地缘政治",
+   "结果": "满足",
+   "说明": "白宫存档 2016-05-23 记者会(解除军售禁令、TPP、逾 160 亿美元协议,R210-019)+ 美联社 2016-07-12 越南欢迎南海仲裁裁决(R210-020)+ VOA 2014 中越贸易依存(R210-012)。"
+  }
+ ],
+ "新方向": [],
+ "检索词": [
+  "Vietnam campaign prioritize Vietnamese goods consumers survey 2016",
+  "Vietnam draft decree foreign investors retail outlets economic needs test 2016",
+  "Vietnam consumer confidence index 2016 Nielsen quarter",
+  "Vietnam food safety consumers worried survey 2016 dirty food trust",
+  "Vietnam draft law cyber information security data localization foreign internet companies 2016",
+  "Vietnam 2016 South China Sea China tensions boycott Chinese goods economic impact",
+  "Vietnam e-commerce report 2016 Ministry of Industry and Trade consumers trust reasons not shopping online personal information",
+  "Vietnam Law on Cyber Information Security effective July 1 2016 personal information protection provisions",
+  "Vietnam government resolution 2016 support enterprises new prime minister \"constructive government\" business environment",
+  "Vietnam 2016 foreign retailers acquisitions concern domestic distribution market share Ministry of Industry and Trade",
+  "Vietnam United States relations 2016 presidential visit Hanoi trade investment joint statement",
+  "Vietnam foreign ministry spokesperson statement arbitral tribunal ruling South China Sea July 2016 welcomes"
+ ],
+ "检索词备注": "'Nielsen'为品类内通用的调查机构名,属自拟(来自记忆),请标记;'economic needs test'、'cyber information security'、'arbitral tribunal'为通用制度/事件说法;'Law on Cyber Information Security'名称来自第 5 次检索结果;'constructive government'为记忆中的政策口号,自拟,请标记。",
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "vietnamnews.vn(拒绝程序访问)",
+  "baodanang.vn(拒绝程序访问)",
+  "amp.vov.vn(连接失败)",
+  "en.sggp.org.vn(404)",
+  "vietnam.rikolto.org(404)",
+  "english.vtv.vn(404)",
+  "en.qdnd.vn(页面无正文)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "格子结果": {
+  "全服务餐厅与多品牌餐饮集团|规模与采用": {
+   "结果": "部分",
+   "说明": "新增统计总局11个月住宿餐饮收入(媒体转述)、Golden Gate门店与收入(媒体)、Decision Lab三城季度在外就餐3.4亿次/11亿美元;一手仅有统计口径为住宿+餐饮合计,官网新闻稿为JS页面不可取(R205-001/006/007/010)。"
+  },
+  "全服务餐厅与多品牌餐饮集团|单位经济": {
+   "结果": "部分",
+   "说明": "有客单价(西式16.8万越盾、约为亚洲2.5倍)与毛利率约30%、回本6-12个月(专家估计),均非一手(R205-008/011)。"
+  },
+  "全服务餐厅与多品牌餐饮集团|用户行为": {
+   "结果": "部分",
+   "说明": "Decision Lab:西式为犒赏低频、亚洲为便利高频、促销使用率23% vs <6%;单一研究机构来源,发布日期推断为事后(R205-010/011/012)。"
+  },
+  "路边店/街头摊|规模与采用": {
+   "结果": "部分",
+   "说明": "仅新增住宿餐饮总量(R205-001),街头摊网点数仍只有R106-008;统计总局2012经济普查分行业个体户数据未找到。"
+  },
+  "路边店/街头摊|单位经济": {
+   "结果": "查无",
+   "说明": "本轮未找到新的一手数字;检索词见'检索词'第9、11、12条。"
+  },
+  "路边店/街头摊|用户行为": {
+   "结果": "查无",
+   "说明": "找到的Q&Me街头食品报告无发布日期,未收卡;河内流动摊贩购买习惯论文(viet-studies.com)不可达;阿德莱德大学城市消费者调查实地在2016-12至2017-03,主要为事后,未收。"
+  },
+  "连锁咖啡馆|规模与采用": {
+   "结果": "满足",
+   "说明": "JFC 17-C一手披露:Highlands 159家、Superfoods年销5,500万美元、前9月增36%、Highlands约增78%(R205-002),加已有R107-005。"
+  },
+  "连锁咖啡馆|单位经济": {
+   "结果": "部分",
+   "说明": "按JFC披露推算店均年销约28万美元(派生),另有星巴克美洲利润率作参照;越南咖啡连锁成本/利润率无一手(R205-005/015)。"
+  },
+  "连锁咖啡馆|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "JFC一手披露Superfoods/Highlands规模、持股60/40与2019年前IPO计划(R205-002/003),加已有多张媒体/调查卡。"
+  },
+  "连锁咖啡馆|制度": {
+   "结果": "满足",
+   "说明": "卫生部47/2014/TT-BYT餐饮食品安全管理通知全文转载(R205-013),加已有R107-015加盟登记。"
+  },
+  "连锁咖啡馆|用户行为": {
+   "结果": "部分",
+   "说明": "本轮无新增;已有Q&Me、DI-Marketing调查卡均为研究机构,无一手。"
+  },
+  "连锁咖啡馆|参照国对应": {
+   "结果": "满足",
+   "说明": "星巴克FY2016 10-K:美国直营7,880+授权5,292家,美洲收入148亿美元、营业利润率25.3%(R205-014/015),加已有R107-011。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "本土多品牌餐饮集团(Golden Gate、Red Sun)以自营多品牌、商场店为主的扩张模式,及其与加盟模式(Phở 24教训)的对比",
+   "来源": "https://znews.vn/tham-vong-cong-vang-post628726.html",
+   "发布日期": "2016-02-23"
+  },
+  {
+   "方向": "本土咖啡连锁资本化:Highlands/Superfoods计划2019年7月前在越南上市,JFC并表并提供贷款",
+   "来源": "https://bucketeer-7d3e45fd-6c25-41b2-b572-f1a987947f0e.s3.amazonaws.com/jfc-interim/Investor%20Relations%20Page/SEC%20Form%2017-C/2016/JFC_17C_November_18_2016_-Jollibee_Partner_to_List_Highlands_Coffee_in_Vietnam_Stock_Exchange.pdf",
+   "发布日期": "2016-11-18"
+  },
+  {
+   "方向": "啤酒餐厅/精酿啤酒站(Vuvuzela、City Beer Station;胡志明市40多家竞争者)作为餐饮新业态",
+   "来源": "https://znews.vn/tham-vong-cong-vang-post628726.html",
+   "发布日期": "2016-02-23"
+  }
+ ],
+ "检索词": [
+  "Tổng cục Thống kê doanh thu dịch vụ lưu trú ăn uống năm 2016 tăng",
+  "tình hình kinh tế xã hội năm 2016 Tổng cục Thống kê doanh thu dịch vụ lưu trú ăn uống ước tính cả năm 2016 chiếm",
+  "\"dịch vụ lưu trú, ăn uống năm 2016 ước tính đạt\"",
+  "Jollibee Foods Corporation 2016 annual report Highlands Coffee Vietnam stores",
+  "Jollibee Foods Corporation disclosure Superfoods Group Viet Thai International listing Vietnam 2019 $30 million loan press release",
+  "Jollibee Foods Corporation annual report 2016 pdf store network Highlands Coffee Pho 24 Vietnam December 31 2016",
+  "Q&Me Vietnam eating out restaurant survey 2016 frequency spending",
+  "chuỗi nhà hàng lẩu nướng doanh thu năm 2015 lợi nhuận tỷ đồng số nhà hàng 2016",
+  "Tổng điều tra cơ sở kinh tế hành chính sự nghiệp 2012 cơ sở sản xuất kinh doanh cá thể dịch vụ lưu trú và ăn uống số cơ sở lao động",
+  "quy định giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm kinh doanh dịch vụ ăn uống quán cà phê thức ăn đường phố thông tư Bộ Y tế",
+  "Vietnam street food vendors number survey consumers percentage eat street food daily Hanoi Ho Chi Minh City 2015 2016",
+  "Q&Me survey Vietnamese street food sidewalk eating habits"
+ ],
+ "检索词备注": "第5条中'Superfoods Group''Viet Thai International'来自第4次检索结果中截止日前资料(primer.com.ph 2016-11-24);'$30 million loan'同出此文;第4条Highlands/Jollibee来自已有卡R107-006/R106-002。'Q&Me'来自R107-009。",
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "nso.gov.vn 2016年经济社会新闻稿页面(JS渲染,只取到空页)",
+  "moj.gov.vn 47/2014/TT-BYT 原件 .doc(连接被重置)",
+  "kisvn.vn(404)",
+  "viet-studies.com FoodBuying_Habit_in_Hanoi.pdf(465)",
+  "scribd.com JFC第三季度结果(无正文)"
+ ],
+ "未收录说明": "doanhnhan.baophapluat.vn 一文为2019年报道且内容含截止日后事实,未收;Q&Me街头食品报告无日期,未收。",
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

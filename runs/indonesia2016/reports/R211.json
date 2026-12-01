@@ -1,0 +1,109 @@
+{
+ "格子结果": {
+  "[新方向] 社交商务(即时通讯/社交媒体成交)占网购买家约80%,支付工具覆盖不足|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-001~004:雅加达邮报两篇(均出自Uangku方)+JakPat 2015卖家调查(Facebook 61.49%、转账62.69%、COD 31.16%);无官方/一手统计。"
+  },
+  "[新方向] Laku Pandai(无分行银行服务代理)与电信商代理限制对汇款最后一公里的影响|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-005:Kontan引OJK官员,2016Q3客户195万、Rp930亿、16家银行;与已有MicroSave卡构成两源;OJK原始统计未取得(Bisnis 2017-01-23页不可达)。"
+  },
+  "[新方向] BI 18/40/PBI/2016 对支付网关/电子钱包的牌照与外资20%上限|规模与采用": {
+   "结果": "满足",
+   "说明": "R211-006~008:peraturan.go.id条例原文;第5条显示80%本国持股要求只适用Prinsipal/转接/清算/最终结算,不含支付网关与电子钱包,与Makarim通告(R109-004)冲突。"
+  },
+  "[新方向] 电商支付摩擦:货到付款/银行转账占主导、缺统一支付网关(Bukalapak)|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-009~010(Bukalapak称75%为COD/转账)+R211-004 JakPat卖家调查;无一手来源。"
+  },
+  "[新方向] 电子货币发行方由银行与电信公司共同构成(9家银行+11家电信)|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-011~012:Kontan两篇引BI数据(20家发行方、9家银行具名;2016年5,120万工具、Rp7.06万亿);均为事后载体,BI原始统计未取得;'11家电信'疑为非银行机构的简化。"
+  },
+  "[新方向] P2P平台自称瞄准正规金融覆盖缺口(36%人口有银行接触)及微金融(Amartha农村女性)|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-013~014:DNA引BI官员36%、Modalku放款1,200万美元;原文无Amartha(见已有R110-004);36%与OJK普惠指数67.82%口径冲突;无一手来源。"
+  },
+  "[新方向] Bank Indonesia非现金运动与线上支付信任(电子钱包/便利店付款/货到付款作为信贷与支付入口)|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-015~018:GNNT 2014-08-14启动、非现金31%;信用卡7%/现金93%;电子货币日均190万笔;BI新闻稿原件未打开。"
+  },
+  "[新方向] 银行系线上消费贷(Tunaiku)与非银创业公司两条路径并存|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-019~021:雅加达邮报、Bareksa采访(2.5万客户、约Rp1,500-1,750亿)、Kontan(目标Rp2,000亿);均为公司口述经媒体,无财报。"
+  },
+  "[新方向] 电子钱包+基金捆绑:通过钱包用户分销理财产品(Bareksa与DOKU)|规模与采用": {
+   "结果": "满足",
+   "说明": "R211-022~023:Bareksa自有页面(DOKU用户逾100万、起投Rp10万、DOKU 2015交易Rp8.5万亿)+已有雅加达邮报卡;用户数100万/130万口径冲突。"
+  },
+  "[新方向] LINE Pay等聊天应用内支付(2016年内计划在印尼推出)|规模与采用": {
+   "结果": "部分",
+   "说明": "R211-024~025:2016-11-07 Mandiri与LINE推出LINE Pay e-cash,LINE用户逾9,000万、e-cash活跃170万;LINE/Mandiri新闻稿原件未打开。"
+  },
+  "[新方向] Palapa Ring东段资格预审与私人投资依赖(融资/PPP模式对基础设施进度的影响)|规模与采用": {
+   "结果": "满足",
+   "说明": "R211-026~028:经济统筹部新闻稿(东段8,454公里、Rp14万亿、可用性付费/USO/PII担保)+Bisnis(BNI牵头银团Rp4.3万亿)。"
+  },
+  "[新方向] OTT监管通告3/2016(本地实体、合法监听)对数字平台运营的约束|规模与采用": {
+   "结果": "满足",
+   "说明": "R211-029~030:JDIH元数据(2016-03-31签发、有效)+Kominfo OTT条例草案原件(BUT、国家支付网关、印尼IP、合法监听);通函正文PDF被robots拦截。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "Palapa Ring以可用性付费(USO基金支付、政府承担需求风险、PII担保)吸引私人资本——偏远地区宽带的融资结构",
+   "来源": "https://ekon.go.id/unduh/publikasi/1243/financial-close-penandatanganan-perjanjian-kerjasama-proyek-palapa-ring",
+   "发布日期": "2016-09-29"
+  },
+  {
+   "方向": "电子钱包余额不得计息的规则促成'钱包+货币基金'产品(收益替代)",
+   "来源": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2016-11-03/bareksa-doku-luncurkan-tabungan-reksa-dana-untuk-pengguna-mobile-wallet/amp",
+   "发布日期": "2016-11-03"
+  },
+  {
+   "方向": "银行与聊天应用合作开户(LINE Pay e-cash可在聊天应用内直接开电子货币账户)",
+   "来源": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2016-11-07/siapkan-pembayaran-mudah-mandiri-e-cash-terintegrasi-line-pay",
+   "发布日期": "2016-11-07"
+  }
+ ],
+ "检索词": [
+  "Bank Indonesia daftar penerbit uang elektronik 2016 bank dan lembaga selain bank",
+  "Embracing fintech Bank Indonesia opens BI Fintech Office digitalnewsasia",
+  "Peraturan Bank Indonesia Nomor 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+  "Mastercard eyes double-digit growth in underexposed RI",
+  "Gerakan Nasional Non Tunai Bank Indonesia siaran pers",
+  "OJK statistik Laku Pandai jumlah agen nasabah 2016",
+  "Kominfo siaran pers Palapa Ring Paket Timur penandatanganan KPBU 2016",
+  "Surat Edaran Menteri Kominfo Nomor 3 Tahun 2016 penyediaan layanan aplikasi dan/atau konten melalui internet",
+  "bareksa.com DOKU reksa dana Cipta Dana Cash November 2016",
+  "LINE Pay Indonesia 2016 peluncuran",
+  "Tunaiku Bank Amar 2016 pinjaman online penyaluran",
+  "social commerce Indonesia 2016 survey sell via Instagram Facebook BBM online sellers percent"
+ ],
+ "检索词备注": "'Cipta Dana Cash'取自任务单所列Bareksa-DOKU来源的已有卡R112-014;'Mastercard eyes double-digit growth in underexposed RI'为任务单来源标题;其余取自任务单。",
+ "检索次数": 12,
+ "打开原文次数": 30,
+ "打开原文备注": "30次WebFetch尝试,约23次成功取得正文;另有1次因跳转重试。",
+ "不可达": [
+  "web.kominfo.go.id 上 SE 3/2016 正文PDF(robots拦截)",
+  "jdih.komdigi.go.id 下载页(robots拦截;元数据页可读)",
+  "hukumonline.com 法规全文(需登录/订阅)",
+  "finansial.bisnis.com/read/20170123/...(Laku Pandai 2016年末数据,client_error)",
+  "peraturan.go.id、bi.go.id 用curl直连被代理403(peraturan.go.id经WebFetch可读)",
+  "digitalnewsasia、thejakartapost Mastercard文 首次直接抓取不在允许名单,经检索后可读"
+ ],
+ "未用资料": "Kontan 2019-07-05 LINE文章与DailySocial 2019社交商务文章含截止日后事实,未收录。",
+ "回显参数": {
+  "任务": "R211",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R211.jsonl",
+  "卡数": 30
+ }
+}

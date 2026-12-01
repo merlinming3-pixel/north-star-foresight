@@ -1,0 +1,54 @@
+{
+ "格子结果": {
+  "团购/在线促销网站|规模与采用": "部分:有2011年行业收入、2013年订单数、2016年站数量,但缺2014–2016年规模(查无近年)",
+  "团购/在线促销网站|单位经济": "部分:有折扣深度、结算条款、定性亏损,缺抽成率与获客成本",
+  "团购/在线促销网站|主要玩家与格局": "部分:有2012/2013份额,缺2014–2016份额",
+  "团购/在线促销网站|制度": "部分:Decree 52/2013 线上促销网站条款(一手译文),缺团购专项条款与第二来源",
+  "团购/在线促销网站|用户行为": "部分:仅专家判断与旧报道,缺调查数据",
+  "移动应用购物|规模与采用": "满足:VECITA/Nielsen/Google 多来源",
+  "移动应用购物|单位经济": "部分:仅客单价分布,缺获客成本/抽成",
+  "移动应用购物|主要玩家与格局": "部分:仅事后资料提到Lazada、TGDD下载量最高;2016前份额查无",
+  "移动应用购物|制度": "部分:Decree 52 第5条(一手译文)+Circular 59/2015(仅摘要)",
+  "移动应用购物|用户行为": "满足:VECITA调查、Nielsen调查",
+  "移动应用购物|参照国对应": "部分:中国团购/美团有数字;中国移动购物应用及美国对应查无"
+ },
+ "新方向": [
+  {
+   "方向": "团购站被综合电商/本地生活平台取代的迹象(中国美团由团购延伸至外卖、票务)",
+   "来源": "https://technode.com/2015/10/08/chinas-meituan-and-dianping-merge-to-form-o2o-giant",
+   "发布日期": "2015-10-08"
+  },
+  {
+   "方向": "手机应用被纳入电商登记制度(Circular 59/2015)",
+   "来源": "https://lawnet.vn/thong-tin-phap-luat/en/chinh-sach-moi/vietnam-information-about-notification-of-a-goods-sale-application-125565.html",
+   "发布日期": "2015-12-31(摘要,未核原文)"
+  }
+ ],
+ "检索词": [
+  "Vietnam group buying websites Nhom Mua Cungmua Hotdeal market 2016",
+  "Vietnam mobile shopping smartphone users e-commerce 2016 survey",
+  "Vietnam Decree 52/2013/ND-CP e-commerce regulation mobile app e-commerce Circular 47/2014 websites",
+  "Vietnam e-commerce white paper 2016 VECITA mobile app Lazada Tiki Sendo ranking visits",
+  "China group buying Meituan Dianping merger 2015 mobile app group buying market share",
+  "Hotdeal Cungmua commission discount coupon Vietnam group buying merchants commission percent",
+  "Vietnam e-commerce 2016 mobile app Lazada Shopee Tiki app downloads share of orders from mobile"
+ ],
+ "检索次数": 7,
+ "打开原文次数": 12,
+ "不可达": [
+  "m.hanoitimes.vn(连接被重置)",
+  "vietnamnews.vn(403)",
+  "medium.com(403)",
+  "assets.kpmg.com(404)"
+ ],
+ "回显参数": {
+  "地区": "越南",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

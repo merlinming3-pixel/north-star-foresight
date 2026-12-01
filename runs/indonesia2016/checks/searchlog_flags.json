@@ -1,0 +1,1676 @@
+{
+ "汇总": {
+  "R101": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "Blibli",
+    "SoftBank",
+    "Taobao",
+    "Tmall"
+   ],
+   "数字": []
+  },
+  "R102": {
+   "检索数": 11,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "Carousell",
+    "Craigslist",
+    "Ganji",
+    "Lamudi",
+    "Xianyu"
+   ],
+   "数字": []
+  },
+  "R103": {
+   "检索数": 12,
+   "带嫌疑词的检索": 5,
+   "具名词": [
+    "Chuxing",
+    "Ctrip",
+    "Didi",
+    "Expedia",
+    "Pegipegi",
+    "Priceline",
+    "审核请留意",
+    "来自我对此前搜索结果的预期",
+    "来自此前读到的资料前的预设",
+    "而非任务单或已读资料",
+    "请审核留意"
+   ],
+   "数字": [
+    "200,000"
+   ]
+  },
+  "R104": {
+   "检索数": 11,
+   "带嫌疑词的检索": 6,
+   "具名词": [
+    "Dada-JD",
+    "Daojia",
+    "Farallon",
+    "GO-CLEAN",
+    "GO-MASSAGE",
+    "Go-Food",
+    "Handy",
+    "Helpster",
+    "Jeff",
+    "Kerjoo",
+    "Perhubungan",
+    "Permenhub",
+    "Postmates",
+    "Shansong",
+    "TaskRabbit"
+   ],
+   "数字": []
+  },
+  "R105": {
+   "检索数": 11,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "CPM",
+    "Garena",
+    "Gemscool",
+    "Lyto",
+    "Megaxus",
+    "Moonton",
+    "NetEase",
+    "Tencent"
+   ],
+   "数字": []
+  },
+  "R106": {
+   "检索数": 12,
+   "带嫌疑词的检索": 8,
+   "具名词": [
+    "BaBe",
+    "Babe",
+    "Baca",
+    "Chrome",
+    "Dewan",
+    "Edaran",
+    "Kurio",
+    "Menkominfo",
+    "Opera",
+    "StatCounter",
+    "Surat",
+    "Toutiao"
+   ],
+   "数字": [
+    "109.000",
+    "132,7"
+   ]
+  },
+  "R107": {
+   "检索数": 11,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "Ruangguru",
+    "Skype",
+    "Telegram",
+    "Tencent",
+    "WeChat"
+   ],
+   "数字": []
+  },
+  "R108": {
+   "检索数": 10,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "Alipay",
+    "MDR",
+    "TCASH",
+    "Tenpay"
+   ],
+   "数字": []
+  },
+  "R109": {
+   "检索数": 11,
+   "带嫌疑词的检索": 7,
+   "具名词": [
+    "Alipay",
+    "Alipay/Tenpay",
+    "M-Pesa",
+    "Midtrans/DOKU/Veritrans",
+    "PBOC",
+    "RTGS",
+    "SKNBI",
+    "SKNBI/RTGS",
+    "Safaricom",
+    "Safaricom/M-Pesa",
+    "Tenpay",
+    "Venmo",
+    "三个名称非来自任务单或截止日前资料",
+    "为我自拟",
+    "审核请留意",
+    "属违规检索词",
+    "并非因该词挑选",
+    "来自我对后来资料的记忆",
+    "结果中仅",
+    "结果未打开",
+    "自拟",
+    "该数字未采用",
+    "非任务单参照国",
+    "非来自任务单"
+   ],
+   "数字": [
+    "17.6"
+   ]
+  },
+  "R110": {
+   "检索数": 9,
+   "带嫌疑词的检索": 2,
+   "具名词": [
+    "KoinWorks",
+    "Prosper"
+   ],
+   "数字": []
+  },
+  "R111": {
+   "检索数": 10,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "亦非任务单词",
+    "审核时请剔除该次检索带来的证据权重",
+    "属违规检索词",
+    "条文号来自我的记忆而非任务单或截止日前资料",
+    "来自记忆",
+    "来自记忆而非任务单",
+    "非任务单"
+   ],
+   "数字": []
+  },
+  "R112": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "具名词": [
+    "KoinWorks",
+    "Moneysmart"
+   ],
+   "数字": []
+  },
+  "R113": {
+   "检索数": 10,
+   "带嫌疑词的检索": 5,
+   "具名词": [
+    "Bridestory",
+    "CNNIC",
+    "Dattabot",
+    "Finansialku",
+    "Jojonomic",
+    "Mediatrac",
+    "Telegram",
+    "Telkomsigma",
+    "不是任务单或截止日前资料",
+    "品牌名来自上一搜索结果页",
+    "品牌名来自此前搜索结果页",
+    "是我凭记忆写的版本号",
+    "未采用该数字",
+    "来自我自己的印象",
+    "次中国互联网络发展状况统计报告",
+    "用户规模",
+    "结果未采用",
+    "网上银行用户规模",
+    "网络音乐用户规模",
+    "该报告",
+    "违规提示"
+   ],
+   "数字": []
+  },
+  "R114": {
+   "检索数": 9,
+   "带嫌疑词的检索": 8,
+   "具名词": [
+    "Airbnb",
+    "BuzzFeed",
+    "Periscope",
+    "Zuckerberg",
+    "主播",
+    "分答",
+    "国家新闻出版广电总局",
+    "平台数量",
+    "平安好医生",
+    "微医",
+    "投放",
+    "摩拜",
+    "斗鱼",
+    "映客",
+    "春雨医生",
+    "知乎",
+    "网络直播服务管理规定",
+    "罗辑思维",
+    "花椒"
+   ],
+   "数字": [
+    "191",
+    "65,000"
+   ]
+  },
+  "R115": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "GPN",
+    "KTP",
+    "LTE",
+    "Oppo",
+    "PLN",
+    "Samsung"
+   ],
+   "数字": []
+  },
+  "R116": {
+   "检索数": 10,
+   "带嫌疑词的检索": 2,
+   "具名词": [
+    "Lippo"
+   ],
+   "数字": [
+    "5.02"
+   ]
+  },
+  "R117": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "Gerakan"
+   ],
+   "数字": [
+    "132.7",
+    "2035",
+    "258"
+   ]
+  },
+  "R118": {
+   "检索数": 10,
+   "带嫌疑词的检索": 1,
+   "具名词": [
+    "Mulyani",
+    "Sri"
+   ],
+   "数字": []
+  },
+  "R201": {
+   "检索数": 11,
+   "带嫌疑词的检索": 8,
+   "具名词": [
+    "Achmad",
+    "Alibaba",
+    "Blanja.com",
+    "EBITDA",
+    "Edaran",
+    "Informatika",
+    "Kebijakan",
+    "Komunikasi",
+    "Paket",
+    "Presiden",
+    "Surat",
+    "Tanuwijaya",
+    "William",
+    "XIV",
+    "Zaky"
+   ],
+   "数字": []
+  },
+  "R202": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "ASX",
+    "Alfaria",
+    "Mobil123",
+    "Penetrasi",
+    "Pengguna",
+    "Perilaku",
+    "Sumber",
+    "Trijaya"
+   ],
+   "数字": []
+  },
+  "R203": {
+   "检索数": 12,
+   "带嫌疑词的检索": 5,
+   "具名词": [
+    "Americans",
+    "Angkutan",
+    "GO-CLEAN",
+    "GO-MART",
+    "GrabExpress",
+    "Jalan",
+    "Pemerintah",
+    "网络预约专车"
+   ],
+   "数字": []
+  },
+  "R204": {
+   "检索数": 12,
+   "带嫌疑词的检索": 8,
+   "具名词": [
+    "Aplikasi",
+    "Asia-Pacific",
+    "CPM",
+    "Edaran",
+    "F-1",
+    "Informatika",
+    "Japan",
+    "Kemdikbud",
+    "Komunikasi",
+    "Konten",
+    "Layanan",
+    "Melalui",
+    "PDB",
+    "Penyediaan",
+    "Surat",
+    "Taiwan",
+    "Telekomunikasi",
+    "Thailand",
+    "UseeTV"
+   ],
+   "数字": []
+  },
+  "R205": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "Jumlah",
+    "Rp1.000.000",
+    "Rp20.000.000",
+    "Rp5.000.000",
+    "中国人民银行",
+    "年第三季度支付体系运行总体情况",
+    "网络支付业务",
+    "非银行支付机构"
+   ],
+   "数字": [
+    "1.000.000",
+    "20.000.000",
+    "5.000.000"
+   ]
+  },
+  "R206": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "具名词": [
+    "APMK",
+    "Laporan",
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Transaksi"
+   ],
+   "数字": []
+  },
+  "R207": {
+   "检索数": 8,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "Berbasis",
+    "Informasi",
+    "Investree",
+    "Kitabisa",
+    "Layanan",
+    "Meminjam",
+    "NPL",
+    "POJK.01/2016",
+    "Teknologi",
+    "UKM"
+   ],
+   "数字": []
+  },
+  "R208": {
+   "检索数": 11,
+   "带嫌疑词的检索": 1,
+   "具名词": [
+    "Desember"
+   ],
+   "数字": []
+  },
+  "R209": {
+   "检索数": 11,
+   "带嫌疑词的检索": 3,
+   "具名词": [
+    "AAJI",
+    "Perdagangan",
+    "RPP",
+    "Simas",
+    "Undang-Undang"
+   ],
+   "数字": []
+  },
+  "R210": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "Kemang",
+    "Oktober",
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Perhubungan",
+    "Rp10.000",
+    "Transaksi"
+   ],
+   "数字": [
+    "10.000"
+   ]
+  },
+  "R211": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "具名词": [
+    "Edaran",
+    "Gerakan",
+    "KPBU",
+    "Paket",
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Surat",
+    "Timur"
+   ],
+   "数字": []
+  },
+  "R212": {
+   "检索数": 12,
+   "带嫌疑词的检索": 7,
+   "具名词": [
+    "Desember",
+    "Kebijakan",
+    "Kemnaker",
+    "Menhub",
+    "Oktober",
+    "Paket",
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Perhubungan",
+    "Presiden",
+    "STNK",
+    "Transaksi",
+    "XIV"
+   ],
+   "数字": []
+  }
+ },
+ "明细": [
+  {
+   "检索员": "R101",
+   "检索词": "Alibaba Lazada investment 2016 Southeast Asia Indonesia Tokopedia SoftBank funding",
+   "具名词": [
+    "SoftBank"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R101",
+   "检索词": "China e-commerce Taobao Tmall 2016 online retail penetration share of retail sales",
+   "具名词": [
+    "Taobao",
+    "Tmall"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R101",
+   "检索词": "Alibaba Group fiscal 2016 annual report Taobao Tmall GMV active buyers take rate commission",
+   "具名词": [
+    "Taobao",
+    "Tmall"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R101",
+   "检索词": "Indonesia marketplace Mataharimall Blibli Elevenia Tokopedia free listing commission revenue loss burn 2016",
+   "具名词": [
+    "Blibli"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R102",
+   "检索词": "58.com Ganji merger 2015 China classifieds Xianyu second-hand 2016 users",
+   "具名词": [
+    "Ganji",
+    "Xianyu"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R102",
+   "检索词": "Indonesia online classifieds Carousell Lamudi Mobil123 OLX revenue model listing fee 2016",
+   "具名词": [
+    "Carousell",
+    "Lamudi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R102",
+   "检索词": "US mobile classifieds app 2016 Craigslist users funding second-hand local marketplace",
+   "具名词": [
+    "Craigslist"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R102",
+   "检索词": "Carousell Indonesia launch users listings 2016 mobile classifieds Southeast Asia",
+   "具名词": [
+    "Carousell"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R103",
+   "检索词": "Traveloka Tiket.com Pegipegi commission hotel airline ticket margin Indonesia 2016",
+   "具名词": [
+    "Pegipegi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R103",
+   "检索词": "PM 32 Tahun 2016 angkutan orang dengan kendaraan bermotor umum tidak dalam trayek taksi online(注:'PM 32 Tahun 2016'来自我对此前搜索结果的预期/记忆,而非任务单或已读资料,审核请留意)",
+   "具名词": [
+    "审核请留意",
+    "来自我对此前搜索结果的预期",
+    "而非任务单或已读资料"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R103",
+   "检索词": "Go-Jek 2016 funding drivers 200,000 orders per day Grab Indonesia Uber Indonesia drivers(注:数字'200,000'来自此前读到的资料前的预设,请审核留意)",
+   "具名词": [
+    "来自此前读到的资料前的预设",
+    "请审核留意"
+   ],
+   "数字": [
+    "200,000"
+   ]
+  },
+  {
+   "检索员": "R103",
+   "检索词": "Didi Chuxing Uber China merger 2016 ride-hailing subsidies",
+   "具名词": [
+    "Chuxing",
+    "Didi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R103",
+   "检索词": "Ctrip Priceline Expedia online travel agency China United States share 2016 results",
+   "具名词": [
+    "Ctrip",
+    "Expedia",
+    "Priceline"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Indonesia on-demand services GO-JEK GO-CLEAN GO-MASSAGE Mr Jeff Helpster 2016",
+   "具名词": [
+    "GO-CLEAN",
+    "GO-MASSAGE",
+    "Helpster",
+    "Jeff"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Permenhub 32 2016 ojek online aplikasi angkutan sepeda motor regulasi Kementerian Perhubungan",
+   "具名词": [
+    "Perhubungan",
+    "Permenhub"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Dada-JD Daojia Shansong 2016 crowdsourced delivery China on-demand O2O orders per day",
+   "具名词": [
+    "Dada-JD",
+    "Daojia",
+    "Shansong"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Indonesia on-demand startups home services Mr Jeff Kerjoo Helpster Handy TaskRabbit Postmates 2016 Techinasia",
+   "具名词": [
+    "Handy",
+    "Helpster",
+    "Jeff",
+    "Kerjoo",
+    "Postmates",
+    "TaskRabbit"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Postmates Handy TaskRabbit 2016 on-demand economy struggles unit economics funding delivery",
+   "具名词": [
+    "Handy",
+    "Postmates",
+    "TaskRabbit"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Go-Jek raises funding 2016 Sequoia KKR Warburg Pincus Farallon valuation Go-Send Go-Food transactions",
+   "具名词": [
+    "Farallon",
+    "Go-Food"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R105",
+   "检索词": "China mobile game market 2016 revenue Tencent NetEase mobile advertising China 2016 spending",
+   "具名词": [
+    "NetEase",
+    "Tencent"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R105",
+   "检索词": "Indonesia online game publishers Garena Megaxus Lyto Gemscool Moonton mobile game market share players",
+   "具名词": [
+    "Garena",
+    "Gemscool",
+    "Lyto",
+    "Megaxus",
+    "Moonton"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R105",
+   "检索词": "Indonesia mobile advertising CPM cost per install rates 2016",
+   "具名词": [
+    "CPM"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Indonesia news aggregator app users 2016 Babe Line Today UC Browser",
+   "具名词": [
+    "Babe"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Surat Edaran Menkominfo 3 Tahun 2016 penyediaan layanan aplikasi dan/atau konten melalui internet over the top",
+   "具名词": [
+    "Edaran",
+    "Menkominfo",
+    "Surat"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Dewan Pers agregator berita Line Today BaBe hak cipta media konten 2016",
+   "具名词": [
+    "BaBe",
+    "Dewan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Toutiao 2016 daily active users valuation news aggregator China personalized recommendation",
+   "具名词": [
+    "Toutiao"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Netflix Indonesia harga langganan Rp 109.000 pelanggan Januari 2016 Telkom blokir Netflix",
+   "具名词": [],
+   "数字": [
+    "109.000"
+   ]
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Indonesia mobile browser market share 2016 StatCounter UC Browser Opera Mini Chrome",
+   "具名词": [
+    "Chrome",
+    "Opera",
+    "StatCounter"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "BaBe Berita Indonesia aplikasi pengguna juta 2016 Bukalapak Baca Kurio news app downloads",
+   "具名词": [
+    "BaBe",
+    "Baca",
+    "Kurio"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R106",
+   "检索词": "APJII survei penetrasi pengguna internet Indonesia 2016 132,7 juta konten yang diakses video berita",
+   "具名词": [],
+   "数字": [
+    "132,7"
+   ]
+  },
+  {
+   "检索员": "R107",
+   "检索词": "Indonesia online education startup Ruangguru users 2016",
+   "具名词": [
+    "Ruangguru"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R107",
+   "检索词": "Indonesia OTT regulation Kominfo 2016 draft circular over-the-top WhatsApp Skype",
+   "具名词": [
+    "Skype"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R107",
+   "检索词": "WeChat monthly active users 2016 Q3 Tencent results revenue value-added services",
+   "具名词": [
+    "Tencent",
+    "WeChat"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R107",
+   "检索词": "Indonesia messaging 2016 LINE users Indonesia million Telegram BBM monthly active users announcement",
+   "具名词": [
+    "Telegram"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R108",
+   "检索词": "Alipay Tenpay China third-party mobile payment transaction value 2016 market share iResearch",
+   "具名词": [
+    "Alipay",
+    "Tenpay"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R108",
+   "检索词": "Indonesia server-based e-money telco players TCASH XL Tunai Dompetku users 2016",
+   "具名词": [
+    "TCASH"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R108",
+   "检索词": "Midtrans DOKU payment gateway Indonesia fee per transaction MDR credit card bank transfer percentage",
+   "具名词": [
+    "MDR"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R109",
+   "检索词": "Indonesia payment gateway Midtrans DOKU Veritrans 2016 transaction volume(注:Midtrans/DOKU/Veritrans 三个名称非来自任务单或截止日前资料,属违规检索词,审核请留意;结果中仅Midtrans出现在2016-11-30 Jakarta Post,并非因该词挑选)",
+   "具名词": [
+    "Midtrans/DOKU/Veritrans",
+    "三个名称非来自任务单或截止日前资料",
+    "审核请留意",
+    "属违规检索词",
+    "并非因该词挑选",
+    "结果中仅"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R109",
+   "检索词": "Global Findex 2014 Indonesia account ownership sent or received domestic remittances(结果未打开)",
+   "具名词": [
+    "结果未打开"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R109",
+   "检索词": "China third-party payment market 2016 Alipay Tenpay transaction value trillion yuan share PBOC non-bank payment(Alipay/Tenpay为我自拟,非来自任务单)",
+   "具名词": [
+    "Alipay",
+    "Alipay/Tenpay",
+    "PBOC",
+    "Tenpay",
+    "为我自拟",
+    "非来自任务单"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R109",
+   "检索词": "payment gateway fee per transaction Indonesia credit card 2.9% virtual account bank transfer fee merchant pricing 2016(2.9%为我自拟)",
+   "具名词": [
+    "为我自拟"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R109",
+   "检索词": "Safaricom annual report FY2016 M-Pesa customers transaction value revenue(Safaricom/M-Pesa非任务单参照国,自拟)",
+   "具名词": [
+    "M-Pesa",
+    "Safaricom",
+    "Safaricom/M-Pesa",
+    "自拟",
+    "非任务单参照国"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R109",
+   "检索词": "Venmo PayPal 2016 total payment volume Venmo $17.6 billion peer-to-peer(含‘$17.6 billion’,来自我对后来资料的记忆,违规;该数字未采用)",
+   "具名词": [
+    "Venmo",
+    "来自我对后来资料的记忆",
+    "该数字未采用"
+   ],
+   "数字": [
+    "17.6"
+   ]
+  },
+  {
+   "检索员": "R109",
+   "检索词": "Bank Indonesia SKNBI RTGS volume value 2016 payment system statistics transfer Rp(SKNBI/RTGS为我自拟)",
+   "具名词": [
+    "RTGS",
+    "SKNBI",
+    "SKNBI/RTGS",
+    "为我自拟"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R110",
+   "检索词": "Indonesia fintech lending Modalku Investree KoinWorks Amartha loans disbursed 2016",
+   "具名词": [
+    "KoinWorks"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R110",
+   "检索词": "LendingClub 2016 originations loan volume Prosper peer-to-peer lending United States",
+   "具名词": [
+    "Prosper"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R111",
+   "检索词": "Indonesia peer-to-peer lending OJK regulation 77/POJK.01/2016(注:'77/POJK.01/2016'条文号来自我的记忆而非任务单或截止日前资料,属违规检索词,审核时请剔除该次检索带来的证据权重;'OJK'亦非任务单词)",
+   "具名词": [
+    "亦非任务单词",
+    "审核时请剔除该次检索带来的证据权重",
+    "属违规检索词",
+    "条文号来自我的记忆而非任务单或截止日前资料"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R111",
+   "检索词": "LendingClub 2016 originations loan volume decline CEO resign US marketplace lending(注:'LendingClub'来自记忆而非任务单)",
+   "具名词": [
+    "来自记忆而非任务单"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R111",
+   "检索词": "Indonesia crowdfunding startup Ministry of Social Affairs permit donation collection licence online(注:'Ministry of Social Affairs'来自记忆/非任务单)",
+   "具名词": [
+    "来自记忆",
+    "非任务单"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R112",
+   "检索词": "Indonesia fintech lending 2016 UangTeman Modalku KoinWorks borrowers interest rate users",
+   "具名词": [
+    "KoinWorks"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R112",
+   "检索词": "Cekaja OR Cermati OR Moneysmart Indonesia loan credit card comparison site 2016",
+   "具名词": [
+    "Moneysmart"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R113",
+   "检索词": "CNNIC 第39次中国互联网络发展状况统计报告 网络音乐 网上银行 网上外卖 用户规模 (违规提示:'第39次'是我凭记忆写的版本号,该报告2017-01发布,晚于截止日;结果未采用)",
+   "具名词": [
+    "CNNIC",
+    "是我凭记忆写的版本号",
+    "次中国互联网络发展状况统计报告",
+    "用户规模",
+    "结果未采用",
+    "该报告",
+    "违规提示"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R113",
+   "检索词": "第38次中国互联网络发展状况统计报告 2016年6月 网络音乐用户规模 网上银行用户规模 网上外卖 3.2亿 (违规提示:'3.2亿'来自我自己的印象,不是任务单或截止日前资料;未采用该数字)",
+   "具名词": [
+    "不是任务单或截止日前资料",
+    "未采用该数字",
+    "来自我自己的印象",
+    "次中国互联网络发展状况统计报告",
+    "网上银行用户规模",
+    "网络音乐用户规模",
+    "违规提示"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R113",
+   "检索词": "Indonesia financial planning app Finansialku OR Cermati OR Cekaja OR Jojonomic 2016 users (品牌名来自上一搜索结果页)",
+   "具名词": [
+    "Finansialku",
+    "Jojonomic",
+    "品牌名来自上一搜索结果页"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R113",
+   "检索词": "Indonesia chatbot 2016 startup customer service Telegram bot LINE official account brands",
+   "具名词": [
+    "Telegram"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R113",
+   "检索词": "Indonesia data analytics startup 2016 pricing customers revenue Mediatrac OR Dattabot OR Bridestory OR Telkomsigma (品牌名来自此前搜索结果页)",
+   "具名词": [
+    "Bridestory",
+    "Dattabot",
+    "Mediatrac",
+    "Telkomsigma",
+    "品牌名来自此前搜索结果页"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "共享单车 摩拜 ofo 2016年 用户 投放 融资",
+   "具名词": [
+    "投放",
+    "摩拜"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "Airbnb 2016 listings guests 2016 announcement 80 million guests",
+   "具名词": [
+    "Airbnb"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "互联网医疗 2016 用户规模 春雨医生 平安好医生 微医 融资 报告",
+   "具名词": [
+    "平安好医生",
+    "微医",
+    "春雨医生"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "网红经济 内容创业 2016 papi酱 融资 罗辑思维 知乎 分答 付费",
+   "具名词": [
+    "分答",
+    "知乎",
+    "罗辑思维"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "Facebook Live 2016 live video usage broadcasts Zuckerberg Periscope users",
+   "具名词": [
+    "Periscope",
+    "Zuckerberg"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "fake news 2016 election BuzzFeed analysis engagement Facebook Pew survey December 2016",
+   "具名词": [
+    "BuzzFeed"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "网络直播 2016 平台数量 映客 斗鱼 花椒 主播 监管 国家新闻出版广电总局 网络直播服务管理规定",
+   "具名词": [
+    "主播",
+    "国家新闻出版广电总局",
+    "平台数量",
+    "斗鱼",
+    "映客",
+    "网络直播服务管理规定",
+    "花椒"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R114",
+   "检索词": "Airbnb Q4 2016 listings 2.3 million 191 countries 65,000 cities guests stayed total 80 million",
+   "具名词": [
+    "Airbnb"
+   ],
+   "数字": [
+    "191",
+    "65,000"
+   ]
+  },
+  {
+   "检索员": "R115",
+   "检索词": "Indonesia 4G LTE coverage mobile data tariff 2016 Kominfo",
+   "具名词": [
+    "LTE"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R115",
+   "检索词": "Indonesia electrification ratio 2016 PLN rasio elektrifikasi",
+   "具名词": [
+    "PLN"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R115",
+   "检索词": "Indonesia smartphone shipments 2016 IDC Samsung Oppo market share",
+   "具名词": [
+    "Oppo",
+    "Samsung"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R115",
+   "检索词": "Indonesia national payment gateway GPN Bank Indonesia 2016 e-KTP",
+   "具名词": [
+    "GPN",
+    "KTP"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R116",
+   "检索词": "Indonesia startup acquisition 2016 Go-Jek acquires MatahariMall Lippo Elevenia venture capital investors",
+   "具名词": [
+    "Lippo"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R116",
+   "检索词": "Indonesia third quarter 2016 GDP 5.02 percent household consumption BPS November 2016",
+   "具名词": [],
+   "数字": [
+    "5.02"
+   ]
+  },
+  {
+   "检索员": "R117",
+   "检索词": "APJII 2016 survey internet users Indonesia 132.7 million penetration behaviour",
+   "具名词": [],
+   "数字": [
+    "132.7"
+   ]
+  },
+  {
+   "检索员": "R117",
+   "检索词": "Gerakan Nasional 1000 Startup Digital Kominfo 2016 Ministry of Communications local startups",
+   "具名词": [
+    "Gerakan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R117",
+   "检索词": "Indonesia 2010-2035 population projection BPS 2016 population 258 million working age demographic bonus",
+   "具名词": [],
+   "数字": [
+    "2035",
+    "258"
+   ]
+  },
+  {
+   "检索员": "R118",
+   "检索词": "Indonesia 2017 state budget approved deficit tax revenue shortfall 2016 Sri Mulyani",
+   "具名词": [
+    "Mulyani",
+    "Sri"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Alibaba Lazada investment announcement 2016 GMV press release",
+   "具名词": [
+    "Alibaba"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Rocket Internet annual report 2015 Lazada EBITDA margin net revenue",
+   "具名词": [
+    "EBITDA"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Peraturan Presiden 44 Tahun 2016 daftar bidang usaha pdf perdagangan eceran melalui internet",
+   "具名词": [
+    "Presiden"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Surat Edaran Menteri Komunikasi dan Informatika Nomor 5 Tahun 2016 batasan tanggung jawab penyedia platform dan pedagang (merchant) perdagangan elektronik user generated content",
+   "具名词": [
+    "Edaran",
+    "Informatika",
+    "Komunikasi",
+    "Surat"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Paket Kebijakan Ekonomi XIV e-commerce peta jalan siaran pers November 2016",
+   "具名词": [
+    "Kebijakan",
+    "Paket",
+    "XIV"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Telkom Indonesia annual report 2016 Form 20-F Blanja.com e-commerce eBay",
+   "具名词": [
+    "Blanja.com"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Tokopedia 2016 jumlah merchant penjual transaksi per bulan William Tanuwijaya gratis tanpa komisi",
+   "具名词": [
+    "Tanuwijaya",
+    "William"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Bukalapak 2016 jumlah pelapak transaksi per hari Achmad Zaky",
+   "具名词": [
+    "Achmad",
+    "Zaky"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R202",
+   "检索词": "\"Penetrasi & Perilaku Pengguna Internet Indonesia\" 2016 APJII pdf",
+   "具名词": [
+    "Penetrasi",
+    "Pengguna",
+    "Perilaku"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R202",
+   "检索词": "iCar Asia 2016 annual report Mobil123 Indonesia audience listings ASX",
+   "具名词": [
+    "ASX",
+    "Mobil123"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R202",
+   "检索词": "Sumber Alfaria Trijaya annual report 2016 Alfacart",
+   "具名词": [
+    "Alfaria",
+    "Sumber",
+    "Trijaya"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R203",
+   "检索词": "Grab Indonesia press release 2016 GrabBike GrabExpress siaran pers",
+   "具名词": [
+    "GrabExpress"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R203",
+   "检索词": "中国互联网络发展状况统计报告 2016年6月 网络预约专车 用户规模 使用率",
+   "具名词": [
+    "网络预约专车"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R203",
+   "检索词": "2016 survey share of Americans have used ride-hailing apps on-demand economy research",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R203",
+   "检索词": "Peraturan Pemerintah Nomor 74 Tahun 2014 tentang Angkutan Jalan pdf Pasal 10 sepeda motor angkutan barang",
+   "具名词": [
+    "Angkutan",
+    "Jalan",
+    "Pemerintah"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R203",
+   "检索词": "Go-Jek 2016 GO-FOOD GO-MART GO-CLEAN jumlah transaksi pesanan per bulan juta Nadiem Makarim",
+   "具名词": [
+    "GO-CLEAN",
+    "GO-MART"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "BPS Statistik Telekomunikasi Indonesia 2015 persentase penduduk mengakses internet",
+   "具名词": [
+    "Telekomunikasi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "\"Surat Edaran\" Menteri Komunikasi dan Informatika Nomor 3 Tahun 2016 Penyediaan Layanan Aplikasi dan/atau Konten Melalui Internet pdf",
+   "具名词": [
+    "Aplikasi",
+    "Edaran",
+    "Informatika",
+    "Komunikasi",
+    "Konten",
+    "Layanan",
+    "Melalui",
+    "Penyediaan",
+    "Surat"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "tarif iklan digital Indonesia CPM rupiah 2016",
+   "具名词": [
+    "CPM"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "Facebook third quarter 2016 results average revenue per user Asia-Pacific",
+   "具名词": [
+    "Asia-Pacific"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "data statistik ekonomi kreatif 2016 PDB subsektor aplikasi dan game developer",
+   "具名词": [
+    "PDB"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "LINE Corporation F-1 prospectus 2016 monthly active users Indonesia Japan Taiwan Thailand",
+   "具名词": [
+    "F-1",
+    "Japan",
+    "Taiwan",
+    "Thailand"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "Kemdikbud 2016 jumlah pengguna portal pembelajaran online siswa guru",
+   "具名词": [
+    "Kemdikbud"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R204",
+   "检索词": "Telkom Indonesia 20-F 2016 IndiHome subscribers UseeTV IPTV",
+   "具名词": [
+    "UseeTV"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R205",
+   "检索词": "中国人民银行 2016年第三季度支付体系运行总体情况 非银行支付机构 网络支付业务",
+   "具名词": [
+    "中国人民银行",
+    "年第三季度支付体系运行总体情况",
+    "网络支付业务",
+    "非银行支付机构"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R205",
+   "检索词": "Peraturan Bank Indonesia uang elektronik registered unregistered batas nilai Rp5.000.000 Rp1.000.000 batas transaksi Rp20.000.000 pdf",
+   "具名词": [
+    "Rp1.000.000",
+    "Rp20.000.000",
+    "Rp5.000.000"
+   ],
+   "数字": [
+    "1.000.000",
+    "20.000.000",
+    "5.000.000"
+   ]
+  },
+  {
+   "检索员": "R205",
+   "检索词": "bi.go.id statistik uang elektronik \"Jumlah Uang Elektronik\" beredar volume nominal transaksi tabel",
+   "具名词": [
+    "Jumlah"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R206",
+   "检索词": "PBI 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+   "具名词": [
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Transaksi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R206",
+   "检索词": "Laporan Perekonomian Indonesia 2015 Bank Indonesia sistem pembayaran APMK uang elektronik SKNBI volume nilai",
+   "具名词": [
+    "APMK",
+    "Laporan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R207",
+   "检索词": "POJK 77/POJK.01/2016 Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi pdf",
+   "具名词": [
+    "Berbasis",
+    "Informasi",
+    "Layanan",
+    "Meminjam",
+    "POJK.01/2016",
+    "Teknologi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R207",
+   "检索词": "Investree 2016 total pinjaman tersalurkan tingkat bunga NPL siaran pers",
+   "具名词": [
+    "Investree",
+    "NPL"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R207",
+   "检索词": "Kitabisa 2016 total donasi kampanye donatur biaya 5 persen",
+   "具名词": [
+    "Kitabisa"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R207",
+   "检索词": "Modalku 2016 penyaluran pinjaman UKM Rp miliar bunga",
+   "具名词": [
+    "UKM"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R208",
+   "检索词": "OJK statistik pasar modal mingguan Desember 2016 reksa dana nilai aktiva bersih pdf",
+   "具名词": [
+    "Desember"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R209",
+   "检索词": "AAJI kinerja asuransi jiwa 2016 saluran distribusi alternatif premi",
+   "具名词": [
+    "AAJI"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R209",
+   "检索词": "Simas Net premi online 2015 2016 Rp miliar asuransi online pertumbuhan",
+   "具名词": [
+    "Simas"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R209",
+   "检索词": "Undang-Undang Perdagangan Pasal 66 perdagangan melalui sistem elektronik peraturan pemerintah RPP 2016",
+   "具名词": [
+    "Perdagangan",
+    "RPP",
+    "Undang-Undang"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R210",
+   "检索词": "Peraturan Menteri Perhubungan PM 32 Tahun 2016 angkutan orang tidak dalam trayek pdf",
+   "具名词": [
+    "Perhubungan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R210",
+   "检索词": "PBI 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+   "具名词": [
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Transaksi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R210",
+   "检索词": "BUKALAPAKGOSEND Go-Send Bukalapak Rp10.000 November 2016",
+   "具名词": [
+    "Rp10.000"
+   ],
+   "数字": [
+    "10.000"
+   ]
+  },
+  {
+   "检索员": "R210",
+   "检索词": "demo driver Go-Jek Kemang Oktober 2016 bonus poin performa tanggapan Go-Jek",
+   "具名词": [
+    "Kemang",
+    "Oktober"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R211",
+   "检索词": "Peraturan Bank Indonesia Nomor 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+   "具名词": [
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R211",
+   "检索词": "Gerakan Nasional Non Tunai Bank Indonesia siaran pers",
+   "具名词": [
+    "Gerakan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R211",
+   "检索词": "Kominfo siaran pers Palapa Ring Paket Timur penandatanganan KPBU 2016",
+   "具名词": [
+    "KPBU",
+    "Paket",
+    "Timur"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R211",
+   "检索词": "Surat Edaran Menteri Kominfo Nomor 3 Tahun 2016 penyediaan layanan aplikasi dan/atau konten melalui internet",
+   "具名词": [
+    "Edaran",
+    "Surat"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "PBI 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+   "具名词": [
+    "Pembayaran",
+    "Pemrosesan",
+    "Penyelenggaraan",
+    "Transaksi"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "OJK Desember 2016 peer to peer lending jumlah perusahaan fintech penyaluran pinjaman",
+   "具名词": [
+    "Desember"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "siaran pers Kementerian Perhubungan taksi berbasis aplikasi Maret 2016 Organda demo",
+   "具名词": [
+    "Perhubungan"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "Paket Kebijakan Ekonomi XIV peta jalan e-commerce siaran pers Kemenko Perekonomian November 2016",
+   "具名词": [
+    "Kebijakan",
+    "Paket",
+    "XIV"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "Menhub cabut larangan ojek online Desember 2015 Presiden",
+   "具名词": [
+    "Desember",
+    "Menhub",
+    "Presiden"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "Peraturan Menteri Perhubungan 32 2016 taksi online koperasi balik nama STNK Oktober 2016 masa transisi",
+   "具名词": [
+    "Oktober",
+    "Perhubungan",
+    "STNK"
+   ],
+   "数字": []
+  },
+  {
+   "检索员": "R212",
+   "检索词": "pengemudi Go-Jek demo kemitraan Oktober 2016 skema poin bonus perjanjian kemitraan Kemnaker",
+   "具名词": [
+    "Kemnaker",
+    "Oktober"
+   ],
+   "数字": []
+  }
+ ]
+}

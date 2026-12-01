@@ -1,0 +1,84 @@
+{
+ "格子结果": {
+  "高端/天然/功能宠物食品|规模与采用": "部分:有 APPA 食品总支出 303.2 亿美元、Nielsen 天然品类增速,缺高端/功能品类独立份额(R101-001,009,010)",
+  "高端/天然/功能宠物食品|单位经济": "查无:未找到高端/天然粮的价格、利润率、获客成本数据(检索词:premium pet food price per pound margin 未单列;'customer acquisition cost direct-to-consumer pet food')",
+  "高端/天然/功能宠物食品|用户行为": "部分:有 55%/92%/天然偏好调查及 Packaged Facts 安全观念数字,其中一条日期不明(R101-008,011,012)",
+  "高端/天然/功能宠物食品|参照国对应": "部分:Pets at Home 溢价粮增长 7.9% 与订阅会员(R101-014),摘要级",
+  "鲜食与冷冻定制宠物食品直送|规模与采用": "满足:Freshpet 2018 销售 1.932 亿美元、Nielsen 零售鲜食 5.46 亿美元 +70%、Farmer's Dog 融资与早期规模(R101-003~007)",
+  "鲜食与冷冻定制宠物食品直送|单位经济": "部分:Ollie 每天 3-6 美元、Freshpet 毛利率 46.6% 与冷柜回收期,缺直送企业的毛利与获客成本(R101-003,004,006)",
+  "鲜食与冷冻定制宠物食品直送|用户行为": "部分:Mintel 英国冷藏兴趣 40%/愿多付 14%、APPA 对订阅的预期,缺美国使用者调查(R101-002,013)",
+  "鲜食与冷冻定制宠物食品直送|参照国对应": "部分:英国冷藏宠物食品 2016 年仍几乎为零(Mintel),有兴趣但无规模;无英国鲜食直送企业数据(R101-013)"
+ },
+ "新方向": [
+  {
+   "方向": "零售商以'清洁标签'标准下架含人工成分的宠物食品(渠道主导的天然化)",
+   "来源": "https://globalpetindustry.com/news/how-pet-food-market-entering-premium-space/",
+   "发布日期": "2019-04-21"
+  },
+  {
+   "方向": "宠物零售商会员与订阅计划(订阅客户超 70 万、会员收入 +17.7%)与兽医服务交叉销售",
+   "来源": "https://www.investegate.co.uk/announcement/rns/pets-at-home-group--pets/full-year-results/5578116",
+   "发布日期": "2019-05-22"
+  },
+  {
+   "方向": "植物性/素食宠物食品兴趣(35% 主人感兴趣,PLOS One 样本 3673)",
+   "来源": "https://foodindustryexecutive.com/2019/04/pet-diets-prove-that-dogs-rule-in-american-households/",
+   "发布日期": "2019-04-29"
+  }
+ ],
+ "检索词": [
+  "APPA National Pet Owners Survey 2019 pet food spending natural premium",
+  "fresh refrigerated dog food subscription delivery startup 2019 customers revenue",
+  "Freshpet 10-K 2018 net sales fresh pet food refrigerated distribution gross margin",
+  "UK pet food market premium fresh chilled dog food Mintel Euromonitor 2018 2019",
+  "pet owners survey natural grain-free human-grade ingredients willing to pay more 2018 U.S. pet food trends Packaged Facts",
+  "Freshpet fourth quarter 2018 results net sales $193 million press release February 2019",
+  "Pets at Home annual report 2019 premium pet food VIP loyalty vet group UK",
+  "fresh dog food meal delivery cost per day compared kibble customer acquisition cost direct-to-consumer pet food 2018",
+  "Nomnomnow OR \"fresh dog food\" subscription 2018 2019 funding customers per meal price vets human-grade startup news"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "任务单未列;来自记忆(美国宠物行业协会),后经检索结果确认"
+  },
+  {
+   "词": "Freshpet",
+   "出处": "记忆(来自对鲜食冷藏品类的记忆,非任务单)"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "记忆(英国宠物零售商)"
+  },
+  {
+   "词": "Mintel",
+   "出处": "记忆"
+  },
+  {
+   "词": "Euromonitor",
+   "出处": "记忆"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "记忆"
+  },
+  {
+   "词": "Nomnomnow",
+   "出处": "R101 第 2 次检索结果(https://www.digitalcommerce360.com/2018/07/23/a-fresh-approach-to-pet-food-a-look-at-fast-growing-nomnomnow/amp/ 摘要)"
+  },
+  {
+   "词": "10-K 2018 / $193 million",
+   "出处": "数字 193 来自第 3 次检索结果(Freshpet 10-K 摘要)"
+  }
+ ],
+ "检索次数": 9,
+ "打开原文次数": 12,
+ "说明": "检索 9 次(用满 12 次未做到:前期搜索摘要多含事后信息,剩余角度重复);多家站点(petfoodindustry、forbes、globenewswire、freshpet gcs-web、投资者站)拒绝程序访问,未绕过;investegate 需确认身份才显示正文。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

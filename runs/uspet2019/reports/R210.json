@@ -1,0 +1,112 @@
+{
+ "格子结果": {
+  "宠物运输|规模与采用": "满足:交通部 2018 年航空运输动物 424,621 只(官方统计,R210-001)+ 交通部通知转述某航司情感支持动物 +75%(R210-005)+ 已有卡 R123-013(地面接送月均超 5000 单);地面接送仍只有媒体数字。",
+  "宠物运输|单位经济": "部分:只找到地面接送起价 10 美元(媒体,R210-006);航空宠物费只查到截止日后或无日期的页面,未写卡。",
+  "宠物运输|主要玩家与格局": "满足:交通部按承运人分列运输只数(Alaska 约 34%、Delta、American、United 等,R210-002)+ 媒体报道的 Hitch、SpotOn;地面接送无份额。",
+  "宠物运输|制度": "满足(同属交通部):14 CFR Part 235 强制报告(R210-003)+ 2018-05 服务动物规则征求意见(R210-004);另 R123-013 提到纽约司机须持出租车委员会执照。",
+  "宠物运输|用户行为": "部分:交通部通知转述航空公司称乘客以服务动物名义带宠物进客舱规避宠物费(R210-005)+ AAA/Best Western 2012 年调查(R210-008,较旧)。",
+  "宠物运输|参照国对应": "部分:英国 APHA 官方数字,经 PETS 入境的狗 2014 年 15.5 万 → 2017 年 28.7 万(R210-007);只有一个机构的来源,英国宠物接送等同类形态没有查。",
+  "活体购买(繁育者与宠物店)|规模与采用": "部分:AVMA 繁育者占新获得狗的 22%、7,680 万只狗(R210-012)+ IBISWorld 2017 年商业繁育者收入 -12.2%(事后转述,R210-009);没有官方或公司一手来源。",
+  "活体购买(繁育者与宠物店)|单位经济": "部分:只有高端纯种犬挂牌价(媒体,R210-011);宠物店平均售价、加盟店收入只查到截止日后的汇总页,未写卡。",
+  "活体购买(繁育者与宠物店)|用户行为": "部分:Ipsos 来源构成与不领养原因(R210-013/014)+ Faunalytics 摘要(R210-015)+ 已有卡 R116-008;都是调查,没有一手类型来源。",
+  "收容所与领养|规模与采用": "部分:AVMA 收容所占新获得狗的 28%、猫的 31%(R210-012),加上已有卡 R116-001/002;没有官方统计。",
+  "收容所与领养|单位经济": "查无(本轮未新增):预算用在其他格子,没有专门检索;已有卡 R116-012。",
+  "收容所与领养|用户行为": "部分:Ipsos 不领养原因(想要纯种 35%、没有想要的类型 31% 等)+ AVMA 来源占比 + Faunalytics;都是调查。另加州 AB 485 自 2019-01-01 起要求宠物店只卖收容所/救助来源的动物(R210-010,归制度)。"
+ },
+ "新方向": [
+  {
+   "方向": "情感支持动物证明信的付费服务,以及乘客以服务动物名义带宠物上客舱(交通部正在酝酿收紧,会影响航空宠物费收入与宠物出行服务)",
+   "来源": "https://www.govinfo.gov/content/pkg/FR-2018-05-23/html/2018-10815.htm",
+   "发布日期": "2018-05-23"
+  },
+  {
+   "方向": "宠物店转为与收容所、救助组织合作的'领养店'模式(加州 AB 485 自 2019-01-01 起生效,并有数百个地方禁售令)",
+   "来源": "https://www.animallaw.info/sites/default/files/2017AB485.pdf",
+   "发布日期": "2017-10-13"
+  }
+ ],
+ "检索词": [
+  "DOT Air Travel Consumer Report animals transported 2018 incidents death injury airlines",
+  "federal register 2018 advance notice proposed rulemaking traveling by air with service animals emotional support",
+  "airline pet in cabin fee $125 each way 2018 increase pet fee airlines",
+  "Pet Travel Scheme number of pets entering UK statistics 2017 2018 Defra APHA",
+  "survey percent of pet owners travel with their pets 2018 AAA OR APPA dog owners vacation",
+  "number of USDA licensed commercial dog breeders decline 2018 pet store puppies sold per year",
+  "survey reasons people acquire pet from breeder vs shelter adoption barriers study 2017 2018 PetSmart Charities OR ASPCA",
+  "AB 485 pet rescue and adoption act assembly floor analysis 2017 pet stores dogs cats rabbits rescue only",
+  "pet taxi app startup pet transportation service launches 2018 rides for dogs vet appointments",
+  "average price of a puppy from pet store vs breeder 2018 United States cost survey",
+  "APPA National Pet Owners Survey 2017-2018 where dogs were acquired breeder pet store shelter percent",
+  "Petland franchise disclosure document average gross sales puppy sales percentage of revenue"
+ ],
+ "具名词出处": [
+  {
+   "词": "DOT / Air Travel Consumer Report",
+   "出处": "记忆"
+  },
+  {
+   "词": "emotional support(服务动物规则)",
+   "出处": "记忆"
+  },
+  {
+   "词": "$125(航空宠物费)",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pet Travel Scheme / Defra / APHA",
+   "出处": "记忆"
+  },
+  {
+   "词": "AAA",
+   "出处": "记忆"
+  },
+  {
+   "词": "APPA / National Pet Owners Survey",
+   "出处": "记忆"
+  },
+  {
+   "词": "USDA(繁育者执照)",
+   "出处": "记忆"
+  },
+  {
+   "词": "PetSmart Charities",
+   "出处": "记忆"
+  },
+  {
+   "词": "ASPCA",
+   "出处": "卡片 R116-001"
+  },
+  {
+   "词": "AB 485",
+   "出处": "记忆"
+  },
+  {
+   "词": "Petland",
+   "出处": "https://www.humaneworld.org/en/blog/report-puppy-mill-revenues-decline(截止日后发布的博客,写的是 2017 年的事实)"
+  },
+  {
+   "词": "2017-2018(调查年份)、2018",
+   "出处": "任务单时间范围,用作年份限定"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 27,
+ "不可达": [
+  "transportation.gov(403)",
+  "bts.gov(403)",
+  "regulations.justia.com(403)",
+  "phocuswire.com(403)",
+  "ca.finance.yahoo.com(429)",
+  "animalfolksmn.org(406)",
+  "mdpi.com(403)",
+  "purdue.edu / vet.purdue.edu(连接失败)",
+  "atwork.avma.org(连接失败)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

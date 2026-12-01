@@ -1,0 +1,88 @@
+{
+ "格子结果": {
+  "预付账户/电子货币|规模与采用": {
+   "结果": "部分",
+   "说明": "一手:央行2015监督报告定性'初生产业'且无量化统计(R207-001);具名规模仅PPRO转述的Agillitas超100万张卡、Zuum约50万客户(R207-006/007);PPRO的'6600亿雷亚尔预付卡流转'与Data Popular原文冲突,判为误引(R207-008)。缺官方交易额/用户数。"
+  },
+  "预付账户/电子货币|单位经济": {
+   "结果": "查无",
+   "说明": "本轮未找到新的价格/成本/抽成数字;仍仅有R115-015(媒体)。用过的检索词见列表,Abecs/央行页均无预付卡单位经济。"
+  },
+  "预付账户/电子货币|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "一手:央行称在审51个支付安排/35个发起方(未具名,R207-002);具名玩家Agillitas、Zuum来自PPRO转述(R207-006/007);无份额或排名。"
+  },
+  "预付账户/电子货币|用户行为": {
+   "结果": "部分",
+   "说明": "新增Data Popular原始报道(CartaCapital 2013):5500万人不在银行存钱、年流转6650亿雷亚尔、画像与不用银行原因(R207-009);仍无一手来源。"
+  },
+  "预付账户/电子货币|参照国对应": {
+   "结果": "满足",
+   "说明": "美国:美联储FRPS 2016官方统计(R207-010/011);中国:人民银行答记者问全文转载,2015前三季度网络支付562.50亿笔/32.97万亿元及Ⅰ/Ⅱ/Ⅲ类账户限额(R207-012/013);与已有Pew、Digitimes卡构成≥2独立来源。"
+  },
+  "收单商预付应收款(antecipação)作为收单核心利润来源|规模与采用": {
+   "结果": "查无",
+   "说明": "检索到的Cielo财报原件均为2021/2023年(事后、期间不符),Exame 2015-01稿无antecipação数字;未得到2016年及以前的一手数字。"
+  },
+  "无年费数字卡靠循环利息与交换费盈利,对照传统卡循环利率|规模与采用": {
+   "结果": "查无",
+   "说明": "检索次数用尽,未单独检索;已有R101-011/022/025可参考。"
+  },
+  "支付安排开放与集中清算(Circular 3.815)对收单竞争的影响|规模与采用": {
+   "结果": "满足",
+   "说明": "一手:Circular 3.815原文(央行normativos PDF)时间表与罚则(R207-005);央行2015监督报告前两大收单集中度88.7%→86.1%(R207-003)作规模基线。"
+  },
+  "银行代理(correspondente bancário)作为fintech放贷的合规通道|规模与采用": {
+   "结果": "查无",
+   "说明": "检索次数用尽,未检索。"
+  },
+  "数字信用卡(无年费、App管理)作为线上借贷的邻近形态|规模与采用": {
+   "结果": "查无",
+   "说明": "检索次数用尽,未检索;已有R101-017/020/023。"
+  },
+  "账户聚合/征信数据缺失(无银行API、无FICO式评分)|规模与采用": {
+   "结果": "查无",
+   "说明": "检索次数用尽,未检索;已有R102-001/002/004。"
+  },
+  "Tesouro Direto官方手机应用与零售国债线上化(政府自建零售投资渠道)|规模与采用": {
+   "结果": "部分",
+   "说明": "Agência Brasil转述Tesouro Nacional月报:2015-11注册投资者604,302人、12个月+35.1%(R207-014);官方月报原件未打开。"
+  }
+ },
+ "新方向": [],
+ "检索词": [
+  "Banco Central contas de pagamento pré-pagas moeda eletrônica 2016 quantidade valor relatório",
+  "Abecs cartões pré-pagos 2016 volume transações crescimento bilhões",
+  "abecs.org.br balanço 2015 cartões pré-pagos movimentaram",
+  "Cielo release de resultados 3T16 antecipação de recebíveis receita",
+  "Cielo 2015 lucro antecipação de recebíveis volume antecipado percentual do volume de crédito",
+  "Circular 3.815 Banco Central 7 de dezembro de 2016 arranjos de pagamento texto integral",
+  "Federal Reserve Payments Study 2016 prepaid card payments number value 2015",
+  "中国人民银行 2015年支付体系运行总体情况 非银行支付机构 网络支付业务 笔数 金额",
+  "\"2015年支付体系运行总体情况\" 非银行支付机构 网络支付 亿笔 万亿元",
+  "Abecs 2016 cartões pré-pagos crescimento semestre volume R$ bilhões pré-pago",
+  "Tesouro Direto balanço novembro 2016 investidores cadastrados vendas Tesouro Nacional",
+  "Data Popular desbancarizados 55 milhões movimentam bilhões por ano pesquisa"
+ ],
+ "检索词来源说明": "Cielo/Rede/antecipação来自任务单与istoedinheiro 2016-03源;Circular 3.815来自任务单;Data Popular/55 milhões来自PPRO 2015-12文章;Tesouro Direto来自任务单;'2015年支付体系运行总体情况'为人民银行年度报告通用名称(检索结果首轮出现);Federal Reserve Payments Study为美国官方支付统计通用名称。",
+ "检索次数": 12,
+ "打开原文次数": 18,
+ "不可达": [
+  "folhavitoria.com.br(client_error)",
+  "gironews.com(client_error)",
+  "monitormercantil.com.br(client_error)"
+ ],
+ "事后资料说明": "打开的Cielo 3T21、1S23财报,Legismap 2018、MoneyTimes 2020、Correio 2019均晚于截止日且所述事实亦在截止日后,未收卡。",
+ "违规自报": "'Federal Reserve Payments Study'与'2015年支付体系运行总体情况'两个报告名称并非出自任务单或已读资料,系依一般知识构造的官方统计名称(不含公司名/法规编号/数字);Circular 3.815来自任务单。其余无。",
+ "回显参数": {
+  "任务": "R207",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测窗": "2017–2021",
+  "模式": "回测"
+ }
+}

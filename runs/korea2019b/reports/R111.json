@@ -1,0 +1,42 @@
+{
+ "格子结果": {
+  "A技术与信息|中观|支付": "部分:有央行调查(经媒体转述)、Zero Pay官方推动及首月采用极低的数据,但央行原件两次未能取得(bok.or.kr文件CDN连接被重置),一手来源仍缺",
+  "A技术与信息|中观|物流": "部分:有快递件量/单价的学术引用协会数据(至2017年)、SSG凌晨配送与CJ披露,协会2018年数据仅见搜索摘要(byline.network 403),一手来源仍缺"
+ },
+ "新方向": [
+  {
+   "方向": "面向小商户的政府主导二维码直连账户支付(Zero Pay)及大平台是否接入",
+   "来源": "https://www.koreatimes.co.kr/amp/economy/20190212/kakaos-entry-to-zero-pay-to-change-payment-market",
+   "发布日期": "2019-02-12"
+  },
+  {
+   "方向": "传统零售商跟进凌晨配送并自建自动化物流中心",
+   "来源": "https://www.koreatimes.co.kr/amp/business/companies/20190625/shinsegae-goes-after-coupang-market-kurly-in-dawn-delivery",
+   "发布日期": "2019-06-25"
+  }
+ ],
+ "检索词": [
+  "Bank of Korea payment and settlement systems report 2018 mobile payment non-cash payment Korea",
+  "South Korea online shopping delivery logistics parcel volume 2018 Statistics Korea",
+  "Zero Pay Seoul Pay simple payment small business QR code Korea 2018 2019 Ministry of SMEs",
+  "Korea dawn delivery next-day delivery market size 2018 2019 e-commerce fulfillment logistics",
+  "Korea parcel delivery volume 2018 billion boxes courier Ministry of Land Infrastructure and Transport",
+  "Bank of Korea 2018 electronic financial services mobile payment daily average usage 2018 BOK report",
+  "dawn delivery fresh food Korea retailers 2019 market 800 billion won early morning delivery competition",
+  "한국은행 2018년 중 전자지급서비스 이용 현황 간편결제 일평균 이용건수",
+  "Bank of Korea Payment and Settlement Systems Report 2018 mobile banking simple payment(限bok.or.kr)",
+  "Coupang Rocket Delivery logistics centers direct delivery staff Coupang Man 2018 2019 losses",
+  "2018년 택배 물량 억 개 택배시장 규모 단가 한국통합물류协会(原文:한국통합물류협회)",
+  "data.py 搜: retail trade online South Korea"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 9,
+ "备注": "检索词中'800 billion won'(第7条)及'Coupang/Market Kurly/Rocket Delivery/Coupang Man'(第7、10条)含来自搜索摘要而非说明的词,审核请注意;Coupang、Market Kurly、SSG后来在卡片12的截止日前报道中出现。第5、7条里的'800 billion won'与'Rocket Delivery/Coupang Man'来自此前搜索结果摘要(其中部分为截止日后文章),属违规风险,未用于任何卡片事实。未用完全部预算原因:剩余格子的一手来源(央行文件CDN、协会网站、byline)被拒或连接重置。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

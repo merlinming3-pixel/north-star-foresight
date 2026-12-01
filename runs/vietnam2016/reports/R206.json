@@ -1,0 +1,109 @@
+{
+ "格子结果": [
+  {
+   "格子": "外资快餐连锁|规模与采用",
+   "结果": "部分",
+   "说明": "新增JETRO 2015年10月各品牌门店数(R206-002,研究机构)与Jollibee越南2016Q2销售+49%、79店(R206-001,转述公司业绩);仍缺公司公告或官方统计原件,JFC原始披露未打开(Inquirer不可达)。"
+  },
+  {
+   "格子": "外资快餐连锁|单位经济",
+   "结果": "部分",
+   "说明": "Lotteria 2015年营收1.46万亿盾、毛利率近60%、税后亏损1,180亿盾,KFC年营收约1.2万亿盾、毛利率约10%、2015年亏损250亿盾(R206-010/011,事后媒体转述财报);外食客单价分布(R206-006);无一手财报原文。"
+  },
+  {
+   "格子": "外资快餐连锁|用户行为",
+   "结果": "满足",
+   "说明": "JETRO 2015年424人调查:早/午餐常用快餐33.5%/33.3%(R206-003)、客单价与选店因素(R206-006);加已有R107-003/014,来源独立;JETRO属政府机构调查但按研究机构计,一手要求仍待审核员判断。"
+  },
+  {
+   "格子": "美食广场|规模与采用",
+   "结果": "部分",
+   "说明": "JETRO调查:午餐30.4%、晚餐40.1%常去美食广场,商场内外食频率(R206-004);另有商场租金(R206-005)。只有一个来源,brandsvietnam美食广场文章拒绝程序访问。"
+  },
+  {
+   "格子": "甜品店/咖啡甜品专门店|规模与采用",
+   "结果": "部分",
+   "说明": "JETRO:每周≥1次去咖啡/甜品店66.8%、人均2-5万盾(R206-007),Highlands约100店、星巴克14、Dunkin 13(R206-008);星巴克价格与客群(R206-009);甜品店无法单独拆出,无一手。"
+  },
+  {
+   "格子": "餐饮外送|规模与采用",
+   "结果": "查无",
+   "说明": "截止日前越南外送订单量、用户数未找到可打开的原文;搜索摘要提到2016年中某外送应用日订单约1万(B&Company,页面打开为空、发布于2019)及Statista付费数据,均未收卡。检索词:Vietnam food delivery app 2016 orders users online food ordering;đặt đồ ăn trực tuyến 2016 ứng dụng giao đồ ăn đơn hàng mỗi ngày phí hoa hồng nhà hàng。"
+  },
+  {
+   "格子": "餐饮外送|单位经济",
+   "结果": "查无",
+   "说明": "未找到2016年越南外送抽成、客单价数据;仅有后期(Grab等)抽成,属截止日后,未用。"
+  },
+  {
+   "格子": "餐饮外送|用户行为",
+   "结果": "查无",
+   "说明": "未找到截止日前越南外送使用调查;brandsvietnam相关文章拒绝程序访问。"
+  },
+  {
+   "格子": "金融科技(支付等)|规模与采用",
+   "结果": "部分",
+   "说明": "NHNN数据(经2018年论文转引):2016年电子钱包交易额约53.1万亿盾+64%(R206-012,年份口径有冲突)、截至2016年底19家持牌非银行支付中介(R206-013);政府2545号决定的2020年目标(R206-014,官方文件,但为计划数字)。NHNN原件未打开,hanoitimes报道不可达。"
+  },
+  {
+   "格子": "金融科技(支付等)|单位经济",
+   "结果": "查无",
+   "说明": "找到的电子钱包充值/提现费率表注明为2018年数据,属截止日后,未收卡;2545号决定只有'提高现金交易费、降低非现金费用'的方向,无数字。"
+  },
+  {
+   "格子": "金融科技(支付等)|用户行为",
+   "结果": "查无",
+   "说明": "本轮未找到新的截止日前支付使用调查(已有R108-004)。"
+  },
+  {
+   "格子": "新方向:7-Eleven进入越南及便利店向用餐区/快餐复合转型|规模与采用",
+   "结果": "部分",
+   "说明": "7-Eleven计划3年100店、10年1,000店,首店2017-2018(R206-015/018);VinMart约700、Circle K胡志明150、B'smart 98等(R206-016);Circle K改为带用餐区/快餐业态、学生午餐客群(R206-017)。均为媒体报道;合作方说法冲突(CP All vs IFB Vietnam/Seven System Vietnam),7-Eleven官方新闻稿原件未找到。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "越南政府2016-2020非现金支付提案(2545/QĐ-TTg,2016-12-30):2020年现金占比<10%、100%超市商场可刷卡、大城市50%家庭用非现金支付",
+   "来源": "https://caselaw.vn/van-ban-phap-luat/137794-quyet-dinh-so-2545-qd-ttg-ngay-30-12-2016-cua-thu-tuong-chinh-phu-phe-duyet-de-an-phat-trien-thanh-toan-khong-dung-tien-mat-tai-viet-nam-giai-doan-2016-2020",
+   "发布日期": "2016-12-30"
+  },
+  {
+   "方向": "本土连锁餐饮集团多品牌扩张(Golden Gate集团2005年成立,19个品牌、100多家店,国内最大餐饮企业)",
+   "来源": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/4e89d739bdb26e58/vnfood_rp201603.pdf",
+   "发布日期": "2016-03"
+  }
+ ],
+ "检索词": [
+  "Vietnam fast food chain revenue 2015 KFC Lotteria Jollibee doanh thu",
+  "Jollibee Foods Corporation 2016 annual report Vietnam stores sales",
+  "Vietnam food delivery app 2016 orders users online food ordering",
+  "Euromonitor Vietnam fast food 2015 16.68 trillion VND",
+  "Vietnam e-wallet mobile payment 2016 State Bank transactions value intermediary payment",
+  "ví điện tử 2016 Ngân hàng Nhà nước số lượng giá trị giao dịch tổ chức không phải ngân hàng",
+  "Vietnam shopping mall food court 2016 operators expansion Ho Chi Minh City",
+  "Vietnam convenience store 7-Eleven 2016 franchise first store plan number of stores",
+  "food court trung tâm thương mại 2016 khu ẩm thực doanh thu mặt bằng F&B tỷ lệ",
+  "Vietnam online food delivery 2016 market Vietnammm Foody Delivery Now orders per day commission restaurants",
+  "đặt đồ ăn trực tuyến 2016 ứng dụng giao đồ ăn đơn hàng mỗi ngày phí hoa hồng nhà hàng",
+  "Vietnam coffee chain dessert cafe market 2016 Highlands Coffee The Coffee House stores revenue"
+ ],
+ "自拟检索词标记": [
+  "第4条中'Euromonitor'与'16.68 trillion'取自第1次检索的摘要,该摘要来源为截止日后报道,不是截止日前原文;",
+  "第10条中'Vietnammm''Foody''Delivery Now'取自第3次检索的摘要(截止日后资料),不在说明或截止日前原文中,应视为自拟检索词;该次检索未产出卡片。"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 16,
+ "不可达": [
+  "hanoitimes.vn(401 拒绝程序访问;m.hanoitimes.vn 连接被重置)",
+  "business.inquirer.net(403 拒绝程序访问)",
+  "brandsvietnam.com(403 拒绝程序访问,美食广场及外送两篇)",
+  "b-company.jp 外送文章(打开后正文为空)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

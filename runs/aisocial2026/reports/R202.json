@@ -1,0 +1,100 @@
+{
+ "格子结果": {
+  "创作者营销平台与广告中介|规模与采用": "满足:新增 CreatorIQ 公司公告(一手,客户 1300+、活动 +70%)与 Meta 合作广告 150 亿美元运行率、创作者中心 1000 万创作者(电话会转述)",
+  "创作者营销平台与广告中介|单位经济": "部分:有 Meta 合作广告获客成本 −19%、CreatorIQ 每次活动报酬中位数 3000 美元与集中度、Sprout Social 财报(一手但为相邻工具商);第三方中介平台抽成与费率仍无一手",
+  "创作者营销平台与广告中介|用户行为": "部分:新增 Sprout Social 2250 人消费者调查(17% 看粉丝数、44% 不适 AI 影响者),仍无一手来源(行为面以调查为主)",
+  "社交与创作者广告(含 AI 生成广告素材)|规模与采用": "满足:Meta 与 Alphabet 2026 Q3 财报原件(SEC)核对广告收入、YouTube 广告;另有近 1000 万广告主用 AI 创意工具、YouTube 美国创作生态 54 万岗位",
+  "社交与创作者广告(含 AI 生成广告素材)|单位经济": "满足:Meta 原件确认均价 +14%、展示量 +10%、经营利润率 20%(含 98.9 亿和解费)",
+  "社交与创作者广告(含 AI 生成广告素材)|用户行为": "部分:本轮仅补广告主使用 AI 创意工具的趋势(电话会转述),未新增一手",
+  "AI 对话入口与 AI 搜索(含对话内广告与 AI 购物助手)|单位经济": "部分:ChatGPT 点击价 3–5 美元、最低投放从 25 万降至取消(媒体)、Meta Muse 交易抽成模式(电话会转述)、Alphabet TAC 占比约 20%(一手,搜索整体);AI 对话广告本身无一手价格数据",
+  "AI 对话入口与 AI 搜索(含对话内广告与 AI 购物助手)|用户行为": "满足:Alphabet 原件(查询增速五年最高、Gemini 10 亿用户)、Kantar(仅 28% 放心 AI 代下单)、Smarty 调查(ChatGPT 购物起点 7.26%)、Muse 超 25% 周活用于购物"
+ },
+ "新方向": [
+  {
+   "方向": "社交平台自有 AI 个人智能体(Meta Muse)切入购物,按促成交易向商家收费,并推'个人智能体协议'与商家智能体对接;零售商(亚马逊)屏蔽外部智能体下单",
+   "来源": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "平台把创作者撮合、内容授权与投放合并成自营中心(Meta Creator Marketing Hub,1000 万创作者),对第三方创作者营销中介形成替代压力",
+   "来源": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/",
+   "发布日期": "2026-10-21"
+  }
+ ],
+ "检索词": [
+  "Meta third quarter 2026 results press release ad impressions average price per ad",
+  "sec.gov Meta Platforms 8-K exhibit 99.1 third quarter 2026 results",
+  "Alphabet announces third quarter 2026 results abc.xyz investor YouTube ads Google Search & other",
+  "2026 Q3 Alphabet earnings release pdf \"Google advertising\" \"YouTube ads\" quarter ended September 30, 2026",
+  "Sprout Social third quarter 2026 results influencer marketing customers revenue",
+  "Sprout Social Q3 2026 Consumer Pulse Survey influencers creators AI content findings",
+  "openai.com ChatGPT ads advertisers bidding cost per click minimum spend help",
+  "2026 survey US consumers use AI chatbot for shopping product research percent holiday AI assistant traffic retail",
+  "Meta partnership ads creator marketplace 2026 announcement creators advertisers number performance",
+  "Meta Q3 2026 earnings call transcript Susan Li \"partnership ads\" run-rate",
+  "YouTube paid creators artists media companies billion past years 2026 announcement",
+  "CreatorIQ 2026 annual recurring revenue customers creator spend managed platform"
+ ],
+ "具名词出处": [
+  {
+   "词": "Meta / Meta Platforms",
+   "出处": "R106-004、R106-005"
+  },
+  {
+   "词": "Alphabet / Google / YouTube",
+   "出处": "R106-013"
+  },
+  {
+   "词": "abc.xyz",
+   "出处": "记忆(Alphabet 投资者网站域名)"
+  },
+  {
+   "词": "Sprout Social",
+   "出处": "R105-014"
+  },
+  {
+   "词": "Q3 2026 Consumer Pulse Survey",
+   "出处": "Sprout Social 8-K 新闻稿 https://www.sec.gov/Archives/edgar/data/1517375/000151737526000067/a3q26earningsrelease2.htm"
+  },
+  {
+   "词": "OpenAI / ChatGPT",
+   "出处": "R106-010、R106-011"
+  },
+  {
+   "词": "partnership ads / creator marketplace",
+   "出处": "记忆(Meta 产品名)"
+  },
+  {
+   "词": "Susan Li",
+   "出处": "第 9 次检索结果标题(exchange4media 'CFO Susan Li')"
+  },
+  {
+   "词": "CreatorIQ",
+   "出处": "R105-005"
+  },
+  {
+   "词": "Exhibit 99.1 / 8-K",
+   "出处": "记忆(SEC 文件类型通用名)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "investor.atmeta.com(403,改用 SEC 与 q4cdn 原件)",
+  "finviz.com(403)",
+  "alchemer.com(403)",
+  "exchange4media.com(403)",
+  "tubefilter.com(403)",
+  "businesswire.com(403,改用 creatoriq.com 原稿)"
+ ],
+ "可用工具": [
+  "SEC EDGAR 可直接取美国上市公司 8-K 财报新闻稿原件(www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=<号>&type=8-K)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

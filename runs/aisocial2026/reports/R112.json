@@ -1,0 +1,93 @@
+{
+ "格子结果": {
+  "微短剧/竖屏短剧应用|主要玩家与格局": "满足:Apptopia 给出 ReelShort、DramaBox、DramaReels 的份额变化(二手研究机构,无第二独立来源)",
+  "微短剧/竖屏短剧应用|制度": "部分:只有中国(参照国)的总局要求;美国微短剧专门制度未查到",
+  "微短剧/竖屏短剧应用|参照国对应": "满足:总局官方口径(千亿元、8 亿用户、43 万部、AI 剧 >90%)",
+  "AI 生成视频社交应用与 AI 视频信息流|主要玩家与格局": "部分:Sora 与 Vibes 有数据,Sora 为 2026-01、Vibes 为 2025-10,较旧;无一手来源",
+  "AI 生成视频社交应用与 AI 视频信息流|参照国对应": "查无:未单独检索中国 AI 视频信息流应用",
+  "AI 伴侣与 AI 角色聊天|主要玩家与格局": "部分:Appfigures 全球榜(浪漫类),Character.AI 2026 年用户数仅摘要、未写卡",
+  "AI 伴侣与 AI 角色聊天|参照国对应": "部分:2025 年中国应用下载下滑数据;2026 年数字未核对",
+  "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|主要玩家与格局": "部分:Khaby Lame 交易与创作者反应;无份额或排名",
+  "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|参照国对应": "查无:只有监管方向,无规模或结局",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|主要玩家与格局": "部分:只有采用率,无具名工具份额(Kling 22% 仅二手摘要)",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|制度": "部分:NO FAKES 进展、纽约合成演员披露;版权训练合理使用无法院结论;加州 SB 942、华盛顿法未核对原文",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|参照国对应": "部分:中国标识办法及执行情况"
+ },
+ "新方向": [
+  {
+   "方向": "流媒体平台推出竖屏短内容流(Netflix Clips、Disney+ Verts、Prime Video Clips)",
+   "来源": "https://apptopia.com/en/insights/microdrama-apps-scaling-not-hurting-netflix/",
+   "发布日期": "2026-07"
+  },
+  {
+   "方向": "联邦 AI 标识法案(AI Labeling Act of 2026)与州级 AI 披露法(加州 SB 942、宾州、华盛顿州)",
+   "来源": "https://www.govinfo.gov/content/pkg/BILLS-119s4915is/html/BILLS-119s4915is.htm",
+   "发布日期": "2026-06(搜索摘要,未打开原文)"
+  },
+  {
+   "方向": "白宫行政令推动州级 AI 法律让位于联邦标准,对州级标识与伴侣法的影响",
+   "来源": "https://www.dglaw.com/ai-legal-updates-synthetic-performer-transparency-state-federal-conflict/",
+   "发布日期": "2025-12-16"
+  }
+ ],
+ "检索词": [
+  "vertical micro-drama apps US market revenue downloads 2026",
+  "AI generated video social app feed users downloads 2026",
+  "AI companion apps consumer spending downloads 2026 report",
+  "AI video generation tools market share creators 2026 survey",
+  "中国微短剧市场规模 2025 亿元 备案 监管 国家广播电视总局 微短剧",
+  "AI companion China market Xingye Maoxiang users 2026 AI角色陪伴 用户 规模",
+  "AI generated content labeling law United States 2026 state law digital replica likeness voice NO FAKES Act status",
+  "creator digital twin AI avatar likeness licensing platform influencer 2026 deal",
+  "Copyright Office generative AI training fair use ruling 2026 AI-generated works copyrightability court",
+  "Character.AI monthly active users 2026 minors ban companion chatbots law California SB 243",
+  "人工智能生成合成内容标识办法 施行 可灵 AI 营收 AI视频生成 中国 数字人 带货 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "Xingye",
+   "出处": "记忆(来自说明外;后在搜索结果中读到)"
+  },
+  {
+   "词": "Maoxiang",
+   "出处": "记忆"
+  },
+  {
+   "词": "NO FAKES Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "Character.AI",
+   "出处": "记忆"
+  },
+  {
+   "词": "California SB 243",
+   "出处": "记忆"
+  },
+  {
+   "词": "Copyright Office",
+   "出处": "记忆"
+  },
+  {
+   "词": "人工智能生成合成内容标识办法",
+   "出处": "记忆"
+  },
+  {
+   "词": "可灵",
+   "出处": "记忆(该词搜索无结果)"
+  },
+  {
+   "词": "2025 / 2026 / 亿元",
+   "出处": "说明的截止日与问题原文"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 16,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

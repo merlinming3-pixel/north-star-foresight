@@ -1,0 +1,1571 @@
+{
+ "清单": [
+  {
+   "id": "L01",
+   "名称": "e-Conomy SEA: Unlocking the $200 billion digital opportunity in Southeast Asia(handout)",
+   "发布方": "Google & Temasek",
+   "发布日期": "2016-05-25",
+   "来源": "https://thinkwithgoogle.com/_qs/documents/4859/e-conomy_handout_1_20160525_eXq5Gdl.pdf",
+   "来源类型代号": "c",
+   "备注": "投资机构(Temasek)赛道口径,按赛道估算市场规模;兼作国际口径替代(非国际组织)",
+   "原文中的类别": [
+    "First-hand eCommerce(electronics, apparel, household goods, food/grocery)",
+    "Travel: hotels, airlines",
+    "Travel: ride hailing",
+    "Media: online ads",
+    "Media: gaming"
+   ]
+  },
+  {
+   "id": "L02",
+   "名称": "Indonesia: Path to Reap Digital Dividends",
+   "发布方": "World Bank",
+   "发布日期": "2016-04-01",
+   "来源": "https://www.worldbank.org/en/news/feature/2016/04/01/indonesia-path-to-reap-digital-dividends",
+   "来源类型代号": "f",
+   "原文中的类别": [
+    "Online education / e-learning platform",
+    "App-based motorcycle taxi (ojek) that also delivers goods",
+    "Online taxi services",
+    "Other online services / digital startups",
+    "(力量)Infrastructure gaps, Palapa Ring fiber",
+    "(力量)Regulatory conflict over online taxis",
+    "(力量)Skills gaps",
+    "(力量)Inclusiveness: benefits mainly to middle class"
+   ]
+  },
+  {
+   "id": "L03",
+   "名称": "PBI 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran(Kontan 报道)",
+   "发布方": "Bank Indonesia",
+   "发布日期": "2016-11-14",
+   "来源": "https://keuangan.kontan.co.id/news/bi-terbitkan-aturan-penunjang-fintech",
+   "来源类型代号": "a",
+   "原文中的类别": [
+    "Prinsipal",
+    "Penyelenggara switching",
+    "Penerbit",
+    "Acquirer",
+    "Penyelenggara payment gateway",
+    "Penyelenggara kliring",
+    "Penyelenggara penyelesaian akhir",
+    "Penyelenggara transfer dana",
+    "Penyelenggara dompet elektronik",
+    "Penyelenggara penunjang (pencetakan kartu, data center/DRC, terminal ATM/EDC/reader, fitur keamanan, contactless, penerusan data)"
+   ]
+  },
+  {
+   "id": "L04",
+   "名称": "POJK 77/POJK.01/2016 Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+   "发布方": "Otoritas Jasa Keuangan (OJK)",
+   "发布日期": "2016-12-28(检索结果显示ditetapkan于2016年12月下旬;hukumonline/Selular报道于2017-01初)",
+   "来源": "https://ojk.go.id/id/regulasi/Pages/POJK-tentang-Layanan-Pinjam-Meminjam-Uang-Berbasis-Teknologi-Informasi.aspx",
+   "来源类型代号": "a",
+   "原文中的类别": [
+    "Layanan pinjam meminjam uang berbasis teknologi informasi (P2P lending)"
+   ]
+  },
+  {
+   "id": "L05",
+   "名称": "DailySocial Report: Condition of Indonesia's Fintech Industry in 2016",
+   "发布方": "DailySocial.id",
+   "发布日期": "2016-12-05(页面仅示'5/12',按报告覆盖年份推断)",
+   "来源": "https://en.dailysocial.id/post/dailysocial-report-on-the-condition-of-the-Indonesian-fintech-industry-in-2016/",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "Fintech(约140家)",
+    "Payment(占43%)"
+   ]
+  },
+  {
+   "id": "L06",
+   "名称": "Indonesia Fintech Overview 2016(SlideShare)",
+   "发布方": "Art of Presentation(@aopres)上传;原作者未证实",
+   "发布日期": "约2016-12-27(据文件路径161227推断)",
+   "来源": "https://www.slideshare.net/slideshow/indonesia-fintech-overview-2016/70457646",
+   "来源类型代号": "b",
+   "备注": "行业协会自有报告未找到,作为协会口径的替代;发布方未证实",
+   "原文中的类别": [
+    "Fintech Lending: Peer-to-peer lending",
+    "Fintech Lending: Crowd funding",
+    "Fintech Lending: Digital credit",
+    "Fintech Lending: Loan marketplace",
+    "Personal Finance: Investment",
+    "Personal Finance: Insurance",
+    "Personal Finance: Money management",
+    "Payments: Wallets",
+    "Payments: Payment gateways",
+    "Payments: Payment solutions"
+   ]
+  },
+  {
+   "id": "L07",
+   "名称": "Google Play reveals most popular Android apps in 2016(印尼)",
+   "发布方": "The Jakarta Post(转述Google Play Indonesia)",
+   "发布日期": "2016-12-01",
+   "来源": "https://www.thejakartapost.com/life/2016/12/01/google-play-reveals-most-popular-android-apps-in-2016.html",
+   "来源类型代号": "d",
+   "原文中的类别": [
+    "Best local apps: Traveloka(flight & hotel booking)",
+    "Go-Jek(online transportation)",
+    "OLX(e-commerce/classifieds)",
+    "Best games: Tahu Bulat(local simulation game), Pokémon Go, Clash Royale",
+    "Best apps: Camera360 Lite(photography)",
+    "Opera News Lab(browser/news)",
+    "Face Changer 2(selfie)",
+    "Google Duo(video calling)",
+    "MSQRD(video selfie)"
+   ]
+  },
+  {
+   "id": "L08",
+   "名称": "Lima Aplikasi Lokal Terbaik 2016 di Google Play",
+   "发布方": "Selular.ID(转述Google Indonesia)",
+   "发布日期": "2016-12-02",
+   "来源": "https://selular.id/2016/12/lima-aplikasi-lokal-terbaik-2016-di-google-play/",
+   "来源类型代号": "d",
+   "原文中的类别": [
+    "Go-Jek(transportasi motor/mobil)",
+    "Tokopedia(e-commerce jual beli/marketplace)",
+    "Traveloka(tiket pesawat & hotel)",
+    "OLX(iklan baris jual beli)",
+    "BaBe Baca Berita(news aggregator)"
+   ]
+  },
+  {
+   "id": "L09",
+   "名称": "Indonesia's biggest tech stories of 2016",
+   "发布方": "Tech in Asia(Blogspot 转载)",
+   "发布日期": "2016-12-27",
+   "来源": "https://sammfeaster.blogspot.com/2016/12/indonesias-biggest-tech-stories-of-2016.html",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "Media/streaming(Netflix, Telkom block)",
+    "Fintech association established",
+    "Ride-hailing vs taxi firms, then partnership(Blue Bird, Go-Jek, Express, Uber, Grab)",
+    "Ecommerce(Alibaba acquires Lazada)",
+    "Messaging(Emtek takes BBM)",
+    "(力量)1,000 Startups program",
+    "Go-Jek US$550M unicorn; acquires payments startup(PonselPay)",
+    "AI/chatbot platform(YesBoss→Kata)",
+    "(力量)Google tax dispute",
+    "(力量)Apple iPhone 7 local R&D requirement"
+   ]
+  },
+  {
+   "id": "L10",
+   "名称": "E-Commerce Market Indonesia: Online Retail Growing Strongly",
+   "发布方": "Indonesia Investments(引 idEA、Bisnis Indonesia)",
+   "发布日期": "2016-09-12",
+   "来源": "https://indonesia-investments.com/news/todays-headlines/e-commerce-market-indonesia-online-retail-growing-strongly/item7179",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "B2C e-commerce(MatahariMall)",
+    "Online-to-offline pickup points",
+    "Online retail vs offline retail(complementary, idEA)",
+    "Popular products: clothes, shoes, bags, watches, airplane tickets, smartphones, vehicle accessories, cosmetics, books"
+   ]
+  },
+  {
+   "id": "L11",
+   "名称": "Catat! Ini Tren Startup 2017",
+   "发布方": "detikInet",
+   "发布日期": "2016-11-16",
+   "来源": "https://inet.detik.com/cyberlife/d-3347027/catat-ini-tren-startup-2017",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "Fintech",
+    "Data analytics"
+   ]
+  },
+  {
+   "id": "L12",
+   "名称": "Layanan On-Demand dan Fintech Jadi Primadona Incaran Investor Tahun 2016",
+   "发布方": "Selular.ID",
+   "发布日期": "2016-01-12",
+   "来源": "https://selular.id/2016/01/layanan-demand-dan-fintech-jadi-primadona-incaran-investor-tahun-2016/",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "On-demand services",
+    "Financial technology"
+   ]
+  },
+  {
+   "id": "R01",
+   "名称": "第38次中国互联网络发展状况统计报告",
+   "发布方": "CNNIC",
+   "发布日期": "2016-08-03",
+   "来源": "https://cnnic.cn/NMediaFile/old_attach/P020160803367337470363.pdf",
+   "参照国": "中国",
+   "类型": "官方统计应用分类",
+   "原文中的类别": [
+    "即时通信",
+    "搜索引擎",
+    "网络新闻",
+    "网络视频",
+    "网络音乐",
+    "网上支付",
+    "网络购物",
+    "网络游戏",
+    "网上银行",
+    "网络文学",
+    "旅行预订",
+    "电子邮件",
+    "网上外卖",
+    "在线教育",
+    "论坛/BBS",
+    "互联网理财",
+    "网上炒股或炒基金",
+    "网络直播服务",
+    "在线政务服务",
+    "网上预约出租车(正文)"
+   ]
+  },
+  {
+   "id": "R02",
+   "名称": "盘点:2016年互联网界发生的十大事件",
+   "发布方": "36氪",
+   "发布日期": "2016-12-23",
+   "来源": "https://www.36kr.com/p/1721304416257",
+   "参照国": "中国",
+   "类型": "年终热点盘点",
+   "原文中的类别": [
+    "人工智能",
+    "网络直播/直播+",
+    "内容创业与网红经济",
+    "社群经济",
+    "分享经济:知识分享(付费问答)",
+    "分享经济:共享单车",
+    "VR/AR",
+    "区块链",
+    "智能硬件(车联网/无人驾驶、移动医疗可穿戴、智能家居)",
+    "互联网+(医疗、交通、教育、体育)",
+    "金融科技"
+   ]
+  },
+  {
+   "id": "R03",
+   "名称": "The 'Sharing' Economy: Issues Facing Platforms, Participants, and Regulators(FTC staff report)",
+   "发布方": "US Federal Trade Commission",
+   "发布日期": "2016-11-17",
+   "来源": "https://www.ftc.gov/news-events/news/press-releases/2016/11/ftc-sharing-economy-report-explores-evolving-internet-app-based-services",
+   "参照国": "美国",
+   "类型": "官方报告应用分类",
+   "原文中的类别": [
+    "For-hire transportation(ride sharing)",
+    "Short-term lodging(home sharing)"
+   ]
+  },
+  {
+   "id": "R04",
+   "名称": "Shared, Collaborative and On Demand: The New Digital Economy",
+   "发布方": "Pew Research Center(非官方,补充官方口径过窄)",
+   "发布日期": "2016-05-19",
+   "来源": "https://www.pewresearch.org/internet/2016/05/19/other-shared-and-on-demand-services/",
+   "参照国": "美国",
+   "类型": "调查统计应用分类(官方替代)",
+   "原文中的类别": [
+    "Used/second-hand goods online(50%)",
+    "Same-day/expedited delivery(41%)",
+    "Online ticket resellers(28%)",
+    "Handmade/artisanal products(22%)",
+    "Crowdfunding(22%)",
+    "Ride-hailing(15%)",
+    "Home-sharing(11%)",
+    "Online grocery delivery(6%)",
+    "Short-term shared office(4%)",
+    "Online task marketplaces(4%)",
+    "Online clothing/product rental(2%)"
+   ]
+  },
+  {
+   "id": "R05",
+   "名称": "Tech Bytes Year in Review 2016: 5 trends",
+   "发布方": "Tuck School of Business, Dartmouth",
+   "发布日期": "2016-12-21",
+   "来源": "https://digitalstrategies.tuck.dartmouth.edu/tech-bytes-5-trends-2016",
+   "参照国": "美国",
+   "类型": "年终热点盘点",
+   "原文中的类别": [
+    "Information security",
+    "Self-driving vehicles",
+    "Virtual and augmented reality",
+    "Live video",
+    "Fake news"
+   ]
+  }
+ ],
+ "必查来源表核对": {
+  "a": {
+   "清单": [
+    "L03",
+    "L04"
+   ]
+  },
+  "b": {
+   "清单": [
+    "L06"
+   ],
+   "说明": "未找到行业协会(AFTECH、idEA)截止日前自有发布的分类报告;L06为发布方未证实的fintech概览,作替代;L09仅记录AFTECH成立;L10引用idEA发言",
+   "检索记录": [
+    "Indonesia fintech 2016 segments payment lending crowdfunding aggregator personal finance Asosiasi FinTech Indonesia",
+    "Indonesia e-commerce 2016 report categories marketplace classifieds social commerce idEA BPS sensus ekonomi 2016 e-commerce"
+   ]
+  },
+  "c": {
+   "清单": [
+    "L01"
+   ],
+   "说明": "DailySocial Startup Report 2016(按赛道统计融资:电商21%、fintech20%)发布日期无法证实,疑为2017年,未收录"
+  },
+  "d": {
+   "清单": [
+    "L07",
+    "L08"
+   ]
+  },
+  "e": {
+   "清单": [
+    "L05",
+    "L09",
+    "L10",
+    "L11",
+    "L12"
+   ]
+  },
+  "f": {
+   "清单": [
+    "L02"
+   ],
+   "说明": "另以L01(Google-Temasek)补充区域口径"
+  },
+  "排除(截止日后发布)": [
+   "Jakarta Post 2017-03-03 'The 2017 Indonesian startup popular sector forecast'",
+   "KrAsia 2019-12-30 年终回顾",
+   "CB Insights 2017-02-07 on-demand funding slowdown",
+   "Jakarta Post 2017-01-10 'Fintech startups flourish in 2016, mostly in lending'",
+   "e27 2017-01-03 fintech 2016",
+   "DailySocial Startup Report 2016(日期未证实)"
+  ]
+ },
+ "参照国对照": [
+  {
+   "参照国": "中国",
+   "品类": "即时通信",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L07 Google Duo、L09 BBM"
+  },
+  {
+   "参照国": "中国",
+   "品类": "搜索引擎",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络新闻",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L08 BaBe、L07 Opera News"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络视频",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L09 Netflix"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络音乐",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上支付",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L03/L05/L06"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络购物",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L01/L08/L10"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络游戏",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L01/L07"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上银行",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应",
+   "说明": "印尼清单未单列"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络文学",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "旅行预订",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L01/L07 Traveloka"
+  },
+  {
+   "参照国": "中国",
+   "品类": "电子邮件",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上外卖",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应",
+   "说明": "仅有ojek送货(L02),未见外卖单列"
+  },
+  {
+   "参照国": "中国",
+   "品类": "在线教育",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L02"
+  },
+  {
+   "参照国": "中国",
+   "品类": "论坛/BBS",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "互联网理财",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L06 Investment/Money management"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上炒股或炒基金",
+   "来源清单": "R01",
+   "本国有无对应": "部分对应",
+   "说明": "L06 Investment,未细分"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络直播服务",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "在线政务服务",
+   "来源清单": "R01",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上预约出租车",
+   "来源清单": "R01",
+   "本国有无对应": "有",
+   "说明": "L02/L09"
+  },
+  {
+   "参照国": "中国",
+   "品类": "人工智能",
+   "来源清单": "R02",
+   "本国有无对应": "部分对应",
+   "说明": "L09 Kata 聊天机器人;L11 数据分析"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络直播",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "内容创业与网红经济",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "社群经济",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "知识付费",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "共享单车",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "VR/AR",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "区块链",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "智能硬件",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "互联网医疗",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "互联网体育",
+   "来源清单": "R02",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "中国",
+   "品类": "金融科技",
+   "来源清单": "R02",
+   "本国有无对应": "有",
+   "说明": "L03-L06"
+  },
+  {
+   "参照国": "美国",
+   "品类": "网约车",
+   "来源清单": "R03",
+   "本国有无对应": "有",
+   "说明": "L02/L09"
+  },
+  {
+   "参照国": "美国",
+   "品类": "短租/民宿共享",
+   "来源清单": "R03",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "二手商品在线交易",
+   "来源清单": "R04",
+   "本国有无对应": "有",
+   "说明": "L07/L08 OLX"
+  },
+  {
+   "参照国": "美国",
+   "品类": "当日/加急配送",
+   "来源清单": "R04",
+   "本国有无对应": "有",
+   "说明": "L02 ojek送货"
+  },
+  {
+   "参照国": "美国",
+   "品类": "票务转售",
+   "来源清单": "R04",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "手工艺品电商",
+   "来源清单": "R04",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "众筹",
+   "来源清单": "R04",
+   "本国有无对应": "有",
+   "说明": "L06"
+  },
+  {
+   "参照国": "美国",
+   "品类": "生鲜杂货到家",
+   "来源清单": "R04",
+   "本国有无对应": "部分对应",
+   "说明": "L01 一手电商含food/grocery,未见到家配送单列"
+  },
+  {
+   "参照国": "美国",
+   "品类": "共享办公",
+   "来源清单": "R04",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "任务众包市场",
+   "来源清单": "R04",
+   "本国有无对应": "部分对应",
+   "说明": "L12 on-demand services,未细分"
+  },
+  {
+   "参照国": "美国",
+   "品类": "服装/物品租赁",
+   "来源清单": "R04",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "信息安全",
+   "来源清单": "R05",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "自动驾驶",
+   "来源清单": "R05",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "VR/AR",
+   "来源清单": "R05",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "直播视频",
+   "来源清单": "R05",
+   "本国有无对应": "没有对应"
+  },
+  {
+   "参照国": "美国",
+   "品类": "假新闻(力量)",
+   "来源清单": "R05",
+   "本国有无对应": "没有对应"
+  }
+ ],
+ "类别": [
+  {
+   "类别名": "综合电商/B2C网络零售",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(交易)",
+   "子品类": [
+    "电子产品",
+    "服装鞋包",
+    "家居用品",
+    "食品杂货",
+    "手表",
+    "化妆品",
+    "图书",
+    "手机",
+    "汽车配件"
+   ],
+   "出处": [
+    "L01",
+    "L10",
+    "L09"
+   ]
+  },
+  {
+   "类别名": "在线市场平台(C2C/B2B2C marketplace)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层",
+   "子品类": [
+    "综合marketplace(Tokopedia)"
+   ],
+   "出处": [
+    "L08"
+   ]
+  },
+  {
+   "类别名": "分类信息/二手交易",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层",
+   "子品类": [
+    "iklan baris(OLX)"
+   ],
+   "出处": [
+    "L07",
+    "L08"
+   ]
+  },
+  {
+   "类别名": "线上到线下自提(O2O pickup)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "渠道层",
+   "子品类": [
+    "邮局/火车站/商场自提点"
+   ],
+   "出处": [
+    "L10"
+   ]
+  },
+  {
+   "类别名": "在线旅游预订(OTA)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(交易)",
+   "子品类": [
+    "机票",
+    "酒店"
+   ],
+   "出处": [
+    "L01",
+    "L07",
+    "L08"
+   ]
+  },
+  {
+   "类别名": "网约车/摩托出行(ride-hailing)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层",
+   "子品类": [
+    "摩托出租ojek",
+    "网约汽车",
+    "出租车公司与平台合作"
+   ],
+   "出处": [
+    "L01",
+    "L02",
+    "L07",
+    "L08",
+    "L09"
+   ]
+  },
+  {
+   "类别名": "即时配送(ojek送货)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(服务)",
+   "子品类": [
+    "ojek代送货物"
+   ],
+   "出处": [
+    "L02"
+   ]
+  },
+  {
+   "类别名": "按需服务(on-demand)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层",
+   "子品类": [
+    "原文未细分"
+   ],
+   "出处": [
+    "L12"
+   ]
+  },
+  {
+   "类别名": "数字广告",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(媒体)",
+   "子品类": [
+    "online ads"
+   ],
+   "出处": [
+    "L01"
+   ]
+  },
+  {
+   "类别名": "网络/手机游戏",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(内容)",
+   "子品类": [
+    "本地模拟游戏(Tahu Bulat)",
+    "AR游戏(Pokémon Go)",
+    "策略对战(Clash Royale)"
+   ],
+   "出处": [
+    "L01",
+    "L07"
+   ]
+  },
+  {
+   "类别名": "新闻聚合/浏览器",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(内容)",
+   "子品类": [
+    "新闻聚合(BaBe)",
+    "浏览器资讯(Opera News Lab)"
+   ],
+   "出处": [
+    "L07",
+    "L08"
+   ]
+  },
+  {
+   "类别名": "视频点播流媒体",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(内容)",
+   "子品类": [
+    "订阅制SVOD(Netflix)"
+   ],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "即时通讯/视频通话",
+   "类型": "类别",
+   "链条": "A/B",
+   "层次": "平台层",
+   "子品类": [
+    "消息应用(BBM)",
+    "视频通话(Google Duo)"
+   ],
+   "出处": [
+    "L07",
+    "L09"
+   ]
+  },
+  {
+   "类别名": "拍照美颜/自拍工具",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(工具)",
+   "子品类": [
+    "拍照(Camera360)",
+    "换脸自拍(Face Changer, MSQRD)"
+   ],
+   "出处": [
+    "L07"
+   ]
+  },
+  {
+   "类别名": "在线教育",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(服务)",
+   "子品类": [
+    "高校在线课程平台"
+   ],
+   "出处": [
+    "L02"
+   ]
+  },
+  {
+   "类别名": "支付网关",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "基础设施层(金融)",
+   "子品类": [
+    "payment gateway"
+   ],
+   "出处": [
+    "L03",
+    "L06"
+   ]
+  },
+  {
+   "类别名": "电子钱包/电子货币",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层(金融)",
+   "子品类": [
+    "dompet elektronik",
+    "uang elektronik发行(penerbit)",
+    "Go-Jek收购支付创业公司"
+   ],
+   "出处": [
+    "L03",
+    "L05",
+    "L06",
+    "L09"
+   ]
+  },
+  {
+   "类别名": "资金转移/汇款",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(金融)",
+   "子品类": [
+    "transfer dana"
+   ],
+   "出处": [
+    "L03"
+   ]
+  },
+  {
+   "类别名": "支付处理基础设施服务",
+   "类型": "类别",
+   "链条": "A/B",
+   "层次": "基础设施层(金融)",
+   "子品类": [
+    "prinsipal",
+    "switching",
+    "acquirer",
+    "kliring",
+    "penyelesaian akhir",
+    "penunjang:卡片印制、数据中心/DRC、ATM/EDC终端、安全、非接触、数据转发"
+   ],
+   "出处": [
+    "L03"
+   ]
+  },
+  {
+   "类别名": "其他支付解决方案",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(金融)",
+   "子品类": [
+    "payment solutions(原文未细分)"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "P2P网络借贷",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层(金融)",
+   "子品类": [
+    "pinjam meminjam berbasis TI"
+   ],
+   "出处": [
+    "L04",
+    "L06"
+   ]
+  },
+  {
+   "类别名": "众筹",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层(金融)",
+   "子品类": [
+    "crowd funding"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "数字信贷",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(金融)",
+   "子品类": [
+    "digital credit"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "贷款撮合/比价市场",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "平台层(金融)",
+   "子品类": [
+    "loan marketplace"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "在线投资理财",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(金融)",
+   "子品类": [
+    "investment"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "互联网保险",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(金融)",
+   "子品类": [
+    "insurance"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "个人财务管理",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "应用层(金融)",
+   "子品类": [
+    "money management"
+   ],
+   "出处": [
+    "L06"
+   ]
+  },
+  {
+   "类别名": "聊天机器人/对话式平台",
+   "类型": "混合",
+   "链条": "A",
+   "层次": "技术层",
+   "子品类": [
+    "印尼语chatbot平台(Kata)",
+    "人工助理服务转型(YesBoss)"
+   ],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "数据分析",
+   "类型": "混合",
+   "链条": "A",
+   "层次": "技术层",
+   "子品类": [
+    "原文未细分"
+   ],
+   "出处": [
+    "L11"
+   ]
+  },
+  {
+   "类别名": "金融监管框架(OJK/BI fintech规则)",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "制度/中观",
+   "子品类": [
+    "P2P准入登记",
+    "支付处理许可、外资限制"
+   ],
+   "出处": [
+    "L03",
+    "L04"
+   ]
+  },
+  {
+   "类别名": "1000家创业公司计划(政府扶持)",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "政策/宏观",
+   "子品类": [],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "数字税(Google税务争端)",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "制度/宏观",
+   "子品类": [],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "本地研发/本地化含量要求(Apple)",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "制度/宏观",
+   "子品类": [],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "网约车与传统出租车的监管冲突",
+   "类型": "力量",
+   "链条": "E/D",
+   "层次": "制度与观念/中观",
+   "子品类": [],
+   "出处": [
+    "L02",
+    "L09"
+   ]
+  },
+  {
+   "类别名": "互联网基础设施与普及(Palapa Ring、电信封锁Netflix)",
+   "类型": "力量",
+   "链条": "A",
+   "层次": "基础设施/宏观",
+   "子品类": [],
+   "出处": [
+    "L02",
+    "L09"
+   ]
+  },
+  {
+   "类别名": "资本周期与外资进入(Go-Jek 5.5亿美元、阿里控股Lazada)",
+   "类型": "力量",
+   "链条": "B",
+   "层次": "资本/宏观",
+   "子品类": [],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "年轻人口结构(约半数<30岁)",
+   "类型": "力量",
+   "链条": "C",
+   "层次": "人群结构/宏观",
+   "子品类": [],
+   "出处": [
+    "L10"
+   ]
+  },
+  {
+   "类别名": "数字技能鸿沟与中产偏向",
+   "类型": "力量",
+   "链条": "C",
+   "层次": "人群结构/宏观",
+   "子品类": [],
+   "出处": [
+    "L02"
+   ]
+  },
+  {
+   "类别名": "行业协会成立(AFTECH)",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "制度/中观",
+   "子品类": [],
+   "出处": [
+    "L09"
+   ]
+  },
+  {
+   "类别名": "便利店(Indomaret/Alfamart)线下付款通道对无银行账户人群网购的作用",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R101.json"
+   ]
+  },
+  {
+   "类别名": "无银行账户与货到付款/转账取消率(支付基础设施是网购瓶颈)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R101.json"
+   ]
+  },
+  {
+   "类别名": "社交/论坛渠道(Facebook、Kaskus)与第三方担保(rekber)式 C2C 交易",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R101.json"
+   ]
+  },
+  {
+   "类别名": "电子贸易政府条例(贸易法第66条)与电商路线图,草案当时未公开",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R101.json"
+   ]
+  },
+  {
+   "类别名": "智能取件柜(PopBox + 通勤铁路KCJ + JNE)作为自提基础设施",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R102.json"
+   ]
+  },
+  {
+   "类别名": "社区/社交渠道(Kaskus FJB、Facebook)承担大量二手交易,第三方担保(rekber)是核心信任机制",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R102.json"
+   ]
+  },
+  {
+   "类别名": "O2O 是否可行的业内分歧(Bukalapak CEO 怀疑,Tokopedia 称与便利店合作显示潜力;Alfamart/Indomaret 作取货与付款点)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R102.json"
+   ]
+  },
+  {
+   "类别名": "GoPay等电子钱包与出行补贴绑定(Go-Ride用GoPay五折)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R103.json"
+   ]
+  },
+  {
+   "类别名": "本地分销代理网络(tiket.com约4000个sub-agents)服务网络差、现金支付地区",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R103.json"
+   ]
+  },
+  {
+   "类别名": "传统司机抗议与出行监管冲突(2016-03-22,逾1万名司机)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R103.json"
+   ]
+  },
+  {
+   "类别名": "Go-Jek与电商平台(Lazada、Bukalapak)的配送合作及电商侧补贴配送价",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R104.json"
+   ]
+  },
+  {
+   "类别名": "司机侧劳动关系与补贴缩减引发的抗议(绩效/奖金制度)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R104.json"
+   ]
+  },
+  {
+   "类别名": "独立居家服务平台(Sejasa、Seekmi)与Go-Jek自营服务线的竞争",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R104.json"
+   ]
+  },
+  {
+   "类别名": "电信运营商计费(pulsa)作为游戏与数字内容的主要支付通道及其抽成",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R105.json"
+   ]
+  },
+  {
+   "类别名": "运营商捆绑分发 VOD(Telkom IndiHome-iflix 免费 6-18 个月,XL-Netflix,Tribe/HOOQ)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R106.json"
+   ]
+  },
+  {
+   "类别名": "运营商与 OTT 的关系、数据收入替代语音短信",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R107.json"
+   ]
+  },
+  {
+   "类别名": "聊天应用内的品牌官方账号/商业对话(LINE Business Connect 客户含 Go-Jek、Elevenia、SaleStock)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R107.json"
+   ]
+  },
+  {
+   "类别名": "社交电商(即时通讯/社交媒体)支付缺口",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R108.json"
+   ]
+  },
+  {
+   "类别名": "电信运营商与银行合作发行电子货币(XL寻找银行伙伴、Mandiri与Line合作)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R108.json"
+   ]
+  },
+  {
+   "类别名": "货到付款与便利店支付作为网关的补充渠道",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R108.json"
+   ]
+  },
+  {
+   "类别名": "Bank Indonesia FinTech Office(2016-11-14设立)及其对网关/钱包的监管路径",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R109.json"
+   ]
+  },
+  {
+   "类别名": "社交商务(即时通讯/社交媒体成交)占网购买家约80%,支付工具覆盖不足",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R109.json"
+   ]
+  },
+  {
+   "类别名": "Laku Pandai(无分行银行服务代理)与电信商代理限制对汇款最后一公里的影响",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R109.json"
+   ]
+  },
+  {
+   "类别名": "BI 18/40/PBI/2016 对支付网关/电子钱包的牌照与外资20%上限",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R110.json"
+   ]
+  },
+  {
+   "类别名": "电商支付摩擦:货到付款/银行转账占主导、缺统一支付网关(Bukalapak)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R110.json"
+   ]
+  },
+  {
+   "类别名": "电子货币发行方由银行与电信公司共同构成(9家银行+11家电信)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R110.json"
+   ]
+  },
+  {
+   "类别名": "P2P平台自称瞄准正规金融覆盖缺口(36%人口有银行接触)及微金融(Amartha农村女性)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R110.json"
+   ]
+  },
+  {
+   "类别名": "Bank Indonesia非现金运动与线上支付信任(电子钱包/便利店付款/货到付款作为信贷与支付入口)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R111.json"
+   ]
+  },
+  {
+   "类别名": "银行系线上消费贷(Tunaiku)与非银创业公司两条路径并存",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R111.json"
+   ]
+  },
+  {
+   "类别名": "电子钱包+基金捆绑:通过钱包用户分销理财产品(Bareksa与DOKU)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R112.json"
+   ]
+  },
+  {
+   "类别名": "LINE Pay等聊天应用内支付(2016年内计划在印尼推出)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R113.json"
+   ]
+  },
+  {
+   "类别名": "Palapa Ring东段资格预审与私人投资依赖(融资/PPP模式对基础设施进度的影响)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R115.json"
+   ]
+  },
+  {
+   "类别名": "OTT监管通告3/2016(本地实体、合法监听)对数字平台运营的约束",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R115.json"
+   ]
+  },
+  {
+   "类别名": "服务器式电子货币与社交/即时通讯合作(Mandiri-Line)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R115.json"
+   ]
+  },
+  {
+   "类别名": "Bank Indonesia 支付牌照与金融科技办公室(支付网关、电子钱包须持牌)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R116.json"
+   ]
+  },
+  {
+   "类别名": "OJK 点对点借贷监管起草(搜索结果标题所见,未读正文)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R116.json"
+   ]
+  },
+  {
+   "类别名": "传统出租车协会与交通部对网约车的监管冲突(2016-03 交通部称 App 出租车非法)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R116.json"
+   ]
+  },
+  {
+   "类别名": "便利店(Indomaret/Alfamart)作为线上订单的线下付款节点",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R117.json"
+   ]
+  },
+  {
+   "类别名": "网约摩的司机劳资与合作协议规则",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R117.json"
+   ]
+  },
+  {
+   "类别名": "社交媒体上的购物(social commerce)",
+   "类型": "类别",
+   "出处": [
+    "顺藤扩展:R117.json"
+   ]
+  },
+  {
+   "类别名": "网约车合作社/所有权转让要求与出租车行业抗议(行业准入政策反复)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R118.json"
+   ]
+  },
+  {
+   "类别名": "电商路线图中的初创企业补贴/税收优惠及后续总统令的落地(第14号配套)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R118.json"
+   ]
+  }
+ ],
+ "类别计数": {
+  "类别": 27,
+  "力量": 10,
+  "混合": 2
+ },
+ "框架反查": {
+  "A技术与信息": "有对应:支付处理基础设施、即时通讯、聊天机器人、数据分析、基础设施普及(力量)。缺口:AI/VR/AR/区块链/智能硬件/信息安全/自动驾驶在印尼清单中均未出现(参照国有)",
+  "B商业形态": "覆盖最密:电商、市场平台、分类信息、OTA、网约车、即时配送、按需服务、数字媒体、游戏、fintech各子类。缺口:外卖、直播、短租、共享办公、内容/网红经济、生鲜到家、SaaS仅以数据分析出现",
+  "C人群行为与需求": "仅有力量:年轻人口、技能鸿沟/中产偏向;未见消费者需求或行为类清单(APJII 2016 分内容使用数据未取得)",
+  "D意识形态与观念": "几乎空白:仅网约车-出租车冲突带观念成分;未找到关于信任、现金偏好、宗教/伊斯兰金融等观念的清单条目——标为未对应",
+  "E制度": "有对应:OJK P2P规则、BI支付处理规则、1000创业计划、数字税、本地化含量要求、AFTECH成立",
+  "外部冲击": "未对应任何清单条目(大宗商品价格、全球利率/资本退潮、汇率等未在找到的清单中出现);仅外资进入(阿里-Lazada)间接相关"
+ },
+ "饱和记录": {
+  "顺序": [
+   {
+    "清单": "L01",
+    "新增类别数": 5,
+    "累计类别数": 5,
+    "新增占当时总数百分比": 100.0
+   },
+   {
+    "清单": "L02",
+    "新增类别数": 2,
+    "累计类别数": 7,
+    "新增占当时总数百分比": 28.6
+   },
+   {
+    "清单": "L03",
+    "新增类别数": 4,
+    "累计类别数": 11,
+    "新增占当时总数百分比": 36.4
+   },
+   {
+    "清单": "L04",
+    "新增类别数": 1,
+    "累计类别数": 12,
+    "新增占当时总数百分比": 8.3
+   },
+   {
+    "清单": "L05",
+    "新增类别数": 0,
+    "累计类别数": 12,
+    "新增占当时总数百分比": 0.0
+   },
+   {
+    "清单": "L06",
+    "新增类别数": 7,
+    "累计类别数": 19,
+    "新增占当时总数百分比": 36.8
+   },
+   {
+    "清单": "L07",
+    "新增类别数": 4,
+    "累计类别数": 23,
+    "新增占当时总数百分比": 17.4
+   },
+   {
+    "清单": "L08",
+    "新增类别数": 1,
+    "累计类别数": 24,
+    "新增占当时总数百分比": 4.2
+   },
+   {
+    "清单": "L09",
+    "新增类别数": 2,
+    "累计类别数": 26,
+    "新增占当时总数百分比": 7.7
+   },
+   {
+    "清单": "L10",
+    "新增类别数": 1,
+    "累计类别数": 27,
+    "新增占当时总数百分比": 3.7
+   },
+   {
+    "清单": "L11",
+    "新增类别数": 1,
+    "累计类别数": 28,
+    "新增占当时总数百分比": 3.6
+   },
+   {
+    "清单": "L12",
+    "新增类别数": 1,
+    "累计类别数": 29,
+    "新增占当时总数百分比": 3.4
+   }
+  ],
+  "结论": "L10(3.7%)、L11(3.6%)连续两份新增<5%,判定饱和;L12(3.4%)复核仍<5%。注:只计印尼清单;参照国清单列出的大量品类在印尼无对应,饱和仅指印尼清单来源。"
+ },
+ "检索词": [
+  "DailySocial Startup Report 2016 Indonesia funding by sector",
+  "Google Temasek e-Conomy SEA 2016 Indonesia sectors e-commerce ride hailing online media travel",
+  "POJK 77/2016 layanan pinjam meminjam uang berbasis teknologi informasi Desember 2016",
+  "Indonesia fintech 2016 segments payment lending crowdfunding aggregator personal finance Asosiasi FinTech Indonesia",
+  "\"2016\" Indonesia startup year in review Tech in Asia ride-hailing e-commerce fintech on-demand",
+  "Google Play best apps 2016 Indonesia aplikasi terbaik 2016",
+  "PBI 18/40/PBI/2016 penyelenggaraan pemrosesan transaksi pembayaran fintech uang elektronik payment gateway dompet elektronik",
+  "survei APJII 2016 penetrasi perilaku pengguna internet Indonesia konten yang diakses jual beli online",
+  "Indonesia e-commerce 2016 report categories marketplace classifieds social commerce idEA BPS sensus ekonomi 2016 e-commerce",
+  "\"e-Conomy SEA\" May 2016 Indonesia $81 billion 2025 online travel online media ride hailing e-commerce breakdown",
+  "CNNIC 第38次中国互联网络发展状况统计报告 2016年8月 网络应用 使用率 网上外卖 在线教育 网约车 互联网理财",
+  "2016年 创投 年度盘点 风口 共享单车 直播 知识付费 消费升级 VR 2016年12月",
+  "FTC November 2016 report \"The Sharing Economy: Issues Facing Platforms, Participants, and Regulators\" categories",
+  "CB Insights 2016 year in review venture funding by sector fintech digital health AI on-demand meal kits United States",
+  "Pew Research May 2016 \"Shared, Collaborative and On Demand\" new digital economy services used ride-hailing home-sharing crowdfunding",
+  "biggest tech trends of 2016 year in review December 2016 chatbots VR live video Snapchat Spectacles Pokemon Go Echo",
+  "kilas balik startup Indonesia 2016 tren bisnis digital fintech on-demand e-commerce logistik edutech healthtech Desember 2016",
+  "World Bank 2016 Indonesia digital economy report e-commerce digital financial services branchless banking Laku Pandai Indonesia Economic Quarterly"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,移动互联网和数字支付正在印度尼西亚普及。三到五年内(2017–2021 年),印度尼西亚会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "印度尼西亚",
+  "参照国": "中国、美国",
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

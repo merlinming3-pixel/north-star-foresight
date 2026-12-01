@@ -1,0 +1,152 @@
+{
+ "格子结果": [
+  {
+   "格子": "[新方向] PetIQ/VIP Petcare 式'租户制'店内诊所(零售商出租空间、专业公司运营)与 PetSmart/Banfield 自营店内诊所两种模式并行|规模与采用",
+   "结果": "满足",
+   "说明": "PetIQ 10-K(VIP 3,400 点位、2018 年店内新开 20/25 家、服务收入 7,840 万美元、目标 2023 年 1,000 家)+ Petco 新闻稿(第三方运营店内医院)+ 媒体(沃尔玛 21 家再增 79 家);Banfield 自营 866 家只有搜索摘要(VIN 打不开)。卡 001–008"
+  },
+  {
+   "格子": "[新方向] 线上药房价格竞争加剧压缩毛利(PetMed自述)|规模与采用",
+   "结果": "满足",
+   "说明": "PetMed 新闻稿与 10-K:FY2019 毛利率 33.6%(上年 35.7%),公司归因于应对在线竞争加大折扣;另有沃尔玛上线自有在线宠物药房、Chewy 申请上市。卡 009–011、006、031"
+  },
+  {
+   "格子": "[新方向] 宠物日托/寄养品牌加盟连锁化(以及在兽医医院旁设店)|规模与采用",
+   "结果": "满足",
+   "说明": "Camp Bow Wow 新闻稿(165 家、+12%、单店 87.9 万美元、首家与 VCA 医院相连)+ 人口普查局宠物护理服务业十年翻倍至 58 亿美元(事后发布)。卡 012–015"
+  },
+  {
+   "格子": "[新方向] 美容业加盟连锁与零售+美容+健康诊所组合|规模与采用",
+   "结果": "满足",
+   "说明": "Woof Gang 110 家、美容占系统收入约一半(媒体,公司自述)+ 普查 42% 机构做美容 + Petco 一站式(美容+训练+诊所)。卡 016–017、007"
+  },
+  {
+   "格子": "[新方向] 宠物店活体销售的地方与州级禁令(含加州 AB 485 与 230 多个地方条例)|规模与采用",
+   "结果": "部分",
+   "说明": "ASPCA/ALDF:加州 AB 485(2017-10)、马里兰 HB 1662(2018-04,2020 生效)、地方条例 230+→250+;均为倡导组织,无一手(加州 leginfo 拒绝程序访问)。卡 018–020"
+  },
+  {
+   "格子": "[新方向] 英国 2018 年拟禁第三方(宠物店)售幼犬,可对照美国宠物店渠道前景|规模与采用",
+   "结果": "满足",
+   "说明": "Defra 2018-12 咨询结果(96.47% 赞成、政府将立法、4–8 万只/年、74 家宠物店)+ 条例说明备忘录(事后资料,只用截止日前事实)。卡 021–022"
+  },
+  {
+   "格子": "[新方向] 宠物健康数据直连兽医的应用/远程兽医服务(46%宠物科技使用者表示使用)|规模与采用",
+   "结果": "部分",
+   "说明": "CTA 2018 调查(宠物科技 2.33 亿美元、46% 口径含糊)+ AVMA 2019-04 虚拟诊疗峰会(VCPR 须面诊、态度松动);无官方法规原文。卡 023–024"
+  },
+  {
+   "格子": "[新方向] 兽医院连锁被大型资本整合(JAB、Mars)|规模与采用",
+   "结果": "满足",
+   "说明": "KKR 收购 PetVet(OTPP 新闻稿,一手)+ JAB 12 亿美元收购 Compassion-First + Brakke 估计公司约占全科 10%、转诊 40–50% + Mars 2,000 多家。卡 025–028、014"
+  },
+  {
+   "格子": "[新方向] 实体宠物店向美容、日托等服务转型|规模与采用",
+   "结果": "满足",
+   "说明": "普查宠物护理服务业规模(事后发布)+ Petco 新闻稿 + 媒体(Petco 以鲜食厨房、高端店应对大众渠道);IBISWorld PDF 取回空页。卡 015、007、032"
+  },
+  {
+   "格子": "[链条×层次] B商业形态|宏观|资本周期与外资",
+   "结果": "满足",
+   "说明": "世界银行 FDI 净流入 2017 年 3,808 亿美元(连续两年下降)、IMF 政策利率 2018-12 升至 2.375% 后暂停;行业内:KKR/安大略教师养老金、JAB 外资入场,Chewy 申请 IPO。卡 029–031、025、028"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "大众零售商(沃尔玛)同时扩张店内兽医诊所并自建在线宠物药房,挤压专业线上药房",
+   "来源": "https://www.modernretail.co/retailers/mass-retailers-products-services/",
+   "发布日期": "2019-05-08"
+  },
+  {
+   "方向": "宠物电商资本退出窗口:Chewy 提交上市申请(此前被 PetSmart 以 30 亿美元收购)",
+   "来源": "https://www.modernretail.co/retailers/mass-retailers-products-services/",
+   "发布日期": "2019-05-08"
+  },
+  {
+   "方向": "专业宠物店引入 DTC 鲜食品牌店内现做厨房(Petco × JustFoodforDogs)",
+   "来源": "https://www.modernretail.co/retailers/mass-retailers-products-services/",
+   "发布日期": "2019-05-08"
+  },
+  {
+   "方向": "州法要求兽医诊所由执业兽医控股,公司化/零售店内诊所须用管理服务+租赁结构规避",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1668673/000155837019001855/petq-20181231x10k.htm",
+   "发布日期": "2019-03(推断)"
+  }
+ ],
+ "检索词": [
+  "PetIQ 10-K 2018 wellness centers Walmart host partners veterinary services segment",
+  "PetMed Express 10-K fiscal 2019 gross profit margin decreased competitive online pet medication market",
+  "Banfield Pet Hospital number of hospitals inside PetSmart stores 2018 2019",
+  "England ban third-party puppy kitten sales regulations laid 2019 come into force April 2020",
+  "Maryland pet store dog cat sales ban law 2018 second state puppy mill localities ordinances number",
+  "AVMA telehealth veterinarian-client-patient relationship state law 2018 2019 telemedicine veterinary",
+  "corporate consolidators share of US companion animal veterinary practices 2018 private equity percent of practices",
+  "pet industry mergers acquisitions private equity deal activity 2018 record pet care investment",
+  "KKR PetVet Care Centers investment press release 2018",
+  "Census Service Annual Survey NAICS 812910 pet care (except veterinary) services revenue 2017",
+  "pet stores in the US industry services grooming boarding share revenue IBISWorld 2019 brick-and-mortar e-commerce",
+  "Petco 2019 expand veterinary hospitals grooming services inside stores plan",
+  "取数:foreign direct investment net inflows United States(WB/WDI/A-BX.KLT.DINV.CD.WD-USA)",
+  "取数:policy rate United States(IMF/IFS/M.US.FPOLM_PA)"
+ ],
+ "具名词出处": [
+  {
+   "词": "Walmart",
+   "出处": "https://www.arkansasonline.com/news/2018/aug/12/walmart-trying-out-pet-clinics-as-tenan/"
+  },
+  {
+   "词": "PetMed Express",
+   "出处": "https://www.1800petmeds.com/who-we-are/press-releases/PR-05062019.html"
+  },
+  {
+   "词": "Banfield / PetSmart",
+   "出处": "任务单"
+  },
+  {
+   "词": "April 2020",
+   "出处": "记忆(截止日以后的日期,误写进检索词;检索结果中只采用了截止日以前的事实)"
+  },
+  {
+   "词": "Maryland",
+   "出处": "记忆"
+  },
+  {
+   "词": "AVMA",
+   "出处": "任务单来源链接 avma.org(JAVMA News)"
+  },
+  {
+   "词": "KKR",
+   "出处": "https://www.arkansasonline.com/news/2018/aug/12/walmart-trying-out-pet-clinics-as-tenan/"
+  },
+  {
+   "词": "PetVet Care Centers",
+   "出处": "第 8 次检索(pet industry M&A)的结果摘要"
+  },
+  {
+   "词": "Census / Service Annual Survey / NAICS 812910",
+   "出处": "记忆"
+  },
+  {
+   "词": "IBISWorld",
+   "出处": "任务单"
+  },
+  {
+   "词": "Petco",
+   "出处": "https://www.arkansasonline.com/news/2018/aug/12/walmart-trying-out-pet-clinics-as-tenan/"
+  }
+ ],
+ "不可达": [
+  "leginfo.legislature.ca.gov(加州 AB 485 法案原文,403 拒绝程序访问)",
+  "publicnews.vin.com(VIN News,取回空页/需登录)",
+  "ibisworld.com 宠物店行业报告 PDF(取回空页)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 24,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

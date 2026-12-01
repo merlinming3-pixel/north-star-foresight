@@ -1,0 +1,60 @@
+{
+ "格子结果": {
+  "美食广场|规模与采用": "查无:搜到的是外资咖啡/快餐连锁动态,无美食广场规模数字",
+  "甜品店/咖啡甜品专门店|规模与采用": "部分:有NYDC退出和计划规模,无行业整体规模数字",
+  "餐饮外送|规模与采用": "查无:2016年及以前越南外送规模数字未找到(能找到的订单数、市场规模均为2017年及以后资料)",
+  "餐饮外送|单位经济": "查无:未找到抽成、客单价等",
+  "餐饮外送|主要玩家与格局": "查无:越南2016年份额未找到;只有Lozi 60万注册用户(未说明外送)",
+  "餐饮外送|制度": "查无:未找到越南外送专门法规",
+  "餐饮外送|用户行为": "查无:未找到2016年及以前越南外送用户调查",
+  "餐饮外送|参照国对应": "部分:中国2016年规模、份额、MAU、细分形态(同一来源TechNode,转引iiMedia与QuestMobile);美国未查",
+  "金融科技(支付等)|规模与采用": "满足:SC新闻稿(公司公告,MoMo钱包>100万、总客户>250万)+ Vietstock报道",
+  "金融科技(支付等)|单位经济": "查无:未找到费率、收入、获客成本",
+  "金融科技(支付等)|主要玩家与格局": "部分:MoMo融资与规模,80/2016号令定义玩家类型;其他玩家用户数未找到",
+  "金融科技(支付等)|用户行为": "部分:VECITA称COD 92%、线上支付3-4%(2017年发布,事后资料)"
+ },
+ "新方向": [
+  {
+   "方向": "外资咖啡/甜品连锁在越南退出而本土连锁扩张",
+   "来源": "https://insideretail.asia/2016/07/25/nydc-vietnam-closes-last-store/",
+   "发布日期": "2016-07-25"
+  },
+  {
+   "方向": "电子钱包的牌照与备付规则(第80/2016号令)",
+   "来源": "https://english.luatvietnam.vn/decree-no-80-2016-nd-cp-dated-july-01-2016-of-the-government-mending-governments-decree-no-101-2012-nd-cp-dated-november-22-2012-on-non-cash-paym-106671-doc1.html",
+   "发布日期": "2016-07-01"
+  }
+ ],
+ "检索词": [
+  "Vietnam online food delivery market 2016 Foody Now.vn Lozi Vietnam food delivery",
+  "Vietnam mobile payment e-wallet 2016 MoMo users Vietnam fintech",
+  "Foody Delivery Now Vietnam orders per day 2016 online food ordering",
+  "Vietnam non-cash payment 2016 State Bank e-wallet users Decree 101/2012 payment intermediary services",
+  "GrabFood OR Meituan waimai OR Ele.me China food delivery 2016 orders users market size",
+  "Vietnam e-commerce white book 2016 VECOM online payment cash on delivery share",
+  "Vietnam online food ordering 2016 Foody.vn Vietnammm Hotdeal Lozi startups delivery commission restaurants",
+  "Vietnam mobile wallet 2016 MoMo Payoo Moca ZaloPay Viettel Mobile Money e-wallet users million 2016",
+  "Vietnam food court OR dessert shop OR chè OR frozen yogurt chain expansion 2016 Ho Chi Minh City foodcourt Vincom Aeon",
+  "Vietnam food delivery 2016 survey consumers order online Nielsen OR Q&Me OR iPrice Vietnamese order food delivery frequency",
+  "Vietnam startup funding 2016 fintech MoMo Standard Chartered $28 million Foody Garena investment"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 9,
+ "不可达": [
+  "medium.com(403)",
+  "vietnamcredit.com.vn(403)",
+  "vietnamnews.vn(403,改用bizhub子域名打开)",
+  "kapronasia.com(连接失败)"
+ ],
+ "备注": "检索词中GrabFood、Garena、Meituan、Vietnammm、Moca、ZaloPay等词出现在我的检索词里,不是来自任务单或截止日前资料,审核员请留意(GrabFood/Garena检索词属违规自拟)。",
+ "回显参数": {
+  "地区": "越南",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

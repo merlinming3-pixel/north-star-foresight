@@ -1,0 +1,97 @@
+{
+ "格子结果": {
+  "遛狗与上门看护(按需平台)|主要玩家与格局": "满足:Wag!(公司稿)、Rover/DogVacay 合并(TechCrunch)有具名玩家、佣金与订单额,但无市占率;一手仅 Wag 自述",
+  "遛狗与上门看护(按需平台)|制度": "查无:检索词'dog walking app independent contractor classification regulation pet sitters background check 2019 state law'结果均为 2019 年后案例,未找到截止日前法规文件",
+  "活体购买(繁育者与宠物店)|规模与采用": "部分:只有英国第三方销售规模(见参照国卡);美国宠物店销量、渠道占比未找到截止日前原文(APPA 2019-20 调查细目只见新闻稿,无来源占比)",
+  "活体购买(繁育者与宠物店)|单位经济": "查无:检索只得 2009 年或 2026 年价格、无截止日前来源",
+  "活体购买(繁育者与宠物店)|用户行为": "部分:仅有事后(2019-12)ASPCA 调查旁证,无截止日前调查",
+  "活体购买(繁育者与宠物店)|参照国对应": "满足:英国 Defra 咨询摘要(官方,第三方销售 4–8 万只/年,拟禁);另一份独立来源未取到(Kennel Club 等只看到搜索标题)",
+  "收容所与领养|规模与采用": "部分:ASPCA 2017 年全国估计(领养 320 万、安乐死 150 万);仅一份来源",
+  "收容所与领养|单位经济": "部分:仅有事后发布的 Austin Pets Alive! 单收容所数字(搜索摘要)",
+  "收容所与领养|用户行为": "部分:查到 APPA 2017–18 来源占比(34% 狗来自收容所/救助)仅出自 2021 年文献转述,未写卡;截止日前原文未取到",
+  "宠物智能设备|主要玩家与格局": "部分:CES 2019 具名玩家与品类有两份媒体来源,无份额/销量",
+  "宠物智能设备|制度": "查无:检索词'pet wearable GPS collar FCC certification regulation pet tracking device privacy FDA 2019'只得 FCC 设备登记条目,无针对宠物设备的法规文件"
+ },
+ "新方向": [
+  {
+   "方向": "宠物店活体销售的地方与州级禁令(含加州 AB 485 与 230 多个地方条例)",
+   "来源": "https://www.aspca.org/node/59695",
+   "发布日期": "2017-10-13"
+  },
+  {
+   "方向": "英国 2018 年拟禁第三方(宠物店)售幼犬,可对照美国宠物店渠道前景",
+   "来源": "https://assets.publishing.service.gov.uk/media/5c5062cce5274a4920b8e2eb/third-party-pets-consult-sum-resp.pdf",
+   "发布日期": "2019-01-25(推断)"
+  },
+  {
+   "方向": "联网自动猫厕所/智能喂食器(CES 2019 最大的宠物科技类)",
+   "来源": "https://syncedreview.com/2019/01/14/ces-2019-smart-toilets-treadmills-fitness-trackers-and-dna-tests-for-your-pet/",
+   "发布日期": "2019-01-14"
+  }
+ ],
+ "检索词": [
+  "on-demand dog walking pet sitting app market share companies 2019",
+  "APPA National Pet Owners Survey 2019 where pet owners acquire dogs breeders shelters pet stores",
+  "ASPCA pet statistics shelter intake adoptions per year United States",
+  "dog walking app independent contractor classification regulation pet sitters background check 2019 state law",
+  "UK puppy sales regulation third-party sellers pet shops licensing consultation 2018 Defra",
+  "smart pet products connected pet feeder camera collar market 2019 CES companies",
+  "California AB 485 pet store ban sale of dogs cats rescue animals only law signed",
+  "dog walking app startup raises funding 2018 2019 pet owners on-demand walkers",
+  "shelter adoption fee cost to care per animal study average cost shelters 2018",
+  "Rover DogVacay merger pet sitting marketplace take rate commission sitters bookings",
+  "average price of a puppy from breeder vs pet store survey cost purebred dog United States 2018",
+  "pet wearable GPS collar FCC certification regulation pet tracking device privacy FDA 2019"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆(任务单未出现;后在 caninechronicle 页读到)"
+  },
+  {
+   "词": "ASPCA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Defra",
+   "出处": "记忆"
+  },
+  {
+   "词": "AB 485",
+   "出处": "记忆"
+  },
+  {
+   "词": "CES",
+   "出处": "记忆"
+  },
+  {
+   "词": "Rover",
+   "出处": "记忆"
+  },
+  {
+   "词": "DogVacay",
+   "出处": "记忆"
+  },
+  {
+   "词": "FCC",
+   "出处": "记忆"
+  },
+  {
+   "词": "FDA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Maddie's Fund",
+   "出处": "记忆(未入检索词,仅为结果)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 12,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

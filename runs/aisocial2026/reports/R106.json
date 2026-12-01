@@ -1,0 +1,109 @@
+{
+ "格子结果": {
+  "社交与创作者广告|规模与采用": "满足:IAB/PwC 一手 2025 年社交广告 1177 亿、创作者 370 亿,Meta Q3 2026 广告 630.6 亿(R106-001/002/004)",
+  "社交与创作者广告|单位经济": "部分:Meta 展示量 +10%、均价 +14%(美加 +23%),无绝对价格或 CAC(R106-004)",
+  "社交与创作者广告|主要玩家与格局": "部分:仅 Meta 美国份额约 60–64%(二手),TikTok/YouTube/Snap 等份额查无(R106-009)",
+  "社交与创作者广告|用户行为": "满足:Gallup 79%/49% 负面、IAB 认知落差(R106-006/007)",
+  "AI 对话入口与 AI 搜索|规模与采用": "满足:ChatGPT 周活超 10 亿、Gemini 10 亿、Pew 美国 49% 使用(R106-012/013/015)",
+  "AI 对话入口与 AI 搜索|单位经济": "部分:ChatGPT 广告 CPM 60→25 美元、10 亿年化运行率,均为媒体转述(R106-010/011)",
+  "AI 对话入口与 AI 搜索|主要玩家与格局": "部分:Similarweb 美国份额仅一份博客转述,口径互相冲突(R106-016)",
+  "AI 对话入口与 AI 搜索|用户行为": "部分:Pew 采用率为二手转述,AI 摘要点击减少(R106-014/015)"
+ },
+ "新方向": [
+  {
+   "方向": "Meta Advantage+ 与 AI 创意工具(年化运行率 750 亿、900 万小企业使用)作为 AI 生成广告素材的规模指标",
+   "来源": "https://ppc.land/metas-ad-business-hits-record-58b-as-ai-drives-conversion-gains/",
+   "发布日期": "2026-07-29"
+  },
+  {
+   "方向": "Meta 与 52 个州总检察长就未成年人心理健康达成和解(计提 98.9 亿美元),平台治理成本",
+   "来源": "https://ppc.land/meta-takes-9-89bn-teen-settlement-charge-as-ad-revenue-gains-26/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "AI 搜索使点击下降、发布者分成计划(Google AI Mode/Overviews 对出版商)",
+   "来源": "https://ppc.land/google-search-sales-gain-just-79m-on-q2-as-query-growth-hits-5-year-high/",
+   "发布日期": "2026-10-29"
+  }
+ ],
+ "检索词": [
+  "IAB PwC Internet Advertising Revenue Report 2025 social media advertising revenue US",
+  "Meta third quarter 2026 results advertising revenue Advantage+ AI generated ads",
+  "ChatGPT weekly active users 2026 ads in ChatGPT launch advertising",
+  "Pew Research survey Americans use AI chatbots search 2026",
+  "ChatGPT ads CPM price per impression advertisers minimum commitment pilot 2026",
+  "Google AI Mode ads AI Overviews monthly users Alphabet Q3 2026 earnings Gemini app monthly active users",
+  "consumers trust AI-generated ads survey 2026 creators influencer marketing spend US",
+  "AI chatbot market share US Similarweb ChatGPT Gemini Perplexity Claude traffic share October 2026",
+  "US social media advertising market share Meta TikTok YouTube Snap Pinterest Reddit 2026 eMarketer forecast",
+  "Meta Advantage+ annualized run rate generative AI ad creative tools advertisers using 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "IAB",
+   "出处": "记忆(通用机构名;随后搜索结果证实)"
+  },
+  {
+   "词": "PwC",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "记忆"
+  },
+  {
+   "词": "Similarweb",
+   "出处": "记忆"
+  },
+  {
+   "词": "Perplexity",
+   "出处": "记忆"
+  },
+  {
+   "词": "Meta",
+   "出处": "记忆(通用公司名)"
+  },
+  {
+   "词": "Advantage+",
+   "出处": "记忆"
+  },
+  {
+   "词": "ChatGPT",
+   "出处": "记忆"
+  },
+  {
+   "词": "Alphabet",
+   "出处": "记忆"
+  },
+  {
+   "词": "Gemini",
+   "出处": "记忆"
+  },
+  {
+   "词": "Claude",
+   "出处": "记忆"
+  },
+  {
+   "词": "TikTok, YouTube, Snap, Pinterest, Reddit",
+   "出处": "记忆"
+  },
+  {
+   "词": "eMarketer",
+   "出处": "记忆"
+  },
+  {
+   "词": "CPM / minimum commitment",
+   "出处": "记忆(通用术语)"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 10,
+ "说明": "检索 10 次(预算 12),未用满:搜索结果已覆盖各格,剩余缺口(TikTok 等份额、Pew 原文数字)需付费或被拒绝访问的来源。不可达:investor.atmeta.com、openai.com、tubefilter.com(均 403 拒绝程序访问)。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

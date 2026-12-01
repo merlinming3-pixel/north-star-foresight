@@ -1,0 +1,47 @@
+{
+ "格子结果": {
+  "E制度|宏观|重大法律与政策": "部分:最低工资数字(卡1、2),媒体转述政府,无一手原件",
+  "E制度|宏观|税制": "查无:搜过海外直购免税限额与 2019 税制,未找到截止日以前原文",
+  "E制度|宏观|政府组织": "查无:未找到专门资料",
+  "E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)": "部分:综合购物中心休业/限制出店修正案(卡6,发布日在截止日后)",
+  "E制度|中观|行业监管机构与牌照": "满足:网络银行特别法施行令(卡8,官方文件)",
+  "E制度|中观|行业规则": "部分:塑料袋禁令(卡5)、劳动部调查(卡2)、大卖场成本与规制(卡4、7),无法规原文",
+  "E制度|微观|头部公司的合规状态与牌照": "部分:Homeplus 关店与利润(卡3),仅媒体转述",
+  "外部冲击|宏观|地缘政治": "部分:THAAD 对华旅游冲击(卡9,2017 年资料);2019 年中美贸易战/朝鲜相关未取得可用原文",
+  "外部冲击|中观|冲击对各行业的传导": "部分:免税业与酒店(卡9、10),2018-19 后续传导查无原文"
+ },
+ "新方向": [
+  {
+   "方向": "综合购物中心被纳入大卖场式休业与出店限制的立法动向",
+   "来源": "https://www.dailian.co.kr/news/view/850854/",
+   "发布日期": "2019-12-09(含 2018-09 事实,发布日在截止日后,仅作线索)"
+  },
+  {
+   "方向": "Homeplus 称将开设大卖场+仓储式结合的新型门店并增加线上",
+   "来源": "https://www.koreatimes.co.kr/amp/business/companies/20190614/minimum-wage-hikes-hit-retailers",
+   "发布日期": "2019-06-14"
+  }
+ ],
+ "检索词": [
+  "Korea large discount stores mandatory closure days Distribution Industry Development Act amendment 2019 supermarket regulation",
+  "South Korea minimum wage 2019 8,350 won increase retail restaurants impact government 52-hour workweek",
+  "Korea THAAD retaliation Chinese tourists decline duty free department store impact 2018 2019 US-China trade war Korea consumer",
+  "Korea regulatory sandbox took effect January 2019 Special Act on Promotion of Convergence ICT first approvals",
+  "Korea Fair Trade Commission 2019 e-commerce online platform delivery app commission regulation franchise act amendment",
+  "Korea 2019 value added tax e-commerce overseas direct purchase tax exemption $150 customs; Korea Customs Service e-commerce imports 2019",
+  "대형마트 영업제한 의무휴업 복合쇼핑몰 규제 2019년 유통산업발전법 개정안 국회 발의",
+  "Korea economy June 2019 US-China trade war export slump retail consumer sentiment Bank of Korea outlook Hanoi summit North Korea",
+  "Korea Financial Services Commission 2019 internet-only bank Special Act amendment ownership cap; easy payment electronic financial transactions act amendment",
+  "Korea plastic bag ban large supermarkets 2019 Ministry of Environment disposable cups cafes enforcement April 2019 revision Resource Circulation"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 8,
+ "备注": "检索 10 次未满 12:结果多为截止日后资料,剩余角度回报低。检索词中 THAAD、8,350 won、$150、Hanoi summit、52-hour、baemin 类词、sandbox 等为自拟,未必出自任务单或截止日前资料,请审核员比对。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

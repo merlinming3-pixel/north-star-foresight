@@ -1,0 +1,41 @@
+{
+ "格子结果": {
+  "B2C 电子商务与移动电商|规模与采用": {"结果":"满足","说明":"新增一手:NIC.br TIC Domicílios 2015 新闻稿(R203-018)、MercadoLibre 季报与10-K(R203-001/002/003/004)、GPA/Via Varejo 4T16 公告(R203-007);另 Agência Brasil 转述 IBGE PNAD 2015(R203-019)。TIC 电子书中网购比例表未能读出。"},
+  "B2C 电子商务与移动电商|单位经济": {"结果":"满足","说明":"新增一手:MercadoLibre 毛利率63.5%/营业利润率25.2%(R203-005)、Magazine Luiza 合并毛利率30.7%(R203-013);均为公司合并口径,无单独电商利润率、获客成本。"},
+  "B2C 电子商务与移动电商|主要玩家与格局": {"结果":"满足","说明":"新增一手:MercadoLibre 巴西营收4.55亿美元(R203-001)、Via Varejo 线上 GMV -16.3% 与 marketplace 占比(R203-007)、Magazine Luiza 电商增速和 marketplace 上线(R203-010/012);无 B2W 一手公告(检索未命中、gironews 打不开)。"},
+  "B2C 电子商务与移动电商|用户行为": {"结果":"部分","说明":"一手:TIC 2015 只用手机上网35%(R203-018)、MercadoPago 占 GMV 69.9%(R203-006)、移动端 GMV +98.7%(R203-004)、Magalu App/店取(R203-011);缺官方的网购原因/不买原因调查(TIC 电子书表格读不到)。"},
+  "B2C 电子商务与移动电商|参照国对应": {"结果":"满足","说明":"新增官方统计:中国国家统计局2016年1-11月网上零售额(中证网全文转载,R203-014)、美国普查局2016Q3电商(R203-015)。"},
+  "跨境电商|规模与采用": {"结果":"满足","说明":"新增一手:巴西税务局 Balanço Aduaneiro(事后资料)2016H1国际邮包1,443万件(同比约-12.5%)和快件申报数据(R203-016/017);与 E-bit +17% 方向冲突,已在备注写明。"},
+  "跨境电商|用户行为": {"结果":"查无","说明":"本轮未找到一手来源;检索词见'检索词'第8条(邮包/税务局方向)只得到规模数据。"},
+  "全渠道零售(omnichannel)|规模与采用": {"结果":"满足","说明":"新增一手:Via Varejo 278家门店库存接入网站、click & collect +31%、线上约占同店营收19%(R203-008/009);Magazine Luiza 电商占总销售26.3%(R203-010)。"},
+  "全渠道零售(omnichannel)|用户行为": {"结果":"部分","说明":"一手只有公司使用量:Magalu 每月店取超2.5万件(R203-011)、Via Varejo 店取订单+31%(R203-008);缺消费者调查类一手来源。"}
+ },
+ "新方向": [
+  {"方向":"平台自建物流(MercadoEnvios 巴西 Q4 发货占比71.6%,全拉美最高)作为电商竞争要素","来源":"https://investor.mercadolibre.com/news-and-events/mercadolibre-inc-reports-fourth-quarter-and-full-year-2016-financial-results","发布日期":"2017-02-23(事后资料,证明2016事实)"},
+  {"方向":"传统零售商转向第三方 marketplace(Via Varejo marketplace 占线上营收16%,Magalu 2016年中上线)","来源":"https://cdn-sites-assets.mziq.com/wp-content/uploads/sites/108/2018/11/PCAR4_Release_de_Vendas_4T16_PORT.pdf","发布日期":"2017-01-13(事后资料)"},
+  {"方向":"只用手机上网人群(35%,DE 阶层65%)对移动电商和支付形态的影响","来源":"https://mx.nic.br/archives/list/anuncios@nic.br/thread/6RS3OIRJZMDBOTKMFGEYEGQ7GGQESDHN","发布日期":"2016-09-13"}
+ ],
+ "检索词": [
+  "TIC Domicílios 2015 cetic.br comércio eletrônico usuários de internet compraram produtos",
+  "cetic.br TIC Domicílios 2015 indivíduos H2 usuários de internet que compraram produtos e serviços pela internet",
+  "MercadoLibre annual report 2016 10-K Brazil gross merchandise volume net revenues sec.gov",
+  "B2W Digital resultado 4T16 GMV marketplace participação release de resultados 2016",
+  "Magazine Luiza release de resultados 4T16 vendas e-commerce participação retira loja multicanal",
+  "国家统计局 2016年 全国网上零售额 实物商品网上零售额 占社会消费品零售总额比重 stats.gov.cn",
+  "Census Bureau quarterly retail e-commerce sales 3rd quarter 2016 percent of total sales",
+  "Correios encomendas internacionais 2016 volume remessas postais compras sites estrangeiros crescimento Receita Federal",
+  "\"TIC Domicílios 2015\" livro pdf comércio eletrônico proporção usuários compraram pela internet motivos para não comprar",
+  "B2W Companhia Digital 4T16 GMV total cresce marketplace margem EBITDA ajustada 2016 resultados",
+  "IBGE PNAD 2015 acesso à internet telefone celular domicílios 2016 divulgação percentual pessoas utilizaram internet"
+ ],
+ "检索词来源说明": "MercadoLibre 来自 lists.json(GSMA Mobile Economy LatAm 2016);B2W、Magazine Luiza、Via Varejo 来自已有卡 R105-016/R106-017/R106-018;Cetic/IBGE/国家统计局/Census/Receita Federal/Correios 为任务单与官方站点清单及已有卡(R106-012~014 邮包税制)所涉机构。",
+ "不可达": [
+  "cetic.br/tics/domicilios/2015/individuos/H2/(不在会话白名单)",
+  "cetic.br TIC_Dom_2015_LIVRO_ELETRONICO 电商表格(WebFetch 只抽出约9.6万字未到第367页;curl 被代理403)",
+  "coad.com.br 税务局邮包新闻转载(站点报错)",
+  "gironews.com B2W 业绩报道(站点报错)"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 14,
+ "回显参数": {"任务":"R203","地区":"巴西","参照国":["中国","美国"],"截止日":"2016-12-31","预测时间窗":"2017–2021","模式":"回测","卡片文件":"cards/R203.jsonl","卡数":19}
+}

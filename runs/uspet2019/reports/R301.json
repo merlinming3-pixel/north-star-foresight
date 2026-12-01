@@ -1,0 +1,107 @@
+{
+ "格子结果": {
+  "兽医远程医疗与线上问诊|制度": {
+   "结果": "部分",
+   "说明": "有加州拟议规章原文(收紧:禁止远程建立 VCPR,意见截止 2019-07-01)、FDA 21 CFR 530.3(i) 当面要求、AAVSB 示范法与俄州立场声明、AVMA 2019-04 峰会表态松动;方向:州层面分化,联邦不动。缺逐州清单原件、科罗拉多/密歇根截止前原文、AVMA 下半年议程记录、FDA 修订动议(均查无)"
+  },
+  "兽医远程医疗与线上问诊|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "有远程问诊订阅价格(10 美元/月)、上门兽医仅覆盖湾区、融资额、诊所自营复诊量、专科会诊平台规模;缺诊所采用率调查、平台用户数/问诊量、主人付费意愿(检索结果均为 2020 年后,未收录)"
+  },
+  "E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)": {
+   "结果": "部分",
+   "说明": "第三次尝试换角度:从找逐州清单改为反向查证(查收紧方向的州规章原文:加州拟议 §2032.1)、换来源类型(联邦机构页面、州委员会公告、风投报道中公司自述的允许辖区数:仅 DC、阿拉斯加、康涅狄格)、换相邻主体(AAVSB、俄州委员会、FDA 对 CBD 的听证与工作组)。可裁决:窗口内州层面放宽与收紧并存,联邦标签外用药仍须当面,全面放宽可能性低"
+  },
+  "CBD/大麻类宠物产品与替代疗法|制度": {
+   "结果": "满足",
+   "说明": "FDA 2019-04-02 声明(5-31 听证、工作组、含狗用 CBD 的警告信)+ AAFCO 2019-05-01 指南原文(CBD 视为药品,不得入宠物食品,各州可执法,无审查时间表)。缺各州农业部门逐州规定与国会法案(查无)"
+  },
+  "大众、杂货、一元店渠道的高端宠物品类|规模与采用": {
+   "结果": "部分",
+   "说明": "仅检索摘要:Nielsen 主流渠道 160 亿美元、高端粮向其迁移;Packaged Facts 专卖 23%/大众 20%/线上 17%。原文网站 403 不可达,可信度低;缺零售商扩架公告与专卖同店数据"
+  },
+  "D意识形态与观念|中观|行业声誉与信任": {
+   "结果": "部分",
+   "说明": "Nielsen:首次警示后 2018-09 无谷仍 +9.6%;2019-02 至 06 被点名 16 品牌增速 5%→1.2%。FDA 原页 404;缺兽医建议换粮比例、新品无谷占比、品牌财报"
+  },
+  "D意识形态与观念|宏观|消费观念": {
+   "结果": "满足",
+   "说明": "Harris 视宠物为家人 2007 约 88%→2011/12 约 91%→2015 95%+;BLS 一手:2017 按年龄户均宠物支出,25–34 岁 453 美元、2012–17 增 12% 慢于总体 36%"
+  },
+  "D意识形态与观念|微观|家庭与社群观念": {
+   "结果": "部分",
+   "说明": "Harris 代际拟人化消费、有孩家庭养宠率更高;BLS 年龄数据;Pet Age 收入×年龄解读。缺结婚、生育推迟的人口统计和经济压力下削减支出意愿调查"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "州兽医委员会规章走向'收紧'(加州拟明确禁止远程建立 VCPR),与 AAVSB 放宽示范法对立,州际分化",
+   "来源": "https://vmb.ca.gov/laws_regs/telemed_notice.pdf",
+   "发布日期": "约 2019-05(推断)"
+  },
+  {
+   "方向": "兽医对专科的 B2B 远程会诊平台(在现行 VCPR 规则内可做)",
+   "来源": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care",
+   "发布日期": "2019-05-29"
+  }
+ ],
+ "检索词": [
+  "AVMA state veterinary practice act VCPR telemedicine electronic establish states list 2019",
+  "FDA warning letters CBD products pets 2019 public hearing May 31 cannabis",
+  "FDA grain-free dog food dilated cardiomyopathy June 2019 update sales impact brands",
+  "Arizona 2019 bill veterinarian telemedicine veterinarian-client-patient relationship electronic signed governor",
+  "Colorado State Board of Veterinary Medicine telehealth policy VCPR 2018 2019 Michigan veterinary telehealth bill",
+  "FDA Center for Veterinary Medicine veterinary telemedicine VCPR extralabel 21 CFR 530.3 in-person examination comment 2019",
+  "AAFCO hemp cannabidiol animal feed ingredient definition 2019 state feed control officials pet products",
+  "2018 US pet food sales by channel mass grocery pet specialty online share Nielsen Packaged Facts premium",
+  "Harris Poll pets family members percent Americans survey 2015 2018",
+  "Bureau of Labor Statistics consumer expenditure survey spending on pets by age group 2017 Beyond the Numbers",
+  "veterinary telehealth app 2018 survey pet owners willing to pay virtual consultation percent practices offering telemedicine",
+  "veterinary telemedicine startup raises funding 2018 virtual vet consultations price per month pet owners in-home veterinary membership cities",
+  "取数工具:搜 pets expenditure age United States;搜 consumer expenditure survey;列 BLS/cx pets;取 BLS/cx/CXUPETSLB0401–0408M"
+ ],
+ "具名词出处": [
+  {
+   "词": "Arizona",
+   "出处": "记忆(检索前未在资料中读到;该次检索结果为截止后,未收录)"
+  },
+  {
+   "词": "21 CFR 530.3",
+   "出处": "记忆(未收录该次检索结果,卡 R301-006 来自打开的 FDA 页面)"
+  },
+  {
+   "词": "Nielsen",
+   "出处": "记忆"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "记忆"
+  },
+  {
+   "词": "Harris Poll",
+   "出处": "记忆"
+  },
+  {
+   "词": "Beyond the Numbers",
+   "出处": "记忆"
+  },
+  {
+   "词": "AAFCO / AVMA / FDA / Colorado / Michigan",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 16,
+ "不可达": [
+  "atwork.avma.org(连接失败)",
+  "petfoodindustry.com(403 网站拒绝程序访问)",
+  "fda.gov DCM 调查页(404)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

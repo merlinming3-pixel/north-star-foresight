@@ -1,0 +1,111 @@
+{
+ "格子结果": [
+  {
+   "格子": "兽医远程医疗与 VCPR 规则松动(AAVSB 2018-09 示范法、俄克拉何马 2018-10 立场声明)|规模与采用",
+   "结果": "部分",
+   "说明": "规则面有 AVMA 两篇报道(AAVSB 2018-09 示范法、俄州 2018-10 声明、AVMA 2019-04 峰会);采用规模只有个案(单诊所 7 个月 1,000 次远程复诊、VetNow 50 名专科医生),无全国采用率,无一手来源(R304-001,002,005,006,007)。"
+  },
+  {
+   "格子": "远程诊疗监管门槛:各州是否允许远程建立兽医-客户-患者关系(VCPR),AAVSB 2018 年示范规则与 AVMA 立场分歧|规模与采用",
+   "结果": "部分",
+   "说明": "截至 2018-08 六州明文禁止纯电子建立 VCPR、FDA 标签外用药须当面,AVMA 立场反对但出现松动信号;来源均为 AVMA 会刊,缺州法原文与允许远程建立 VCPR 的州数(R304-003,004,005)。"
+  },
+  {
+   "格子": "综合零售商店内兽医诊所以低价疫苗与小病套餐切入(Walmart 计划 12 个月 100 家、省 40–60%)|规模与采用",
+   "结果": "满足",
+   "说明": "沃尔玛公告(一手)+ dvm360/Modern Retail + PetIQ 8-K:21 家现存(20 家 VetIQ),计划 12 个月到 100 家,省 40–60%;PetIQ 2019 年至少开 80 家、2023 年目标 1,000 家(R304-009~013)。"
+  },
+  {
+   "格子": "大众零售商(沃尔玛)同时扩张店内兽医诊所并自建在线宠物药房,挤压专业线上药房|规模与采用",
+   "结果": "满足",
+   "说明": "Walmart Pet Rx 2019-05 上线(一手);宠物药 2018 年 90 亿美元、线上占 15%(Packaged Facts,事后资料);线上宠物品类 Amazon 55%、Chewy 31%、沃尔玛 11%(R304-008,017,018)。"
+  },
+  {
+   "格子": "专业宠物店引入 DTC 鲜食品牌店内现做厨房(Petco × JustFoodforDogs)|规模与采用",
+   "结果": "部分",
+   "说明": "2019-05 纽约店内厨房落地,1,350 平方英尺、2,000 磅/日、JFFD 进 1,000+ 门店;只有媒体来源(部分只读了摘要),Petco 新闻稿 PDF 403(R304-019,020)。"
+  },
+  {
+   "格子": "无谷/豆类配方宠物食品与心肌病监管调查(可能引发配方转向与品牌格局变化)|规模与采用",
+   "结果": "满足",
+   "说明": "FDA 2019-06-27 通报 524 份报告、>90% 无谷、93% 含豌豆或扁豆、点名品牌(一手);尼尔森:截至 2018-09 无谷 +9.6%、含谷 −6.9%(事后资料)(R304-021~023)。"
+  },
+  {
+   "格子": "冷冻/冷藏鲜食宠物食品高速增长|规模与采用",
+   "结果": "满足",
+   "说明": "Freshpet 10-K:2018 年 1.932 亿美元 +26.8%、19,500 店(一手);尼尔森/AP:鲜食 2018 年 5.46 亿美元,较 2015 年 +70%,价格 5.26 美元/磅(R304-024~026)。"
+  },
+  {
+   "格子": "零售店内兽医诊所|主要玩家与格局",
+   "结果": "部分",
+   "说明": "有 PetIQ 2018 年开店数、服务板块收入和盈亏、同店 +4%、停掉不盈利合作门店的诊所(一手),AVMA 调查 10% 养狗家庭在宠物店做常规护理,兽医失业率约 1%;缺单店接诊量、复诊率、关店数量和兽医空缺率(R304-010~016)。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "专业宠物连锁开服务型门店(美容、训练、兽医、营养咨询、日托、上门兽医、遛狗集中在一店),对抗大众零售",
+   "来源": "https://www.modernretail.co/retailers/mass-retailers-products-services/",
+   "发布日期": "2019-05-08"
+  }
+ ],
+ "检索词": [
+  "refrigerated fresh pet food sales growth 2018 Nielsen",
+  "Walmart in-store veterinary clinics operator 2019 earnings call clinics opened",
+  "veterinary telemedicine VCPR state law 2019 legislature in-person exam",
+  "PetIQ fourth quarter 2018 results veterinary wellness centers opened 2019 plan",
+  "veterinarian shortage unfilled positions 2018 survey practices hiring difficulty",
+  "grain-free dog food share of sales 2018 percent of dry dog food sales",
+  "AVMA telehealth states allow VCPR established electronically 2018 2019",
+  "JustFoodforDogs Petco kitchen New York store 2019",
+  "Freshpet fourth quarter 2018 results net sales household penetration sec.gov",
+  "survey pet owners use retail store veterinary clinic low-cost vaccine clinic 2018",
+  "online pet pharmacy prescription medications market share 2018 Chewy Walmart veterinarians",
+  "grain-free pet food sales slowing after FDA DCM 2019 Nielsen retailers"
+ ],
+ "具名词出处": [
+  {
+   "词": "Nielsen",
+   "出处": "记忆(行业通用数据商名;后在 https://chicago.suntimes.com/2019/4/3/18480707/forget-kibbles-us-sales-of-fresh-pet-food-are-soaring 读到)"
+  },
+  {
+   "词": "PetIQ",
+   "出处": "第 2 次检索结果摘要(VetIQ 运营沃尔玛诊所、PetIQ 2018 年开 25 家);https://www.dvm360.com/view/walmart-expanding-walk-pet-clinic-and-pet-pharmacy-offerings 写的是 VetIQ Petcare"
+  },
+  {
+   "词": "AVMA",
+   "出处": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care"
+  },
+  {
+   "词": "Freshpet",
+   "出处": "https://chicago.suntimes.com/2019/4/3/18480707/forget-kibbles-us-sales-of-fresh-pet-food-are-soaring(R304-026)及第 1 次检索结果"
+  },
+  {
+   "词": "Chewy",
+   "出处": "https://www.modernretail.co/retailers/mass-retailers-products-services/"
+  },
+  {
+   "词": "FDA、DCM",
+   "出处": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-provides-third-status-report-investigation-potential-connection-between-certain-diets-and-cases"
+  },
+  {
+   "词": "sec.gov",
+   "出处": "记忆(美国证监会披露网站,通用来源名)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "news.vin.com(请求被拒)",
+  "benzinga.com(403)",
+  "freshpet.gcs-web.com(403,改用 SEC 10-K)",
+  "petco.gcs-web.com(403,Petco 新闻稿 PDF)",
+  "petfoodindustry.com(403)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

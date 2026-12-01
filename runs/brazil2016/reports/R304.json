@@ -1,0 +1,97 @@
+{
+ "格子结果": {
+  "数字医疗预约|用户行为": {
+   "结果": "部分",
+   "说明": "参保人数序列已补(FenaSaúde 引 ANS 2005–2015、2016 上半年再降 91 万;R304-001~003),参保人数 2014 年见顶后连续下降;无医疗险人群的就医支付方式只有行业协会无数据的说法(转向大众诊所、SUS、推迟就医,R304-004)和事后 IESS 支出结构(R304-005),没有调查数据。ANS 官网未检到原始序列。"
+  },
+  "中国:互联网医院": {
+   "结果": "满足",
+   "说明": "政策依据:卫计委发布会(2014-08 远程医疗意见、3 院 5 省试点,R304-006);规模:白皮书称截至 2016-11 共 36 家、25 家运营(R304-007),另有银川 1 万医生备案、医保支付是瓶颈(R304-008);加上已有 CNNIC R116-012。白皮书原文没有打开。"
+  },
+  "在线教育|制度": {
+   "结果": "部分",
+   "说明": "截止前没有检到 MEC 关于 polo 扩张的新规草案或公告(检到的都是 2017 年以后的 Portaria 11/2017,未收);ENADE 只找到事后 FGV 论文,结论是 ENADE 2015 工商管理专业 EAD 与面授无显著差异(R304-010);官方分模式结果查无。"
+  },
+  "流媒体与数字内容订阅|制度": {
+   "结果": "部分",
+   "说明": "Condecine 拟改为按 VoD 收入比例征收(比例未给),目录/投资义务在 CSC 被搁置,配额'远未达成共识'(R304-011/012);Ancine 咨询文件原文 PDF 不可达,所以拿不到具体配额和投资比例;各市 ISS 税率没有查(已有 LC 157 规定 2%–5% 区间 R206-013)。"
+  },
+  "优惠券与本地促销|单位经济": {
+   "结果": "部分",
+   "说明": "只有 Peixe Urbano 2012 年收入超 1 亿雷亚尔/年、用户超 1600 万(公司口径,R304-014),以及行业出清数据(R304-013/014);商户留存、复购商户比例、亏损查无。"
+  },
+  "优惠券与本地促销|用户行为": {
+   "结果": "部分",
+   "说明": "SPC 2015 调查:47% 团购消费者减少使用,约 1/3 券未使用(R304-015);Groupon 2013 年转离团购(R304-016);缺少历年使用率序列,也没有转向其他优惠渠道的数据。"
+  },
+  "C人群行为与需求|宏观|语言": {
+   "结果": "部分",
+   "说明": "IBGE 2010 年普查:274 种原住民语言,原住民占人口不足 1%,76.9% 说葡语(R304-017,媒体转述;IBGE 原页不可达);只有 1 个来源。"
+  },
+  "C人群行为与需求|宏观|性别差异": {
+   "结果": "部分",
+   "说明": "IBGE PNAD 2014:女性手机持有率和上网率都略高于男性(R304-018;Mobile Time 与 TELETIME 同源转述);IBGE 原页不可达,一手来源缺。"
+  },
+  "E制度|宏观|政府组织": {
+   "结果": "满足",
+   "说明": "MP 726 立法理由书原文(R304-019,一手)与参议院电台(R304-020):部委由 39 减到 24,通信部与科技部合并为 MCTIC,社保部并入财政部。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "失去医疗险人群转向低价自费'大众诊所'(clínicas populares),这是数字预约平台的潜在需求或竞品",
+   "来源": "https://revistaapolice.com.br/2016/05/crise-economica-e-os-impactos-para-os-planos-de-saude-e-para-o-sus/",
+   "发布日期": "2016-05-23"
+  },
+  {
+   "方向": "中国互联网医院依托地方政府'多点执业备案',医保支付未打通是主要瓶颈,可作为巴西 CFM 规则的对照",
+   "来源": "https://www.nbd.com.cn/articles/2016-12-11/1060705.html",
+   "发布日期": "2016-12-11"
+  },
+  {
+   "方向": "团购平台向餐厅预订、外卖、旅行多元化(Peixe Urbano 收购 Zuppa、O Entregador),团购流量可能迁移到外卖/预订",
+   "来源": "https://www.baguete.com.br/noticias/peixe-urbano-fecha-na-al-e-foca-no-brasil",
+   "发布日期": "2012-11-20"
+  }
+ ],
+ "检索词": [
+  "ANS beneficiários planos de saúde 2016 queda perda dezembro 2015 2014",
+  "互联网医院 政策 2016 国家卫生计生委 远程医疗 意见 数量",
+  "MEC polos EAD consulta pública minuta portaria expansão 2016",
+  "pesquisa 2016 brasileiros sem plano de saúde pagam consulta particular do próprio bolso SUS",
+  "截至2016年 全国 互联网医院 家 统计 报告 乌镇 银川",
+  "Enade 2015 resultados cursos a distância EaD desempenho conceito presencial Inep",
+  "Ancine notícia regulatória VoD consulta pública Condecine percentual conteúdo brasileiro catálogo dezembro 2016",
+  "compra coletiva sites fecham mercado encolhe Peixe Urbano Groupon Brasil faturamento usuários pesquisa",
+  "IBGE PNAD 2015 acesso internet celular mulheres homens percentual rendimento mulheres",
+  "Medida Provisória 726 2016 reorganização ministérios fusão número de ministérios reduzido",
+  "IBGE Censo 2010 línguas indígenas faladas número população fala português inglês proficiência brasileiros pesquisa",
+  "IBGE PNAD 2014 acesso à internet posse telefone móvel celular mulheres 78,6% 54,7%"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 21,
+ "不可达": [
+  "gov.br/ancine(咨询文件 PDF,代理拒绝/不在允许列表)",
+  "agenciadenoticias.ibge.gov.br(新闻稿页面 client_error)",
+  "planalto.gov.br(MP 原文,不在允许列表;改用众议院转载)",
+  "fusoesaquisicoes.com(client_error)"
+ ],
+ "违规自报": [
+  "检索词'Medida Provisória 726' 中的编号 726 来自自身记忆,不是来自任务单或截止前资料;用这个词检到的 MP 内容本身发布于截止前(R304-019/020)。",
+  "检索词'乌镇 银川'中的'银川'来自自身记忆('乌镇'来自已有卡 R116-013)。",
+  "'54,7% 78,6%' 两个数字来自本轮读到的 2016-04 TELETIME 报道,不算违规。"
+ ],
+ "回显参数": {
+  "任务": "R304",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R304.jsonl",
+  "卡数": 20
+ }
+}

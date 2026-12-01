@@ -1,0 +1,121 @@
+{
+ "格子结果": {
+  "IP 授权开放给 AI 二创与个人工作室(OPC)平台|规模与采用": {
+   "结果": "部分",
+   "说明": "阅文 OPC 平台与 5000+ 签约个人工作室、妙呀公测、火山引擎周星驰 IP 模板、孩之宝行为授权均有媒体来源(R218-001~005、016);无一手公告原文"
+  },
+  "网文IP改编AI漫剧与版权分成(番茄小说IP开放供漫剧改编,最高90%分成)|规模与采用": {
+   "结果": "部分",
+   "说明": "6 万余部、90% 分成由东吴证券研报与中新网两个来源支持,另有 AI 剧 400 亿元预测、红果漫剧月活 3914 万;未找到抖音短剧版权中心公告原文"
+  },
+  "网文公司短剧与AI漫剧业务(阅文、中文在线、掌阅上半年收入)作为IP授权与变现路径|规模与采用": {
+   "结果": "满足",
+   "说明": "掌阅 2026Q1 季报原文(一手)+ 阅文、掌阅、中文在线上半年收入的媒体转述"
+  },
+  "联邦通信委员会称卫星(含 Starlink)使固定宽带近乎全覆盖,但存在需求附加费与容量限制|规模与采用": {
+   "结果": "部分",
+   "说明": "FCC 2026 年 706 报告原文(一手,数据截至 2025-06),未另检第二独立来源"
+  },
+  "UPS 主动削减亚马逊业务,亚马逊物流成为最大承运商|规模与采用": {
+   "结果": "部分",
+   "说明": "Pitney Bowes 指数(亚马逊 2025 年 69 亿件居首)+ UPS 2026Q3 件量下降报道;未打开 UPS 公告原文;任务单所附链接实为 2024 年文章"
+  },
+  "创作者公司跨界金融与电信(Beast Industries 收购 Step)|规模与采用": {
+   "结果": "满足",
+   "说明": "Step 官方新闻稿(一手)+ TechCrunch;MVNO 仅为据报"
+  },
+  "各州数字广告税诉讼(马里兰被判无效,华盛顿、犹他同类法律待决)|规模与采用": {
+   "结果": "满足",
+   "说明": "华盛顿税务局官方页(一手)+ Avalara + 马里兰上诉报道;马里兰约征 5.355 亿美元;犹他诉讼细节未查到"
+  },
+  "AI漫剧/AIGC工具进入文学IP改编(阅文漫剧助手、快手造梦专家)|规模与采用": {
+   "结果": "满足",
+   "说明": "CNNIC 第 57 次报告(一手)+ 东吴研报成本数据 + 阅文 AI 工具与漫剧播放数据"
+  },
+  "城市级文旅智能体(沪小游、杭小忆)|规模与采用": {
+   "结果": "满足",
+   "说明": "CNNIC 报告(一手)+ 新华网引上海文旅局:沪小游累计服务近 2000 万人次"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "IP 方'行为授权':授权角色的互动人格给 AI 场景(孩之宝 Sixth Wall)",
+   "来源": "https://www.jiemian.com/article/14593418.html",
+   "发布日期": "2026-06(推断)"
+  },
+  {
+   "方向": "网文平台 AI 翻译出海贡献收入(WebNovel AI 翻译作品贡献 40% 小说收入)",
+   "来源": "https://wallstreetcn.com/articles/3779189",
+   "发布日期": "2026-08-11"
+  },
+  {
+   "方向": "伊利诺伊、犹他广告税 2027-01-01 生效,影响美国平台广告成本",
+   "来源": "https://www.avalara.com/us/en/blog/maryland-digital-ad-tax-struck-down-impact-on-other-states.html",
+   "发布日期": "2026-08-20"
+  }
+ ],
+ "检索词": [
+  "Maryland digital advertising tax struck down August 2026 Washington Utah",
+  "抖音集团短剧版权中心 番茄小说 漫剧改编 90% 分成",
+  "IP授权 AI二创 一人公司 OPC 平台 2026",
+  "Maryland comptroller appeal digital advertising gross revenues tax circuit court September 2026",
+  "阅文集团 2026 中期业绩公告 漫剧 收入 hkexnews",
+  "UPS third quarter 2026 Amazon glide-down volume reduction Amazon Logistics largest parcel carrier",
+  "Pitney Bowes Parcel Shipping Index Amazon Logistics largest US parcel carrier by volume 2025",
+  "Beast Industries Step acquisition MVNO Beast Mobile 2026",
+  "Washington advertising services sales tax lawsuit 2026 Utah targeted advertising tax complaint",
+  "掌阅科技 2026年半年度报告 短剧 衍生业务 收入 11.85亿",
+  "沪小游 智能体 用户 2026 城市文旅智能体"
+ ],
+ "具名词出处": [
+  {
+   "词": "Comptroller / circuit court",
+   "出处": "https://www.avalara.com/us/en/blog/maryland-digital-ad-tax-struck-down-impact-on-other-states.html"
+  },
+  {
+   "词": "hkexnews",
+   "出处": "记忆(港交所披露网站名)"
+  },
+  {
+   "词": "glide-down / Amazon Logistics",
+   "出处": "https://www.freightwaves.com/news/ups-forecasts-softer-peak-shipping-season"
+  },
+  {
+   "词": "Pitney Bowes Parcel Shipping Index",
+   "出处": "记忆"
+  },
+  {
+   "词": "MVNO / Beast Mobile",
+   "出处": "MVNO 出自 https://techcrunch.com/2026/02/09/mrbeasts-company-buys-gen-z-focused-fintech-app-step ;Beast Mobile 来自记忆"
+  },
+  {
+   "词": "Comcast 未入检索词;Washington advertising services sales tax",
+   "出处": "https://www.avalara.com/us/en/blog/maryland-digital-ad-tax-struck-down-impact-on-other-states.html"
+  },
+  {
+   "词": "掌阅科技 11.85亿",
+   "出处": "https://www.chinanews.com.cn/cul/2026/09-03/10689528.shtml"
+  },
+  {
+   "词": "阅文集团",
+   "出处": "任务单"
+  },
+  {
+   "词": "OPC",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "marylandmatters.org(拒绝程序访问,改用 newsfromthestates 转载)",
+  "stock.10jqka.com.cn(拒绝程序访问)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "格子结果": {
+  "互联网保险|规模与采用": "部分:新增 R209-001~005(AAJI 季度数据、Simas Net 线上直销约20%、cekaja 流量、PasarAsuransi ≥40 家),均为媒体转述,未找到线上保费或保单数的一手统计",
+  "互联网保险|单位经济": "部分:仅 R209-002(Simas Net 季度保费 Rp200 亿与渠道构成)含收入数字;未查到线上保单价格、佣金率、获客成本",
+  "互联网保险|制度": "满足:新增 R209-007(POJK 69/POJK.05/2016 释义原文,一手,承认电子保单与电子通知)、R209-008(OJK 2016-05 拟规则要点)、R209-006(传闻,低)",
+  "便利店(Indomaret/Alfamart)线下付款通道对无银行账户人群网购的作用|规模与采用": "部分:新增 R209-009(elevenia 2016 年便利店/邮局付款点占交易 11%),无一手来源;Indomaret 每月交易数的报道为 2018 年,已排除",
+  "无银行账户与货到付款/转账取消率(支付基础设施是网购瓶颈)|规模与采用": "部分:新增 R209-010(世界银行 Findex 说明,最贫 40% 账户率 22%)、R209-009(OJK 34.8%);全国账户率数字未从 PDF 文本抽到",
+  "社交/论坛渠道(Facebook、Kaskus)与第三方担保(rekber)式 C2C 交易|规模与采用": "部分:仅 R209-013(Kaskus 日 PV>1500 万,低可信);无 FJB 交易额或 rekber 使用量",
+  "电子贸易政府条例(贸易法第66条)与电商路线图,草案当时未公开|规模与采用": "部分:R209-012(Apindo 估电商约 Rp100 万亿/年;部长 2014 年承诺尽快出细则);另 R209-011 贸易法第 65 条条文(第三方数据库转载)归制度",
+  "智能取件柜(PopBox + 通勤铁路KCJ + JNE)作为自提基础设施|规模与采用": "部分:新增 R209-014~016(JNE–PopBox 32 点、会员卡门槛、PopBox 起步 4 处),均为媒体;未查到 KCJ 官方公告",
+  "社区/社交渠道(Kaskus FJB、Facebook)承担大量二手交易,第三方担保(rekber)是核心信任机制|规模与采用": "部分:同上 R209-013,数据弱",
+  "O2O 是否可行的业内分歧(Bukalapak CEO 怀疑,Tokopedia 称与便利店合作显示潜力;Alfamart/Indomaret 作取货与付款点)|规模与采用": "部分:R209-009 兼归此格;已有 R102-019~022、R101-019 媒体卡,未补到一手",
+  "GoPay等电子钱包与出行补贴绑定(Go-Ride用GoPay五折)|规模与采用": "部分:新增 R209-017(三行充值、最高五折、用户数未公布)、R209-018(CEO 观念);无 Go-Pay 用户/交易数字",
+  "本地分销代理网络(tiket.com约4000个sub-agents)服务网络差、现金支付地区|规模与采用": "部分:新增 R209-019(2015 增长>100%)、R209-020(CyberSource 新闻稿,公司公告);未再找到 sub-agent 数量的独立来源,ttgasia 原文不可达"
+ },
+ "新方向": [
+  {
+   "方向": "保险比价/聚合平台(cekaja、PasarAsuransi、Premiro)作为线上保险分销入口,OJK 拟规管平台佣金与产品范围",
+   "来源": "https://keuangan.kontan.co.id/news/ojk-akan-akomodasi-jualan-asuransi-melalui-fintech",
+   "发布日期": "2016-05-12"
+  },
+  {
+   "方向": "网络保险公司依赖 affinity(合作方嵌入)渠道而非直销(Simas Net 80% 保费来自合作方)",
+   "来源": "https://keuangan.kontan.co.id/news/80-premi-simas-net-berasal-dari-jalur-affinity",
+   "发布日期": "2015-05-25"
+  }
+ ],
+ "检索词": [
+  "AAJI kinerja asuransi jiwa 2016 saluran distribusi alternatif premi",
+  "OJK aturan penjualan asuransi digital 2016 pemasaran produk asuransi melalui sistem elektronik",
+  "asuransi online Indonesia 2016 premi mulai Rp per bulan beli lewat situs e-commerce asuransi",
+  "Simas Net premi online 2015 2016 Rp miliar asuransi online pertumbuhan",
+  "Undang-Undang Perdagangan Pasal 66 perdagangan melalui sistem elektronik peraturan pemerintah RPP 2016",
+  "bayar belanja online di kasir Indomaret Alfamart jumlah transaksi per bulan 2016 e-commerce",
+  "World Bank 2014 Indonesia adults account at financial institution percent unbanked",
+  "Kaskus FJB rekber jumlah transaksi pengguna 2016",
+  "PopBox loker KCJ stasiun JNE 2016 jumlah loker paket",
+  "Go-Pay Go-Jek 2016 pengguna top up transaksi saldo jumlah",
+  "tiket.com sub agen 2016 jumlah agen daerah pembayaran tunai"
+ ],
+ "检索词来源说明": "AAJI、OJK 来自已有卡 R112-019/021;Simas Net 来自第 3 次检索结果标题;Indomaret/Alfamart、Kaskus、rekber、PopBox、KCJ、JNE、Go-Pay、tiket.com、sub-agent、Pasal 66 来自任务单;World Bank 来自已有卡 R102-022;其余为通用词。",
+ "检索次数": 11,
+ "打开原文次数": 24,
+ "排除": [
+  "industri.kontan.co.id e-kios Indomaret 5 juta transaksi(2018-09-28,事实在截止日后)",
+  "keuangan.kontan.co.id penjualan produk asuransi lewat e-commerce(2020-08-11,截止日后)",
+  "PP 80/2019 相关检索结果(截止日后)"
+ ],
+ "不可达": [
+  "finansial.bisnis.com(Simas Net 2016-04-12、Kaskus BCA Sakuku 2016-04-20):client_error",
+  "ekonomi.bisnis.com(Tokopedia–Alfamart 2016-07-02):client_error",
+  "teknologi.bisnis.com(Kaskus 2015-12-16):client_error",
+  "ttgasia.com:不在白名单",
+  "peraturan.go.id POJK 69/2016 仅读到释义部分,正文与日期未见;thedocs.worldbank.org Findex PDF 图表数字未抽出"
+ ],
+ "回显参数": {
+  "问题": "站在 2016-12-31,印尼 2017–2021 年新商业形态及成败",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R209.jsonl",
+  "卡数": 20
+ }
+}

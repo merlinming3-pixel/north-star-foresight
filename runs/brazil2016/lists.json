@@ -1,0 +1,1707 @@
+{
+ "清单": [
+  {
+   "id": "L1",
+   "名称": "Fintechs: cobiçadas(引 FintechLab Radar 分类图)",
+   "发布方": "Capital Aberto(引 FintechLab)",
+   "发布日期": "2016(页面无确切日期;文中引 2016Q1 数据、'deste ano' 指 2016 年 4 月 CMN 决定)",
+   "来源": "https://capitalaberto.com.br/edicoes/bimestral/cobicadas/",
+   "来源类型代号": "b",
+   "原文中的类别": [
+    "pagamentos",
+    "gerenciamento financeiro",
+    "empréstimos e negociação de dívidas",
+    "investimentos",
+    "funding",
+    "seguros",
+    "bitcoins e blockchain",
+    "(约 200 家 fintech)",
+    "CMN 4 月决定(开户数字化)"
+   ]
+  },
+  {
+   "id": "L2",
+   "名称": "WebShoppers 34ª edição",
+   "发布方": "Ebit / Buscapé(Fecomercio 存档)",
+   "发布日期": "2016(覆盖 2016 年上半年数据)",
+   "来源": "https://www.fecomercio.com.br/upload/editor/pdfs/ws34_pt.pdf",
+   "来源类型代号": "b",
+   "原文中的类别": [
+    "Livros/Assinaturas/Apostilas",
+    "Moda e Acessórios",
+    "Casa e Decoração",
+    "Eletrodomésticos",
+    "Telefonia/Celulares",
+    "mobile 18,8% das transações (1º sem 2016)",
+    "comportamento omnichannel",
+    "compras internacionais (estudo WS33)",
+    "frete grátis",
+    "parcelamento",
+    "índice de preços FIPE/Buscapé"
+   ]
+  },
+  {
+   "id": "L3",
+   "名称": "TIC Domicílios 2015 – coletiva de imprensa",
+   "发布方": "Cetic.br / NIC.br / CGI.br",
+   "发布日期": "2016-09-13",
+   "来源": "https://www.cetic.br/media/analises/tic_domicilios_2015_coletiva_de_imprensa.pdf",
+   "来源类型代号": "a",
+   "原文中的类别": [
+    "Telefone celular 89% dos usuários",
+    "Governo eletrônico: Educação",
+    "Impostos e Taxas",
+    "Documentos pessoais",
+    "Trabalho e Previdência",
+    "Saúde",
+    "Transporte e Serviços urbanos",
+    "Segurança Pública"
+   ]
+  },
+  {
+   "id": "L4",
+   "名称": "Circular nº 3.683(支付机构类别)",
+   "发布方": "Banco Central do Brasil",
+   "发布日期": "2013-11-04(截至 2016 年有效)",
+   "来源": "https://www.bcb.gov.br/pre/normativos/circ/2013/pdf/circ_3683_v1_O.pdf",
+   "来源类型代号": "a",
+   "原文中的类别": [
+    "emissor de moeda eletrônica",
+    "emissor de instrumento de pagamento pós-pago",
+    "credenciador"
+   ]
+  },
+  {
+   "id": "L5",
+   "名称": "Balanço 2016 e uma espiadinha em 2017",
+   "发布方": "Meio & Mensagem(Pyr Marcondes)",
+   "发布日期": "2016-12-20",
+   "来源": "https://www.meioemensagem.com.br/opiniao/balanco-2016-e-uma-espiadinha-em-2017",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "startups",
+    "o futuro das agências",
+    "o futuro da TV",
+    "setor financeiro / fintechs",
+    "agências internas (in-house)",
+    "estruturas de dados dos anunciantes",
+    "BV",
+    "Lava Jato"
+   ]
+  },
+  {
+   "id": "L6",
+   "名称": "6 tendências que vão fomentar startups em 2017",
+   "发布方": "IT Forum",
+   "发布日期": "2016-12-08",
+   "来源": "https://itforum.com.br/?p=117894",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "Big data – Machine Learning",
+    "Computação cognitiva",
+    "Internet das coisas",
+    "Segurança contra cibercrimes",
+    "Serviços on-demand",
+    "Fintechs"
+   ]
+  },
+  {
+   "id": "L7",
+   "名称": "Como encarar 2017: perspectivas, tendências e desafios",
+   "发布方": "Mercado & Consumo",
+   "发布日期": "2016-12-21",
+   "来源": "https://mercadoeconsumo.com.br/21/12/2016/noticias/como-encarar-2017-perspectivas-tendencias-e-desafios-para-o-proximo-ano/",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "recuperação econômica",
+    "consumidor millennial (consumidor-cidadão-colaborador)",
+    "redes consolidadas",
+    "entrega de valor e não de preço",
+    "serviços agregados ao varejo (design de interiores, inspeção kids, saúde pet, assistência sênior, nutrição em academias)",
+    "cultura de propósito",
+    "franchising"
+   ]
+  },
+  {
+   "id": "L8",
+   "名称": "Google Play – Melhores de 2016(Brasil)",
+   "发布方": "Google Play(经 Hardware.com.br 转载)",
+   "发布日期": "2016-12-05",
+   "来源": "https://www.hardware.com.br/noticias/google-divulga-lista-dos-melhores-aplicativos-para-android-em-2016/",
+   "来源类型代号": "d",
+   "原文中的类别": [
+    "Melhor aplicativo: Prisma",
+    "Melhor Game",
+    "Top Trending Apps (Tap Emoji, TopBuzz, Google Duo, Camera360, Troca Faces)",
+    "App mais inovador (Photomath, Boa Consulta, WiFi You, AmpMe, ShareTheMeal)",
+    "Apps feitos no Brasil (Eu desafio Você, Magazine Luiza, Voz do Narrador, Skina, Cuponeria)",
+    "Apps mais bonitos (Colorfy, Kitchen Stories, Adobe Draw, PicsArt, Airbnb)",
+    "Apps mais divertidos (MSQRD, Violin, Tastemade, Musical.ly, CastBox)",
+    "Melhores apps para a família (YouTube Kids...)",
+    "Aperfeiçoamento pessoal (30 Day Fit, Mobills, Memrise, Tecnonutri, Zen)",
+    "Games (vários)"
+   ]
+  },
+  {
+   "id": "L9",
+   "名称": "The Mobile Economy Latin America and the Caribbean 2016",
+   "发布方": "GSMA",
+   "发布日期": "2016(9 月;版权 2016,数据至 2016 年中)",
+   "来源": "https://www.gsma.com/latinamerica/wp-content/uploads/2016/09/ME_LATAM_2016_English_Web_Singles_R-1.pdf",
+   "来源类型代号": "f",
+   "原文中的类别": [
+    "Operators",
+    "Distributors & retailers",
+    "Handset manufacturers",
+    "Infrastructure and providers",
+    "Content, applications and other services",
+    "mobile commerce / e-commerce (MercadoLibre)",
+    "mobile payments and banking (Ourocard-e, Samsung Pay)",
+    "mobile money",
+    "fintech micro-loans",
+    "mobile advertising",
+    "streaming (Claro Video, Netflix)",
+    "software, travel, online marketplaces",
+    "delivery (Movile/iFood)",
+    "IoT/M2M, smart cities",
+    "Brazil smartphone ~2/3 of connections"
+   ]
+  },
+  {
+   "id": "L10",
+   "名称": "Why have some of Silicon Valley's top investors started investing in Latin America",
+   "发布方": "TechCrunch",
+   "发布日期": "2016-09-28",
+   "来源": "https://techcrunch.com/2016/09/28/why-have-some-of-silicon-valleys-top-investors-started-investing-in-latin-america",
+   "来源类型代号": "c",
+   "原文中的类别": [
+    "fintech (lending platforms, financial inclusion: Nubank, GuiaBolso)",
+    "agtech",
+    "on-demand and grocery delivery (iFood)",
+    "legal platforms (Jusbrasil)",
+    "logistics (CargoX)",
+    "digital M&A (Movile)",
+    "real estate (VivaReal)",
+    "anti-virus (PSafe)",
+    "insurance comparison",
+    "education (Descomplica)"
+   ]
+  },
+  {
+   "id": "L11",
+   "名称": "Uberização à brasileira: os apps que transformam pessoas em companhias",
+   "发布方": "Forbes Brasil",
+   "发布日期": "2016-09-24",
+   "来源": "https://forbes.com.br/negocios/2016/09/uberizacao-a-brasileira-os-apps-que-transformam-pessoas-em-companhias/",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "Uber / Cabify (transporte)",
+    "Contabilizei (contabilidade online)",
+    "Airbnb (hospedagem)",
+    "Fleety (aluguel de carros entre pessoas)",
+    "Chefex / Le Chef (chef em casa)",
+    "Easy Carros (serviços automotivos)",
+    "Sontra Cargo / CargoX (frete)",
+    "Canal da Peça (marketplace de peças)",
+    "Consulta do Bem (consultas médicas)",
+    "DogHero (hospedagem de pets)"
+   ]
+  },
+  {
+   "id": "L12",
+   "名称": "Economia compartilhada ganha espaço no Brasil",
+   "发布方": "Gazeta do Povo",
+   "发布日期": "2015-12-01",
+   "来源": "https://www.gazetadopovo.com.br/economia/economia-compartilhada-ganha-espaco-no-brasil-5psxrsin06fsfjgcnfzvvqltu",
+   "来源类型代号": "e",
+   "原文中的类别": [
+    "entretenimento",
+    "transporte",
+    "hotelaria",
+    "vestuário",
+    "aluguéis (Airbnb)",
+    "carros compartilhados (Fleety)",
+    "BlaBlaCar"
+   ]
+  },
+  {
+   "id": "R1",
+   "名称": "第38次中国互联网络发展状况统计报告(表5 各类应用使用率)",
+   "发布方": "CNNIC",
+   "发布日期": "2016-08-03",
+   "来源": "https://cnnic.cn/NMediaFile/old_attach/P020160803367337470363.pdf",
+   "来源类型代号": "a(参照国:中国)",
+   "原文中的类别": [
+    "即时通信",
+    "搜索引擎",
+    "网络新闻",
+    "网络视频",
+    "网络音乐",
+    "网上支付",
+    "网络购物",
+    "网络游戏",
+    "网上银行",
+    "网络文学",
+    "旅行预订",
+    "电子邮件",
+    "网上外卖",
+    "在线教育",
+    "论坛/bbs",
+    "互联网理财",
+    "网上炒股或炒基金",
+    "网络直播服务",
+    "在线政务服务",
+    "网络预约出租车",
+    "网络预约专车类"
+   ]
+  },
+  {
+   "id": "R2",
+   "名称": "2016年互联网十大热点",
+   "发布方": "腾讯研究院(张孝荣),人人都是产品经理转载",
+   "发布日期": "2016-12-17",
+   "来源": "https://www.woshipm.com/it/521624.html",
+   "来源类型代号": "e(参照国:中国)",
+   "原文中的类别": [
+    "分享经济",
+    "区块链技术",
+    "网络污文化",
+    "人工智能",
+    "裸贷",
+    "内容付费",
+    "互联网医院",
+    "网红经济",
+    "网络平台监管",
+    "双创"
+   ]
+  },
+  {
+   "id": "R3",
+   "名称": "The Sharing Economy: Issues Facing Platforms, Participants & Regulators",
+   "发布方": "美国联邦贸易委员会 FTC(staff report)",
+   "发布日期": "2016-11",
+   "来源": "https://www.ftc.gov/news-events/news/press-releases/2016/11/ftc-sharing-economy-report-explores-evolving-internet-app-based-services",
+   "来源类型代号": "a(参照国:美国)",
+   "原文中的类别": [
+    "for-hire-transportation",
+    "short-term lodging",
+    "trust mechanisms (reputation rating systems, money-back guarantees)"
+   ]
+  },
+  {
+   "id": "R4",
+   "名称": "5 tech trends that transformed retail in 2016",
+   "发布方": "Retail Dive",
+   "发布日期": "2016-12-15",
+   "来源": "https://www.retaildive.com/news/5-tech-trends-that-transformed-retail-in-2016/432316/",
+   "来源类型代号": "e(参照国:美国)",
+   "原文中的类别": [
+    "Artificial Intelligence",
+    "Chatbots",
+    "Virtual Reality/Augmented Reality",
+    "Payments (Walmart Pay, CVS Pay, Apple Pay web, Android/Samsung Pay)",
+    "Personalization"
+   ]
+  },
+  {
+   "id": "R5",
+   "名称": "Tech Bytes Year in Review 2016",
+   "发布方": "Tuck School of Business, Dartmouth",
+   "发布日期": "2016-12-21",
+   "来源": "https://digitalstrategies.tuck.dartmouth.edu/tech-bytes-5-trends-2016",
+   "来源类型代号": "e(参照国:美国)",
+   "原文中的类别": [
+    "Information Security",
+    "Self-driving Vehicles",
+    "Virtual and Augmented Reality",
+    "The Rise of Live Video",
+    "Fake News"
+   ]
+  }
+ ],
+ "必查来源表核对": {
+  "a": {
+   "清单": [
+    "L3",
+    "L4"
+   ],
+   "备注": "另检索了 BCB 支付机构监管;参照国官方:R1(中国 CNNIC)、R3(美国 FTC)。巴西官方口径中未找到按'新兴商业形态'分类的统计,TIC 仅有电子政务分项(活动分类页未取到)。"
+  },
+  "b": {
+   "清单": [
+    "L1",
+    "L2"
+   ],
+   "备注": "L1 为 FintechLab 雷达分类经 Capital Aberto 转引(雷达原文 PDF 未取到;abes.org.br 的 2017-05 版本在截止日后,未收录);L2 为 Ebit WebShoppers 34。"
+  },
+  "c": {
+   "清单": [
+    "L10"
+   ],
+   "备注": "仅找到媒体对 VC 赛道的描述(TechCrunch 2016-09)。按赛道统计融资额的数据库(LAVCA、CB Insights)可得版本均为 2017 年及以后发布,不符合截止日,未收录;检索记录见检索词第 3、8、12、16 条。"
+  },
+  "d": {
+   "清单": [
+    "L8"
+   ],
+   "备注": "Google Play 2016 巴西年度榜(编辑类别)。App Annie 巴西分品类下载量未找到截止日前可用版本(teletime 2016-04、mobiletime 2016-05 仅国家级/全球榜)。"
+  },
+  "e": {
+   "清单": [
+    "L5",
+    "L6",
+    "L7",
+    "L11",
+    "L12"
+   ],
+   "备注": "Gazeta do Povo 2017-01-10 文章在截止日后,未收录。"
+  },
+  "f": {
+   "清单": [
+    "L9"
+   ],
+   "备注": "GSMA Mobile Economy LatAm 2016;另见 GSMA Mobile Money LatAm 2016(未展开)。"
+  }
+ },
+ "参照国对照": [
+  {
+   "参照国": "中国",
+   "品类": "即时通信",
+   "来源清单": "R1",
+   "本国有无对应": "有(C32)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "搜索引擎",
+   "来源清单": "R1",
+   "本国有无对应": "没有(巴西清单无本土品类)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络新闻",
+   "来源清单": "R1",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络视频",
+   "来源清单": "R1",
+   "本国有无对应": "有(C24)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络音乐",
+   "来源清单": "R1",
+   "本国有无对应": "有(C24)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上支付",
+   "来源清单": "R1",
+   "本国有无对应": "有(C1/C41)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络购物",
+   "来源清单": "R1",
+   "本国有无对应": "有(C10)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络游戏",
+   "来源清单": "R1",
+   "本国有无对应": "有(C27)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上银行",
+   "来源清单": "R1",
+   "本国有无对应": "有(C2)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络文学",
+   "来源清单": "R1",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "旅行预订",
+   "来源清单": "R1",
+   "本国有无对应": "有(C38)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "电子邮件",
+   "来源清单": "R1",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上外卖",
+   "来源清单": "R1",
+   "本国有无对应": "有(C15)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "在线教育",
+   "来源清单": "R1",
+   "本国有无对应": "有(C20)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "论坛/bbs",
+   "来源清单": "R1",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "互联网理财",
+   "来源清单": "R1",
+   "本国有无对应": "有(C5)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网上炒股或炒基金",
+   "来源清单": "R1",
+   "本国有无对应": "有(C5,部分)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络直播服务",
+   "来源清单": "R1",
+   "本国有无对应": "部分(C30 仅短视频,无直播品类)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "在线政务服务",
+   "来源清单": "R1",
+   "本国有无对应": "有(F5,力量)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络预约出租车",
+   "来源清单": "R1",
+   "本国有无对应": "有(C14)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络预约专车类",
+   "来源清单": "R1",
+   "本国有无对应": "有(C14)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "分享经济",
+   "来源清单": "R2",
+   "本国有无对应": "有(C14/C16/C17,F11)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "区块链技术",
+   "来源清单": "R2",
+   "本国有无对应": "有(C9)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络污文化",
+   "来源清单": "R2",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "人工智能",
+   "来源清单": "R2",
+   "本国有无对应": "有(C37)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "裸贷",
+   "来源清单": "R2",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "内容付费/知识付费",
+   "来源清单": "R2",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "互联网医院",
+   "来源清单": "R2",
+   "本国有无对应": "部分(C19 仅预约,无在线诊疗)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网红经济",
+   "来源清单": "R2",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "中国",
+   "品类": "网络平台监管",
+   "来源清单": "R2",
+   "本国有无对应": "没有(巴西清单未列平台监管)"
+  },
+  {
+   "参照国": "中国",
+   "品类": "双创",
+   "来源清单": "R2",
+   "本国有无对应": "部分(F6 资本周期)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "for-hire transportation",
+   "来源清单": "R3",
+   "本国有无对应": "有(C14)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "short-term lodging",
+   "来源清单": "R3",
+   "本国有无对应": "有(C16)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "trust mechanisms(评价体系)",
+   "来源清单": "R3",
+   "本国有无对应": "没有(未单列)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Artificial Intelligence",
+   "来源清单": "R4",
+   "本国有无对应": "有(C37)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Chatbots",
+   "来源清单": "R4",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "美国",
+   "品类": "VR/AR",
+   "来源清单": "R4",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Payments(零售商自有钱包)",
+   "来源清单": "R4",
+   "本国有无对应": "部分(C1/C41 有,零售商自有钱包未见)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Personalization",
+   "来源清单": "R4",
+   "本国有无对应": "部分(C37 子品类)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Information Security",
+   "来源清单": "R5",
+   "本国有无对应": "有(C36)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Self-driving Vehicles",
+   "来源清单": "R5",
+   "本国有无对应": "没有"
+  },
+  {
+   "参照国": "美国",
+   "品类": "VR/AR",
+   "来源清单": "R5",
+   "本国有无对应": "没有(仅 Pokémon Go 游戏,归 C27)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Live Video",
+   "来源清单": "R5",
+   "本国有无对应": "部分(C30)"
+  },
+  {
+   "参照国": "美国",
+   "品类": "Fake News",
+   "来源清单": "R5",
+   "本国有无对应": "没有"
+  }
+ ],
+ "类别": [
+  {
+   "id": "C1",
+   "类别名": "数字支付与收单(支付机构/maquininhas)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "收单(credenciador)",
+    "移动支付/NFC 钱包(Samsung Pay, Ourocard-e)",
+    "线上支付网关",
+    "转账",
+    "收单商预付应收款(antecipação)作为收单核心利润来源",
+    "收单从双寡头向新终端/价格竞争演进(Rede与Poynt终端)",
+    "央行对51个待审支付安排的审批进度与三方安排R$200亿交易额上限的实际影响"
+   ],
+   "出处": [
+    "L1",
+    "L4",
+    "L9"
+   ]
+  },
+  {
+   "id": "C2",
+   "类别名": "数字银行与后付费卡发行(数字信用卡)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "数字信用卡(Nubank)",
+    "手机银行",
+    "emissor de instrumento pós-pago",
+    "无年费数字卡靠循环利息与交换费盈利,对照传统卡循环利率",
+    "数字信用卡(无年费、App管理)作为线上借贷的邻近形态"
+   ],
+   "出处": [
+    "L4",
+    "L9",
+    "L10"
+   ]
+  },
+  {
+   "id": "C3",
+   "类别名": "个人与小企业财务管理",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "个人记账(Mobills, GuiaBolso)",
+    "财务聚合"
+   ],
+   "出处": [
+    "L1",
+    "L8",
+    "L10"
+   ]
+  },
+  {
+   "id": "C4",
+   "类别名": "线上借贷",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "P2P/平台借贷",
+    "小额信贷(fintech micro-loans)",
+    "普惠信贷",
+    "银行代理(correspondente bancário)作为fintech放贷的合规通道"
+   ],
+   "出处": [
+    "L1",
+    "L9",
+    "L10"
+   ]
+  },
+  {
+   "id": "C5",
+   "类别名": "线上投资理财",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "投资平台",
+    "理财顾问",
+    "Tesouro Direto官方手机应用与零售国债线上化(政府自建零售投资渠道)",
+    "低成本券商模式(固定成本与牌照资本门槛)"
+   ],
+   "出处": [
+    "L1"
+   ]
+  },
+  {
+   "id": "C6",
+   "类别名": "众筹与融资(funding)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "股权众筹",
+    "捐赠众筹"
+   ],
+   "出处": [
+    "L1"
+   ]
+  },
+  {
+   "id": "C7",
+   "类别名": "保险科技",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "保险比价(insurance comparison)",
+    "宠物健康险/老年援助(L7)",
+    "无经纪人线上保险与保险经纪人联合会的司法冲突(Youse 禁令)",
+    "线上保险获客成本高、早期项目(Seguro Barato)关闭、Thinkseg 等新进入者"
+   ],
+   "出处": [
+    "L1",
+    "L7",
+    "L10"
+   ]
+  },
+  {
+   "id": "C8",
+   "类别名": "债务谈判平台",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "线上债务重组/协商"
+   ],
+   "出处": [
+    "L1"
+   ]
+  },
+  {
+   "id": "C9",
+   "类别名": "加密货币与区块链",
+   "类型": "混合",
+   "链条": "A/B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "比特币交易",
+    "区块链应用"
+   ],
+   "出处": [
+    "L1"
+   ]
+  },
+  {
+   "id": "C10",
+   "类别名": "B2C 电子商务与移动电商",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "移动电商(18,8% 交易)",
+    "图书/订阅",
+    "时尚配饰",
+    "家居装饰",
+    "家电",
+    "手机",
+    "零售商自营 App(Magazine Luiza)",
+    "综合市场平台(MercadoLibre)",
+    "垂直市场平台(汽车配件 Canal da Peça)",
+    "社交媒体商品发现与电商(71%常在社交媒体发现商品)",
+    "手机购物占比上升与移动端支付(2016年12月移动占网购26%)"
+   ],
+   "出处": [
+    "L2",
+    "L8",
+    "L9",
+    "L11"
+   ]
+  },
+  {
+   "id": "C11",
+   "类别名": "跨境电商",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "国际网站购物(estudo WS33)",
+    "跨境电商:外国平台(AliExpress等)占巴西访问量前列,国内零售商抱怨"
+   ],
+   "出处": [
+    "L2"
+   ]
+  },
+  {
+   "id": "C12",
+   "类别名": "全渠道零售(omnichannel)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "线上线下融合"
+   ],
+   "出处": [
+    "L2"
+   ]
+  },
+  {
+   "id": "C13",
+   "类别名": "比价与导购",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "比价(Buscapé)",
+    "价格指数"
+   ],
+   "出处": [
+    "L2"
+   ]
+  },
+  {
+   "id": "C14",
+   "类别名": "网约车与共享出行",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "网约车(Uber, Cabify)",
+    "个人间租车(Fleety)",
+    "拼车(BlaBlaCar)",
+    "现金/借记支付缺位对叫车应用的影响(Easy Taxi 接受现金,Uber 不接受)"
+   ],
+   "出处": [
+    "L11",
+    "L12"
+   ]
+  },
+  {
+   "id": "C15",
+   "类别名": "外卖与按需配送",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "餐饮外卖(iFood)",
+    "生鲜/杂货配送",
+    "HelloFood/Rocket Internet 与 Movile/JustEat 等资本推动的外卖平台竞争",
+    "订单在应用外付款导致平台被绕过(现金/线下支付),影响抽成与数字支付机会"
+   ],
+   "出处": [
+    "L9",
+    "L10"
+   ]
+  },
+  {
+   "id": "C16",
+   "类别名": "短租住宿",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "民宿平台(Airbnb)"
+   ],
+   "出处": [
+    "L8",
+    "L11",
+    "L12"
+   ]
+  },
+  {
+   "id": "C17",
+   "类别名": "按需服务平台(零工型)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "上门厨师(Chefex, Le Chef)",
+    "上门汽车服务(Easy Carros)",
+    "宠物寄养(DogHero)",
+    "服装共享(vestuário)"
+   ],
+   "出处": [
+    "L6",
+    "L11",
+    "L12"
+   ]
+  },
+  {
+   "id": "C18",
+   "类别名": "货运匹配与物流科技",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "卡车货运撮合(CargoX, Sontra Cargo)",
+    "物流"
+   ],
+   "出处": [
+    "L10",
+    "L11"
+   ]
+  },
+  {
+   "id": "C19",
+   "类别名": "数字医疗预约",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "医生预约(Boa Consulta)",
+    "闲置号源预约(Consulta do Bem)",
+    "预约平台以 SaaS 诊所管理工具(电子病历、排班、计费)变现,而非向患者收费"
+   ],
+   "出处": [
+    "L8",
+    "L11"
+   ]
+  },
+  {
+   "id": "C20",
+   "类别名": "在线教育",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "备考(Descomplica)",
+    "语言学习(Memrise)",
+    "学习工具(Photomath)"
+   ],
+   "出处": [
+    "L8",
+    "L10"
+   ]
+  },
+  {
+   "id": "C21",
+   "类别名": "法律科技",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "法律信息平台(Jusbrasil)"
+   ],
+   "出处": [
+    "L10"
+   ]
+  },
+  {
+   "id": "C22",
+   "类别名": "农业科技",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "农业科技投资(BR Startups)"
+   ],
+   "出处": [
+    "L10"
+   ]
+  },
+  {
+   "id": "C23",
+   "类别名": "房地产与租房平台",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "房产门户(VivaReal)"
+   ],
+   "出处": [
+    "L10"
+   ]
+  },
+  {
+   "id": "C24",
+   "类别名": "流媒体与数字内容订阅",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "视频流媒体(Claro Video, Netflix)",
+    "音乐流媒体(Claro Música)",
+    "播客(CastBox)",
+    "电视与网络融合",
+    "运营商计费与流量豁免作为数字订阅获客渠道(Deezer-TIM等)",
+    "中国视频平台由广告转订阅并自制内容,内容成本高企"
+   ],
+   "出处": [
+    "L5",
+    "L8",
+    "L9"
+   ]
+  },
+  {
+   "id": "C25",
+   "类别名": "移动广告",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "移动广告"
+   ],
+   "出处": [
+    "L9"
+   ]
+  },
+  {
+   "id": "C26",
+   "类别名": "物联网/M2M 与智慧城市",
+   "类型": "混合",
+   "链条": "A/B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "智能家居",
+    "M2M 平台",
+    "智慧城市"
+   ],
+   "出处": [
+    "L6",
+    "L9"
+   ]
+  },
+  {
+   "id": "C27",
+   "类别名": "移动游戏",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "休闲游戏",
+    "竞技游戏",
+    "AR 游戏(Pokémon Go)"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C28",
+   "类别名": "优惠券与本地促销",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "优惠券(Cuponeria)"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C29",
+   "类别名": "中小企业 SaaS(线上会计)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "线上会计(Contabilizei)"
+   ],
+   "出处": [
+    "L11"
+   ]
+  },
+  {
+   "id": "C30",
+   "类别名": "短视频与直播/社交娱乐内容",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "短视频(Musical.ly)",
+    "美食视频(Tastemade)"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C31",
+   "类别名": "照片/滤镜与表情等工具类应用",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "AI 滤镜(Prisma)",
+    "换脸(MSQRD)",
+    "表情键盘"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C32",
+   "类别名": "即时通讯与视频通话",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "视频通话(Google Duo)"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C33",
+   "类别名": "健身与营养应用",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "健身计划(30 Day Fit)",
+    "营养(Tecnonutri)",
+    "冥想(Zen)"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C34",
+   "类别名": "线上捐赠",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "ShareTheMeal"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C35",
+   "类别名": "免费 Wi-Fi 共享",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "WiFi You"
+   ],
+   "出处": [
+    "L8"
+   ]
+  },
+  {
+   "id": "C36",
+   "类别名": "网络安全",
+   "类型": "混合",
+   "链条": "A/B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "反病毒(PSafe)",
+    "防网络犯罪"
+   ],
+   "出处": [
+    "L6",
+    "L10"
+   ]
+  },
+  {
+   "id": "C37",
+   "类别名": "人工智能/大数据/机器学习应用",
+   "类型": "混合",
+   "链条": "A/B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "个性化推荐",
+    "认知计算",
+    "聊天/语音交互"
+   ],
+   "出处": [
+    "L6"
+   ]
+  },
+  {
+   "id": "C38",
+   "类别名": "在线旅游",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "旅行预订",
+    "App成为巴西线上订房主渠道(App占订单12%→54%)"
+   ],
+   "出处": [
+    "L9"
+   ]
+  },
+  {
+   "id": "C39",
+   "类别名": "零售服务化(增值服务)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "微观(用户/企业)",
+   "子品类": [
+    "家居店室内设计",
+    "儿童安全上门检查",
+    "健身房营养辅导"
+   ],
+   "出处": [
+    "L7"
+   ]
+  },
+  {
+   "id": "C40",
+   "类别名": "特许加盟",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "franchising"
+   ],
+   "出处": [
+    "L7"
+   ]
+  },
+  {
+   "id": "C41",
+   "类别名": "预付账户/电子货币(emissor de moeda eletrônica)",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "预付卡",
+    "电子钱包",
+    "mobile money",
+    "预付卡经mPOS商户网络分发、面向无银行账户人群(Acesso-PagSeguro)",
+    "银行代理点(correspondentes)网络作为偏远地区的金融接入渠道"
+   ],
+   "出处": [
+    "L4",
+    "L9"
+   ]
+  },
+  {
+   "id": "C42",
+   "类别名": "广告代理与营销服务转型",
+   "类型": "类别",
+   "链条": "B",
+   "层次": "中观(行业)",
+   "子品类": [
+    "广告主自建(in-house)代理",
+    "广告主数据结构"
+   ],
+   "出处": [
+    "L5"
+   ]
+  },
+  {
+   "id": "F1",
+   "类别名": "经济衰退与复苏预期",
+   "类型": "力量",
+   "链条": "外部冲击/宏观",
+   "层次": "宏观",
+   "子品类": [],
+   "出处": [
+    "L7"
+   ]
+  },
+  {
+   "id": "F2",
+   "类别名": "支付机构与支付安排监管(BCB Circular 3.683 / Lei 12.865)",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "宏观",
+   "子品类": [],
+   "出处": [
+    "L4"
+   ]
+  },
+  {
+   "id": "F3",
+   "类别名": "CMN 2016 年 4 月开户数字化决定",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "宏观",
+   "子品类": [],
+   "出处": [
+    "L1"
+   ]
+  },
+  {
+   "id": "F4",
+   "类别名": "智能手机与移动上网普及(手机为主要上网设备)",
+   "类型": "力量",
+   "链条": "A",
+   "层次": "宏观",
+   "子品类": [],
+   "出处": [
+    "L3",
+    "L9"
+   ]
+  },
+  {
+   "id": "F5",
+   "类别名": "电子政务服务普及",
+   "类型": "力量",
+   "链条": "E",
+   "层次": "中观",
+   "子品类": [],
+   "出处": [
+    "L3"
+   ]
+  },
+  {
+   "id": "F6",
+   "类别名": "风险投资与外资进入周期(硅谷投资者、企业并购)",
+   "类型": "力量",
+   "链条": "资本周期(B)",
+   "层次": "中观",
+   "子品类": [],
+   "出处": [
+    "L5",
+    "L10"
+   ]
+  },
+  {
+   "id": "F7",
+   "类别名": "千禧一代/消费者-公民-协作者",
+   "类型": "力量",
+   "链条": "C",
+   "层次": "微观",
+   "子品类": [],
+   "出处": [
+    "L7"
+   ]
+  },
+  {
+   "id": "F8",
+   "类别名": "分期付款(parcelamento)与免邮的消费习惯",
+   "类型": "力量",
+   "链条": "C",
+   "层次": "微观",
+   "子品类": [],
+   "出处": [
+    "L2"
+   ]
+  },
+  {
+   "id": "F9",
+   "类别名": "目的驱动的企业文化",
+   "类型": "力量",
+   "链条": "D",
+   "层次": "中观",
+   "子品类": [],
+   "出处": [
+    "L7"
+   ]
+  },
+  {
+   "id": "F10",
+   "类别名": "Lava Jato 政治与司法冲击",
+   "类型": "力量",
+   "链条": "外部冲击/E",
+   "层次": "宏观",
+   "子品类": [],
+   "出处": [
+    "L5"
+   ]
+  },
+  {
+   "id": "F11",
+   "类别名": "分享经济观念(个人变成公司'uberização')",
+   "类型": "力量",
+   "链条": "D",
+   "层次": "微观",
+   "子品类": [],
+   "出处": [
+    "L11",
+    "L12"
+   ]
+  },
+  {
+   "类别名": "支付安排开放与集中清算(Circular 3.815)对收单竞争的影响",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R101.json"
+   ]
+  },
+  {
+   "类别名": "账户聚合/征信数据缺失(无银行API、无FICO式评分)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R102.json"
+   ]
+  },
+  {
+   "类别名": "圣保罗按里程收费并设总里程上限(以约5000辆出租车里程为参照)的城市级监管模式,及里约禁止路线的地方分歧",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R107.json"
+   ]
+  },
+  {
+   "类别名": "货运平台与 2016 年货运需求下滑(CNT:上半年 -10%)和 1930 年代以来最严重衰退的关系",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R109.json"
+   ]
+  },
+  {
+   "类别名": "线上问诊的伦理边界(CFM 第 1643/2002、1958/2010 号决议,伦理守则第 37 条)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R109.json"
+   ]
+  },
+  {
+   "类别名": "Netflix税负(Condecine/ICMS等)与本土内容配额争议",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R111.json"
+   ]
+  },
+  {
+   "类别名": "运营商对 WhatsApp 等应用免流量/限制与阻断的监管与商业博弈",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R113.json"
+   ]
+  },
+  {
+   "类别名": "中国央行2016年7月对非银行支付机构的实名/分级限额/牌照评级规则(参照国监管路径)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R115.json"
+   ]
+  },
+  {
+   "类别名": "功能机销量逆势回升与手机均价上升(购买力下降信号)",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R117.json"
+   ]
+  },
+  {
+   "类别名": "主要银行拟联合设立信用信息机构(征信),可能影响信贷类新业态",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R118.json"
+   ]
+  },
+  {
+   "类别名": "boleto 与信用卡分期是线上支付的核心惯例,需单独查消费者为何回避在陌生网站输入卡信息",
+   "类型": "力量",
+   "出处": [
+    "顺藤扩展:R119.json"
+   ]
+  }
+ ],
+ "框架反查": {
+  "A 技术与信息": {
+   "覆盖": [
+    "F4",
+    "C9",
+    "C26",
+    "C36",
+    "C37"
+   ],
+   "缺口": "无 VR/AR、自动驾驶、聊天机器人在巴西清单中出现(仅参照国出现)"
+  },
+  "B 商业形态": {
+   "覆盖": "C1–C42 绝大多数",
+   "缺口": "无知识付费、网红经济、直播电商、互联网医院(在线诊疗)、网络文学"
+  },
+  "C 人群行为与需求": {
+   "覆盖": [
+    "F7",
+    "F8"
+   ],
+   "缺口": "人群结构(年龄、收入分层、无银行账户人群、老龄化)无清单对应;'assistência sênior' 只作为保险子品类出现"
+  },
+  "D 意识形态与观念": {
+   "覆盖": [
+    "F9",
+    "F11"
+   ],
+   "缺口": "对银行的信任/不信任、对平台劳动的观念、隐私观念均无清单对应"
+  },
+  "E 制度": {
+   "覆盖": [
+    "F2",
+    "F3",
+    "F5"
+   ],
+   "缺口": "网约车/平台监管、劳动法、税制、众筹监管在巴西清单中未出现(参照国 R2、R3 有平台监管)"
+  },
+  "外部冲击": {
+   "覆盖": [
+    "F1",
+    "F10"
+   ],
+   "缺口": "汇率/大宗商品、利率周期未出现在任何清单中"
+  }
+ },
+ "饱和记录": {
+  "规则": "按检索加入顺序,只计类型为'类别'或'混合'的条目;连续两份清单新增<5% 即停",
+  "记录": [
+   {
+    "清单": "L1",
+    "新增类别数": 8,
+    "新增类别": [
+     "C1",
+     "C3",
+     "C4",
+     "C5",
+     "C6",
+     "C7",
+     "C8",
+     "C9"
+    ],
+    "加入后类别总数": 8,
+    "新增占比": "100.0%"
+   },
+   {
+    "清单": "L2",
+    "新增类别数": 4,
+    "新增类别": [
+     "C10",
+     "C11",
+     "C12",
+     "C13"
+    ],
+    "加入后类别总数": 12,
+    "新增占比": "33.3%"
+   },
+   {
+    "清单": "L3",
+    "新增类别数": 0,
+    "新增类别": [],
+    "加入后类别总数": 12,
+    "新增占比": "0.0%"
+   },
+   {
+    "清单": "L4",
+    "新增类别数": 2,
+    "新增类别": [
+     "C2",
+     "C41"
+    ],
+    "加入后类别总数": 14,
+    "新增占比": "14.3%"
+   },
+   {
+    "清单": "L5",
+    "新增类别数": 2,
+    "新增类别": [
+     "C24",
+     "C42"
+    ],
+    "加入后类别总数": 16,
+    "新增占比": "12.5%"
+   },
+   {
+    "清单": "L6",
+    "新增类别数": 4,
+    "新增类别": [
+     "C17",
+     "C26",
+     "C36",
+     "C37"
+    ],
+    "加入后类别总数": 20,
+    "新增占比": "20.0%"
+   },
+   {
+    "清单": "L7",
+    "新增类别数": 2,
+    "新增类别": [
+     "C39",
+     "C40"
+    ],
+    "加入后类别总数": 22,
+    "新增占比": "9.1%"
+   },
+   {
+    "清单": "L8",
+    "新增类别数": 11,
+    "新增类别": [
+     "C16",
+     "C19",
+     "C20",
+     "C27",
+     "C28",
+     "C30",
+     "C31",
+     "C32",
+     "C33",
+     "C34",
+     "C35"
+    ],
+    "加入后类别总数": 33,
+    "新增占比": "33.3%"
+   },
+   {
+    "清单": "L9",
+    "新增类别数": 3,
+    "新增类别": [
+     "C15",
+     "C25",
+     "C38"
+    ],
+    "加入后类别总数": 36,
+    "新增占比": "8.3%"
+   },
+   {
+    "清单": "L10",
+    "新增类别数": 4,
+    "新增类别": [
+     "C18",
+     "C21",
+     "C22",
+     "C23"
+    ],
+    "加入后类别总数": 40,
+    "新增占比": "10.0%"
+   },
+   {
+    "清单": "L11",
+    "新增类别数": 2,
+    "新增类别": [
+     "C14",
+     "C29"
+    ],
+    "加入后类别总数": 42,
+    "新增占比": "4.8%"
+   },
+   {
+    "清单": "L12",
+    "新增类别数": 0,
+    "新增类别": [],
+    "加入后类别总数": 42,
+    "新增占比": "0.0%"
+   }
+  ],
+  "结论": "饱和:L11(4.8%)与 L12(0.0%)连续两份低于 5%,停止。注意:c 类(按赛道融资数据)与 d 类(分品类下载量)只有替代性来源,饱和判断主要基于媒体与行业清单。"
+ },
+ "检索词": [
+  "Radar FintechLab 2016 fintechs Brasil categorias",
+  "Finnovista Fintech Radar Brasil 2016 segmentos pagamentos empréstimos",
+  "LAVCA 2016 Latin America tech investment Brazil sectors fintech e-commerce",
+  "FintechLab radar novembro 2016 244 fintechs pagamentos gestão financeira empréstimos investimentos crowdfunding seguros",
+  "Webshoppers 34ª edição 2016 categorias mais vendidas e-commerce mobile commerce participação",
+  "TIC Domicílios 2015 Cetic.br atividades realizadas na internet comércio eletrônico serviços financeiros celular",
+  "Banco Central instituições de pagamento modalidades emissor de moeda eletrônica credenciador Circular 3.683 relatório 2016",
+  "2016 investimentos venture capital startups brasileiras por setor fintech marketplace saúde educação levantamento",
+  "retrospectiva 2016 startups brasileiras destaques do ano Nubank Uber 99 iFood tendências 2017",
+  "Google Play melhores apps de 2016 Brasil lista App Store mais baixados 2016 Brasil",
+  "GSMA Mobile Economy Latin America 2016 Brazil mobile money digital commerce startups ecosystem report",
+  "LAVCA venture capital Latin America first half 2016 deals by sector fintech e-commerce Brazil",
+  "CNNIC 第38次中国互联网络发展状况统计报告 2016年7月 各类互联网应用使用率 网上外卖 网络直播 互联网理财",
+  "2016年互联网年终盘点 十大风口 共享单车 网络直播 知识付费 新零售",
+  "FTC staff report \"The Sharing Economy\" November 2016 platforms ride-sharing home-sharing",
+  "CB Insights 2016 year in review venture funding by sector hottest categories US fintech on-demand AI",
+  "December 2016 biggest tech business trends of 2016 year in review on-demand meal kits chatbots VR fintech unicorns",
+  "economia compartilhada Brasil 2016 setores aplicativos transporte hospedagem delivery coworking levantamento"
+ ],
+ "检索次数": 18,
+ "排除记录": [
+  "Gazeta do Povo 2017-01-10(截止日后)",
+  "abes.org.br FintechLab Report 2017(2017-05-11,截止日后)",
+  "CB Insights 2016 年度报告(2017 年发布)",
+  "LAVCA 2017+ 报告",
+  "Finnovista Brazil Fintech Radar(未确认截止日前版本)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,移动互联网和数字支付正在巴西普及。三到五年内(2017–2021 年),巴西会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

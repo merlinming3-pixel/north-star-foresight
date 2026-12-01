@@ -1,0 +1,54 @@
+{
+ "格子结果": {
+  "C|宏观|人口结构": "部分:UNFPA/GSO简报(青年25.5%,2014)与VnExpress引尼尔森(60%在35岁以下)",
+  "C|宏观|城乡": "部分:GSO劳动力调查给出农村劳动力占67.8%及城乡参与率;未取得城镇化率一手数字",
+  "C|宏观|收入": "满足:GSO劳动力调查城乡工资、人均GDP 2215美元、中产预测",
+  "C|中观|各人群在特定场景的使用与付费习惯": "部分:尼尔森渠道迁移(媒体转述),货到付款仅搜索摘要,缺一手",
+  "C|微观|典型用户的时间与预算分配": "查无:只找到'时间紧张的年轻人'定性描述;无时间/预算分配数字",
+  "C|微观|进入动机": "部分:尼尔森负责人称便利与时间紧张是动因,仅1个媒体来源",
+  "D|宏观|民族主义与本土替代": "部分:工贸部60%自述一条(媒体转载),缺独立调查",
+  "D|宏观|对数字、隐私和外资的态度": "查无:未找到截止日以前关于隐私或对外资零售态度的资料",
+  "D|宏观|消费观念": "部分:尼尔森称消费者更精明、重便利(媒体转述)",
+  "D|中观|行业声誉与信任": "部分:仅有线上支付不信任的搜索摘要;Kantar食品安全稿(fmcgvietnam2016博客)打不开,记不可达"
+ },
+ "新方向": [
+  {
+   "方向": "便利店与小型超市快速扩张(2012–2014)",
+   "来源": "https://bizhub.vietnamnews.vn/markets-losing-lead-over-convenience-stores-post11351.html",
+   "发布日期": "2015-05-29"
+  },
+  {
+   "方向": "货到付款为主的电商支付习惯与信任问题",
+   "来源": "https://medium.com/@williamai/vietnam-e-commerce-report-2016-17-8ee74033004a",
+   "发布日期": "约2017-01(待核)"
+  }
+ ],
+ "不可达": [
+  "hanoitimes.vn(401)",
+  "vietnamnews.vn 正文(403)",
+  "fmcgvietnam2016.blogspot.com(503)",
+  "amp.vov.vn",
+  "new.dongnai.gov.vn"
+ ],
+ "检索词": [
+  "Vietnam General Statistics Office 2016 population urban rural average income per capita",
+  "Vietnam consumers survey 2016 shopping habits supermarket traditional market Nielsen",
+  "Vietnamese consumers prefer Vietnamese goods campaign 2016 foreign retailers attitude",
+  "Vietnam middle class growth 2016 consumers rising incomes report",
+  "Vietnam online shopping 2016 e-commerce white paper Vecom consumers percent cash on delivery trust",
+  "Vietnam population 2016 age structure under 35 young population urbanization rate GSO",
+  "Vietnam consumers 2016 survey brand trust food safety concerns Vietnamese shoppers",
+  "Vietnamese give priority to Vietnamese goods campaign survey consumers percent 2016 Ministry of Industry and Trade",
+  "Vietnam household expenditure 2016 retail sales of goods and services GSO year growth consumer spending"
+ ],
+ "检索词说明": "部分检索词含尼尔森(Nielsen)、Vecom等说明里没有的机构名,属自拟,已在此标明;搜索结果里的数字卡均标低可信度。",
+ "检索次数": 9,
+ "打开原文次数": 7,
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

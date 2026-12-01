@@ -1,0 +1,101 @@
+{
+ "格子结果": {
+  "C人群行为与需求|中观|各人群在特定场景的使用与付费习惯": "部分:有青少年与成年人平台使用的一手调查,缺付费(订阅、打赏)习惯数据",
+  "C人群行为与需求|微观|典型用户的时间与预算分配": "部分:有 Nielsen 电视屏时长与 Deloitte 发现渠道,缺手机端人均时长和预算数字",
+  "D意识形态与观念|宏观|对数字、隐私和外资的态度": "部分:有 YouGov、Emerson 对 AI 内容与标注的态度,缺隐私与外资(TikTok 所有权)态度",
+  "D意识形态与观念|中观|行业声誉与信任": "部分:Gallup 一手,YouGov 辅证;社交平台信任数字只见摘要",
+  "E制度|宏观|重大法律与政策": "满足:联邦 TAKE IT DOWN、加州 AI 透明度法、SB 243,有官方与律所来源",
+  "E制度|宏观|制度变化候选(监管者已露头、窗口内可能推出的制度)": "满足:NO FAKES、Spot the Fakes、KIDS Act/KOSA、第 230 条提案、加州 2027 平台溯源义务",
+  "E制度|中观|行业监管机构与牌照": "满足:FTC 执行 TAKE IT DOWN 的官方新闻稿;无牌照制度",
+  "E制度|中观|行业规则": "部分:州级陪伴机器人规则;平台自治规则(AI 标签、变现政策)本轮未查"
+ },
+ "新方向": [
+  {
+   "方向": "2026-09-30 加州 SB 1000 扩大 AI 透明度法适用范围",
+   "来源": "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements",
+   "发布日期": "2026-10"
+  },
+  {
+   "方向": "Nielsen 自 2026 年 9 月起对 Gauge 方法做一次性调整,影响 YouTube 占比的可比性",
+   "来源": "https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/",
+   "发布日期": "2026-10-22"
+  }
+ ],
+ "检索词": [
+  "Pew Research Center 2025 teens social media YouTube TikTok daily use",
+  "TAKE IT DOWN Act signed NO FAKES Act status 2026 AI generated content labeling law",
+  "Gallup OR Pew 2026 trust in social media AI-generated content Americans survey",
+  "FTC TAKE IT DOWN Act platform compliance deadline May 19 2026 48 hours removal enforcement",
+  "California AI Transparency Act SB 942 AB 853 operative date provenance disclosure large online platforms",
+  "Nielsen The Gauge 2026 YouTube share of TV viewing streaming",
+  "Pew Research Center 2025 Americans social media use adults YouTube Facebook Instagram TikTok share fact sheet",
+  "Deloitte Digital Media Trends 2026 social video hours per week Americans creators content",
+  "Americans grow wary of AI in social media deepening distrust poll AP-NORC",
+  "California SB 243 companion chatbot law effective January 2026 FTC 6(b) AI chatbots minors inquiry",
+  "Section 230 sunset bill 2026 generative AI platforms liability Congress Kids Online Safety Act status"
+ ],
+ "具名词出处": [
+  {
+   "词": "Pew Research Center",
+   "出处": "记忆"
+  },
+  {
+   "词": "Gallup",
+   "出处": "记忆"
+  },
+  {
+   "词": "TAKE IT DOWN Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "NO FAKES Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆"
+  },
+  {
+   "词": "SB 942 / AB 853",
+   "出处": "记忆"
+  },
+  {
+   "词": "Nielsen The Gauge",
+   "出处": "记忆"
+  },
+  {
+   "词": "Deloitte Digital Media Trends",
+   "出处": "记忆"
+  },
+  {
+   "词": "AP-NORC",
+   "出处": "记忆"
+  },
+  {
+   "词": "SB 243",
+   "出处": "记忆"
+  },
+  {
+   "词": "Section 230 / Kids Online Safety Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "May 19 2026 / 48 hours",
+   "出处": "记忆(用户自拟)"
+  },
+  {
+   "词": "Emerson / YouGov / Meta 等",
+   "出处": "检索结果 URL"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 10,
+ "未用满说明": "共 11 次检索(未满 12),每格已有结果;平台自治规则格子未单独查,留给后续轮。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

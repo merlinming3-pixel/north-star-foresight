@@ -1,0 +1,101 @@
+{
+ "格子结果": [
+  {
+   "格子": "[新方向] 服务器式电子货币与社交/即时通讯合作(Mandiri-Line)|规模与采用",
+   "结果": "满足",
+   "说明": "LINE 公司公告原件(一手)给出 Mandiri e-cash 170 万用户、1–9 月 5,896 亿盾交易额与上线日期;Kontan 补目标用户池。卡 001-002。"
+  },
+  {
+   "格子": "[新方向] Bank Indonesia 支付牌照与金融科技办公室(支付网关、电子钱包须持牌)|规模与采用",
+   "结果": "部分",
+   "说明": "取得条例原文(peraturan.go.id)确认 30 万活跃用户持牌门槛、6 个月过渡期及外资条款,并发现与律所'网关 20% 外资上限'说法的冲突;但无持牌机构数等规模数字,故归制度面。卡 003-006。"
+  },
+  {
+   "格子": "[新方向] OJK 点对点借贷监管起草(搜索结果标题所见,未读正文)|规模与采用",
+   "结果": "满足",
+   "说明": "OJK 新闻稿原件:金融科技初创 2016Q1 约 51 家→Q4 135 家(事后发布、描述 2016 事实);IndoTelko 另一口径约 120 家。卡 007-008。P2P 放款额未查到官方数。"
+  },
+  {
+   "格子": "[新方向] 传统出租车协会与交通部对网约车的监管冲突(2016-03 交通部称 App 出租车非法)|规模与采用",
+   "结果": "部分",
+   "说明": "内阁秘书处原文两篇(交通部长要求、总统对 2016-03-22 示威表态),一手满足;但无出租车行业收入/车辆等规模数字。卡 009、011。"
+  },
+  {
+   "格子": "[新方向] 便利店(Indomaret/Alfamart)作为线上订单的线下付款节点|规模与采用",
+   "结果": "部分",
+   "说明": "仅 elevenia 自述:PosPay+Indomaret 付款点占其 2016 年交易 11%(媒体);未取得一手来源。卡 017。"
+  },
+  {
+   "格子": "[新方向] 网约摩的司机劳资与合作协议规则|规模与采用",
+   "结果": "部分",
+   "说明": "Antara 报道 Go-Jek 口径:活跃司机日均 7.6 单、获奖平均 6.7 万盾;无官方或劳资协议原文。tirto 与 bisnis.com 页面打不开。卡 018。"
+  },
+  {
+   "格子": "[新方向] 社交媒体上的购物(social commerce)|规模与采用",
+   "结果": "部分",
+   "说明": "两篇媒体(JP 业者专栏称社交商务占网购 80%、日 270 万笔;Selular 称 7,900 万社交媒体用户),均为低可信度,无一手。卡 019-020。"
+  },
+  {
+   "格子": "[新方向] 网约车合作社/所有权转让要求与出租车行业抗议(行业准入政策反复)|规模与采用",
+   "结果": "部分",
+   "说明": "内阁秘书处原文(合作社部 2016-03 已为雅加达网约车合作社发许可)+ CNN(STNK 转名过渡期至 2017-10-01、宣导期延至 2017-04-01);无规模数字,归制度面。卡 010、014。"
+  },
+  {
+   "格子": "[新方向] 电商路线图中的初创企业补贴/税收优惠及后续总统令的落地(第14号配套)|规模与采用",
+   "结果": "满足",
+   "说明": "经济统筹部新闻稿全文(setneg 转载):2020 年电商 1,300 亿美元、1,000 名技术创业者/100 亿美元目标及资金、税收工具;总统条例截至 2016-11-10 尚未发布(为计划数字)。卡 015。"
+  },
+  {
+   "格子": "B商业形态|中观|产业链与渠道",
+   "结果": "满足",
+   "说明": "一手:LINE 公告(即时通讯×银行电子货币渠道)、路线图新闻稿支付与物流条款;媒体:elevenia 便利店/邮政付款点 11%。卡 001、016、017。JNE 物流规模页面打不开。"
+  },
+  {
+   "格子": "E制度|宏观|政府组织",
+   "结果": "满足",
+   "说明": "一手:BI 18/40 条例原文、路线图'执行管理'机构、总统推翻部级禁令;媒体:BI 金融科技办公室 2016-11-14 成立及沙盒。卡 003、006、013、015。"
+  },
+  {
+   "格子": "外部冲击|宏观|政策突变",
+   "结果": "满足",
+   "说明": "一手:2015-11-09 在线 ojek 禁令函与 2015-12-18 撤回、总统推文;2016-03-22 交通部表态;媒体:PM 32/2016 执行推迟与过渡期。卡 009、011、012、013、014。"
+  }
+ ],
+ "新方向": [],
+ "检索词": [
+  "Bank Indonesia siaran pers Fintech Office 14 November 2016",
+  "PBI 18/40/PBI/2016 Penyelenggaraan Pemrosesan Transaksi Pembayaran pdf",
+  "Mandiri e-cash LINE Pay kerja sama 2016",
+  "OJK Desember 2016 peer to peer lending jumlah perusahaan fintech penyaluran pinjaman",
+  "siaran pers Kementerian Perhubungan taksi berbasis aplikasi Maret 2016 Organda demo",
+  "Indomaret Alfamart pembayaran belanja online e-commerce 2016 jumlah transaksi gerai",
+  "Paket Kebijakan Ekonomi XIV peta jalan e-commerce siaran pers Kemenko Perekonomian November 2016",
+  "Menhub cabut larangan ojek online Desember 2015 Presiden",
+  "Peraturan Menteri Perhubungan 32 2016 taksi online koperasi balik nama STNK Oktober 2016 masa transisi",
+  "pengemudi Go-Jek demo kemitraan Oktober 2016 skema poin bonus perjanjian kemitraan Kemnaker",
+  "JNE pengiriman paket e-commerce 2016 jumlah kiriman per hari pertumbuhan",
+  "social commerce Indonesia 2016 jualan online lewat Instagram Facebook BBM persen penjual"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "https://www.thejakartapost.com/life/2016/11/07/what-you-should-know-about-e-money-growth-in-indonesia.html(WebFetch 提示不在允许列表)",
+  "tirto.id(Go-Jek 绩效制度报道,client_error)",
+  "industri.kontan.co.id(JNE 电商包裹占比报道,client_error)",
+  "ekonomi.bisnis.com(网约摩的监管报道,client_error)"
+ ],
+ "备注": "BI 条例一手来源取自 peraturan.go.id 原文 PDF;OJK 新闻稿取自 ojk.go.id 原件;政府表态取自 setkab.go.id / setneg.go.id。未直接访问 bi.go.id 新闻稿页。",
+ "回显参数": {
+  "任务": "R212",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R212.jsonl",
+  "卡数": 20
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "格子结果": [
+  {
+   "格子": "[新方向] 英国 Pets at Home 兽医合资(JV)合伙模式与健康计划订阅(参照国服务捆绑)|规模与采用",
+   "结果": "部分",
+   "说明": "FY19 年报(一手)给出 JV 诊所客户销售 3.098 亿英镑、420 家 JV 诊所、订阅客户超 70 万,并回购最多 55 家、关闭最多 30 家;第二个独立来源只有搜索摘要(全年业绩公告 lse.co.uk 403、investegate 投资者确认页),健康计划会员数未单列"
+  },
+  {
+   "格子": "[新方向] 兽医分期嵌入诊所管理软件(支付金融与诊所 SaaS 结合)|规模与采用",
+   "结果": "部分",
+   "说明": "2018-12 CareCredit 集成进 AVImark/ImproMed(一手);兽医受理诊所数(>2 万)只来自无日期搜索摘要,缺独立规模来源"
+  },
+  {
+   "格子": "[新方向] 带宠出行与宠物友好住宿(50% 养宠者会为带宠物选酒店;13% 承认把宠物称作辅助动物带上飞机)|规模与采用",
+   "结果": "部分",
+   "说明": "Ipsos 2018-12 调查原文核实 50%、13%、77% 寄养;供给端只有 2012 年 AHLA 61% 酒店宠物友好(转述),无一手官方统计"
+  },
+  {
+   "格子": "[新方向] 地方政府对职业遛狗/寄养的许可与数量上限,可能抬高按需平台兼职服务者的门槛|规模与采用",
+   "结果": "部分",
+   "说明": "联邦公报 Presidio 6 只上限(一手)、旧金山许可 8 只上限/240 美元/100 万保险;均属制度面,无全国城市数量统计,也无对按需平台影响的资料"
+  },
+  {
+   "格子": "[新方向] 宠物店转为与收容所、救助组织合作的'领养店'模式(加州 AB 485 自 2019-01-01 起生效,并有数百个地方禁售令)|规模与采用",
+   "结果": "部分",
+   "说明": "AB 485 法案文本(一手)+ 2017-12 报道约 250 个地方禁令、宠物店仅占约 4% 狗来源;转型为领养店的门店数查无"
+  },
+  {
+   "格子": "[新方向] 兽医间远程专科会诊平台(VetNow 10 个专科 50 名专家)与上门+远程混合诊疗|规模与采用",
+   "结果": "部分",
+   "说明": "JAVMA 2019-05 报道 VetNow 50 名专家、AVMA 坚持当面建立 VCPR;Banfield 2019-06 向 200 万健康计划客户推出 Vet Chat;均为媒体报道,缺一手"
+  },
+  {
+   "格子": "[新方向] 兽医渠道主导宠物补充剂销售(占 48%),补充剂作为 CBD 进入路径|规模与采用",
+   "结果": "部分",
+   "说明": "两篇媒体转述 Packaged Facts:2018 年 6.36 亿美元、兽医 48%、预测 2023 年超 8 亿;同源,无一手"
+  },
+  {
+   "格子": "[新方向] 宠物电商资本退出窗口:Chewy 提交上市申请(此前被 PetSmart 以 30 亿美元收购)|规模与采用",
+   "结果": "满足",
+   "说明": "S-1(一手):2018 财年净销售 35 亿美元、Autoship 约 66%;Modern Retail 2019-05-08 报道上市申请与 30 亿收购"
+  },
+  {
+   "格子": "[新方向] 州法要求兽医诊所由执业兽医控股,公司化/零售店内诊所须用管理服务+租赁结构规避|规模与采用",
+   "结果": "部分",
+   "说明": "PetIQ 10-K(一手)写明管理服务+租赁结构与 3,400 个店内诊所点、2023 年 1,000 家计划;未找到第二个独立来源及受此类州法约束的州数"
+  },
+  {
+   "格子": "[新方向] 州保险监管者统一宠物保险规则(示范法起草)|规模与采用",
+   "结果": "部分",
+   "说明": "NAIC 两页 403,只有搜索摘要:2019-03/04 授权或成立工作组、2019-06 通过立项请求;属制度面,无规模数字;lockelord、propertycasualty360、jdsupra 打不开"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "连锁宠物医院把远程咨询嵌入健康计划订阅(Banfield 200 万 Optimum Wellness Plan 客户可用 Vet Chat)",
+   "来源": "https://todaysveterinarybusiness.com/?p=5693",
+   "发布日期": "2019-06-04"
+  },
+  {
+   "方向": "宠物零售商店内多服务综合门店试点(Petco PetCoach:兽医、美容、训练、日托、上门兽医、遛狗)",
+   "来源": "https://www.modernretail.co/retailers/mass-retailers-products-services/",
+   "发布日期": "2019-05-08"
+  }
+ ],
+ "检索词": [
+  "Pets at Home preliminary results 2019 joint venture vet practices Puppy and Kitten Club health plan members",
+  "NAIC Pet Insurance Working Group model law 2019 charge",
+  "Chewy S-1 registration statement 2019 net sales active customers Autoship sec.gov",
+  "city ordinance commercial dog walker permit limit number of dogs 2018",
+  "retail pet sale ban ordinances number of localities 2019 pet stores rescue adoption model",
+  "CareCredit veterinary practices accept number pet owners financing 2018 Synchrony annual report",
+  "veterinary telemedicine specialist consultation platform board-certified specialists 2018 launch primary care veterinarians",
+  "pet-friendly hotels survey 2018 percentage travelers bring pets hotel pet fees",
+  "\"Pet Insurance\" Working Group NAIC regulator's guide white paper 2019 pre-existing conditions wellness",
+  "VetNow telehealth veterinarians specialists 2019",
+  "Packaged Facts pet supplements 2019 veterinary channel CBD hemp pet products sales"
+ ],
+ "具名词出处": [
+  {
+   "词": "Puppy and Kitten Club",
+   "出处": "https://cdn.financialreports.eu/financialreports/media/filings/4909/2019/10-K/4909_10-k_2019-03-28_8a6b1e1b-7794-4390-ab02-2b07d45eb5a0.pdf(年报提到 Puppy Club、VIP Kitten Club)"
+  },
+  {
+   "词": "NAIC",
+   "出处": "任务单来源 URL content.naic.org"
+  },
+  {
+   "词": "S-1、Autoship",
+   "出处": "记忆(S-1 为上市申请的通用文件名;Autoship 为 Chewy 订阅名,检索前未在已读资料中见到)"
+  },
+  {
+   "词": "CareCredit、Synchrony",
+   "出处": "https://www.synchrony.com/downloads/DentalAndVeterinaryPracticeManagementSoftwareSolutions-2018-12-17.pdf"
+  },
+  {
+   "词": "regulator's guide white paper",
+   "出处": "上一轮搜索摘要(NAIC 页面)"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "https://todaysveterinarybusiness.com/?p=5678"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 22,
+ "不可达": [
+  "lse.co.uk(403)",
+  "investegate.co.uk(投资者确认页,无正文)",
+  "content.naic.org(403,两页)",
+  "propertycasualty360.com(403)",
+  "lockelord.com(404,存档连不上)",
+  "jdsupra.com(只回 cookie 页)",
+  "synchrony.com 新闻页 carecredit-and-vets-first-choice(403)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "检索 11 次(预算 12):原文工具打开 22 次覆盖了任务单给出的 10 个来源;Wag! 2022 酒店调查为截止日后事实,未写卡。"
+}

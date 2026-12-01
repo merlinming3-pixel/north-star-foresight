@@ -1,0 +1,107 @@
+{
+ "格子结果": {
+  "线上宠物零售(电商)|制度": "满足:Chewy 招股书(Wayfair 后全州代征销售税、处方药须兽医授权并持州药房牌照)+ 参议院 S.1290 处方可携带法案原文(一手),连同已有媒体卡 R112-016 达标。",
+  "线上宠物零售(电商)|参照国对应": "满足:Pets at Home 2019 年报原文(英国线上渗透约 15%、全渠道收入 +43% 至 7350 万英镑、订阅客户超 70 万),与 R103-016 媒体卡互证。",
+  "品牌直销(DTC)|规模与采用": "部分:BarkBox 50 万订阅、2017 年预计收入 1.5 亿美元(媒体),无一手来源;Farmer's Dog 只有融资额(一手,归主要玩家)。",
+  "品牌直销(DTC)|单位经济": "部分:仅 BarkBox 每盒 20–29 美元、留存 95%(只看到搜索摘要,原文付费墙);无一手数字。",
+  "品牌直销(DTC)|用户行为": "查无(新增):未找到截止日前专门针对 DTC 品牌的主人调查;检索词见下(DTC/订阅相关两次检索)。",
+  "宠物订阅盒|用户行为": "满足(偏间接):Chewy 招股书 Autoship 占净销售 66%、复购约 90%(一手,定期补货订阅)+ finder 2018-06 调查 44% 订阅过精选订阅服务(媒体)。",
+  "兽医全科诊疗(动物医院与诊所)|主要玩家与格局": "满足:康奈尔 2018-10(Mars 近 2000 家、约占企业所有医院三分之二,NVA 422 家;企业所有约 3000/26000)+ PetIQ 10-K 竞争者描述,配合已有 VCA 年报卡。",
+  "兽医全科诊疗(动物医院与诊所)|制度": "满足:21 CFR 530.3 VCPR 条款原文、PetIQ 10-K 兽医所有权州法披露、S.1290 法案(一手)+ AVMA 新闻(各州远程医疗差异)。",
+  "企业化兽医连锁与并购整合|用户行为": "部分:只新增康奈尔文章中从业者对客户反应的说法(观念信号,低);未找到截止日前的客户调查。",
+  "零售店内兽医诊所|规模与采用": "满足:PetIQ 2018 年 10-K(3400 个点、39 州、100 万只宠物、25 家新健康中心、1000 家目标)一手。",
+  "零售店内兽医诊所|单位经济": "满足:PetIQ 10-K 服务分部 2018 年收入 7838.5 万美元、营业利润 266.2 万美元(约 3.4%)、成本结构与 host fees(一手),配合已有媒体卡。",
+  "零售店内兽医诊所|用户行为": "部分:两份全国调查的媒体转述(2018 年可及性调查 28% 家庭遇障碍、费用为主;2010 年拜耳调查 30% 会因优惠换诊所)+ 一份旧摘要;无直接针对店内诊所的调查。"
+ },
+ "新方向": [
+  {
+   "方向": "处方宠物药可携带立法(Fairness to Pet Owners Act)与电商/零售药房卖处方药",
+   "来源": "https://www.congress.gov/116/bills/s1290/BILLS-116s1290is.htm",
+   "发布日期": "2019-05-02"
+  },
+  {
+   "方向": "兽医远程医疗与 VCPR 规则松动(AAVSB 2018-09 示范法、俄克拉何马 2018-10 立场声明)",
+   "来源": "https://www.avma.org/javma-news/2019-06-15/veterinarians-find-limits-benefits-distance-care",
+   "发布日期": "2019-05-29"
+  },
+  {
+   "方向": "英国 Pets at Home 兽医合资(JV)合伙模式与健康计划订阅(参照国服务捆绑)",
+   "来源": "https://cdn.financialreports.eu/financialreports/media/filings/4909/2019/10-K/4909_10-k_2019-03-28_8a6b1e1b-7794-4390-ab02-2b07d45eb5a0.pdf",
+   "发布日期": "2019-06"
+  }
+ ],
+ "检索词": [
+  "PetIQ 10-K 2018 annual report wellness centers community clinics Walmart sec.gov",
+  "Pets at Home Group plc preliminary results 52 weeks to 28 March 2019 omnichannel revenue subscription Easy Repeat",
+  "pet owners survey veterinary visits cost reasons skip vet visit retail clinic low-cost vaccine 2018",
+  "access to veterinary care barriers national survey 2018 report pet owners cost preventive care",
+  "largest veterinary consolidators ranking number of animal hospitals owned 2018 corporate share of US practices",
+  "survey pet owners prefer independent veterinary practice versus corporate-owned clinic awareness ownership",
+  "veterinarian-client-patient relationship telemedicine state law requires in-person examination 2018 AVMA model practice act",
+  "direct-to-consumer fresh dog food subscription company raises Series funding 2019 press release customers revenue growth",
+  "survey pet owners subscription box purchase percent 2018 pet subscription services usage millennials buy pet food direct from brand",
+  "BarkBox revenue 2018 subscribers profitability average order price per box",
+  "congress.gov bill require veterinarians provide written copy of prescription pet owners 2019 116th Congress",
+  "pet owners use walk-in vaccination clinic at pet store survey reasons convenience price percent 2017 2018"
+ ],
+ "具名词出处": [
+  {
+   "词": "PetIQ",
+   "出处": "R113-008、R113-009"
+  },
+  {
+   "词": "Walmart",
+   "出处": "R113-008"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "R103-016"
+  },
+  {
+   "词": "Easy Repeat",
+   "出处": "记忆"
+  },
+  {
+   "词": "52 weeks to 28 March 2019",
+   "出处": "R103-016(截至 2019-03-28)"
+  },
+  {
+   "词": "BarkBox",
+   "出处": "R112-009"
+  },
+  {
+   "词": "AVMA",
+   "出处": "R104-005、R113-001"
+  },
+  {
+   "词": "10-K 2018 / sec.gov",
+   "出处": "通用文件类型"
+  },
+  {
+   "词": "116th Congress",
+   "出处": "记忆(对应 2019 年国会届次)"
+  },
+  {
+   "词": "Chewy 招股书网址",
+   "出处": "R112-012"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "lse.co.uk(Pets at Home 业绩公告,403)",
+  "investegate.co.uk(需确认投资者身份页)",
+  "aaha.org(可及性调查报道,403)",
+  "petfoodindustry.com(PetPlate A 轮,403)",
+  "cnbc.com(BarkBox 报道,403)",
+  "sramanamitra.com(403)",
+  "digitalcommerce360.com(付费墙,只见摘要)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

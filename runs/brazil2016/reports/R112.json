@@ -1,0 +1,38 @@
+{
+"格子结果":{
+"物联网/M2M 与智慧城市|规模与采用":"满足:GSMA/TechPolis(2015)、TeleSemana、Nearshore Americas 给出 1080万/1160万/1190万 M2M 连接及占比;智慧城市仅有 80 个市有举措、公共照明 PPP 城市名单,无智慧城市交易额。一手来源缺(Anatel 原表未打开)",
+"物联网/M2M 与智慧城市|单位经济":"部分:GSMA 给出 ARPU 2–5 美元/月与 Fistel 费率;利润率仅有定性说明;智慧城市合同单价查无",
+"物联网/M2M 与智慧城市|主要玩家与格局":"满足:2015 年 M2M 运营商份额(Claro/Vivo/TIM/Oi/Porto Seguro);2016 年底各运营商路线。智慧城市玩家份额查无",
+"物联网/M2M 与智慧城市|用户行为":"满足:Pyramid Research 88 家企业调查、PromonLogicalis 160 家企业调查;均为企业而非消费者",
+"移动游戏|规模与采用":"部分:2015 年全平台 15 亿美元、3400 万玩家、82% 手机;手游 2016 年 4 亿美元仅为预测;均为二手转述",
+"移动游戏|单位经济":"部分:人均年消费 29.68(币种不明)、内购 39.5% vs 付费买 15.3%;无价格、抽成、获客成本",
+"移动游戏|用户行为":"满足:Blend 约 2800 人调查(2016-02)",
+"优惠券与本地促销|规模与采用":"满足:Peixe Urbano 2500 万注册用户/移动 48%/1.3 万商户;Cuponomia 领券量。均公司自述,无独立市场规模",
+"优惠券与本地促销|单位经济":"部分:Cuponomia 客单价 283–485 雷亚尔;团购折扣 20%–70%;平台佣金率查无",
+"优惠券与本地促销|用户行为":"部分:仅 Cuponomia 一家(时段、品类、系统分布),且为公司自家数据"
+},
+"新方向":[
+{"方向":"国家物联网计划(BNDES 招标 + 垂直优先:城市、医疗、农村、工业)","来源":"https://www.telesemana.com/blog/2016/12/15/brasil-encargara-un-estudio-para-sentar-las-bases-sobre-las-cuales-edificara-su-plan-nacional-de-iot/embed/","发布日期":"2016-12-15"},
+{"方向":"M2M 的 Fistel 费用减免与'无人工干预'认定规则(制度对 M2M 单位经济的影响)","来源":"https://www.gsma.com/iot/wp-content/uploads/2016/09/61-How-to-Grow-M2M-in-Brazil-FINAL.pdf","发布日期":"2015-07(正文标注)"},
+{"方向":"公共照明 PPP 作为智慧城市的主要落地形态","来源":"https://www.osetoreletrico.com.br/ppps-em-iluminacao-publica/","发布日期":"2016-06-21"},
+{"方向":"POS 刷卡机占 M2M 连接过半(M2M 与支付硬件绑定)","来源":"https://www.nearshoreamericas.com/2016-turning-point-vertical-applications-brazils-m2m-market/","发布日期":"约2016-09(推断)"}
+],
+"检索词":[
+"Brazil M2M connections 2016 Anatel machine-to-machine",
+"Brazil smart cities IoT 2016 market size operators",
+"Brazil mobile games market 2016 Newzoo players revenue",
+"Pesquisa Game Brasil 2016 mobile games gamers smartphone",
+"Brazil coupons local deals 2016 Peixe Urbano Groupon Brasil cupons de desconto mercado",
+"pesquisa cupons de desconto consumidores brasileiros 2016 aplicativo uso economia crise",
+"mobile games Brasil 2016 receita gasto médio jogador in-app compras pagamento operadora",
+"cidades inteligentes Brasil 2016 iluminação pública telegestão PPP preço contrato",
+"Peixe Urbano comissão estabelecimentos desconto 50% repasse modelo de negócio 2016",
+"pesquisa internet das coisas empresas brasileiras 2016 adoção consumidores barreiras"
+],
+"检索次数":10,
+"打开原文次数":19,
+"不可达":["tiinside.com.br(打开失败)"],
+"违规自报":"检索词中的 Anatel、Newzoo、Pesquisa Game Brasil、Peixe Urbano、Groupon 来自我对截止日前行业的记忆,而非任务单或已读资料;'Pesquisa Game Brasil'与'Peixe Urbano'尤其不应使用。另:搜索结果出现 2017 年后页面(itforum 2017、rfidjournal 2017、pocketgamer 2022、consumidormoderno 2019),已打开但未采入卡片。",
+"已排除的事后资料":["itforum 2017-05-17","rfidjournal 2017","pocketgamer 2022","consumidormoderno 2019-10-23"],
+"回显参数":"巴西;参照国中国、美国;截止日 2016-12-31;窗口 2017–2021;模式 回测;卡片 cards/R112.jsonl;ID 前缀 R112"
+}

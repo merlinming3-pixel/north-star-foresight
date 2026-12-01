@@ -1,0 +1,96 @@
+{
+ "格子结果": {
+  "AI 回答可见度优化服务(品牌与媒体)|规模与采用": "部分:全球 GEO 市场预测 10.9–27 亿美元(卡 001)、美国企业采用率(002)、头部融资(003/004),无美国审计收入",
+  "AI 回答可见度优化服务(品牌与媒体)|单位经济": "查无:未找到服务定价、客单价或利润率(用过的词:GEO market size、Profound Peec Scrunch funding)",
+  "AI 回答可见度优化服务(品牌与媒体)|用户行为": "部分:Pew 点击 8% 对 15%(005)与 Conductor 企业采用(002);缺用户使用 AI 搜索后品牌选择的调查",
+  "AI 回答可见度优化服务(品牌与媒体)|主要玩家与格局": "满足:Profound、Scrunch/Sitecore、Peec 的融资与并购(003/004)",
+  "AI 回答可见度优化服务(品牌与媒体)|制度": "查无:美国未检到针对 GEO 的专门法规;仅中国有团体标准(006)",
+  "AI 回答可见度优化服务(品牌与媒体)|参照国对应": "部分:中国 GEO 规模预测与团体标准(006),口径差异大且为二手",
+  "AI 训练数据与内容授权市场|规模与采用": "部分:Wiley AI 收入 4900 万美元(007)、Reddit 其他收入 4800 万美元/季(008);无全市场审计数",
+  "AI 训练数据与内容授权市场|单位经济": "部分:Reddit 剩余履约义务、Anthropic 约每本 3000 美元和解(008/009);单笔授权价格多为估计",
+  "AI 训练数据与内容授权市场|制度": "满足:版权局报告(010)、Bartz 和解(009)、中国规划(012)",
+  "AI 训练数据与内容授权市场|用户行为": "部分:仅有 UK 报告提到授权转向 RAG(011),且非用户调查;此格实质应为买方行为,查无直接数据",
+  "AI 训练数据与内容授权市场|主要玩家与格局": "部分:Reddit、Wiley、Google、OpenAI(008/007);集中于大出版商(011)",
+  "AI 训练数据与内容授权市场|参照国对应": "部分:中国数据要素与版权政策(012),无市场规模数字"
+ },
+ "新方向": [
+  {
+   "方向": "Reddit 与谷歌/OpenAI 授权协议将于 2027 上半年前后到期,续约价格是授权市场定价的检验点",
+   "来源": "https://sec-api.io/insights/reddit-rddt-q3-2026-earnings-revenue-53-as-us-daily-users-fall-and-search-referrals-drop-sec-filing-analysis",
+   "发布日期": "2026-11-06"
+  },
+  {
+   "方向": "GEO 公司整合期:Scrunch 被 Sitecore 收购、Profound 估值 18 亿美元",
+   "来源": "https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors",
+   "发布日期": "2026-10-16"
+  }
+ ],
+ "检索词": [
+  "generative engine optimization market size brands AI search visibility 2026",
+  "AI content licensing deals publishers market size 2026",
+  "Wiley fiscal 2026 results AI licensing revenue $49 million",
+  "Profound Peec AI Scrunch AI search visibility startup funding round 2026",
+  "Pew Research users click links less when Google AI summary appears",
+  "Copyright Office report generative AI training fair use licensing court ruling 2026 AI training copyrighted works",
+  "中国 GEO 生成式引擎优化 市场规模 2026 品牌 AI搜索 服务商 监管",
+  "Reddit data licensing revenue Google OpenAI deal annual quarterly report 2026 other revenue data licensing",
+  "authors settlement AI company pay per work copyrighted books training lawsuit 2026 approved",
+  "中国 AI训练数据 版权 授权 数据交易 2026 内容授权 大模型 付费 数据要素 市场规模"
+ ],
+ "具名词出处": [
+  {
+   "词": "Wiley",
+   "出处": "记忆"
+  },
+  {
+   "词": "$49 million",
+   "出处": "记忆"
+  },
+  {
+   "词": "Profound",
+   "出处": "记忆"
+  },
+  {
+   "词": "Peec",
+   "出处": "记忆"
+  },
+  {
+   "词": "Scrunch",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "记忆"
+  },
+  {
+   "词": "Reddit",
+   "出处": "记忆"
+  },
+  {
+   "词": "Google",
+   "出处": "任务单(摘要出现)/记忆"
+  },
+  {
+   "词": "OpenAI",
+   "出处": "记忆"
+  },
+  {
+   "词": "Copyright Office",
+   "出处": "记忆"
+  },
+  {
+   "词": "Google AI summary(概念)",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 9,
+ "说明": "检索 10 次(预算 12),打开原文 9 次,Business Wire、Wiley、MarketsandMarkets 拒绝程序访问,记不可达。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

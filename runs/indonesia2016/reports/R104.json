@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "即时配送(ojek送货)|规模与采用": "部分:仅有Go-Send覆盖15城(2016-11)和Go-Jek整体20万司机,无Go-Send专属订单量/交易额",
+  "即时配送(ojek送货)|单位经济": "部分:仅有Bukalapak合作促销价Rp 10,000/单,无常规Go-Send价格、成本、抽成",
+  "即时配送(ojek送货)|主要玩家与格局": "部分:Go-Jek(Go-Send)、Grab、Uber及Lazada/Bukalapak等电商合作,传统物流商并存;无份额数字",
+  "即时配送(ojek送货)|制度": "部分:PM 32/2016仅覆盖四轮,两轮应用运输截至2016-04无专门法规;原件未取得,仅媒体转述",
+  "即时配送(ojek送货)|用户行为": "部分:仅电商移动化与配送时效对比,无即时配送用户调查",
+  "即时配送(ojek送货)|参照国对应": "满足:中国Dada/京东到家(规模、并购、沃尔玛注资)与美国Postmates(单位经济、融资降温)",
+  "按需服务(on-demand)|规模与采用": "满足:Go-Jek 3000服务商/3.5万商户/15城,Sejasa 1.3万服务商/1万月活,Seekmi空调清洗数千台",
+  "按需服务(on-demand)|单位经济": "部分:抽成20%、车费Rp 2,000/km、日奖金Rp 140,000(均为叫车业务旁证),无居家服务客单价与抽成",
+  "按需服务(on-demand)|主要玩家与格局": "部分:Go-Jek、Sejasa、Seekmi具名,无份额",
+  "按需服务(on-demand)|制度": "部分:同即时配送,PM 32/2016与地方冲突;无居家服务专项规则",
+  "按需服务(on-demand)|用户行为": "部分:司机调查(n=205)、Seekmi订单结构(60%住宅),缺用户调查",
+  "按需服务(on-demand)|参照国对应": "部分:美国Postmates/DoorDash融资降温;未取得Handy/TaskRabbit与中国e袋洗等具体数据"
+ },
+ "新方向": [
+  {
+   "方向": "Go-Jek与电商平台(Lazada、Bukalapak)的配送合作及电商侧补贴配送价",
+   "来源": "https://www.thejakartapost.com/life/2016/11/03/bukalapak-go-jek-collaborate-on-delivery-service",
+   "发布日期": "2016-11-03"
+  },
+  {
+   "方向": "司机侧劳动关系与补贴缩减引发的抗议(绩效/奖金制度)",
+   "来源": "https://www.thejakartapost.com/news/2016/10/03/hundreds-of-go-jek-drivers-protest-unfair-policy",
+   "发布日期": "2016-10-03"
+  },
+  {
+   "方向": "独立居家服务平台(Sejasa、Seekmi)与Go-Jek自营服务线的竞争",
+   "来源": "https://techcrunch.com/2016/08/04/uber-rival-go-jek-confirms-550m-raise-and-hints-at-southeast-asia-expansion/",
+   "发布日期": "2016-08-04"
+  }
+ ],
+ "检索词": [
+  "GO-JEK GO-SEND instant delivery Indonesia 2016 orders per day",
+  "Indonesia on-demand services GO-JEK GO-CLEAN GO-MASSAGE Mr Jeff Helpster 2016",
+  "Permenhub 32 2016 ojek online aplikasi angkutan sepeda motor regulasi Kementerian Perhubungan",
+  "Dada-JD Daojia Shansong 2016 crowdsourced delivery China on-demand O2O orders per day",
+  "Go-Jek driver commission 20% Rp 4,000 per km GO-SEND tarif Go-Jek mitra pendapatan 2016",
+  "Go-Jek market share Grab Uber Indonesia ride-hailing survey 2016 app downloads",
+  "Indonesia on-demand startups home services Mr Jeff Kerjoo Helpster Handy TaskRabbit Postmates 2016 Techinasia",
+  "Indonesia online shoppers survey 2016 delivery cash on delivery preference same-day delivery consumers",
+  "Postmates Handy TaskRabbit 2016 on-demand economy struggles unit economics funding delivery",
+  "Go-Jek raises funding 2016 Sequoia KKR Warburg Pincus Farallon valuation Go-Send Go-Food transactions",
+  "Go-Send tarif per km minimal Rp 2016 kurir instan Go-Jek pengiriman barang"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 22,
+ "不可达": [
+  "statista.com(数值被遮蔽)",
+  "bloomberg.com(仅摘要)",
+  "交通部规章原件未检索到,以IndoTelko/detik转述代替"
+ ],
+ "备注": "自查:以下检索词的部分词项并非来自任务单或截止日前已读资料,而来自检索员自身记忆,审核员请重点核对:Mr Jeff/Helpster/Kerjoo(第2、7次)、Handy/TaskRabbit/Postmates(第7、9次)、Shansong(第4次)、Rp 4,000 per km(第5次)、Sequoia/KKR/Warburg Pincus/Farallon(第10次,后三者在读到的资料前未见)、Techinasia(第7次)。相关结果仅 Postmates 卡(R104-022/023)与融资卡(R104-009)用到;如审核判定违规请剔除。Dynamo 2017-09文章因晚于截止日未建卡。",
+ "回显参数": {
+  "任务": "R104",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "卡片数": 23
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "多渠道零售(线上线下结合)|规模与采用": "部分:有VECITA 2015年40.7亿美元/2.8%及MWG线上收入轨迹,均为媒体或券商转述,无一手原件",
+  "多渠道零售(线上线下结合)|单位经济": "部分:仅MWG 2016年整体利润率4.4%(事后资料),无线上渠道价格、获客成本、抽成",
+  "多渠道零售(线上线下结合)|主要玩家与格局": "部分:MWG、FPT Shop有营收和份额,但份额数据多为2017年事后资料,无全渠道整体格局",
+  "多渠道零售(线上线下结合)|制度": "部分:第52/2013号法令一手文本已读,无专门针对全渠道的条款,仅一个来源",
+  "多渠道零售(线上线下结合)|用户行为": "部分:VECITA调查(48%觉得网购不便、Facebook购物、货到付款)均为二手摘要,未打开原文",
+  "多渠道零售(线上线下结合)|参照国对应": "部分:中国阿里-苏宁、京东-永辉等整合案例,仅搜索摘要;美国未查",
+  "餐饮点评/发现平台|规模与采用": "部分:Lozi 840万用户(公司自称)、Foody点评量/月访问,口径冲突",
+  "餐饮点评/发现平台|单位经济": "查无:未找到收入、抽成、客单价、获客成本(PasGo仅称对食客和餐厅广告免费)",
+  "餐饮点评/发现平台|主要玩家与格局": "部分:Foody、Lozi、PasGo、Foodpanda退出,无份额数据",
+  "餐饮点评/发现平台|用户行为": "查无:未找到餐饮点评平台的用户使用调查"
+ },
+ "新方向": [
+  {
+   "方向": "MWG的Bach Hoa Xanh小型便利店与vuivui.com在线超市(食品杂货线上线下)",
+   "来源": "https://en.vietstock.vn/2016/11/mobile-world-group-sales-to-reach-$2b-for-first-time-113-246955.htm",
+   "发布日期": "2016-11-10"
+  },
+  {
+   "方向": "全球外卖平台Foodpanda退出越南,本地点评平台转向订座/外卖",
+   "来源": "https://en.vietstock.vn/2015/12/vietnam-foodfinder-app-gets-at-least-$1mn-funding-38-222374.htm",
+   "发布日期": "2015-12-08"
+  },
+  {
+   "方向": "Facebook等社交平台上的C2C/社交电商(占网购交易近半)",
+   "来源": "https://english.mic.gov.vn/saigonese-hanoians-prefer-buying-goods-online-via-facebook-197133404.htm(仅搜索摘要)",
+   "发布日期": "2016-07(推断)"
+  }
+ ],
+ "检索词": [
+  "Vietnam omnichannel retail online offline 2016 e-commerce market size",
+  "Vietnam restaurant review discovery app users 2016",
+  "Vietnam Decree 52/2013 e-commerce regulation omnichannel retailers online sales 2016",
+  "Vietnam Mobile World Group Thegioididong online sales 2016 revenue share omni-channel",
+  "Vietnam online shopping behavior survey 2016 why consumers shop online offline touch and feel",
+  "China O2O omnichannel retail 2016 JD Alibaba Suning online offline integration scale",
+  "Vietnam food delivery restaurant booking app Foody PasGo Lozi Riviu 2016 users commission restaurants",
+  "Vietnam e-commerce white paper 2016 VECITA Ministry of Industry and Trade online shopping 2015 revenue per person",
+  "Foody Vietnam investors funding 2016 review reservation delivery now users"
+ ],
+ "自拟检索词说明": "第7、9条中的公司名(Foody、PasGo、Lozi、Riviu、Mobile World/Thegioididong、JD、Alibaba、Suning)来自前一次搜索结果或任务格子;Mobile World在第4条前未出现于截止日前资料,属自拟。",
+ "检索次数": 9,
+ "打开原文次数": 13,
+ "不可达": [
+  "m.hanoitimes.vn(域名无法解析)",
+  "english.vtv.vn(域名无法解析/404)",
+  "amp.vov.vn(域名无法解析)",
+  "medium.com(403)",
+  "e27.co(403)",
+  "mwg.vn 券商PDF(404)",
+  "assets.kpmg.com PDF(404)"
+ ],
+ "回显参数": {
+  "地区": "越南",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R105.jsonl"
+ }
+}

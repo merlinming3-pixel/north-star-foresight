@@ -1,0 +1,92 @@
+{
+ "格子结果": {
+  "移动应用购物|规模与采用": {
+   "结果": "部分",
+   "说明": "补到VECITA 2015报告27%移动下单、Online Friday 40%手机订单、企业18%支持移动下单、App渠道16%→28%等数字,但均为转述;VECITA原件(moit.gov.vn)不可达,无越南一手来源。"
+  },
+  "移动应用购物|单位经济": {
+   "结果": "查无",
+   "说明": "未找到移动购物的客单价、抽成、获客成本新数字;检索词见列表(VECITA报告、MWG年报相关检索均未出单位经济)。"
+  },
+  "移动应用购物|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "具名补到Lazada移动端交易占60%、Sendo 75%客户经手机访问(媒体转述公司数字),无份额或排名的一手来源。"
+  },
+  "移动应用购物|用户行为": {
+   "结果": "部分",
+   "说明": "VECITA 2016调查(经美国政府出版物转述)社交网络60%、App渠道28%;Nielsen称食品更多在手机上购买、看重折扣;无一手原件。"
+  },
+  "移动应用购物|参照国对应": {
+   "结果": "满足",
+   "说明": "美国人口普查局2016年电商3949亿美元、占8.1%(官方统计一手,但非移动端口径);中国CNNIC手机网购用户4.41亿、占手机网民63.4%(经36氪引述)。"
+  },
+  "多渠道零售(线上线下结合)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到网络零售占零售2-3%、GfK现代渠道17%(与已有25%口径冲突)、仅11%零售商自建网站、MWG开设在线超市;无一手线上收入数字(MWG年报未找到)。"
+  },
+  "多渠道零售(线上线下结合)|单位经济": {
+   "结果": "查无",
+   "说明": "未找到多渠道零售的成本、利润率或线上客单价新数字;MWG年报/IR原件未检索到,thegioididong.com连接被重置。"
+  },
+  "多渠道零售(线上线下结合)|用户行为": {
+   "结果": "部分",
+   "说明": "MBS券商报告称多数消费者线上查价后到店购买,连锁店因此缩小陈列;无调查样本、无一手来源。"
+  },
+  "餐饮点评/发现平台|规模与采用": {
+   "结果": "查无",
+   "说明": "本轮未找到新的用户数/访问量数字,也未找到Foody、Lozi公司公告原文。"
+  },
+  "餐饮点评/发现平台|单位经济": {
+   "结果": "部分",
+   "说明": "补到Foody 2016年亏损逾400亿越盾、累计亏损逾670亿、销售费用约140亿越盾(事后报道转引财报),非一手。"
+  },
+  "餐饮点评/发现平台|用户行为": {
+   "结果": "部分",
+   "说明": "Decision Lab称选店首要看位置、城市外卖45%在线下单;Lozi使用方式描述;无点评App使用率的调查数字,无一手来源。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "电器/手机连锁跨界社区生鲜小超市与在线超市(MWG的Bach Hoa Xanh、vuivui.com):券商称BHX单店月收入由2月1.8亿升至7月12.5亿越盾,一期毛利率约5%,预期8-10%",
+   "来源": "https://www.mbs.com.vn/media/xk4fgxoc/nganh-phan-phoi-ban-le-cong-nghe_12_09_2016_mbs.pdf",
+   "发布日期": "2016-09-12"
+  },
+  {
+   "方向": "餐饮外卖在线下单:城市外卖订单45%已在线下单(Decision Lab)",
+   "来源": "https://www.decisionlab.co/blog/is-online-ordering-crucial-for-restaurants-success-in-vietnam",
+   "发布日期": "2016(推断)"
+  }
+ ],
+ "检索词": [
+  "Báo cáo Thương mại điện tử Việt Nam 2016 Cục Thương mại điện tử và Công nghệ thông tin pdf",
+  "\"Vietnam E-commerce Report 2016\" VECITA mobile shopping",
+  "idea.gov.vn Báo cáo chỉ số thương mại điện tử 2016 mua sắm qua thiết bị di động tỷ lệ người mua sắm trực tuyến",
+  "Thế Giới Di Động báo cáo thường niên 2016 doanh thu online bán hàng trực tuyến tỷ trọng",
+  "mwg.vn annual report 2015 online sales revenue Mobile World Investment Corporation",
+  "中国互联网络发展状况统计报告 2017年1月 手机网络购物用户规模 使用率",
+  "khảo sát người Việt tìm kiếm quán ăn nhà hàng qua ứng dụng điện thoại 2016 tỷ lệ",
+  "Vietnam survey 2016 food review app usage Foody Lozi respondents percentage restaurant discovery",
+  "Foody.vn doanh thu lỗ 2015 2016 công ty cổ phần Foody quảng cáo nhà hàng",
+  "MWG công bố kết quả kinh doanh 11 tháng 2016 doanh thu online tăng trưởng",
+  "Foody Lozi người dùng trẻ xem đánh giá trước khi chọn quán ăn 2016"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 25,
+ "不可达": [
+  "moit.gov.vn(VECITA报告PDF及新闻页,拒绝程序访问)",
+  "brandsvietnam.com(拒绝程序访问)",
+  "cac.gov.cn(CNNIC报告发布页,拒绝程序访问)",
+  "vietnamnews.vn(拒绝程序访问)",
+  "vov.vn(拒绝程序访问)",
+  "thegioididong.com(连接被重置)",
+  "kantarworldpanel.com(连接被重置)"
+ ],
+ "备注": "直接用census.gov的季度电商报告PDF网址(按该机构公开命名规则)取原文,未计入检索次数;检索词中的Foody、Lozi、MWG、Thế Giới Di Động、VECITA均来自已有卡片/说明。",
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

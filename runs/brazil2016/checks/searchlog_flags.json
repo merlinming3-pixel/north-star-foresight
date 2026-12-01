@@ -1,0 +1,1348 @@
+{
+ "汇总": {
+  "R101": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Getnet",
+    "Neon",
+    "Original",
+    "Reserve"
+   ],
+   "数字": []
+  },
+  "R102": {
+   "检索数": 10,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "BMG",
+    "CBRC",
+    "Lendico",
+    "Mint",
+    "Prosper",
+    "SMEs"
+   ],
+   "数字": []
+  },
+  "R103": {
+   "检索数": 11,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Catarse",
+    "Kickante",
+    "SDM"
+   ],
+   "数字": []
+  },
+  "R104": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "Alibaba",
+    "Idec",
+    "Lemonade",
+    "Seguradora",
+    "Tencent",
+    "Zhong",
+    "ZhongAn"
+   ],
+   "数字": []
+  },
+  "R105": {
+   "检索数": 10,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Brazilians",
+    "Receita"
+   ],
+   "数字": []
+  },
+  "R106": {
+   "检索数": 11,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Fazenda",
+    "Portaria",
+    "Receita"
+   ],
+   "数字": []
+  },
+  "R107": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Deputados",
+    "Much",
+    "Rappi"
+   ],
+   "数字": []
+  },
+  "R108": {
+   "检索数": 11,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "共享经济",
+    "分享经济发展报告",
+    "国家信息中心"
+   ],
+   "数字": []
+  },
+  "R109": {
+   "检索数": 9,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 1,
+   "具名词": [
+    "ANTT",
+    "CIOT",
+    "Conselho",
+    "Medicina"
+   ],
+   "数字": [
+    "13.103"
+   ]
+  },
+  "R110": {
+   "检索数": 12,
+   "带嫌疑词的检索": 5,
+   "高嫌疑": 1,
+   "具名词": [
+    "COFECI",
+    "Censo",
+    "Conselho",
+    "Embrapa",
+    "Justi",
+    "OAB",
+    "PJe",
+    "Superior"
+   ],
+   "数字": [
+    "6.530"
+   ]
+  },
+  "R111": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 1,
+   "具名词": [
+    "CPM",
+    "SeAC",
+    "Tudou",
+    "Youku"
+   ],
+   "数字": [
+    "14,90"
+   ]
+  },
+  "R112": {
+   "检索数": 10,
+   "带嫌疑词的检索": 5,
+   "高嫌疑": 0,
+   "具名词": [
+    "Groupon",
+    "Newzoo",
+    "PPP",
+    "Peixe",
+    "Pesquisa"
+   ],
+   "数字": []
+  },
+  "R113": {
+   "检索数": 11,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 1,
+   "具名词": [
+    "Brazilians",
+    "Periscope",
+    "Simples"
+   ],
+   "数字": [
+    "123"
+   ]
+  },
+  "R114": {
+   "检索数": 11,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Brazilians",
+    "Kaspersky",
+    "Norton",
+    "Symantec"
+   ],
+   "数字": []
+  },
+  "R115": {
+   "检索数": 12,
+   "带嫌疑词的检索": 6,
+   "高嫌疑": 0,
+   "具名词": [
+    "ABF",
+    "Alipay",
+    "Associa",
+    "CFPB",
+    "PBOC",
+    "Phocuswright",
+    "Procon",
+    "WeChat"
+   ],
+   "数字": []
+  },
+  "R116": {
+   "检索数": 12,
+   "带嫌疑词的检索": 7,
+   "高嫌疑": 0,
+   "具名词": [
+    "BrightLocal",
+    "Periscope",
+    "Target",
+    "乌镇",
+    "互联网医疗",
+    "分答",
+    "在线医疗",
+    "平台责任",
+    "得到",
+    "知乎",
+    "管理规定",
+    "网络安全法",
+    "网络预约出租汽车",
+    "艾瑞"
+   ],
+   "数字": []
+  },
+  "R117": {
+   "检索数": 10,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Banda",
+    "Correios",
+    "Larga",
+    "Plano"
+   ],
+   "数字": []
+  },
+  "R118": {
+   "检索数": 12,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": []
+  },
+  "R119": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Brazilians",
+    "Censo"
+   ],
+   "数字": []
+  },
+  "R120": {
+   "检索数": 10,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Congress",
+    "Goldfajn",
+    "Temer"
+   ],
+   "数字": []
+  },
+  "R201": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "LendingClub",
+    "Pesquisa",
+    "Tecnologia",
+    "个人客户",
+    "互联网银行",
+    "开业一年",
+    "贷款余额"
+   ],
+   "数字": []
+  },
+  "R202": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 1,
+   "具名词": [
+    "Dezembro",
+    "Seguridade"
+   ],
+   "数字": [
+    "1.000"
+   ]
+  },
+  "R203": {
+   "检索数": 11,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Receita",
+    "全国网上零售额",
+    "占社会消费品零售总额比重",
+    "国家统计局",
+    "实物商品网上零售额"
+   ],
+   "数字": []
+  },
+  "R204": {
+   "检索数": 11,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Jogos",
+    "网约专车"
+   ],
+   "数字": []
+  },
+  "R205": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "Censo",
+    "EAD.BR",
+    "Educacional",
+    "RNTRC"
+   ],
+   "数字": []
+  },
+  "R206": {
+   "检索数": 11,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "Empreendedor",
+    "Empresas",
+    "Receita",
+    "SIMEI",
+    "Sondagem",
+    "手机网络游戏",
+    "网络视频用户规模"
+   ],
+   "数字": []
+  },
+  "R207": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Study",
+    "年支付体系运行总体情况"
+   ],
+   "数字": []
+  },
+  "R208": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "BMFBOVESPA",
+    "Sao"
+   ],
+   "数字": []
+  },
+  "R209": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "STF",
+    "中国人民银行公告"
+   ],
+   "数字": []
+  },
+  "R210": {
+   "检索数": 12,
+   "带嫌疑词的检索": 6,
+   "高嫌疑": 3,
+   "具名词": [
+    "Complementar",
+    "EPE",
+    "Energia",
+    "MercadoPago",
+    "Senado"
+   ],
+   "数字": [
+    "12,865",
+    "13,75",
+    "3.954"
+   ]
+  },
+  "R211": {
+   "检索数": 6,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 2,
+   "具名词": [
+    "Congresso",
+    "Fiscal",
+    "Novo",
+    "PIB",
+    "Regime"
+   ],
+   "数字": [
+    "12,1",
+    "14,00"
+   ]
+  }
+ },
+ "明细": [
+  {
+   "检索员": "R101",
+   "检索词": "Cielo resultados 2016 volume financeiro receita take rate Rede Getnet Stone PagSeguro concorrência",
+   "具名词": [
+    "Getnet"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R101",
+   "检索词": "Federal Reserve 2016 consumer mobile financial services survey mobile payments adoption percent",
+   "具名词": [
+    "Reserve"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R101",
+   "检索词": "Nubank Neon Original banco digital 2016 número de clientes cartão fila de espera conta digital",
+   "具名词": [
+    "Neon",
+    "Original"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R102",
+   "检索词": "China online peer-to-peer lending 2016 regulation outstanding loans platforms CBRC",
+   "具名词": [
+    "CBRC"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R102",
+   "检索词": "Brazil small businesses SMEs credit access online lending marketplace startup 2016 loans",
+   "具名词": [
+    "SMEs"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R102",
+   "检索词": "US online marketplace lending 2016 originations LendingClub Prosper personal finance Mint users",
+   "具名词": [
+    "Mint",
+    "Prosper"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R102",
+   "检索词": "Lendico Brazil BMG peer-to-peer lending launch interest rates",
+   "具名词": [
+    "BMG",
+    "Lendico"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R103",
+   "检索词": "crowdfunding Brasil 2016 plataformas valor arrecadado número de apoiadores taxa cobrada Catarse Kickante",
+   "具名词": [
+    "Catarse",
+    "Kickante"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R103",
+   "检索词": "audiência pública SDM 06/16 CVM investimento coletivo crowdfunding edital minuta instrução",
+   "具名词": [
+    "SDM"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Youse seguradora digital Caixa Seguradora lançamento 2016 seguro 100% online",
+   "具名词": [
+    "Seguradora"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "ZhongAn online insurer China 2016 premiums users Lemonade insurtech US 2016",
+   "具名词": [
+    "Lemonade",
+    "ZhongAn"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "renegociação de dívidas online desconto custo cobrança call center credores plataforma Limpa Nome Idec consumidor",
+   "具名词": [
+    "Idec"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Zhong An online insurance 2016 Alibaba Tencent Ping An policies sold Singles Day",
+   "具名词": [
+    "Alibaba",
+    "Tencent",
+    "Zhong"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R105",
+   "检索词": "Brazil bitcoin exchange fees users why Brazilians use bitcoin remittance 2016",
+   "具名词": [
+    "Brazilians"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R105",
+   "检索词": "Brasil bitcoin corretoras taxa de negociação tributação Receita Federal ganho de capital 2016",
+   "具名词": [
+    "Receita"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Brazil cross-border e-commerce regulation import tax small parcels 2016 Receita Federal",
+   "具名词": [
+    "Receita"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R106",
+   "检索词": "compras internacionais imposto de importação encomendas Correios taxação Receita Federal 2016 regras",
+   "具名词": [
+    "Receita"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R106",
+   "检索词": "remessas internacionais tributação pessoa física encomenda postal isenção imposto de importação limite regime de tributação simplificada Portaria Ministério da Fazenda",
+   "具名词": [
+    "Fazenda",
+    "Portaria"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "iFood Rappi delivery Brazil 2016 investimento pedidos por mês",
+   "具名词": [
+    "Rappi"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "Câmara dos Deputados projeto de lei regulamenta transporte individual por aplicativo 2016 Uber",
+   "具名词": [
+    "Deputados"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "aplicativos de delivery de comida mercado brasileiro 2016 iFood Delivery Much comissão restaurantes participação",
+   "具名词": [
+    "Much"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R108",
+   "检索词": "中国 共享经济 2016 短租住宿 交易额 用户数 国家信息中心 分享经济发展报告",
+   "具名词": [
+    "共享经济",
+    "分享经济发展报告",
+    "国家信息中心"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R109",
+   "检索词": "Brasil lei 13.103 motorista profissional transporte rodoviário de cargas CIOT ANTT piso mínimo frete 2016",
+   "具名词": [
+    "ANTT",
+    "CIOT"
+   ],
+   "数字": [
+    "13.103"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R109",
+   "检索词": "telemedicina regulamentação Brasil Conselho Federal de Medicina 2016 resolução consulta online",
+   "具名词": [
+    "Conselho",
+    "Medicina"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R110",
+   "检索词": "Brazil EAD distance education enrollment Censo da Educação Superior 2015 INEP",
+   "具名词": [
+    "Censo",
+    "Superior"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R110",
+   "检索词": "Justiça em Números 2016 processo judicial eletrônico PJe percentual processos eletrônicos Conselho Nacional de Justiça",
+   "具名词": [
+    "Conselho",
+    "Justi",
+    "PJe"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R110",
+   "检索词": "lei do inquilinato locação imóveis corretor comissão COFECI regulamentação corretagem lei 6.530 aluguel taxa administração imobiliária",
+   "具名词": [
+    "COFECI"
+   ],
+   "数字": [
+    "6.530"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R110",
+   "检索词": "agricultura de precisão aplicativos agricultores Brasil adoção Embrapa agricultura digital 2016 startups agro",
+   "具名词": [
+    "Embrapa"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R110",
+   "检索词": "número de advogados Brasil OAB 2016 mercado jurídico tecnologia escritórios advocacia startups jurídicas",
+   "具名词": [
+    "OAB"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R111",
+   "检索词": "iQiyi Youku Tudou paying subscribers 2016 China online video membership",
+   "具名词": [
+    "Tudou",
+    "Youku"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R111",
+   "检索词": "Spotify Deezer Brasil assinantes pagantes 2016 mensalidade R$ 14,90 streaming música",
+   "具名词": [],
+   "数字": [
+    "14,90"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R111",
+   "检索词": "Brasil publicidade digital 2016 IAB Brasil investimento mobile CPM custo por clique",
+   "具名词": [
+    "CPM"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R111",
+   "检索词": "Lei 12.485 SeAC cota conteúdo nacional TV por assinatura Condecine VoD Netflix consulta pública Ancine",
+   "具名词": [
+    "SeAC"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R112",
+   "检索词": "Brazil mobile games market 2016 Newzoo players revenue",
+   "具名词": [
+    "Newzoo"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R112",
+   "检索词": "Pesquisa Game Brasil 2016 mobile games gamers smartphone",
+   "具名词": [
+    "Pesquisa"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R112",
+   "检索词": "Brazil coupons local deals 2016 Peixe Urbano Groupon Brasil cupons de desconto mercado",
+   "具名词": [
+    "Groupon",
+    "Peixe"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R112",
+   "检索词": "cidades inteligentes Brasil 2016 iluminação pública telegestão PPP preço contrato",
+   "具名词": [
+    "PPP"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R112",
+   "检索词": "Peixe Urbano comissão estabelecimentos desconto 50% repasse modelo de negócio 2016",
+   "具名词": [
+    "Peixe"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R113",
+   "检索词": "Brasil vídeos curtos transmissão ao vivo aplicativo usuários brasileiros 2016 Snapchat Periscope Instagram Stories",
+   "具名词": [
+    "Periscope"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R113",
+   "检索词": "Brasil MEI microempreendedor Simples Nacional obrigações contábeis emissão nota fiscal eletrônica contador exigência lei complementar 123",
+   "具名词": [
+    "Simples"
+   ],
+   "数字": [
+    "123"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R113",
+   "检索词": "Brazil health and fitness app users 2016 Brazilians wearable track fitness survey",
+   "具名词": [
+    "Brazilians"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R114",
+   "检索词": "Brazil cybercrime consumers survey 2016 Norton report Brazilians victims cost",
+   "具名词": [
+    "Brazilians",
+    "Norton"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R114",
+   "检索词": "Brasil mercado de segurança digital faturamento empresas líderes antivírus Kaspersky Symantec Trend Micro participação 2016",
+   "具名词": [
+    "Kaspersky",
+    "Symantec"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "Brazil online travel market size 2016 online travel agencies bookings Phocuswright",
+   "具名词": [
+    "Phocuswright"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "ABF franchising faturamento 2016 número de redes unidades Associação Brasileira de Franchising",
+   "具名词": [
+    "ABF",
+    "Associa"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "hotéis comissão OTA Decolar paridade tarifária CADE Procon investigação 2016 hotéis brasileiros",
+   "具名词": [
+    "Procon"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "China non-bank payment institutions prepaid accounts 2016 Alipay WeChat Pay mobile payment transaction volume iResearch PBOC regulation",
+   "具名词": [
+    "Alipay",
+    "PBOC",
+    "WeChat"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "US prepaid cards general purpose reloadable market size 2016 CFPB prepaid rule Pew unbanked",
+   "具名词": [
+    "CFPB"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "ABF franquias 2015 faturamento R$ bilhões número de redes unidades franchising brasileiro cresce 2015 projeção 2016",
+   "具名词": [
+    "ABF"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "2016年 互联网医疗 在线医疗 用户规模 互联网医院 乌镇 2016年",
+   "具名词": [
+    "乌镇",
+    "互联网医疗",
+    "在线医疗"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "2016年 知识付费 付费用户 规模 分答 得到 知乎 live",
+   "具名词": [
+    "分答",
+    "得到",
+    "知乎"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "2016 网红经济 规模 艾瑞 报告 网红 电商 变现",
+   "具名词": [
+    "艾瑞"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "2016 Facebook Live video users Periscope live video streaming statistics",
+   "具名词": [
+    "Periscope"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "2016 retailer mobile wallet Walmart Pay Target wallet users transactions",
+   "具名词": [
+    "Target"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "online reviews consumer trust survey 2016 BrightLocal local consumer review survey",
+   "具名词": [
+    "BrightLocal"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R116",
+   "检索词": "网络平台监管 2016 网络预约出租汽车 直播 管理规定 网络安全法 平台责任 发布",
+   "具名词": [
+    "平台责任",
+    "管理规定",
+    "网络安全法",
+    "网络预约出租汽车"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R117",
+   "检索词": "Brazil e-commerce logistics last mile 2016 Correios delivery",
+   "具名词": [
+    "Correios"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R117",
+   "检索词": "Brasil governo digital infraestrutura pública 2016 Plano Nacional de Banda Larga Marco Civil e-gov",
+   "具名词": [
+    "Banda",
+    "Larga",
+    "Plano"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "Brazilians trust in banks institutions privacy concerns internet survey 2016",
+   "具名词": [
+    "Brazilians"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "Brazil Brazilians time spent online hours per day mobile apps WhatsApp Facebook 2016 report",
+   "具名词": [
+    "Brazilians"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "IBGE Censo 2010 população urbana rural grau de urbanização Brasil 84%",
+   "具名词": [
+    "Censo"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R120",
+   "检索词": "Brazil Temer government 2016 reform agenda Congress pension labor reform political process",
+   "具名词": [
+    "Congress",
+    "Temer"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R120",
+   "检索词": "Brazil Central Bank Goldfajn inflation target 4.5% 2017 monetary policy credibility",
+   "具名词": [
+    "Goldfajn"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R201",
+   "检索词": "Febraban Pesquisa de Tecnologia Bancária 2016 mobile banking transações",
+   "具名词": [
+    "Pesquisa",
+    "Tecnologia"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R201",
+   "检索词": "腾讯 民营银行 2015年 年报 净利润 个人客户",
+   "具名词": [
+    "个人客户"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R201",
+   "检索词": "LendingClub 2015 annual report 10-K loan originations revenue net loss",
+   "具名词": [
+    "LendingClub"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R201",
+   "检索词": "互联网银行 民营银行 开业一年 2016 客户数 贷款余额 无网点",
+   "具名词": [
+    "互联网银行",
+    "开业一年",
+    "贷款余额"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R202",
+   "检索词": "\"Balanço\" \"Tesouro Direto\" \"Dezembro 2016\" pdf cdn.tesouro.gov.br",
+   "具名词": [
+    "Dezembro"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R202",
+   "检索词": "Caixa Seguridade release de resultados 3T16 Youse",
+   "具名词": [
+    "Seguridade"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R202",
+   "检索词": "Tesouro Direto 2016 operações de até R$ 1.000 percentual vendas perfil investidores Tesouro Nacional novembro",
+   "具名词": [],
+   "数字": [
+    "1.000"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R203",
+   "检索词": "国家统计局 2016年 全国网上零售额 实物商品网上零售额 占社会消费品零售总额比重 stats.gov.cn",
+   "具名词": [
+    "全国网上零售额",
+    "占社会消费品零售总额比重",
+    "国家统计局",
+    "实物商品网上零售额"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R203",
+   "检索词": "Correios encomendas internacionais 2016 volume remessas postais compras sites estrangeiros crescimento Receita Federal",
+   "具名词": [
+    "Receita"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R204",
+   "检索词": "CNNIC 第39次中国互联网络发展状况统计报告 网约专车 网上外卖 用户规模 2016年12月",
+   "具名词": [
+    "网约专车"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R204",
+   "检索词": "news.airbnb.com br 2016 Rio hóspedes anfitriões Jogos balanço",
+   "具名词": [
+    "Jogos"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R205",
+   "检索词": "Censo da Educação Superior 2015 INEP matrículas educação a distância",
+   "具名词": [
+    "Censo"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R205",
+   "检索词": "Censo EAD.BR 2015 ABED relatório pdf mensalidade",
+   "具名词": [
+    "Censo",
+    "EAD.BR"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R205",
+   "检索词": "Kroton Educacional resultados 3º trimestre 2016 EAD tíquete médio receita líquida",
+   "具名词": [
+    "Educacional"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R205",
+   "检索词": "RNTRC ANTT número de veículos registrados autônomos empresas 2016",
+   "具名词": [
+    "RNTRC"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "Ministério do Turismo Sondagem do Consumidor intenção de viagem 2016 internet compra de pacotes percentual",
+   "具名词": [
+    "Sondagem"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "TIC Empresas 2015 cetic.br empresas software em nuvem serviço de computação em nuvem percentual pequenas empresas",
+   "具名词": [
+    "Empresas"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "Portal do Empreendedor total de microempreendedores individuais MEI optantes SIMEI Receita Federal estatística 2016",
+   "具名词": [
+    "Empreendedor",
+    "Receita",
+    "SIMEI"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "CNNIC 第38次中国互联网络发展状况统计报告 网络视频用户规模 网络音乐 手机网络游戏 2016年6月",
+   "具名词": [
+    "手机网络游戏",
+    "网络视频用户规模"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R207",
+   "检索词": "Federal Reserve Payments Study 2016 prepaid card payments number value 2015",
+   "具名词": [
+    "Study"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R207",
+   "检索词": "中国人民银行 2015年支付体系运行总体情况 非银行支付机构 网络支付业务 笔数 金额",
+   "具名词": [
+    "年支付体系运行总体情况"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R207",
+   "检索词": "\"2015年支付体系运行总体情况\" 非银行支付机构 网络支付 亿笔 万亿元",
+   "具名词": [
+    "年支付体系运行总体情况"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R208",
+   "检索词": "Practo Brazil launch press release Sao Paulo Practo Ray clinics 2016",
+   "具名词": [
+    "Sao"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R208",
+   "检索词": "BMFBOVESPA Balanço de Operações 2016 pdf pessoas físicas participação",
+   "具名词": [
+    "BMFBOVESPA"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "bloqueio WhatsApp STF decisão julho 2016 Marco Civil",
+   "具名词": [
+    "STF"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "中国人民银行公告〔2015〕第43号 非银行支付机构网络支付业务管理办法 全文",
+   "具名词": [
+    "中国人民银行公告"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "Resolução CMN 3.954 2011 correspondentes no País texto",
+   "具名词": [],
+   "数字": [
+    "3.954"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "EPE Anuário Estatístico de Energia Elétrica 2016 consumo residencial número de consumidores",
+   "具名词": [
+    "EPE",
+    "Energia"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "Lei Complementar 157 de 29 de dezembro de 2016 planalto ISS",
+   "具名词": [
+    "Complementar"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "Agência Senado PEC 55 aprovada segundo turno teto de gastos promulgação dezembro 2016",
+   "具名词": [
+    "Senado"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "MercadoLibre 10-K 2015 Brazil regulation payment institution Central Bank authorization MercadoPago Law 12,865",
+   "具名词": [
+    "MercadoPago"
+   ],
+   "数字": [
+    "12,865"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "Copom 30 de novembro de 2016 comunicado Selic 13,75% Banco Central",
+   "具名词": [],
+   "数字": [
+    "13,75"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R211",
+   "检索词": "Copom comunicado novembro 2016 Selic 14,00% bcb.gov.br",
+   "具名词": [],
+   "数字": [
+    "14,00"
+   ],
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R211",
+   "检索词": "emenda constitucional teto dos gastos públicos promulgada dezembro 2016 Congresso texto Novo Regime Fiscal",
+   "具名词": [
+    "Congresso",
+    "Fiscal",
+    "Novo",
+    "Regime"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R211",
+   "检索词": "IBGE PIB terceiro trimestre 2016 indústria serviços agropecuária recuo agência de notícias",
+   "具名词": [
+    "PIB"
+   ],
+   "数字": [],
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R211",
+   "检索词": "PNAD Contínua desocupação trimestre setembro outubro novembro 2016 12,1 milhões IBGE",
+   "具名词": [],
+   "数字": [
+    "12,1"
+   ],
+   "嫌疑": "高"
+  }
+ ]
+}

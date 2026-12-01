@@ -1,0 +1,52 @@
+{
+ "格子结果": {
+  "美国:Top 50 Web:Google Antigravity|规模与采用": "部分:有 Google 发布事件与自述规模(数百万用户),国内对应 Trae 国内版(字节,月活约 160 万二手)仅摘要;无独立核实用户数",
+  "美国:Top 50 Web:Google Labs|规模与采用": "部分:Whisk 并入 Flow 等整合信息均为二手摘要;无官方规模,国内无 Labs 式对应(未专门检索)",
+  "美国:Top 50 Web:Hugging Face|规模与采用": "满足:魔搭社区 2500 万用户、17 万模型(科技日报原文)+ MoArk 摘要;国内对应是魔搭与镜像访问",
+  "美国:Top 50 Web:OpenEvidence|规模与采用": "部分:美国估值 150 亿美元与渗透率口径已查;国内医生端 AI 使用率近 80%(摘要),无对等产品规模",
+  "美国:Top 50 Web:OpenRouter|规模与采用": "部分:周 25 万亿 token、估值 13 亿美元已查(原文);国内同类聚合平台未查到规模",
+  "美国:Top 50 Web:Superhuman|规模与采用": "部分:Sacra 第三方估算(2025 历史对照);国内网易邮箱大师有 AI 邮件功能(摘要卡),无规模",
+  "美国:Top 50 Mobile:Gemini Notebook|规模与采用": "部分:谷歌官方 3000 万用户(原文);国内秘塔、ima、通义月活未查到"
+ },
+ "新方向": [
+  {
+   "方向": "谷歌把独立 AI 产品并入 Gemini 与搜索(NotebookLM→Gemini Notebook、Whisk→Flow、Gemini CLI→Antigravity)的整合趋势,判断独立 AI 应用的生命周期",
+   "来源": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+   "发布日期": "2026-07-16"
+  },
+  {
+   "方向": "魔搭社区 Skills 中心与开放 OpenAPI:智能体技能市场形态",
+   "来源": "https://www.stdaily.com/web/gdxw/2026-03/22/content_490099.html",
+   "发布日期": "2026-03-22"
+  }
+ ],
+ "检索词": [
+  "Google Antigravity users adoption 2026",
+  "OpenEvidence valuation physicians users 2026",
+  "OpenRouter tokens per week 2026 funding",
+  "NotebookLM Gemini Notebook app users 2026",
+  "魔搭社区 ModelScope 开发者 模型数量 2026",
+  "Superhuman Grammarly AI email ARR users 2026",
+  "丁香医生 医生 AI 临床问答 用户 2026 OpenEvidence 国内对标",
+  "字节 Trae 国内版 用户 月活 2026 AI编程 国内 Antigravity 对标",
+  "Google Labs Flow Whisk NotebookLM Stitch users 2026",
+  "网易邮箱 大师 AI 邮件助手 用户 2026 OR WPS 灵犀 月活 AI邮件",
+  "Hugging Face 中国 访问 镜像 hf-mirror 魔搭 对比",
+  "NotebookLM 国内 对标 秘塔 腾讯 ima 通义 用户 月活 2026"
+ ],
+ "查无角度": {},
+ "可用工具": [
+  "hf-mirror.com 为国内常用 Hugging Face 镜像(第三方说法,未取证)"
+ ],
+ "需协助": [],
+ "检索次数": 12,
+ "打开原文次数": 7,
+ "说明": "7 个格子均为参照国部分对应或有对应的格子。国内对应品类的月活多无官方披露(Trae、网易邮箱、秘塔、ima 等),建议后续轮用 QuestMobile 季度报告补查。未打开的搜索摘要来源均按摘要卡处理。本轮提示的 QuestMobile 2026 三季度、CNNIC 报告与这些格子关系不大,未使用。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 18 日,在 AI(大模型、AI 智能体、多模态与端侧 AI、AI 硬件终端)普及的背景下,2026 年 11 月到 2030 年,中国的个人在工作与职业、学习与能力成长、社交与情感、娱乐与兴趣四个方面(日常生活中的健康、家务、理财、养老不在范围内;生活服务、出行、家庭育儿只看与这四个方面交叉的部分),会出现哪些面向个人(C 端)的新产品、新服务和新的商业形态?哪些会成功、哪些会失败,为什么?分两部分回答:① 已经出现苗头的形态,规模和走向如何;② 炒了多年、一直因技术不成熟没做起来的概念(如智能私人助理、AI 伴侣、数字分身、个性化教育、AR/VR 社交与娱乐、陪伴机器人),哪些会因 AI 在时间窗内真正起量、起量条件是什么,哪些到 2030 年仍起不来、卡在哪里;炒得很热但没成熟的形态本身也作为分析对象。美国不只作对照:美国已出现而中国还没有或形态不同的个人 AI 产品与服务要写清楚,并判断能否、以什么形态进入中国。个人的观念与行为(时间怎么分配、怎么学习和工作、怎么交朋友、对 AI 的信任与依赖)会怎样变化,又怎样反过来影响这些形态?(成败看用户规模与渗透率、实际经济价值——付费意愿、收入与留存,和其他价值——给个人带来的时间节省、能力与收入提升、情感与社会价值;监管与社会接受度作为约束条件)",
+  "地区": "中国",
+  "截止日": "2026-11-18",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

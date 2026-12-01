@@ -1,0 +1,66 @@
+{
+ "格子结果": {
+  "中国:本地生活服务(外卖、即时配送)|规模与采用": "部分:有本国卡(外卖 App 2018 约 20 万亿韩元、App 渗透 34.7%、龙头 2016 营收/订单),但缺一手来源",
+  "中国:小程序电商|规模与采用": "部分:本国无小程序,但有对应的博客/Instagram 个人卖家社交电商(2017 报道,Instagram 用户超 1000 万),无规模数字;KakaoTalk 内购物只有搜索摘要未建卡",
+  "中国:2B 供应链(生鲜快消 B2B、餐饮供应链)|规模与采用": "部分:有 Meatbox 等食材 B2B 电商苗头(仅搜索摘要,低可信),无规模数字;其余结果均为 2020 年后",
+  "中国:冷链物流|规模与采用": "部分:2018 年冷链约 49 万亿韩元(InvestKOREA,事后版本页面,口径存疑),无第二独立来源",
+  "中国:即时物流|规模与采用": "部分:配送代办/末端配送有玩家与亏损线索(2020 年资料,事后),截止日前无规模数字",
+  "美国:Grocery stores|规模与采用": "部分:大卖场 2018 年利润大降、转线上履约(JoongAng 2019-04),缺销售额/份额一手数据;超市与便利店未覆盖",
+  "美国:Electronic shopping and mail-order houses|规模与采用": "部分:2018 年线上交易 111.9 万亿韩元(+20%+)、2018-11 单月 10.63 万亿,均为媒体转述统计厅,统计厅一手页未打开",
+  "美国:Cashierless Stores|规模与采用": "部分:2017 年底仅 5 家无人便利店(Korea Times);Amazon Go 式免结账 2019 年资料皆在截止日后,未建卡",
+  "美国:Autonomous Delivery|规模与采用": "查无:检索到的配送机器人试点均在 2020 年及以后;截止日前无苗头(词:delivery robot autonomous delivery pilot apartment complex)",
+  "美国:BOPIS|规模与采用": "部分:Uniqlo 经 7-Eleven 7000 家店取退货(2017);大卖场到店自提只有 2019-08 旁证,无规模",
+  "美国:Social Commerce|规模与采用": "部分:Instagram/博客个人卖家电商 2017 年已现,监管空白,无规模数字",
+  "美国:Challenger Brands|规模与采用": "部分:仅美妆新锐品牌/直销零星线索(低可信,事后资料),无规模"
+ },
+ "新方向": [
+  {
+   "方向": "社交平台个人卖家电商的监管与登记(电子商务消费者保护法、卖家登记门槛 半年 10 件且 600 万韩元)",
+   "来源": "https://www.koreajoongangdaily.com/business/shopping-on-instagram-is-a-mistake/10271638",
+   "发布日期": "2017-12-14"
+  },
+  {
+   "方向": "大卖场营业日强制休业等规制与线上分流(文中提到大卖场线上转型受门店限制)",
+   "来源": "https://insideretail.asia/2019/08/21/south-koreas-largest-retailers-forced-to-embrace-delivery-services/",
+   "发布日期": "2019-08-21(事后资料,线索)"
+  },
+  {
+   "方向": "最低工资上调推动无人/自助结账门店",
+   "来源": "https://www.koreatimes.co.kr/business/companies/20171106/retailers-embracing-self-checkout-technology-at-the-expense-of-jobs",
+   "发布日期": "2017-11-06"
+  }
+ ],
+ "检索词": [
+  "Korea food delivery app market size 2018 online food delivery",
+  "Korea cold chain logistics market size 2018",
+  "Korea unmanned store cashierless convenience store 2019",
+  "Korea online shopping transaction value 2018 Statistics Korea online shopping trends",
+  "Korea click and collect pickup service retailers online order in-store pickup 2019",
+  "Korea Instagram social commerce marketplace sellers influencers 2019 market",
+  "Korea hypermarket discount stores sales decline online grocery shift 2018 Emart Lotte Mart",
+  "Korea delivery robot autonomous delivery pilot 2019 apartment complex",
+  "Korea food ingredients B2B online platform restaurant owners wholesale supply startup 2019",
+  "Korea delivery riders on-demand crowd-sourced delivery agency startups 2019 same-day courier",
+  "Korea messenger app in-app shopping gift commerce mini program 2019 KakaoTalk",
+  "Korea new consumer brands startup direct-to-consumer private label challenger brands 2019 online",
+  "(取数工具)retail trade online Korea:无数据集"
+ ],
+ "自查说明": "检索词中 Emart、Lotte Mart、Instagram、KakaoTalk 三类名称在说明或此前读到的资料中没有出处,属违反检索词规则,请审核员标记;其余为品类通用词。",
+ "检索次数": 12,
+ "打开原文次数": 9,
+ "不可达": [
+  "english.etnews.com",
+  "ajudaily.com(404)",
+  "skt.skku.edu",
+  "www.scmp.com(403)",
+  "unctad.org PDF(403)",
+  "统计厅 kostat 未尝试(取数工具无数据集)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "预测时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

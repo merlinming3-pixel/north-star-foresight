@@ -1,0 +1,65 @@
+{
+ "格子结果": {
+  "A技术与信息|宏观|网络覆盖与资费": "满足:Cetic官方统计(联网率51%/58%、城乡差距)+GSMA预测+Opensignal实测+Anatel价格(媒体转述);覆盖率原件(Anatel)未取得,Telebrasil 71%为事后资料",
+  "A技术与信息|宏观|终端普及": "满足:Cetic一手(89%手机上网)+IDC 2015销量(2016-03媒体);2016全年与存量为事后资料",
+  "A技术与信息|宏观|公共数字基础设施": "部分:Cetic一手(电子政务使用59%)+ITA对Marco Civil的转述;无巴西官方基础设施项目原件(Plano Brasil Inteligente仅见标题)",
+  "A技术与信息|中观|支付": "满足:央行支付系统监督报告2015一手(卡、boleto、手机银行)+Rede收单份额36%(公司自述,媒体)",
+  "A技术与信息|中观|物流": "部分:仅媒体(Mercado&Consumo两篇);无Correios官方原件",
+  "A技术与信息|中观|云": "部分:美国商务部ITA报告(官方文件,但为外国转述且含预测),无第二独立来源",
+  "A技术与信息|中观|应用商店与分发": "部分:App Annie数据经Mobile Time转述,仅媒体;未找到一手",
+  "A技术与信息|微观|头部公司技术路线与产品能力": "部分:Rede新终端/Poynt合作与收单策略(公司自述,媒体);其他头部公司未覆盖",
+  "A技术与信息|微观|个人设备与数字技能": "部分:Cetic一手给出设备使用与阶层差距;数字技能专项数据查无(用词:digital skills未单独检索)"
+ },
+ "新方向": [
+  {
+   "方向": "Plano Brasil Inteligente(政府宽带/数字基础设施计划,仅读到标题,未打开)",
+   "来源": "https://teletime.com.br/09/05/2016/com-verbas-pendentes-do-congresso-governo-anuncia-plano-brasil-inteligente/",
+   "发布日期": "2016-05-09"
+  },
+  {
+   "方向": "Correios终止e-Sedex对网店运费的影响",
+   "来源": "https://mercadoeconsumo.com.br/01/12/2016/noticias/correios-anunciam-fim-do-e-sedex-frete-de-lojas-virtuais-deve-encarecer/",
+   "发布日期": "2016-12-01"
+  },
+  {
+   "方向": "功能机销量逆势回升与手机均价上升(购买力下降信号)",
+   "来源": "https://teletime.com.br/14/03/2016/brasil-vende-menos-smartphones-pela-primeira-vez-em-cinco-anos-mas-receita-sobe-em-2015/",
+   "发布日期": "2016-03-14"
+  },
+  {
+   "方向": "收单从双寡头向新终端/价格竞争演进(Rede与Poynt终端)",
+   "来源": "https://istoedinheiro.com.br/rede-pode-abrir-mao-de-share-para-manter-rentabilidade-diz-presidente",
+   "发布日期": "2016-03-03"
+  }
+ ],
+ "检索词": [
+  "Brazil mobile broadband coverage and prices 2016 Anatel",
+  "Brasil pesquisa TIC Domicílios 2015 CETIC.br celular acesso internet",
+  "Brazil payments 2016 Banco Central relatório pagamentos de varejo cartões",
+  "Brazil e-commerce logistics last mile 2016 Correios delivery",
+  "Brazil cloud computing market 2016 data centers adoption companies",
+  "Brasil smartphones vendas 2016 IDC market share Android app store downloads",
+  "Brasil governo digital infraestrutura pública 2016 Plano Nacional de Banda Larga Marco Civil e-gov",
+  "Brazil mobile wallet fintech startups 2016 digital banking apps top companies",
+  "adquirência Brasil 2016 participação de mercado credenciadoras maquininhas",
+  "aplicativos mais baixados Brasil 2016 lojas de aplicativos Google Play brasileiros usam apps"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 17,
+ "不可达": [
+  "tecnoblog.net(两个URL均client_error)"
+ ],
+ "违规自报": [
+  "检索词中的专有名词Anatel、Banco Central、Correios、CETIC.br、TIC Domicílios 2015、IDC、Android、Google Play、Plano Nacional de Banda Larga、Marco Civil来自本人记忆而非任务单/截止日前资料,审核请比对;'Correios'在物流检索中使用",
+  "打开了PYMNTS(2019-12-17)与BCB art3(含2018年规则)页面,均为事后资料,未写卡;8个'wallet fintech'检索结果无一入卡",
+  "卡R117-005/010/011为事后资料,已标是"
+ ],
+ "回显参数": {
+  "问题": "巴西2016-12-31视角,2017-2021新商业形态成败",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017-2021",
+  "模式": "回测",
+  "轮次": "补查轮1 R117"
+ }
+}

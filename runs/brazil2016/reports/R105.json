@@ -1,0 +1,61 @@
+{
+ "格子结果": {
+  "加密货币与区块链|规模与采用": "满足:2015-2016月/半年成交额数字(Bitcoin Magazine、Cointelegraph、TechCrunch),均为媒体且无一手统计",
+  "加密货币与区块链|单位经济": "部分:仅有传统跨境付款成本(>10%、税25%-33%)转述,交易所费率/抽成/获客成本查无",
+  "加密货币与区块链|制度": "部分:央行2014声明(经国会图书馆转述,事后页面)与2015法案(律所,事后);央行/国会原件未打开",
+  "加密货币与区块链|用户行为": "满足:通胀、汇款、资本管制动因与声誉差/知名度低(2015-2016媒体,无调查样本)",
+  "B2C 电子商务与移动电商|规模与采用": "满足:BCG 2015(2014年160亿美元占4%)、2016年444亿雷亚尔(2017-02事后转述E-bit);E-bit原件未打开",
+  "B2C 电子商务与移动电商|单位经济": "部分:客单价417雷亚尔、分期57.8%(均事后转述),毛利、物流、获客成本查无",
+  "B2C 电子商务与移动电商|主要玩家与格局": "部分:2015访问量排名(截止日前)和2016前五占52%(2017事后);无截止日前销售份额",
+  "B2C 电子商务与移动电商|制度": "部分:第7,962/2013号法令经律师文章转述;法令原件未打开",
+  "B2C 电子商务与移动电商|用户行为": "满足:IAB 2016、BCG 2015、Cuponomia 2016-11 截止日前资料",
+  "B2C 电子商务与移动电商|参照国对应": "部分:Forrester 2015 中巴对照有数字,美国无具体数字"
+ },
+ "新方向": [
+  {
+   "方向": "拉美/巴西银行试点区块链数字钱包(Bradesco 加入 R3 联盟,与本地创业公司试点)",
+   "来源": "https://cointelegraph.com/news/brazils-bitcoin-trade-grows-exceeding-gold-its-banks-test-out-blockchain",
+   "发布日期": "2016-07-19"
+  },
+  {
+   "方向": "跨境电商:外国平台(AliExpress等)占巴西访问量前列,国内零售商抱怨",
+   "来源": "https://exame.com/tecnologia/os-14-sites-de-comercio-eletronico-mais-acessados-no-brasil/",
+   "发布日期": "2015-07-18"
+  },
+  {
+   "方向": "社交媒体商品发现与电商(71%常在社交媒体发现商品)",
+   "来源": "https://www.iab.com/wp-content/uploads/2016/09/2016-IAB-Global-Mobile-Commerce-Report-FINAL-092216.pdf",
+   "发布日期": "2016-09"
+  }
+ ],
+ "检索词": [
+  "Brazil cryptocurrency users trading volume 2016",
+  "Brazil cryptocurrency regulation central bank virtual currency 2016",
+  "Brazil B2C e-commerce sales 2016 e-bit Webshoppers",
+  "Brazil mobile commerce share of online sales 2016 consumers survey",
+  "maiores varejistas online Brasil ranking 2016 e-commerce lojas",
+  "Brazil online shopping consumer protection decree e-commerce rules right of withdrawal",
+  "Brazil bitcoin exchange fees users why Brazilians use bitcoin remittance 2016",
+  "China online retail sales 2016 mobile share United States e-commerce share of retail 2016 Brazil comparison",
+  "Brasil bitcoin corretoras taxa de negociação tributação Receita Federal ganho de capital 2016",
+  "Brazil online shoppers payment boleto installments credit card abandonment survey 2016 e-commerce"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 18,
+ "违规自报": "第3条检索词含'e-bit Webshoppers',来自我的记忆而非任务单/截止日前资料;'bitcoin'来自已读资料。另:legal500 重定向页不在允许名单,未打开;mondaq 的法令原文不可达。",
+ "不可达": [
+  "legal500.com(不在允许列表)"
+ ],
+ "回显参数": {
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测窗": "2017–2021",
+  "模式": "回测",
+  "卡片": "cards/R105.jsonl",
+  "brief": "R105"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "格子结果": {
+  "宠物零售商会员与订阅计划(订阅客户超 70 万、会员收入 +17.7%)与兽医服务交叉销售|规模与采用": {
+   "结果": "满足",
+   "说明": "Pets at Home 2019 年报原文(一手):订阅客户 70 万+、服务占 34%、全渠道 +43%,另有媒体独立转述;注意 +17.7% 是 VIP 会员客户销售额而非会员费收入。美国对应物 Petco 店内兽医、Chewy 药房另卡。"
+  },
+  "植物性/素食宠物食品兴趣(35% 主人感兴趣,PLOS One 样本 3673)|规模与采用": {
+   "结果": "部分",
+   "说明": "PLOS One 原文核实 35%(1,083/3,130)有兴趣、实际仅 1.6%,但为自选英语样本、非一手官方;其他来源为同一研究的转述或不含类新品统计,无美国植物性宠物食品销售规模。"
+  },
+  "宠物补充剂/功能性零食大类中的人宠联动(人用补充剂同时给宠物用)|规模与采用": {
+   "结果": "部分",
+   "说明": "Packaged Facts 两份新闻稿:87%/86% 补充剂购买者自用人用补充剂、29%/17% 购买率、2023 年超 8 亿美元预测;APPA 用品与非处方药 160 亿美元作独立旁证;无一手官方或公司财报来源。"
+  },
+  "全国动物补充剂委员会(NASC)质量认证作为灰色地带下的行业自律与渠道准入|规模与采用": {
+   "结果": "部分",
+   "说明": "NASC 自述文件(8,500 产品、1,400 成分、两年一审)+ Packaged Facts 描述其灰色地带作用;无获印章公司数,未查到零售商以印章为准入条件的原文,更适合归制度面。"
+  },
+  "大型综合商家(电商平台、大卖场)进入宠物食品,并带动自有品牌|规模与采用": {
+   "结果": "满足",
+   "说明": "Chewy S-1(一手):自有品牌占净销售个位数中段、35 亿美元规模、电商份额 4%→14%;Bloomberg/Fortune 记亚马逊 Wag(2018-05)与沃尔玛 Ol' Roy;GlobalPETS 线上近 100 亿美元。大卖场自有品牌规模未查到。"
+  },
+  "联网宠物设备的订阅/云服务收入模式|规模与采用": {
+   "结果": "部分",
+   "说明": "Petcube 新闻稿(一手)给订阅价从 10 美元/月降到 4.99 美元/月及 10 万设备用户;Packaged Facts 13% 狗主人买过科技产品;无订阅用户数或行业订阅收入总量。"
+  },
+  "鲜粮与订阅配送(APPA预期推高食品支出)|规模与采用": {
+   "结果": "满足",
+   "说明": "Freshpet 10-K(一手)净销售 1.932 亿美元 +26.8%、19,499 家冰柜门店、回收期 <15 个月;Chewy S-1 Autoship 23.2 亿美元占 65.7%;APPA 食品 303.2 亿美元及鲜粮/订阅预期。"
+  },
+  "门店履约的第三方即时配送(宠物用品)|规模与采用": {
+   "结果": "满足",
+   "说明": "Shipt 新闻稿(一手):约 1,300 家 Petco 门店、近 7000 万户;PetSmart 2016 年与 Deliv、Google Express 当日配送(媒体)作独立旁证。无实际订单量。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "宠物零售商自建线上药房/处方渠道(纯电商向兽医处方延伸)",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1766502/000119312519124430/d665122ds1.htm",
+   "发布日期": "2019-04-29"
+  },
+  {
+   "方向": "联网设备订阅捆绑保险、食品、遛狗等第三方优惠(设备成为宠物服务分发入口)",
+   "来源": "https://petcube.com/news/smart-alerts/",
+   "发布日期": "2018-11-15"
+  },
+  {
+   "方向": "鲜粮品牌自有冰柜进店的渠道模式(冰柜回收期 <15 个月)",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1611647/000156459019005508/frpt-10k_20181231.htm",
+   "发布日期": "2019-02-26(推断)"
+  }
+ ],
+ "检索词": [
+  "Pets at Home full year results 2019 subscription customers Complete Care Easy Repeat",
+  "Pets at Home Group plc annual report 2019 pdf health plan members subscription",
+  "PLOS One 2019 plant-based vegan diets pets survey pet owner attitudes feeding practices 3673",
+  "National Animal Supplement Council NASC Quality Seal member companies 2019 audit",
+  "Amazon private-label pet food brand launch 2018 dog food",
+  "Chewy Form S-1 2019 sec.gov Autoship net sales fiscal 2018",
+  "fresh refrigerated pet food company annual report 2018 net sales fridges households penetration",
+  "pet camera cloud video recording subscription plan monthly launch 2018",
+  "PetSmart same-day delivery partnership 2019 pet supplies stores",
+  "Petco 2019 announcement in-store veterinary hospitals expansion membership rewards",
+  "plant-based vegan pet food US market sales growth 2018 2019 new products"
+ ],
+ "具名词出处": [
+  {
+   "词": "Pets at Home",
+   "出处": "任务单来源 https://www.investegate.co.uk/announcement/rns/pets-at-home-group--pets/full-year-results/5578116"
+  },
+  {
+   "词": "Complete Care",
+   "出处": "记忆(兽医健康计划名称);检索结果未用此词"
+  },
+  {
+   "词": "Easy Repeat",
+   "出处": "记忆;后经 R203-003 年报原文核实"
+  },
+  {
+   "词": "3673",
+   "出处": "任务单"
+  },
+  {
+   "词": "Amazon",
+   "出处": "https://globalpetindustry.com/article/e-commerce-and-internet-things-turn-us-pet-market-upside-down/(任务单来源)"
+  },
+  {
+   "词": "Chewy",
+   "出处": "https://fortune.com/2018/05/03/amazon-pet-products-brand-wag-petsmart-petco/(R203-017)"
+  },
+  {
+   "词": "Autoship",
+   "出处": "记忆;后经 R203-029 S-1 原文核实"
+  },
+  {
+   "词": "Form S-1",
+   "出处": "记忆(Chewy 2019 年上市的申报文件类型)"
+  },
+  {
+   "词": "PetSmart",
+   "出处": "https://globalpetindustry.com/article/e-commerce-and-internet-things-turn-us-pet-market-upside-down/"
+  },
+  {
+   "词": "Petco",
+   "出处": "任务单来源 https://corporate.shipt.com/news/shipt-launches-same-day-delivery-from-petco"
+  },
+  {
+   "词": "NASC / National Animal Supplement Council",
+   "出处": "任务单"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 24,
+ "不可达": [
+  "investegate.co.uk(需投资者确认页,取回无正文)",
+  "lse.co.uk(403)",
+  "internetretailing.net(403)",
+  "petgazette.biz(403)",
+  "retailsector.co.uk(403)",
+  "financialreports.eu 网页(403;其 cdn PDF 可取)",
+  "investors.petsathome.com(404)",
+  "globenewswire.com(403)",
+  "petfoodindustry.com(403)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

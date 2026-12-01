@@ -1,0 +1,45 @@
+{
+ "格子结果": {
+  "A技术与信息|宏观|网络覆盖与资费": "部分:有5G用户数、首批资费、家庭上网率;均为媒体转述,无一手原件",
+  "A技术与信息|宏观|终端普及": "部分:Pew调查(学术调查,已开原文)显示上网率96%,智能手机94%来自摘要;无官方统计",
+  "A技术与信息|宏观|公共数字基础设施": "部分:UN电子政务排名仅摘要;UN网站不可达(publicadministration.un.org)",
+  "A技术与信息|中观|支付": "部分:韩国银行调查、去现金化、二维码支付有多张卡,均为媒体转述,未取得银行/首尔市原件",
+  "A技术与信息|中观|物流": "部分:仅有需求侧与企业履约中心侧证,查无官方包裹量/物流统计;etnews不可达",
+  "A技术与信息|微观|头部公司技术路线与产品能力": "部分:仅公司财务摘要,查无技术路线资料"
+ },
+ "新方向": [
+  {
+   "方向": "首尔市主导的零手续费二维码账户直转支付及其起步疲弱",
+   "来源": "https://www.koreatimes.co.kr/amp/southkorea/society/20181203/over-62000-stores-nationwide-to-implement-zero-pay-system",
+   "发布日期": "2018-12-03"
+  },
+  {
+   "方向": "5G商用资费受监管协调、运营商份额",
+   "来源": "https://www.lightreading.com/mobile/5g/skt-boasts-34k-5g-basestations-undercuts-4g-pricing/d/d-id/750618",
+   "发布日期": "2019-04-02"
+  }
+ ],
+ "检索词": [
+  "Korea 5G subscribers June 2019 Ministry of Science and ICT",
+  "South Korea smartphone penetration 2018 Pew Research",
+  "Korea mobile payment market 2018 Bank of Korea survey payment methods",
+  "Korea dawn delivery online shopping logistics parcel volume 2018 Ministry of Land, Infrastructure and Transport(dawn delivery为自拟词,不在任务单)",
+  "Korea zero pay QR mobile payment small merchants fee Seoul Pay 2018 2019(zero pay、Seoul Pay为自拟词,不在任务单)",
+  "Korea Telecommunications mobile data pricing unlimited plan 5G tariff approval April 2019",
+  "Korea online shopping transactions 2018 Statistics Korea mobile share courier delivery",
+  "UN E-Government Survey 2018 Republic of Korea ranking online service index",
+  "Korean e-commerce retailer logistics investment fulfillment center 2019 online retail competition",
+  "Korea portal operator mobile messenger payment financial service number of users 2018 annual report",
+  "Korea broadband internet household penetration 2018 Korea Internet & Security Agency survey internet usage"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 7,
+ "备注": "第4、5条检索词含自拟词(dawn delivery、zero pay、Seoul Pay),违反检索词自查,复盘时应标记;Zero Pay相关卡(R114-008/009)虽由此而来,但已有截止日前资料佐证。检索11次(预算12);取原文工具对UN与etnews超时/代理错误。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

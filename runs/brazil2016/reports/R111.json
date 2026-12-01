@@ -1,0 +1,59 @@
+{
+ "格子结果": {
+  "流媒体与数字内容订阅|规模与采用": "部分:Netflix约600万订户估计(UOL转述)、VoD收入3.5亿美元估计、音乐付费约120万(2015);均为二手估算,无一手官方数",
+  "流媒体与数字内容订阅|单位经济": "部分:Spotify月费14.90雷亚尔、Netflix基础19.90雷亚尔(后者来自事后资料)、付费电视36雷亚尔;无成本/利润率/获客成本",
+  "流媒体与数字内容订阅|主要玩家与格局": "部分:Netflix 71%点播用户渗透、YouTube更高、对比Net/Sky;音乐玩家仅名单,无份额",
+  "流媒体与数字内容订阅|制度": "部分:Ancine 2016-12-23 VoD监管通告及拟议义务(TELETIME转述),未能打开Ancine原件",
+  "流媒体与数字内容订阅|用户行为": "部分:运营商计费/流量豁免推动音乐订阅、转化率约17%(2015);2016年用户调研缺(Opinion Box为2023年,弃用)",
+  "流媒体与数字内容订阅|参照国对应": "满足:Netflix 10-K(事后资料,一手)与中国视频付费用户/价格/收入结构(TechNode)",
+  "移动广告|规模与采用": "满足:eMarketer预测2016移动广告8.88亿美元,TIC Domicílios 2015智能手机89%、35%仅手机上网;IAB 2016数字广告118亿雷亚尔(事后资料)",
+  "移动广告|单位经济": "查无:无CPM/CPC/获客成本数字;检索词见检索词表",
+  "移动广告|用户行为": "部分:MMA/Millward Brown 2016调研32%避免点击广告(WARC转述)"
+ },
+ "新方向": [
+  {
+   "方向": "运营商计费与流量豁免作为数字订阅获客渠道(Deezer-TIM等)",
+   "来源": "https://teletime.com.br/07/05/2015/12-milhao-de-pessoas-pagam-por-servicos-de-musica-online-no-brasil/",
+   "发布日期": "2015-05-07"
+  },
+  {
+   "方向": "Netflix税负(Condecine/ICMS等)与本土内容配额争议",
+   "来源": "https://olhardigital.com.br/2016/12/13/pro/netflix-dobra-de-tamanho-no-brasil/",
+   "发布日期": "2016-12-13"
+  },
+  {
+   "方向": "中国视频平台由广告转订阅并自制内容,内容成本高企",
+   "来源": "https://technode.com/2016/12/12/chinas-online-video-market-in-the-middle-of-transition-to-paid-subscribers-self-produced-content/",
+   "发布日期": "2016-12-12"
+  }
+ ],
+ "检索词": [
+  "Brasil streaming vídeo assinantes 2016 mercado número de assinantes",
+  "Brazil mobile advertising spending 2016 eMarketer smartphone users",
+  "Brazil music streaming subscribers 2016 price per month",
+  "Brasil serviços de vídeo sob demanda regulação Ancine 2016 VoD",
+  "Netflix Brasil preço mensalidade plano 2016 reajuste R$",
+  "Netflix fourth quarter 2016 letter to shareholders streaming paid memberships international",
+  "iQiyi Youku Tudou paying subscribers 2016 China online video membership",
+  "Spotify Deezer Brasil assinantes pagantes 2016 mensalidade R$ 14,90 streaming música",
+  "TIC Domicílios 2015 CGI.br celular acesso internet usuários smartphone Brasil",
+  "Brasil publicidade digital 2016 IAB Brasil investimento mobile CPM custo por clique",
+  "Lei 12.485 SeAC cota conteúdo nacional TV por assinatura Condecine VoD Netflix consulta pública Ancine",
+  "pesquisa brasileiros por que assinam Netflix pirataria vídeo online hábitos consumo 2016"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 18,
+ "违规自报": "检索词中有'R$ 14,90'、'Lei 12.485 SeAC'、'iQiyi Youku Tudou'、'Netflix'、'Spotify Deezer'等具名词,来自我自己的先验知识而非任务单/截止日前资料,属违规;另有'Condecine'来自已读资料。卡片中有一张(R111-015)仅依搜索标题。",
+ "不可达": [
+  "tecmundo.com.br(robots禁止)",
+  "tecnoblog.net netflix-globo-play(client error)",
+  "Ancine原件未尝试打开"
+ ],
+ "回显参数": {
+  "格子": "流媒体与数字内容订阅(6面)、移动广告(3面)",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017-2021",
+  "模式": "回测"
+ }
+}

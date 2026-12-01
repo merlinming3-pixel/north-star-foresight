@@ -1,0 +1,60 @@
+{
+ "格子结果": {
+  "D意识形态与观念|中观|行业声誉与信任": "部分:加湿器杀菌剂受害规模与 2019 年 1 万人调查(学术调查,事后发表,卡 16、17)、牙膏召回(卡 18);两个独立来源,但没有政府或消费者院一手原件",
+  "D意识形态与观念|宏观|国家叙事": "满足:IMF 第四条磋商文件(国际机构官方文件,markdown 整理版)记录三支柱与最低工资、公共岗位数字(卡 15),另有两篇 Korea Times(卡 13、14)",
+  "D意识形态与观念|宏观|民族主义与本土替代": "查无:用'韩国消费者偏好本国品牌 调查 2018 2019'检索,只找到截止日后的资料或打不开的 campaignasia 页面;本轮未取得截止日前原文",
+  "外部冲击|微观|冲击对头部公司与人群的直接影响": "部分:乐天免税季度亏损、乐天在华 99 店关 85(卡 10、11),两个独立媒体来源,公司公告原件(DART)未取到",
+  "外部冲击|宏观|金融": "满足:韩国银行 2019-06 金融稳定报告转述(卡 5)+ IMF 文件家庭债务/可支配收入 162.1%(卡 6,一手);韩国银行原件未取到",
+  "外部冲击|宏观|他国或国际政策突变": "部分:中国禁团队游及观光公社数字(卡 8、9)、中美贸易争端致出口连降(卡 12),均为媒体转述,无一手原件",
+  "外部冲击|宏观|疫病": "部分:朝鲜 2019-05 报告非洲猪瘟、韩国边境加强消毒(卡 7),单一媒体来源;ajudaily 原文 404、phys.org 拒绝程序访问",
+  "外部冲击|宏观|天气与农业": "部分:2019-01、2019-03 细颗粒物紧急措施与特别法(卡 1–3)、2018 年酷暑与蔬菜价格(卡 4,仅摘要);多个媒体来源,环境部和统计厅原件未取到",
+  "B商业形态|微观|创始人": "部分:Market Kurly 创始人背景、融资与规模(卡 19、20),两个独立媒体来源,一手(审计报告或公告)未取到"
+ },
+ "新方向": [
+  {
+   "方向": "化学品不信任 → 偏好'天然/环保标识'与要求零售商担责,零售平台用'安全标准'做差异化(如生鲜电商扩展到卫生巾、尿布)",
+   "来源": "https://www.koreajoongangdaily.com/business/market-kurly-fills-niche-for-foodies/11041531",
+   "发布日期": "2018-03-25"
+  },
+  {
+   "方向": "细颗粒物被列为'社会灾难'带来的强制或常态需求(学校空气净化器等)",
+   "来源": "https://theasian.asia/archives/102174",
+   "发布日期": "2019-03-05"
+  }
+ ],
+ "检索词": [
+  "Korea fine dust emergency reduction measures March 2019 record concentration Ministry of Environment",
+  "Bank of Korea Financial Stability Report June 2019 household debt",
+  "Korea African swine fever prevention measures pork 2019 Ministry of Agriculture China outbreak",
+  "korea.kr fine dust March 2019 emergency reduction measures seven consecutive days",
+  "Korea 2018 heat wave record temperature vegetable prices Statistics Korea consumer prices August 2018",
+  "China ban group tours to South Korea 2017 duty free sales decline Korean retailer China stores sell retaliation",
+  "Korea Consumer Agency survey consumer trust 2018 food safety online shopping damage relief",
+  "Korean startup founder online grocery delivery fashion e-commerce raised investment 2018 interview",
+  "bok.or.kr Financial Stability Report June 2019 press release household debt to disposable income",
+  "Korea humidifier disinfectant scandal pesticide eggs 2017 consumer distrust chemical products \"chemophobia\"",
+  "Ministry of Economy and Finance Korea 2019 economic policy directions income-led growth innovative growth fairness people-centered economy",
+  "Korean consumers prefer domestic brands over imported survey 2018 2019 local products patriotism consumption"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "newsinfo.inquirer.net(403 拒绝程序访问)",
+  "indiaenvironmentportal.org.in(403)",
+  "phys.org(403)",
+  "www.malaymail.com(403)",
+  "ajudaily.com 20190529 文(404,无存档)",
+  "icbc.com.cn 转载页(404)",
+  "jingdaily.com(404)",
+  "campaignasia.com(连接失败)",
+  "dealstreetasia.com(付费墙,只见标题)"
+ ],
+ "备注": "自拟检索词自查:'humidifier disinfectant''THAAD'未直接用作检索词;'Market Kurly'等公司名均来自检索结果,未用作检索词。检索词中'chemophobia'为通用词。卡 4 只看了摘要。截止日后的韩国本土非洲猪瘟、2019 年 7 月以后的事件一律未收录。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

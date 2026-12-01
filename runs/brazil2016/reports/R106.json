@@ -1,0 +1,38 @@
+{
+"格子结果":{
+"跨境电商|规模与采用":"满足:2015年20.2亿美元、2016年24亿美元/2120万买家(Ebit,一手研究;PagBrasil转述)",
+"跨境电商|单位经济":"部分:有客单价(2015 35.46美元、2016 35.69美元),无抽成、获客成本、利润率",
+"跨境电商|制度":"部分:DL 1.804/1980、第156号部令(1999)、60%税率/50美元门槛,但均为截止日后的资料或合并文本转述;官方原件planalto.gov.br被拦截(不可达)",
+"跨境电商|用户行为":"满足:价格是主因(2015 67%,2014 84%)、53%网购者买过境外、支付结构、PwC购买意向",
+"全渠道零售(omnichannel)|规模与采用":"部分:BCG、PwC(Telhanorte店取占线上订单25%)、Via Varejo与Magazine Luiza数据,多为2017年2月披露的2016年事实,无行业级全渠道渗透率",
+"全渠道零售(omnichannel)|单位经济":"部分:Magazine Luiza毛利率29.6%、EBITDA 8.1%,Via Varejo协同3.25亿/2.45亿雷亚尔;无店取单笔成本;均为事后资料,未打开财报原件",
+"全渠道零售(omnichannel)|用户行为":"满足:PwC(51%店内比价)、SPC(90%先线上调研、63%网购者先逛店)",
+"比价与导购|规模与采用":"部分:仅有2009年Buscapé 830万用户(过旧)和Ebit估算的114亿雷亚尔比价收益(事后资料);无2016年平台用户数",
+"比价与导购|单位经济":"部分:有线上线下约10%价差假设与价格指数,无平台抽成/CPC;Zoom广告页robots拦截(不可达)",
+"比价与导购|用户行为":"满足:SPC/CNDL(56%选店参考比价网站、62%使用比价工具)、PwC、WS34手机买家查价"
+},
+"新方向":[
+{"方向":"click and collect/店内取货作为全渠道的具体形态","来源":"https://consumidormoderno.com.br/lojas-fisicas-e-virtuais-da-casas-bahia-e-pontofrio-finalizam-integracao/","发布日期":"2017-02-23(事实发生于2016年底,事后资料)"},
+{"方向":"手机购物占比上升与移动端支付(2016年12月移动占网购26%)","来源":"https://www.fecomercio.com.br/upload/editor/pdfs/35webshoppers.pdf","发布日期":"2017-02(推断,事后资料)"},
+{"方向":"投诉/信誉网站作为导购辅助(SPC调查中54%用户查看投诉指数)","来源":"https://spcbrasil.org.br/uploads/st_imprensa/release_compras_online_offline_maio_2015_v51.pdf","发布日期":"2015-05(推断)"},
+{"方向":"邮政包裹清关时效与线上缴税流程(Correios与税务局系统整合)","来源":"https://istoedinheiro.com.br/compras-no-exterior-poderao-ser-entregues-em-ate-10-dias","发布日期":"2017-09-21(事后资料,仅作线索,未据此写后续)"}
+],
+"检索词":[
+"Brazil cross-border e-commerce 2016 market size consumers buying from abroad",
+"Brazil cross-border e-commerce regulation import tax small parcels 2016 Receita Federal",
+"Brazil omnichannel retail 2016 stores online integration share of sales",
+"Brazil price comparison shopping sites 2016 users online shoppers",
+"compras internacionais imposto de importação encomendas Correios taxação Receita Federal 2016 regras",
+"comparadores de preços e-commerce Brasil 2016 usuários receita comissão custo por clique",
+"Magazine Luiza 2016 resultados quarto trimestre vendas lojas físicas e-commerce retire na loja percentual",
+"Webshoppers 34 Ebit 2016 compras internacionais primeiro semestre 2016 ticket médio mobile",
+"remessas internacionais tributação pessoa física encomenda postal isenção imposto de importação limite regime de tributação simplificada Portaria Ministério da Fazenda",
+"pesquisa brasileiros comparam preços na internet antes de comprar na loja física 2016 comparador de preços acesso",
+"retire na loja omnichannel varejo brasileiro 2016 percentual pedidos online retirados em loja custo frete"
+],
+"检索次数":11,
+"打开原文次数":22,
+"不可达":["planalto.gov.br(Del1804,被拦截)","tecnoblog.net/154669(client_error)","tiinside.com.br(client_error)","zoom.com.br/corp/anuncie/shopping.jsp(robots禁止)"],
+"违规自报":"无已知违规。检索词均来自任务单或已读资料(Magazine Luiza来自Fung 2016-03文件,Webshoppers来自2016-02资料);第9次检索词中的'Portaria Ministério da Fazenda'为泛称,不含编号。部分卡发布日期为推断值,已在备注说明。",
+"回显参数":{"问题":"巴西2017-2021新商业形态成败","地区":"巴西","参照国":["中国","美国"],"截止日":"2016-12-31","窗口":"2017-2021","模式":"回测","卡片":"cards/R106.jsonl","卡数":28}
+}

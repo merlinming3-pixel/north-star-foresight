@@ -1,0 +1,181 @@
+{
+ "格子结果": [
+  {
+   "格子": "Meta 与 52 个州总检察长就未成年人心理健康达成和解(计提 98.9 亿美元),平台治理成本|规模与采用",
+   "结果": "满足",
+   "说明": "Meta 10-Q 原文(SEC)给出上限 185.9 亿美元、其中 127 亿分 10 年付、53 亿或有挂钩同业、Q3 计提 98.9 亿;PPC Land、AP 为独立来源,辖区数与金额口径有冲突已分卡"
+  },
+  {
+   "格子": "社交平台电视端应用与客厅分发(Instagram 上 Apple TV 等)|规模与采用",
+   "结果": "部分",
+   "说明": "Instagram 电视端铺开时间线有两家媒体;客厅规模用 Nielsen(YouTube 占电视时长 15.8%)与 Alphabet 电话会(客厅占 YouTube 广告收入三分之一以上)作一手;Instagram 电视端无用户数,Meta 无官方公告"
+  },
+  {
+   "格子": "2026-09-30 加州 SB 1000 扩大 AI 透明度法适用范围|规模与采用",
+   "结果": "部分",
+   "说明": "只有 MoFo 律所解读(签署日、取消 100 万门槛、平台义务 2027-01-01 生效)和 Troutman 对 AB 853 的背景;州议会 leginfo、legiscan 拒绝程序访问,未取得法案原文;无受影响企业规模数字"
+  },
+  {
+   "格子": "Nielsen 自 2026 年 9 月起对 Gauge 方法做一次性调整,影响 YouTube 占比的可比性|规模与采用",
+   "结果": "部分",
+   "说明": "Nielsen 官方新闻稿一手确认:9 月起方法调整、9–10 月合并发布,8 月 YouTube 15.8%;调整对 YouTube 份额的影响幅度截止日时未公布;第二来源只读了搜索摘要,未写卡"
+  },
+  {
+   "格子": "中方与美方暂停措施均滚动到 2027-01-10 前后,形成明确的政策决断点(含 AI 芯片出口与算法授权的关联风险)|规模与采用",
+   "结果": "满足",
+   "说明": "商务部、海关总署 2026 年第 58 号公告原文 + 路透 + Supply Chain Dive(贝森特表态);AI 芯片与算法授权的直接关联未查到,只有 2025-10 商务部表态中 TikTok 问题与经贸安排一并处理"
+  },
+  {
+   "格子": "Meta 青少年相关法律和解与判赔对平台治理的影响|规模与采用",
+   "结果": "满足",
+   "说明": "10-Q 原文:新墨西哥判罚 250 亿美元(15% 利息)、5 年独立审计、2027-02 下一示范案开庭、诉讼扩展到 AI 聊天机器人;AP、PPC Land 佐证"
+  },
+  {
+   "格子": "YouTube 独占创作者节目与电视屏一键结账(创作者内容电视化)|规模与采用",
+   "结果": "满足",
+   "说明": "YouTube 官方博客(Creator Shows、电视屏 Google Pay 两次点击结账)+ Alphabet 第三季度电话会(客厅占广告收入三分之一以上、130 万频道开通购物、亚马逊加入 YouTube 购物)+ Nielsen 15.8%;无电视屏结账交易额"
+  },
+  {
+   "格子": "美国TikTok Shop直播带货占比下降(2026上半年8.2%),短视频与商品橱窗成主渠道——美国直播电商是否复制中国路径|规模与采用",
+   "结果": "部分",
+   "说明": "Momentum Works/Tabcut 报告经两家媒体转述(美国 GMV 118 亿美元、直播 14%→8.2%、头部仍靠直播);TikTok 不公开披露,无一手;报告原站拒绝程序访问"
+  },
+  {
+   "格子": "Twitch打击虚假观众、Kick高速增长与分成之争|规模与采用",
+   "结果": "部分",
+   "说明": "Streams Charts Q3(Kick 20.4 亿小时 +30.7%,Twitch 45.1 亿小时,全球口径)+ Engadget 引述 Twitch CEO 处罚新规;分成之争查无;Twitch 安全中心页取回为空页,无一手"
+  },
+  {
+   "格子": "流媒体平台推出竖屏短内容流(Netflix Clips、Disney+ Verts、Prime Video Clips)|规模与采用",
+   "结果": "满足",
+   "说明": "Netflix 2026 Q1 致股东信(SEC 8-K)一手确认竖屏发现流上线 + Apptopia 给出三家上线时间与微短剧规模;无竖屏流使用量数据"
+  },
+  {
+   "格子": "联邦 AI 标识法案(AI Labeling Act of 2026)与州级 AI 披露法(加州 SB 942、宾州、华盛顿州)|规模与采用",
+   "结果": "部分",
+   "说明": "S.4915 原文(GovInfo)一手 + 加州 AB 853/SB 1000 律所解读 + 纽约合成表演者披露法;宾州、华盛顿州未检索到(预算用尽)"
+  },
+  {
+   "格子": "白宫行政令推动州级 AI 法律让位于联邦标准,对州级标识与伴侣法的影响|规模与采用",
+   "结果": "部分",
+   "说明": "行政令 14365 原文(白宫)一手 + Davis+Gilbert;商务部 3 月评估清单内容与司法部是否已起诉具体州法未查到确证"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "Meta 与州总检察长和解中约 53 亿美元的或有付款挂钩 YouTube、TikTok 等同业是否实施同类青少年保护——治理标准可能外溢到全行业",
+   "来源": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm",
+   "发布日期": "2026-10(推断)"
+  },
+  {
+   "方向": "新墨西哥州法院判 Meta 250 亿美元民事罚款(2026-10-21),州级单案判赔规模超过多州和解",
+   "来源": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm",
+   "发布日期": "2026-10(推断)"
+  },
+  {
+   "方向": "亚马逊加入 YouTube 购物,美国创作者可在视频、Shorts、直播中标记亚马逊商品(联盟带货)",
+   "来源": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+   "发布日期": "2026-10-28"
+  },
+  {
+   "方向": "纽约州广告合成表演者披露法(2026 年 6 月生效)",
+   "来源": "https://www.dglaw.com/ai-legal-updates-synthetic-performer-transparency-state-federal-conflict/",
+   "发布日期": "2025-12-16"
+  }
+ ],
+ "检索词": [
+  "Meta Reports Third Quarter 2026 Results investor.atmeta.com 52 attorneys general",
+  "Nielsen Gauge methodology adjustment September 2026 TV currency YouTube share comparability",
+  "Instagram app Apple TV launch October 2026 Reels TV about.fb.com OR about.instagram.com",
+  "商务部 美方 暂停 措施 延长 2027年1月10日 公告",
+  "商务部公告 2026年 延长暂停 不可靠实体清单 出口管制管控名单 美国 2027年1月10日(限 mofcom.gov.cn、gov.cn)",
+  "Alphabet Q3 2026 YouTube ads revenue living room TV screens creators earnings call October 2026",
+  "Momentum Works \"TikTok Shop in the U.S.\" H1 2026 live 8.2% shop tab",
+  "Netflix Q3 2026 shareholder letter Clips vertical video feed mobile engagement",
+  "Twitch viewbot crackdown viewer count change 2026 Kick creator revenue split 95/5 announcement",
+  "Commerce Department evaluation onerous state AI laws list published 2026 AI Litigation Task Force lawsuit state AI law",
+  "California SB 1000 2026 AI Transparency Act signed Newsom disclosure verification tool chaptered",
+  "Twitch viewbotting enforcement update 2026(限 blog.twitch.tv、safety.twitch.tv、help.twitch.tv)"
+ ],
+ "具名词出处": [
+  {
+   "词": "investor.atmeta.com",
+   "出处": "记忆(Meta 投资者网站域名)"
+  },
+  {
+   "词": "Third Quarter 2026 Results",
+   "出处": "https://ppc.land/meta-takes-9-89bn-teen-settlement-charge-as-ad-revenue-gains-26/"
+  },
+  {
+   "词": "TV currency",
+   "出处": "https://www.nielsen.com/news-center/2026/tv-viewing-cools-off-in-nielsens-august-gauge-reports-as-sports-take-a-breather-and-school-resumes/"
+  },
+  {
+   "词": "about.fb.com / about.instagram.com",
+   "出处": "记忆(Meta 官方新闻域名)"
+  },
+  {
+   "词": "不可靠实体清单、出口管制管控名单",
+   "出处": "R213-026(检索 4 的结果摘要)"
+  },
+  {
+   "词": "Alphabet",
+   "出处": "记忆(YouTube 母公司,任务单只写 YouTube)"
+  },
+  {
+   "词": "Momentum Works",
+   "出处": "https://www.netinfluencer.com/tiktok-shop-us-gmv-nearly-doubles-to-11-8b-usd-in-h1-2026/"
+  },
+  {
+   "词": "Shop tab",
+   "出处": "https://www.netinfluencer.com/tiktok-shop-us-gmv-nearly-doubles-to-11-8b-usd-in-h1-2026/"
+  },
+  {
+   "词": "95/5",
+   "出处": "记忆(自拟数字,检索未证实,未写卡)"
+  },
+  {
+   "词": "Commerce Department evaluation、AI Litigation Task Force",
+   "出处": "https://www.dglaw.com/ai-legal-updates-synthetic-performer-transparency-state-federal-conflict/"
+  },
+  {
+   "词": "Newsom",
+   "出处": "记忆(加州州长)"
+  },
+  {
+   "词": "disclosure verification tool",
+   "出处": "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements"
+  },
+  {
+   "词": "白宫行政令网址 eliminating-state-law-obstruction-of-national-artificial-intelligence-policy",
+   "出处": "记忆(直接打开的网址,非检索词)"
+  },
+  {
+   "词": "open.pluralpolicy.com / legiscan.com 法案网址",
+   "出处": "按检索结果中 AB853 网址格式推断"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 24,
+ "不可达": [
+  "investor.atmeta.com(Meta 新闻稿,403 拒绝程序访问;改用 SEC 10-Q)",
+  "leginfo.legislature.ca.gov(加州 SB 1000 原文,403)",
+  "legiscan.com(403)",
+  "thelowdown.momentum.asia(403)",
+  "tubefilter.com(403)",
+  "spglobal.com(403)",
+  "s22.q4cdn.com Netflix Q2 致股东信(451)",
+  "safety.twitch.tv 透明度报告(取回空页)"
+ ],
+ "可用工具": [
+  "SEC EDGAR 10-Q/8-K 原文可取(Meta、Netflix 新闻稿官网不可达时的替代)",
+  "商务部 mofcom.gov.cn 政策发布页可取"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

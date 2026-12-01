@@ -1,0 +1,35 @@
+{
+"格子结果":{
+"B商业形态|宏观|经济规模与结构":"部分:有 BPS 三季度 GDP(经 setkab 转载)与二季度数据,缺名义 GDP 全年与产业结构占比",
+"B商业形态|宏观|消费规模":"部分:有家庭消费增速、BI 零售销售 9.9%,缺零售或家庭消费绝对规模",
+"B商业形态|宏观|资本周期与外资":"满足:BKPM 前三季度外资内资数据、电商外资准入规则、Go-Jek/MatahariMall 融资;但 BKPM 数据为媒体转述,一手为 setkab 的 GDP 之外无",
+"B商业形态|中观|行业结构":"部分:Google-Temasek 与 idEA 的电商/打车规模预测,均为转述,缺一手",
+"B商业形态|中观|产业链与渠道":"查无:只有线下零售增速与 Ramayana-SPAR 等零星信息,未建成卡片;检索词 retail sales consumer spending",
+"B商业形态|中观|整合并购":"部分:阿里-Lazada、Go-Jek 收购 Pianta,均为媒体报道",
+"B商业形态|中观|补贴与定价竞争":"部分:Go-Jek 现金消耗与 Organda 对补贴的指控,无单位补贴数字",
+"B商业形态|微观|资本方":"部分:DailySocial 活跃投资机构、Go-Jek 与 MatahariMall 融资方",
+"B商业形态|微观|战略":"部分:BI 支付牌照新规、力宝集团布局;缺公司自述战略原件"
+},
+"新方向":[
+{"方向":"Bank Indonesia 支付牌照与金融科技办公室(支付网关、电子钱包须持牌)","来源":"https://www.bakermckenzie.com/-/media/files/insight/publications/2016/11/al_jakarta_fintechregulation_nov16.pdf?la=en","发布日期":"2016-11"},
+{"方向":"OJK 点对点借贷监管起草(搜索结果标题所见,未读正文)","来源":"https://www.thejakartapost.com/academia/2016/12/13/who-owns-fintech","发布日期":"2016-12-13"},
+{"方向":"传统出租车协会与交通部对网约车的监管冲突(2016-03 交通部称 App 出租车非法)","来源":"https://www.thejakartapost.com/news/2016/03/23/app-based-taxi-services-are-illegal-transportation-ministry-insists","发布日期":"2016-03-23"}
+],
+"检索词":[
+"Indonesia GDP 2016 growth Statistics Indonesia BPS household consumption share",
+"Indonesia foreign direct investment 2016 BKPM realization",
+"Indonesia ride-hailing Go-Jek Grab Uber 2016 funding subsidy price war",
+"Indonesia e-commerce 2016 Tokopedia Bukalapak Lazada Alibaba acquisition funding",
+"Indonesia retail sales consumer spending 2016 Bank Indonesia retail sales survey household consumption",
+"Indonesia startup acquisition 2016 Go-Jek acquires MatahariMall Lippo Elevenia venture capital investors",
+"Indonesia digital economy 2016 report e-commerce market size internet users Google Temasek",
+"Indonesia online taxi regulation Ministry of Transportation 2016 revision Grab Uber Go-Jek taxi association",
+"Bank Indonesia e-money regulation 2016 foreign ownership fintech peer-to-peer lending OJK regulation December 2016",
+"Indonesia third quarter 2016 GDP 5.02 percent household consumption BPS November 2016"
+],
+"检索次数":10,
+"打开原文次数":12,
+"不可达":[],
+"说明":"检索词中 Tokopedia、Bukalapak、Lazada、Alibaba、MatahariMall、Lippo、Elevenia 等公司名并非来自任务单或截止日前资料,属我的先验,审核时请注意;其中 Tokopedia/Bukalapak/Elevenia 未产出卡片。搜索结果中出现的 2017 年及之后页面(如 setkab 2016 全年 GDP、投资实现、阿里投 Tokopedia)均未采用。",
+"回显参数":{"问题":"站在 2016-12-31,印尼 2017–2021 新商业形态成败","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","窗口":"2017–2021","模式":"回测","轮次":"补查轮 1,任务 R116"}
+}

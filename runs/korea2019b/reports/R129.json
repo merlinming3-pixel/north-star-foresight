@@ -1,0 +1,39 @@
+{
+ "格子结果": {
+  "D意识形态与观念|宏观|民族主义与本土替代": "查无 截止日前资料没搜到;搜到的抵制日货调查均为2019-07起(事后),未建卡",
+  "D意识形态与观念|宏观|对数字、隐私和外资的态度": "查无 用皮尤等调查词只搜到2026年和美中好感度资料",
+  "D意识形态与观念|中观|行业声誉与信任": "查无 未检索到截止日前相关来源",
+  "D意识形态与观念|微观|家庭与社群观念": "部分 仅有单人家庭占比转述数字(中,来源事后)",
+  "D意识形态与观念|宏观|国家叙事": "查无 只搜到2019-07以后的支持率资料",
+  "E制度|中观|行业监管机构与牌照": "部分 金融沙盒2019-04启动(官方页但发布于事后);大店营业限制搜索只出2020年后资料",
+  "E制度|微观|头部公司的合规状态与牌照": "查无 未检索到",
+  "E制度|宏观|央行与财政": "满足 政策利率1.75%(官方统计)与2.0%通胀目标(摘要)",
+  "E制度|宏观|税制": "部分 2019年税制修订方案(KPMG转述);消费税/增值税无变动信息",
+  "E制度|宏观|执政与政策过程": "部分 最低工资上调影响小企业的政府调查和52小时工作制对餐饮的影响;媒体转述",
+  "E制度|宏观|政府组织": "查无 未检索到"
+ },
+ "新方向": [],
+ "检索词": [
+  "Korea consumer boycott Japan products 2019 nationalism survey(注:'boycott Japan'来自记忆而非任务单,其结果均为事后资料,未建卡)",
+  "Korea online platform regulation Fair Trade Commission 2019 e-commerce act amendment",
+  "Korea 2019 supplementary budget minimum wage hike 2019 consumption tax policy Moon government",
+  "Korea regulatory sandbox 2019 fintech Financial Services Commission internet-only bank license",
+  "Korea Pew survey attitudes toward foreign companies trade 2018 2019 South Koreans view",
+  "Statistics Korea 2018 household survey single-person households share 1인 가구 통계청 2018",
+  "Korea Times 2019 Moon administration approval rating June 2019 Gallup Korea economy policy",
+  "Bank of Korea base rate decision 2019 monetary policy board press release",
+  "Korea 2018 tax revision plan value-added tax corporate tax Ministry of Economy and Finance 2019 tax law amendment",
+  "Korea 52-hour workweek minimum wage 2019 small business owners self-employed closures survey consumers value-for-money sobi trend 2019 Trend Korea(注:'sobi'、'Trend Korea'来自记忆)",
+  "Korea Fair Trade Commission 2019 large retail Distribution Industry Development Act amendment hypermarket opening restrictions",
+  "policy interest rate Korea(数据工具)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 7,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "预测时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

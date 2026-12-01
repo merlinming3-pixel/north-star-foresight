@@ -1,0 +1,143 @@
+{
+ "格子结果": {
+  "综合社交网络与熟人社交(信息流、群组、私信)|用户行为": "满足:Pew 2026-08(平台使用率、TikTok看新闻)、Edison Infinite Dial 2026(最常用平台年龄分化)、Meta Q3 2026业绩稿(一手:Instagram、Threads人均时长)(R206-005/006/007/018)。",
+  "综合社交网络与熟人社交(信息流、群组、私信)|参照国对应": "满足:CNNIC第57次报告(一手统计)即时通信用户10.94亿、97.2%及微信/企业微信AI化,加上已有腾讯财报卡;时效:第58次报告未找到(R206-001/002)。",
+  "短视频平台|主要玩家与格局": "满足:Meta Q3 2026业绩稿(一手,Reels时长两位数增长、推荐算法效果)+ Pew 2026使用率排名(YouTube 84%、Instagram 51%、TikTok 37%)(R206-005/006/018/019);缺按收入或时长的份额数字。",
+  "短视频平台|参照国对应": "满足:CNNIC短视频用户10.74亿、95.4%,时长净增94.3亿小时(一手统计,R206-003),加已有快手卡。",
+  "长视频与联网电视端创作者内容|规模与采用": "部分:YouTube Q3 2026广告收入112亿美元、电视端占其广告收入三分之一以上(TheWrap转述财报),YouTube月使用率84%(Edison);Alphabet官方财报原件未找到,无一手(R206-010/020/021)。",
+  "长视频与联网电视端创作者内容|主要玩家与格局": "部分:尼尔森9、10月Gauge因方法调整尚未发布,最新仍为8月(已有卡R110-003);只补了时效说明卡(R206-022,只看摘要)。",
+  "视频播客与播客|制度": "满足:eCFR 16 CFR §255.5 背书披露条文原文(一手,R206-012),加已有TAKE IT DOWN卡;未找到2026年播客专门的联邦或州法规。",
+  "视频播客与播客|用户行为": "部分:Infinite Dial 2026 月度58%/周度45%/57%音视频双形态、AI用户更常听播客(R206-008/009),Edison 2026Q3平台入口排名(只看摘要,R206-011);均为调查机构,无一手。",
+  "视频播客与播客|参照国对应": "部分:广电总局发展研究中心报告(人民日报海外版转述:播客听众超1.5亿、音频市场约337亿元)、B站视频播客观看用户2.36亿、小宇宙供给、JustPod与CPA口径(R206-013至017);报告原文未取到,口径有冲突。",
+  "直播与打赏|单位经济": "部分:Twitch订阅分成50/50默认、60/40与70/30分档门槛、订阅价4.99/9.99/24.99美元(TechCrunch转述Twitch博客,R206-023/024)、FTC背书披露;Twitch帮助中心官方页取回空页,规则为2024年版。",
+  "直播与打赏|主要玩家与格局": "部分:Kick Q3 2026 20.4亿小时(+30.7%),Twitch约为其2.2倍(只看摘要,底层与R111-009同为Streams Charts,不独立,R206-025);缺美国单列份额与第二独立来源。",
+  "直播与打赏|用户行为": "部分:TikTok委托Ipsos美国调查(n=500,2025年中):85%知道直播打赏、68% TikTok用户试过打赏(R206-026);2026年独立的美国调查查无。另附参照国CNNIC网络直播用户首降至8.14亿(R206-004)。"
+ },
+ "新方向": [
+  {
+   "方向": "推荐算法向类大模型'生成式召回'迁移,内容新鲜度提升(45%被推荐Reels发布不足一天)——AI推荐改变短视频供给节奏",
+   "来源": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "视频平台自发长出视频播客(参照国B站视频播客观看用户2.36亿),'听视频'伴随式消费;对应美国YouTube成第一播客入口",
+   "来源": "https://paper.people.com.cn/rmrbhwb/pc/content/202609/25/content_30183092.html",
+   "发布日期": "2026-09-25"
+  },
+  {
+   "方向": "Instagram进军电视端长视频(争夺YouTube客厅广告收入)",
+   "来源": "https://www.thewrap.com/industry-news/business/alphabet-earnings-q3-2026/",
+   "发布日期": "2026-10-28"
+  },
+  {
+   "方向": "纽约州对广告中AI生成表演者(合成表演者)的新披露规则,可能波及创作者与播客广告(只见搜索结果标题,未核实)",
+   "来源": "https://www.jdsupra.com/topics/advertising/artificial-intelligence/internet/",
+   "发布日期": "不明(2026年内,未核实)"
+  },
+  {
+   "方向": "尼尔森Gauge方法调整(与收视货币数据对齐),9、10月合并发布,YouTube/流媒体份额序列可能断点",
+   "来源": "https://www.tubefilter.com/2026/10/22/nielsen-the-gauge-youtube-record-watch-time-share-us-tv/amp/",
+   "发布日期": "2026-10-22"
+  }
+ ],
+ "检索词": [
+  "CNNIC 第58次 中国互联网络发展状况统计报告 即时通信 短视频 网络直播 用户规模",
+  "Nielsen The Gauge September 2026 YouTube share of TV viewing media distributor",
+  "Alphabet Q3 2026 earnings YouTube Shorts daily views advertising revenue",
+  "Edison Research 2026 video podcast survey Americans watch podcasts YouTube",
+  "podcast regulation 2026 FTC endorsement disclosure podcasters law bill",
+  "2026 中国播客 用户规模 报告 小宇宙 视频播客",
+  "Twitch Plus program revenue share 70/30 official twitch.tv blog subscriptions streamers 2026",
+  "survey 2026 Americans watch livestreams percent gifting tipping creators live streaming habits",
+  "Meta Q3 2026 earnings call Instagram Reels video time growth Threads daily users",
+  "Pew Research 2025 Americans news on social media TikTok regularly get news share",
+  "StreamElements Streams Charts Q3 2026 state of the stream Twitch Kick YouTube hours watched",
+  "abc.xyz 2026 Q3 Alphabet earnings release pdf YouTube ads revenue"
+ ],
+ "具名词出处": [
+  {
+   "词": "CNNIC / 第58次",
+   "出处": "记忆(CNNIC每半年发布统计报告;'第58次'为按期次推断,检索后未找到)"
+  },
+  {
+   "词": "Nielsen The Gauge",
+   "出处": "已有卡 R110-001(nielsen.com Gauge)"
+  },
+  {
+   "词": "YouTube",
+   "出处": "已有卡 R101-002、R110-001"
+  },
+  {
+   "词": "Alphabet",
+   "出处": "记忆(YouTube母公司)"
+  },
+  {
+   "词": "YouTube Shorts",
+   "出处": "记忆"
+  },
+  {
+   "词": "Edison Research",
+   "出处": "已有卡 R111-002"
+  },
+  {
+   "词": "FTC",
+   "出处": "已有卡 R111-008"
+  },
+  {
+   "词": "小宇宙",
+   "出处": "记忆"
+  },
+  {
+   "词": "Twitch / Twitch Plus / 70/30",
+   "出处": "已有卡 R111-012"
+  },
+  {
+   "词": "Meta / Instagram / Reels",
+   "出处": "已有卡 R101-006、R101-002"
+  },
+  {
+   "词": "Threads",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "已有卡 R101-002"
+  },
+  {
+   "词": "TikTok",
+   "出处": "已有卡 R102-012"
+  },
+  {
+   "词": "StreamElements",
+   "出处": "记忆"
+  },
+  {
+   "词": "Streams Charts / Kick",
+   "出处": "已有卡 R111-009"
+  },
+  {
+   "词": "abc.xyz",
+   "出处": "记忆(Alphabet投资者网站)"
+  },
+  {
+   "词": "2025 / 2026 / Q3",
+   "出处": "任务单截止日与时间口径"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 16,
+ "不可达": [
+  "barrettmedia.com(403 拒绝程序访问)",
+  "tribune.com.pk(403)",
+  "tubefilter.com(403)",
+  "help.twitch.tv(脚本渲染,取回空页)",
+  "abc.xyz Alphabet 2026Q3财报原件(未找到链接)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

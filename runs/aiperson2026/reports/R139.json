@@ -1,0 +1,79 @@
+{
+ "格子结果": {
+  "美国:智能设备(语音助手等)|规模与采用": "部分:美国 Alexa+ 全面开放与定价已有(摘要卡),中国对应取到终端厂商 AI 应用月活 7.55 亿(2026-05);智能音箱出货量与 Alexa+ 单独用户数未查到",
+  "美国:AI助手:Google Gemini|规模与采用": "满足:谷歌 Q3 财报官方博客 Gemini 应用 10 亿用户(一手)+ PPC Land;本国对应豆包 3.82 亿(2026-05)、QuestMobile 三季度摘要卡",
+  "美国:AI代理购物:Amazon Rufus|规模与采用": "部分:Rufus 2025 至 2026Q3 规模三期取到(均为媒体转述财报会);本国已有千问-淘宝、豆包-抖音对话内下单(摘要卡),缺单独规模;子品类:对话内购物助手、自动购买(Auto Buy)、赞助提示广告",
+  "美国:AI代理购物:Walmart Sparky|规模与采用": "部分:对话内结账转化低三倍、Sparky 嵌入 ChatGPT/Gemini 取到(媒体转述),无沃尔玛一手披露与用户数;本国部分对应(嵌入第三方助手未见)",
+  "美国:AI成为发现与广告新渠道(ChatGPT测试广告)|规模与采用": "部分:广告年化 10 亿美元、10 万广告主(检索摘要),OpenAI 官网 403;本国仅见观点性讨论,无规模",
+  "美国:GenAI品牌广告投放(OpenAI、Anthropic)|规模与采用": "部分:OpenAI 有规模,Anthropic 未见广告产品(仅超级碗批评);本国对应仅摘要观点",
+  "美国:Quizlet|规模与采用": "部分:只有聚合站估计与裁员、收购(摘要卡);中国对应(作业帮、猿辅导等)未查到",
+  "美国:Speak|规模与采用": "部分:融资与收入估计(摘要卡);中国 AI 口语对应品类未查到具体规模",
+  "美国:Character.AI申请Chapter 11|规模与采用": "部分:破产事实与迪士尼 2000 万美元出价已打开 TechCrunch 核对;本国取到拟人化互动服务办法(制度),星野、猫箱规模未查到;无法院原件"
+ },
+ "新方向": [
+  {
+   "方向": "AI 助手内的广告与商业化(ChatGPT 广告 10 亿美元年化 vs 中国豆包/千问尚无对话内广告披露)",
+   "来源": "https://www.channelinsider.com/ai/news-openai-chatgpt-ads-billion-self-service/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "零售商助手嵌入第三方 AI 平台(Sparky 入 ChatGPT/Gemini;中国千问-淘宝、豆包-抖音是反向的平台自有路径)",
+   "来源": "https://ppc.land/walmarts-chatgpt-checkout-flopped-heres-what-comes-next/",
+   "发布日期": "2026-03-22"
+  },
+  {
+   "方向": "拟人化互动服务暂行办法(2026-07-15 施行)对 AI 伴侣形态的合规约束",
+   "来源": "https://www.chinanews.com.cn/cj/2026/04-10/10601884.shtml",
+   "发布日期": "2026-04-10"
+  },
+  {
+   "方向": "Amazon Rufus 与 Alexa+ 合并为 Alexa for Shopping(2026-05-13),语音助手与购物助手合流",
+   "来源": "https://ppc.land/us-alexa-for-shopping-users-spend-50-more-per-order-amazon-says/",
+   "发布日期": "2026-10-31"
+  }
+ ],
+ "检索词": [
+  "Character.AI Chapter 11 bankruptcy filing",
+  "Amazon Rufus users sales 2026 earnings call Rufus annualized",
+  "Walmart Sparky users 2026 AI shopping assistant ChatGPT Instant Checkout",
+  "QuestMobile 2026 三季度 AI应用 豆包 4.19亿 千问 DeepSeek 月活",
+  "Alphabet Q3 2026 earnings Gemini app monthly active users",
+  "2026 智能音箱 出货量 IDC 中国 小度 天猫精灵 小米 大模型 智能音箱",
+  "OpenAI ChatGPT ads launch advertisers 2026 revenue Anthropic ad",
+  "千问 淘宝 AI购物 用户 2026 AI导购 豆包 广告 商业化",
+  "Quizlet AI 2026 users revenue Q-Chat; 作业帮 猿辅导 AI学习 用户 2026 AI学习机 出货",
+  "Speak AI language app valuation revenue 2026; 多邻国 Duolingo 中国 AI口语 陪练 2026 用户",
+  "星野 猫箱 AI陪伴 月活 2026 AI伴侣 中国 监管 未成年人 拟人化互动服务管理办法",
+  "Alexa+ users 2026 Amazon voice assistant China 小爱同学 小度 月活 大模型 升级"
+ ],
+ "查无角度": {},
+ "可用工具": [],
+ "需协助": [
+  {
+   "来源": "OpenAI 官网",
+   "网址": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+   "为什么需要": "ChatGPT 广告规模一手原文",
+   "格子或卡": "G5/G6, R139-016、017",
+   "阻碍": "主站 403 拒绝程序访问",
+   "建议": "请用户提供该页面文本,或找其他官方转载"
+  },
+  {
+   "来源": "QuestMobile 2026 三季度 AI 应用报告(2026-10-20)与秋季报告(2026-11-03)",
+   "网址": "36氪/虎嗅转载(36kr eu 页面正文取空)",
+   "为什么需要": "本轮最新一期中国 AI 助手规模(豆包 4.19 亿等)未能打开原文核对",
+   "格子或卡": "Gemini 对应卡 R139-004/005,智能设备对应卡 R139-002",
+   "阻碍": "转载页正文为脚本加载,未取到",
+   "建议": "请用户提供报告 PDF 或转载全文"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 10,
+ "说明": "检索 12 次用尽。打开原文:TechCrunch、Modern Retail、PPC Land(两篇)、blog.google、中新网、Retail Dive、36氪 QuestMobile 半年报等,OpenAI 官网被拒(403,不绕过),QuestMobile 三季度转载页正文为空。未能核实总控提示的豆包 4.19 亿、千问 1.58 亿、DeepSeek 1.23 亿、7.83 亿等三季度数字,故未写成卡;QuestMobile 半年报(数据期 2026-05)非最新一期,已在卡中注明。Quizlet、Speak、智能音箱出货量、ChatGPT 广告均为摘要卡或缺口,Walmart 与 Amazon 数字皆为媒体转述财报会,一手原文(财报转录/SEC 8-K)待核实任务取。各格子均未专门做'查无'判定,故查无角度写空;缺的本国对应列为'部分'。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 18 日,在 AI(大模型、AI 智能体、多模态与端侧 AI、AI 硬件终端)普及的背景下,2026 年 11 月到 2030 年,中国的个人在工作与职业、学习与能力成长、社交与情感、娱乐与兴趣四个方面(日常生活中的健康、家务、理财、养老不在范围内;生活服务、出行、家庭育儿只看与这四个方面交叉的部分),会出现哪些面向个人(C 端)的新产品、新服务和新的商业形态?哪些会成功、哪些会失败,为什么?分两部分回答:① 已经出现苗头的形态,规模和走向如何;② 炒了多年、一直因技术不成熟没做起来的概念(如智能私人助理、AI 伴侣、数字分身、个性化教育、AR/VR 社交与娱乐、陪伴机器人),哪些会因 AI 在时间窗内真正起量、起量条件是什么,哪些到 2030 年仍起不来、卡在哪里;炒得很热但没成熟的形态本身也作为分析对象。美国不只作对照:美国已出现而中国还没有或形态不同的个人 AI 产品与服务要写清楚,并判断能否、以什么形态进入中国。个人的观念与行为(时间怎么分配、怎么学习和工作、怎么交朋友、对 AI 的信任与依赖)会怎样变化,又怎样反过来影响这些形态?(成败看用户规模与渗透率、实际经济价值——付费意愿、收入与留存,和其他价值——给个人带来的时间节省、能力与收入提升、情感与社会价值;监管与社会接受度作为约束条件)",
+  "地区": "中国",
+  "截止日": "2026-11-18",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

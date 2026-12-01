@@ -1,0 +1,94 @@
+{
+ "格子结果": {
+  "AI 对话入口与 AI 搜索(含对话内广告与 AI 购物助手)|主要玩家与格局": "满足:换角度从法院文书与再审程序、零售商自家条款与相邻主体(Meta Muse)入手——第九巡回 2026-08-04 撤销禁令发回、2026-09-10 驳回全院重审(一手);沃尔玛 2026-10-21 开放 Agent Gateway + 条款;亚马逊 2026-09 屏蔽 Meta Muse;塔吉特只读到摘要(责任归顾客)。缺:个人智能体协议签约零售商名单查无,地区法院发回后实体进展查无",
+  "社交电商与带货|规模与采用": "部分:两个独立估计——Coresight(2023 预测 2026 年 680 亿、占线上 5%+,一手研究原文)与 eMarketer(2025 年 146.4 亿、2026 约 200 亿、约 1.5%,只读摘要);Whatnot 2025 全球直播 GMV 约 80 亿(公司年报经媒体转引)。口径差约 3 倍,源于定义宽窄;无平台官方美国直播 GMV,Sensor Tower 查无",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|单位经济": "满足:Google 定价页(一手)Omni 1.2 Flash 720p 约 0.07 美元/秒、上一代约 0.10;Veo 3.1 Fast 0.15→0.10(2026-04)、Lite 0.05;Higgsfield 年化 10 亿、近 100 万付费订阅、订阅占比 90%→60%(公司自述);Sora 因算力成本关停",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|用户行为": "部分:因 AI 减少代理商支出的比例在 14%(Marketing Week 2,350 人,英国为主,摘要)到 60%(Typeface 副总裁级 200 人)之间;Iterable 17.6% 削减代理费;Typeface 82% 智能体卡在试点。多步骤智能体流水线使用与留存比例查无,均无一手来源",
+  "州级 AI 伴侣法从'提示与报告'转向'功能禁止 + 年龄验证 + 独立审计'(纽约 S.9051B 2027-01-01 生效、加州 SB 1119 2027-07-01 起),合规成本可能改变小厂生存|规模与采用": "部分:纽约州州长新闻稿(一手)确认功能禁止、多方式年龄验证、每次违规最高 2.5 万美元;生效日与独立审计在原文未见;加州 SB 1119 原文查无",
+  "AI 视频工具从创作者转向企业营销,替代创意代理机构(Higgsfield 年化收入 7 亿美元、美国为最大市场)|规模与采用": "部分:Higgsfield 官网 2026-09-29 更新为年化 10 亿、企业合同收入 6 月以来 10 倍、390 家财富 500 强;美国是否最大市场查无",
+  "出海 AI 短剧平台 AI 生成内容占比急升(ReelShort 2026-05 10% → 09 88%),美国是海外短剧最大付费市场(约 28%),AI 量产短剧对美国真人短剧与创作者就业的替代|规模与采用": "未查:本轮 12 次预算用于关键格子,未分配检索",
+  "D意识形态与观念|中观|行业声誉与信任": "部分:YouGov 2026-05(2,102 人,非概率面板)每天看到 AI 生成信息 36%→46%、仅 11% 有把握辨别、社交平台新闻净信任 -8→-15;皮尤(概率面板)2025 年 75% 从不从聊天机器人获取新闻、半数使用者遇到不准确新闻。缺:概率样本的多期时间序列、娱乐/广告/新闻的 AI 惩罚差异"
+ },
+ "新方向": [],
+ "检索词": [
+  "Amazon v. Perplexity Comet Ninth Circuit remand district court 2026",
+  "Amazon Perplexity petition rehearing en banc denied OR granted October 2026",
+  "Walmart Target third-party AI agents checkout policy robots.txt agentic commerce 2026 retailers block or partner",
+  "corporate.walmart.com Agent Gateway AI agents terms Sparky October 2026",
+  "Amazon blocks Meta Muse AI agent shopping purchases 2026",
+  "Whatnot GMV 2025 live shopping US market size estimate Coresight 2026",
+  "AI video generation API price per second cut 2026 pricing",
+  "Higgsfield annualized revenue enterprise marketing customers US share 2026",
+  "survey 2026 marketers reduce creative agency spend generative AI in-house content production percent",
+  "Pew Research 2026 Americans trust AI-generated content social media news survey",
+  "New York S.9051B AI companion chatbot law minors age verification audit Hochul signed October 2026 California SB 1119",
+  "Coresight Research US livestream shopping sales 2026 billion forecast TikTok Shop live"
+ ],
+ "具名词出处": [
+  {
+   "词": "Ninth Circuit",
+   "出处": "记忆(上诉法院辖区为常识;检索结果随即证实,见 R302-001)"
+  },
+  {
+   "词": "Comet",
+   "出处": "记忆(Perplexity 浏览器名;R302-001 原文证实)"
+  },
+  {
+   "词": "robots.txt",
+   "出处": "通用技术词"
+  },
+  {
+   "词": "corporate.walmart.com",
+   "出处": "记忆(沃尔玛官网域名)"
+  },
+  {
+   "词": "Agent Gateway",
+   "出处": "第 3 次检索结果(ppc.land、stellagent 标题)"
+  },
+  {
+   "词": "Sparky",
+   "出处": "第 3 次检索结果(stellagent.ai walmart-sparky 标题)"
+  },
+  {
+   "词": "October 2026",
+   "出处": "第 3 次检索结果称沃尔玛 2026-10 公告"
+  },
+  {
+   "词": "Meta Muse",
+   "出处": "第 3 次检索结果(stellagent/pulse.bot 摘要:亚马逊屏蔽 Meta 智能体 Muse)"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "记忆(机构名)"
+  },
+  {
+   "词": "TikTok Shop",
+   "出处": "记忆(平台名)"
+  },
+  {
+   "词": "Hochul",
+   "出处": "任务单新方向来源网址(governor-hochul-signs...)"
+  },
+  {
+   "词": "rehearing en banc",
+   "出处": "第 1 次检索结果(Amazon 2026-08-18 申请全院重审)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "mediapost.com(403)",
+  "sportscollectorsdaily.com(403)",
+  "marketingweek.com(403)",
+  "emarketer.com(403)",
+  "cfotech.co.uk(403)",
+  "news.skila.ai(404,改读 dev.to 转载)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

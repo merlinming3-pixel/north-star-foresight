@@ -1,0 +1,89 @@
+{
+ "格子结果": {
+  "创作者营销平台与广告中介|规模与采用": "部分:IAB 研究 370 亿美元(2025 预测)与 EMARKETER 创作者收入 211 亿美元(转述),口径不同;无一手财报",
+  "创作者营销平台与广告中介|单位经济": "部分:ANA 代理商抽成 30%(转述,原件不可达)、分层报价区间(供应商博客,差异 4 倍);无平台公司财报",
+  "创作者营销平台与广告中介|用户行为": "满足:IAB 调查 48% 必买、AI 使用与 95% 顾虑,Linquia/CreatorIQ 采用比例",
+  "社交电商与带货|规模与采用": "部分:EMARKETER 预测经 Retail Dive/NetInfluencer 转述,CivicScience 36% 渗透率;EMARKETER 原件不可达,无 TikTok 官方 GMV",
+  "社交电商与带货|单位经济": "部分:6% 推荐费、创作者佣金 10–20%、总抽成约 30%,均为第三方(FastMoss 等)估算,无官方文件",
+  "社交电商与带货|用户行为": "满足:CivicScience 与 Sprout Social 调查,两者口径不同(19% 对 67%)"
+ },
+ "新方向": [
+  {
+   "方向": "创作者营销平台融资低迷与整合并购(检索摘要称 2026 年前 5 月创作者经济融资约 5800 万美元对 2025 同期约 8.07 亿,并购活跃)",
+   "来源": "https://www.contentgrip.com/notable-influencer-marketing-funding-rounds-and-acquisitions/",
+   "发布日期": "2026(检索摘要,具体日期未核)"
+  },
+  {
+   "方向": "创作者营销测量与透明度缺口(ANA:61% 高管薪酬模式不透明或不明;67% 称测量最难;检索摘要称欺诈损耗 15%)",
+   "来源": "https://ppc.land/ana-finds-67-of-marketers-call-influencer-measurement-the-hardest-step/",
+   "发布日期": "2026(检索摘要,具体日期未核)"
+  }
+ ],
+ "检索词": [
+  "influencer marketing spend United States 2026 eMarketer forecast",
+  "US social commerce sales 2026 forecast billion",
+  "TikTok Shop US seller commission rate referral fee 6% affiliate creator commission 2026",
+  "consumers purchased through social media survey 2026 trust influencer recommendations Gen Z percent US",
+  "IAB creator economy ad spend 2025 report billion US creator ad revenue 2026",
+  "influencer marketing platform agency fee take rate CPM creator rates per post 2026 benchmark nano micro",
+  "ANA influencer marketing compensation report 2026 agencies creators share of spend",
+  "TikTok Shop US 2026 GMV gross merchandise value Instagram Facebook shopping Amazon creator affiliate program",
+  "creator marketing platform funding acquisition 2026 influencer marketing software market US brands adopting platforms"
+ ],
+ "具名词出处": [
+  {
+   "词": "eMarketer",
+   "出处": "记忆"
+  },
+  {
+   "词": "TikTok Shop",
+   "出处": "记忆"
+  },
+  {
+   "词": "6%",
+   "出处": "记忆"
+  },
+  {
+   "词": "affiliate",
+   "出处": "记忆"
+  },
+  {
+   "词": "Gen Z",
+   "出处": "记忆"
+  },
+  {
+   "词": "IAB",
+   "出处": "记忆"
+  },
+  {
+   "词": "ANA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Instagram",
+   "出处": "记忆"
+  },
+  {
+   "词": "Facebook",
+   "出处": "记忆"
+  },
+  {
+   "词": "Amazon",
+   "出处": "记忆"
+  },
+  {
+   "词": "GMV",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 9,
+ "打开原文次数": 9,
+ "备注": "检索次数 9(第 10 次起系统提示本轮搜索额度用完,未能补第 10–12 次);EMARKETER、MediaPost、Tubefilter 官网拒绝程序访问,未绕过。创作者营销平台缺公司级一手数据(财报)。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

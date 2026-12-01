@@ -1,0 +1,41 @@
+{
+ "格子结果": {
+  "外部冲击|宏观|与主要邻国及前几大贸易伙伴的双边关系(逐国写)": "部分:日(仲裁请求、基金被拒、无 G20 会谈)、美(KORUS 修订、232 汽车悬念、CRS 一手性质的研究机构文件)、中(游客恢复)各有卡;缺中国、朝鲜的官方一手文件,UPI 403 拒绝程序访问,日本外务省 PDF 未能核实",
+  "外部冲击|中观|冲击对各行业的传导": "部分:汽车(现代起亚在华腰斩)、零售(乐天在华退出)、免税/旅游(游客与代购)、出口(央行下调预测、6 月出口)有卡;均为媒体报道,无官方统计或公司财报原件,消费品(化妆品)传导只在摘要里,未成卡"
+ },
+ "新方向": [
+  {
+   "方向": "中国电商法(2019-01 施行)对代购与韩国免税业的冲击",
+   "来源": "https://moodiedavittreport.com/chinese-visitor-levels-to-south-korea-continue-recovery-amid-surging-japanese-arrivals/",
+   "发布日期": "2018-12-26"
+  },
+  {
+   "方向": "日本游客赴韩快速增长(2018-10 同比 +61.7%),日韩关系恶化对其传导",
+   "来源": "https://moodiedavittreport.com/chinese-visitor-levels-to-south-korea-continue-recovery-amid-surging-japanese-arrivals/",
+   "发布日期": "2018-12-26"
+  }
+ ],
+ "检索词": [
+  "South Korea Japan trade tensions forced labor ruling Korean companies impact 2019",
+  "THAAD Chinese tourists South Korea decline duty free cosmetics retail impact 2018 2019",
+  "Korea Joint Statement Japan arbitration request Article 3 1965 claims agreement May 2019 Japan MOFA",
+  "Korea Tourism Organization Chinese visitors 2018 arrivals statistics THAAD group tour ban 2017 decline",
+  "KORUS amended agreement signed September 2018 steel quota autos Section 232 exemption Korea USTR fact sheet",
+  "Korea exports 2019 June China US Japan share of exports Ministry of Trade Industry and Energy decline semiconductors",
+  "Lotte Mart China stores sale THAAD retaliation losses Lotte Shopping 2018 annual results",
+  "Bank of Korea report impact of US-China trade dispute on Korean economy exports growth forecast 2019 consumption",
+  "한일 무역 일본 수입 의존도 소재 부품 장비 2018 무역협회 대일 무역적자",
+  "Hyundai Kia China sales share THAAD boycott 2018 Amorepacific China sales Korean cosmetics Chinese consumers shift",
+  "Korea Joongang Daily Japan South Korea relations June 2019 compensation fund proposal rejected Osaka G20 no summit"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 8,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "检索 11 次未满 12;原因:连续两格检索多个角度后,多个网站(UPI、CNA、Yahoo、Bloomberg 镜像、JETRO)拒绝程序访问或打不开,未绕过。不可达:upi.com(403)、cna.com.tw(403)、au.news.yahoo.com(429)、jetro.go.jp(503)、bloombergquint.com(连接失败)。打开原文成功 8 次(含 Japan Times、Moodie、CRS、Korea Times 三篇、asianews 等)。"
+}

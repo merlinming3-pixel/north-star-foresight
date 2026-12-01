@@ -1,0 +1,133 @@
+{
+ "格子结果": {
+  "短视频平台|单位经济": "满足:Meta 2026-Q3 新闻稿原文(收入、营业成本、经营利润、广告价格 +14%,一手)+ YouTube Q3 广告收入 112.1 亿美元(媒体转述)。",
+  "短视频平台|用户行为": "满足:Pew 2026-08 调查(TikTok 37%、YouTube 84%,20% 在 TikTok 获取新闻)与 Pew 2026-03 汇总(青少年 21% 几乎一直在用、使用原因);YouTube 占美国电视时长超 15%。",
+  "AI 生成视频社交应用与 AI 视频信息流|单位经济": "部分:补到参照国可灵 AI Q2 营收 8.5 亿元、增速超 200% 及母公司毛利率下降(媒体转述财报);美国本土 AI 视频应用仍无一手收入成本数字(OpenAI 帮助中心不可达)。",
+  "AI 生成视频社交应用与 AI 视频信息流|制度": "满足:加州参议院司法委员会官方分析(罚款每次 5,000 美元、100 万用户门槛,一手)+ 签署版 AB 853 大型平台 2027-01-01 义务(研究机构摘要)。",
+  "AI 生成视频社交应用与 AI 视频信息流|参照国对应": "满足:中国《标识办法》(新华网转载中国网信网,一手)、抖音标识落实、广电总局 AI 微短剧分类分层备案、2026Q1 AI 微短剧 12.2 万部占 95%、可灵营收与融资。",
+  "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|规模与采用": "部分:营销方 AI 创作者内容投放 +79%、89% 品牌回避虚拟网红、Khaby Lame 9.75 亿美元协议后股价跌超 90%;均为研究机构或媒体,无一手来源(SEC 全文检索无结果)。",
+  "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|用户行为": "部分:新增 Billion Dollar Boy 美英调查(偏好 AI 创作者内容从 60% 降至 26%);无一手来源,本格性质上一手来源以学术调查为主(已有 R104-014 Gartner、R104-018 路透所)。",
+  "AI 内容生产工具(文案、图像、视频生成与剪辑、配音本地化)|规模与采用": "满足:人口普查局 BTOS 官方统计(信息业 AI 使用率 39.7%,2026-05)+ 第三方转录最新一轮(全美 24.2%,信息业 45.0%,2026-10)。"
+ },
+ "新方向": [
+  {
+   "方向": "人口普查局 2026-10-19 起把 BTOS 问卷中的'人工智能'改称'超级智能(SI)',依据第 14434 号行政令;官方 AI 采用率口径断档,监测时需注意",
+   "来源": "https://startbusinessbystate.com/small-business-ai-use-by-state/",
+   "发布日期": "2026-11-06"
+  },
+  {
+   "方向": "Meta 与 52 个州检察长就青少年心理健康诉讼达成和解(最高约 185.9 亿美元,2026-Q3 计提 98.9 亿美元),平台青少年保护成本进入单位经济",
+   "来源": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Reports-Third-Quarter-2026-Results-2026.pdf",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "中国 AI 微短剧按投资额三级备案、AI 占比强制片头标注,强制备案后大批作品被清退——可作为美国 AI 短剧/AI 原生视频治理与出清的参照",
+   "来源": "https://www.thepaper.cn/newsDetail_forward_33643733",
+   "发布日期": "2026-07-23"
+  }
+ ],
+ "检索词": [
+  "Meta third quarter 2026 results press release investor revenue cost of revenue operating margin",
+  "YouTube advertising revenue third quarter 2026 earnings Shorts",
+  "Alphabet Announces Third Quarter 2026 Results abc.xyz pdf YouTube ads subscriptions",
+  "Pew Research 2026 Americans social media use TikTok YouTube share of adults news consumers",
+  "快手 2026年第二季度 业绩公告 可灵AI 收入 港交所",
+  "AB 853 California AI Transparency Act text \"large online platform\" \"capture device\" penalty $5,000 per violation provenance 2027 2028",
+  "国家网信办 人工智能生成合成内容标识 办法 施行 平台 隐式标识 显式标识 原文",
+  "AI influencers virtual influencers 2026 survey brands share using AI creators United States percent marketers",
+  "Census Bureau Business Trends and Outlook Survey AI use rate 2026 percent of firms using artificial intelligence information sector",
+  "OpenAI announces Sora app shutdown date reason compute cost official blog 2026",
+  "广电总局 AI短剧 漫剧 2026 备案 管理 通知 数量 规模",
+  "creators license AI digital twin likeness voice marketplace 2026 payouts number of creators earnings",
+  "SEC EDGAR 全文检索:\"Khaby\"(2025-12-01 至 2026-11-12)"
+ ],
+ "具名词出处": [
+  {
+   "词": "Meta",
+   "出处": "R102-015"
+  },
+  {
+   "词": "YouTube / Shorts",
+   "出处": "R102-018"
+  },
+  {
+   "词": "Alphabet",
+   "出处": "第 2 次检索结果(thewrap.com/industry-news/business/alphabet-earnings-q3-2026/)"
+  },
+  {
+   "词": "abc.xyz",
+   "出处": "记忆(Alphabet 投资者网站域名)"
+  },
+  {
+   "词": "Pew Research",
+   "出处": "R104-017"
+  },
+  {
+   "词": "TikTok",
+   "出处": "R102-019"
+  },
+  {
+   "词": "快手 / 可灵AI",
+   "出处": "R122-019、R104-011"
+  },
+  {
+   "词": "港交所",
+   "出处": "记忆(快手上市地)"
+  },
+  {
+   "词": "AB 853",
+   "出处": "R103-019"
+  },
+  {
+   "词": "$5,000 per violation",
+   "出处": "记忆(加州 AI 透明度法罚则);结果在官方分析中得到核实"
+  },
+  {
+   "词": "large online platform / capture device / 2027 / 2028",
+   "出处": "R103-019(大型在线平台、2027-01-01);capture device 与 2028 来自记忆"
+  },
+  {
+   "词": "国家网信办 / 人工智能生成合成内容标识办法",
+   "出处": "记忆(任务单'AI 生成内容标识'的中国对应法规名)"
+  },
+  {
+   "词": "Census Bureau / Business Trends and Outlook Survey",
+   "出处": "记忆(美国官方企业 AI 采用调查)"
+  },
+  {
+   "词": "OpenAI / Sora",
+   "出处": "R104-011、R103-014"
+  },
+  {
+   "词": "广电总局",
+   "出处": "第 7 次检索所读新华网报道(四部门含国家广播电视总局)"
+  },
+  {
+   "词": "Khaby",
+   "出处": "R104-013"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 24,
+ "不可达": [
+  "investor.atmeta.com(拒绝程序访问,改用 q4cdn 托管 PDF)",
+  "abc.xyz Alphabet 业绩新闻稿 PDF(拒绝程序访问)",
+  "jamessharp.co.uk 转载页(拒绝)",
+  "leginfo.legislature.ca.gov(拒绝)",
+  "help.openai.com(拒绝)",
+  "news.10jqka.com.cn(拒绝)",
+  "emarketer.com(拒绝)"
+ ],
+ "可用工具": [
+  "Meta 业绩新闻稿 PDF 可从其 IR 托管域名 s21.q4cdn.com 取得",
+  "加州参议院司法委员会分析 PDF(sjud.senate.ca.gov)可取",
+  "人口普查局 census.gov 故事页可取;BTOS 下载页可打开"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

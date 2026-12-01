@@ -1,0 +1,103 @@
+{
+ "格子结果": {
+  "E制度|微观|头部公司的合规状态与牌照": "部分:TikTok USDS 合资 2026-01 成立(二手);FTC/DOJ 儿童隐私和解仅见摘要,未成卡",
+  "E制度|宏观|央行与财政": "满足:美联储 2026-10-28 声明原文(利率 3.75-4.00%)",
+  "E制度|宏观|税制": "部分:马里兰数字广告税被判无效、上诉中(摘要);华盛顿/犹他未查到",
+  "E制度|宏观|执政与政策过程": "部分:2025-12 行政令联邦优先权路径(二手原文);FTC/FCC 后续是否已发声明未确认",
+  "E制度|宏观|政府组织": "部分:加州 SB 942 进入实施期(律所原文);FCC/FTC 现任领导与机构职能未查",
+  "外部冲击|宏观|地缘政治": "满足:路透 2026-11-09 中美休战延期、APEC 将会面",
+  "外部冲击|中观|冲击对各行业的传导": "部分:IEEPA 被裁无效、301 调查含数字服务税(摘要)",
+  "外部冲击|微观|冲击对头部公司与人群的直接影响": "部分:仅 MediaPost 摘要一条,低可信",
+  "外部冲击|宏观|金融": "部分:10 月纳指回调、AI 资本开支担忧(二手聚合站,低可信)",
+  "外部冲击|宏观|疫病": "满足:麻疹 5,182 例(CDC 数据经 Al Jazeera);无联邦紧急状态",
+  "外部冲击|宏观|天气与农业": "查无:预算用尽,未检索(本格与社交内容产业关联弱)",
+  "中国:下沉市场短剧|规模与采用": "部分对应有数:5 月去重用户 8.51 亿、红果月活 3.56 亿、漫剧独立赛道、三线以下占约一半;子品类:竖屏/横屏、免费 APP/小程序/付费、AI 漫剧、真人;缺女频/男频下沉拆分与规模金额的一手数据"
+ },
+ "新方向": [
+  {
+   "方向": "中国《微短剧发展管理办法》强制 AI 标识与平台全审(对照美国 AI 标识制度走向)",
+   "来源": "https://www.zaikei.co.jp/releases/3682038/",
+   "发布日期": "2026-10-26"
+  },
+  {
+   "方向": "AI 漫剧(AI 生成动画短剧)成为独立赛道,可能向美国移植",
+   "来源": "https://www.thepaper.cn/newsDetail_forward_33671546",
+   "发布日期": "2026-07-28"
+  },
+  {
+   "方向": "各州数字广告税诉讼(马里兰被判无效,华盛顿、犹他同类法律待决)",
+   "来源": "https://marylandmatters.org/2026/08/14/digital-ad-sales-tax-struck-down/",
+   "发布日期": "2026-08-14"
+  },
+  {
+   "方向": "TAKE IT DOWN 法 2026-05-19 起由 FTC 执法(深度伪造/非自愿私密影像)",
+   "来源": "https://www.loeb.com/en/insights/publications/2026/06/childrens-online-privacy-in-2026-congress-stalls-again-ftc-signals-priorities",
+   "发布日期": "2026-06"
+  }
+ ],
+ "检索词": [
+  "TikTok USDS joint venture divestiture status 2026 Oracle ByteDance",
+  "FTC Section 230 AI-generated content labeling law 2026 federal preemption state AI laws executive order",
+  "US tariffs China trade truce November 2026 digital services tax creators advertising",
+  "China micro-drama short drama market size 2026 lower-tier cities users CNNIC",
+  "Federal Reserve FOMC October 2026 decision federal funds rate target range statement",
+  "California AI Transparency Act SB 942 effective date AI-generated content disclosure watermark 2026 platforms",
+  "Section 301 tariffs replace IEEPA Supreme Court ruling 2026 digital trade US economy advertising market outlook",
+  "CDC measles H5N1 outbreak US November 2026 public health emergency",
+  "state digital advertising tax Maryland Washington 2026 ruling Meta Google ad tax creators",
+  "FTC chairman FCC chairman 2026 social media platforms enforcement Kids Online Safety Act Congress November 2026",
+  "AI stocks selloff bubble concerns Nasdaq record October 2026 Meta Alphabet capex credit markets",
+  "下沉市场 短剧 用户 规模 2026 小程序短剧 三线以下城市 子品类 女频 男频 漫剧"
+ ],
+ "具名词出处": [
+  {
+   "词": "TikTok / ByteDance / Oracle",
+   "出处": "记忆(行业常识,检索词设计时),后在 R126-001 来源中核实"
+  },
+  {
+   "词": "Section 230 / FTC",
+   "出处": "记忆"
+  },
+  {
+   "词": "IEEPA / Section 301",
+   "出处": "记忆"
+  },
+  {
+   "词": "CNNIC",
+   "出处": "任务单(参照国/格子说明含中国官方机构,未直接出现,记忆)"
+  },
+  {
+   "词": "FOMC",
+   "出处": "记忆"
+  },
+  {
+   "词": "SB 942",
+   "出处": "记忆"
+  },
+  {
+   "词": "Maryland / Washington / Meta / Google",
+   "出处": "记忆"
+  },
+  {
+   "词": "Kids Online Safety Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "Nasdaq / Alphabet / Meta capex",
+   "出处": "记忆"
+  },
+  {
+   "词": "QuestMobile 等(中文检索词无)",
+   "出处": "R126-010 来源于检索结果"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 13,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

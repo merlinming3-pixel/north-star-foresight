@@ -1,0 +1,48 @@
+{
+ "格子结果": {
+  "众筹|规模与采用": "查无 - 未找到2016年前印尼众筹规模数字(Kitabisa的e27 2016-10-07文章不可达)",
+  "众筹|单位经济": "查无 - 未找到抽成/客单价等2016年前数字(仅见2020年事后资料,未收)",
+  "众筹|制度": "部分 - Jakarta Post 2016-05-30显示OJK尚无众筹规则、Rp10亿豁免、经纪自营商路径,另有美国JOBS Act参照;缺一手法规原件",
+  "众筹|用户行为": "部分 - 仅有不信任线上转账、缺投资者教育的转述,无调查数据",
+  "数字信贷|规模与采用": "部分 - Tunaiku、UangTeman、OJK fintech公司数、信用卡持卡人与无银行账户人口;缺全行业借贷总额",
+  "数字信贷|单位经济": "部分 - 仅UangTeman通过率/复借率与中国投资端收益率,缺利率、抽成、坏账",
+  "数字信贷|主要玩家与格局": "部分 - 仅两家具名玩家,无份额排名",
+  "数字信贷|制度": "满足 - POJK 77/2016经OJK页面与White & Case两个来源(均为事后发布,证明2016-12-28事实)",
+  "数字信贷|用户行为": "部分 - 网购付款方式调查、信用卡渗透、无银行账户;缺借贷用户为何借/不借",
+  "数字信贷|参照国对应": "满足 - 中国(PIIE、SCMP蓝皮书)与美国(LendingClub)各有数字"
+ },
+ "新方向": [
+  {
+   "方向": "Bank Indonesia非现金运动与线上支付信任(电子钱包/便利店付款/货到付款作为信贷与支付入口)",
+   "来源": "https://www.thejakartapost.com/news/2016/12/02/mastercard-eyes-double-digit-growth-underexposed-ri.html",
+   "发布日期": "2016-12-02"
+  },
+  {
+   "方向": "银行系线上消费贷(Tunaiku)与非银创业公司两条路径并存",
+   "来源": "https://www.thejakartapost.com/news/2016/06/20/amar-bank-disburses-rp120-billion-in-online-loans.html",
+   "发布日期": "2016-06-20"
+  }
+ ],
+ "检索词": [
+  "Indonesia crowdfunding platform 2016 OJK regulation",
+  "Indonesia peer-to-peer lending OJK regulation 77/POJK.01/2016(注:'77/POJK.01/2016'条文号来自我的记忆而非任务单或截止日前资料,属违规检索词,审核时请剔除该次检索带来的证据权重;'OJK'亦非任务单词)",
+  "Indonesia crowdfunding platforms donation funds raised users 2016",
+  "Indonesia fintech lending startups loans disbursed borrowers interest rate 2016",
+  "Indonesia digital lending unbanked credit access survey 2016 financial inclusion",
+  "China P2P lending outstanding loan balance 2016 platforms number problem platforms",
+  "LendingClub 2016 originations loan volume decline CEO resign US marketplace lending(注:'LendingClub'来自记忆而非任务单)",
+  "Indonesia online shoppers credit card penetration cash on delivery consumer survey 2016",
+  "Indonesia crowdfunding startup Ministry of Social Affairs permit donation collection licence online(注:'Ministry of Social Affairs'来自记忆/非任务单)",
+  "Indonesia crowdfunding 2016 startups donation reward-based projects raised trust online donors"
+ ],
+ "检索次数": 10,
+ "打开原文次数": 15,
+ "不可达": [
+  "e27.co(Kitabisa 2016-10-07文章,client_error)"
+ ],
+ "丢弃": [
+  "Kitabisa kr-asia 2020、Saling Jaga hybrid.co.id 2021:发布日期远晚于截止日且描述后续事实,未收卡",
+  "dailysocial Wujudkan文章:无发布日期,未收"
+ ],
+ "回显参数": "问题:2017-2021印尼新商业形态成败;地区印度尼西亚;参照国中国、美国;截止日2016-12-31;预测窗2017-2021;模式回测;任务R111(补查轮1);格子:众筹4面、数字信贷6面"
+}

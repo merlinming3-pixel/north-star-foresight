@@ -1,0 +1,95 @@
+{
+ "格子结果": {
+  "分类信息/二手交易|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 iCar Asia 半年报和 2016 全年 Appendix 4E(一手、ASX 披露):Mobil123 收入、访客、挂牌、线索;另有 Selular 给出 OLX 2015→2016 基数。卡 R202-001/002/005。"
+  },
+  "分类信息/二手交易|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "iCar Asia 一手财报给出分国收入(印尼约占 5.8%)和'领先'自述(R202-003),但没有找到印尼分类信息市场份额的一手来源;OLX 67% 仍只有 Millward Brown 转述。"
+  },
+  "分类信息/二手交易|用户行为": {
+   "结果": "满足",
+   "说明": "一手:经销商付费置顶挂牌数是 2016 年 1 月的 3 倍以上(R202-004);媒体:OLX 品类和品牌偏好(R202-006);APJII 交易行为转述(R202-007)。"
+  },
+  "线上到线下自提(O2O pickup)|规模与采用": {
+   "结果": "部分",
+   "说明": "只补到 PopBox 2015 年 4 个点位(两家媒体交叉,R202-011);Alfamart 官网材料被 reCAPTCHA 挡住,没有找到一手规模数字。"
+  },
+  "线上到线下自提(O2O pickup)|单位经济": {
+   "结果": "查无",
+   "说明": "PopBox 两篇报道都没有收费或交易量;AMRT 向网上业务子公司 PT Sumber Trijaya Lestari 注资(Kontan 2017-03-06)发生在截止日后,而且没写明就是 Alfacart,未收卡。检索词:PopBox loker jumlah lokasi transaksi per bulan 2016;Sumber Alfaria Trijaya annual report 2016 Alfacart。"
+  },
+  "线上到线下自提(O2O pickup)|用户行为": {
+   "结果": "部分",
+   "说明": "APJII 2016 调查(detik 转述):网购者 36.7% 用 ATM 付款,63.5% 做过线上交易(R202-007);APJII 原件没找到。"
+  },
+  "在线旅游预订(OTA)|规模与采用": {
+   "结果": "满足",
+   "说明": "一手官方统计:BPS 2016 年国内航空旅客 8040 万(+16.97%)等,由 setkab.go.id 转述(R202-010);媒体:Traveloka 2016 年中约 600 万 App 用户、12 月下载超 1000 万(R202-008/009)。"
+  },
+  "在线旅游预订(OTA)|单位经济": {
+   "结果": "查无",
+   "说明": "能找到的酒店 OTA 佣金数字(PHRI 说 15–30%、15–20%)都发布于 2017-11 和 2024,说的是截止日后的情况,未收卡。检索词:komisi online travel agent hotel persen 2016 Indonesia;maskapai porsi penjualan tiket melalui online travel agent persen 2016。"
+  },
+  "在线旅游预订(OTA)|主要玩家与格局": {
+   "结果": "查无",
+   "说明": "本轮没有新增具名份额或排名的来源;tirto.id《Para jawara bisnis travel online Indonesia》打不开。检索词:Traveloka siaran pers 2016 aplikasi diunduh juta transaksi。"
+  },
+  "在线旅游预订(OTA)|用户行为": {
+   "结果": "部分",
+   "说明": "APJII 2016:买票是最常见的线上交易(R202-007,无百分比);Traveloka 返乡季 App 搜索量是平日的 3 倍(R202-008)。都是媒体转述,没有一手来源。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "汽车/摩托车垂直分类信息(Mobil123 等)的变现:收入小、亏损大,经销商付费置顶增长快",
+   "来源": "https://www.icarasia.com/uploads/pages/press/financial_results/2016-q2-half-yearly-report.pdf?rand=10087",
+   "发布日期": "2016-08-25"
+  },
+  {
+   "方向": "OLX 交易额以汽车为主(月约 19 万亿印尼盾),二手车可能是分类信息变现的主战场",
+   "来源": "https://selular.id/2017/02/apa-barang-bekas-paling-laku-di-olx/",
+   "发布日期": "2017-02-08(事后资料,只证明 2016 年的事实)"
+  }
+ ],
+ "检索词": [
+  "Alfamart laporan tahunan 2016 Alfacart pdf",
+  "survei penetrasi pengguna internet Indonesia 2016 pdf",
+  "APJII infografis penetrasi perilaku pengguna internet Indonesia survey 2016 konten komersial",
+  "\"Penetrasi & Perilaku Pengguna Internet Indonesia\" 2016 APJII pdf",
+  "maskapai porsi penjualan tiket melalui online travel agent persen 2016",
+  "OLX Indonesia annual report 2016 classifieds Indonesia growth pdf",
+  "iCar Asia 2016 annual report Mobil123 Indonesia audience listings ASX",
+  "Sumber Alfaria Trijaya annual report 2016 Alfacart",
+  "PopBox loker jumlah lokasi transaksi per bulan 2016",
+  "Traveloka siaran pers 2016 aplikasi diunduh juta transaksi",
+  "komisi online travel agent hotel persen 2016 Indonesia",
+  "BPS jumlah penumpang angkutan udara domestik 2016 berita resmi statistik"
+ ],
+ "检索词来源说明": "APJII 来自 detik 2016-10-25 的搜索结果;iCar Asia、Mobil123 来自第 6 次检索结果(investsmart 'iCar Asia: Result 2016');Sumber Alfaria Trijaya、AMRT 来自第 1 次检索结果;其余词来自任务单或已有卡(OLX、Alfacart、PopBox、Traveloka)。",
+ "检索次数": 12,
+ "打开原文次数": 23,
+ "打开原文说明": "共尝试 23 次(另有 1 次 curl),成功 15 次;失败:bisnis.com、investsmart、e27、tirto(client_error);alfamart.co.id ×2、ftp.alfamart.co.id(reCAPTCHA);内容无关或在截止日后:kontan insight、industry.co.id、kontan PHRI。",
+ "不可达": [
+  "alfamart.co.id / ftp.alfamart.co.id(reCAPTCHA;代理直连 403),改读 Scribd 转载摘要",
+  "teknologi.bisnis.com(Tiket.com 2016 年返乡季收入 +40% 一文)",
+  "tirto.id",
+  "e27.co(MatahariMall 与 Pos Indonesia O2O 一文)",
+  "APJII 2016 调查原件(检索两次没找到 PDF,只有媒体转述)"
+ ],
+ "卡数": 12,
+ "回显参数": {
+  "任务": "R202",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R202.jsonl",
+  "id 范围": "R202-001 至 R202-012"
+ }
+}

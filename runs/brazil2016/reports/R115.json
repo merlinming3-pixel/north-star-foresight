@@ -1,0 +1,70 @@
+{
+ "格子结果": {
+  "在线旅游|规模与采用": "部分:Phocuswright(2016-11)OTA 2015年预订额103亿美元、2020年预测295亿美元,Criteo移动占比17%;但口径可能为拉美而非巴西,无巴西用户数/渗透率一手数据",
+  "在线旅游|单位经济": "部分:仅查到Decolar佣金上调最多22%(Panrotas 2016-07),无基础佣金率、客单价、获客成本",
+  "在线旅游|制度": "部分:Fohb 2016-08向CADE投诉OTA平价条款(依据Lei 12.529/11),属投诉阶段、媒体转述;无OTA专门法规或一手文件",
+  "在线旅游|用户行为": "满足:Momondo、Phocuswright/Expedia、Criteo三个独立调查(均经Panrotas转述,无一手)",
+  "零售服务化(增值服务)|规模与采用": "查无:检索无相关截止日前规模数字",
+  "特许加盟|规模与采用": "部分:ABF 2015全年与2016Q3数字有两家媒体转述,可核对,但未打开ABF原件,无一手",
+  "预付账户/电子货币(emissor de moeda eletrônica)|规模与采用": "查无:截止日前未找到预付账户数/余额/交易额(BCB页面与监督报告无数字,可得数字均为2018年后资料已弃用)",
+  "预付账户/电子货币(emissor de moeda eletrônica)|单位经济": "部分:Acesso-PagSeguro预付卡办卡费12.90雷亚尔、无月费、交易费三方分成,无费率",
+  "预付账户/电子货币(emissor de moeda eletrônica)|主要玩家与格局": "查无:仅见Acesso、PagSeguro、MasterCard具名,无份额或排名",
+  "预付账户/电子货币(emissor de moeda eletrônica)|制度": "满足:BCB Circular 3.680(官方)+ BCB 2014监督报告(官方)",
+  "预付账户/电子货币(emissor de moeda eletrônica)|用户行为": "部分:仅见40%无银行账户、50%现金领薪(MobileTime引述,来源不明)",
+  "预付账户/电子货币(emissor de moeda eletrônica)|参照国对应": "满足:中国(DIGITIMES,2015第三方支付49.5万亿元及2016年7月监管)、美国(Pew两份,2300万月活预付卡用户与CFPB规则),均非一手"
+ },
+ "新方向": [
+  {
+   "方向": "OTA平价条款与佣金上调引发酒店抵制及反垄断投诉(CADE)",
+   "来源": "https://www.panrotas.com.br/viagens-corporativas/mercado/2016/08/hoteis-vao-ao-cade-contra-expedia-decolar-e-booking_128141.html",
+   "发布日期": "2016-08-03"
+  },
+  {
+   "方向": "预付卡经mPOS商户网络分发、面向无银行账户人群(Acesso-PagSeguro)",
+   "来源": "https://www.mobiletime.com.br/noticias/18/09/2015/acesso-aposta-em-parceria-com-pagseguro-para-alavancar-cartoes-de-debito-pre-pago/",
+   "发布日期": "2015-09-18"
+  },
+  {
+   "方向": "中国央行2016年7月对非银行支付机构的实名/分级限额/牌照评级规则(参照国监管路径)",
+   "来源": "https://digitimes.com/news/a20160926PD203.html?mod=0",
+   "发布日期": "2016-09-26"
+  },
+  {
+   "方向": "App成为巴西线上订房主渠道(App占订单12%→54%)",
+   "来源": "https://www.panrotas.com.br/noticia-turismo/tecnologia/2016/12/17-das-compras-de-viagens-sao-feitas-via-mobile-no-brasil_142359.html",
+   "发布日期": "2016-12-07"
+  }
+ ],
+ "检索词": [
+  "Brazil online travel market size 2016 online travel agencies bookings Phocuswright",
+  "emissor de moeda eletrônica Banco Central relatório de economia bancária 2016 contas de pagamento pré-pagas",
+  "ABF franchising faturamento 2016 número de redes unidades Associação Brasileira de Franchising",
+  "cartões pré-pagos 2016 número de cartões valor transacionado Abecs crescimento",
+  "cartão pré-pago mercado 2015 2016 Abecs milhões de cartões volume R$ bilhões emissores",
+  "Brasil agências de viagem online comprar pela internet pesquisa 2016 brasileiros viagens celular reserva hotel OTA panrotas",
+  "hotéis comissão OTA Decolar paridade tarifária CADE Procon investigação 2016 hotéis brasileiros",
+  "cartão pré-pago tarifas emissor receita interchange 2016 fintech conta pré-paga lançamento",
+  "China non-bank payment institutions prepaid accounts 2016 Alipay WeChat Pay mobile payment transaction volume iResearch PBOC regulation",
+  "varejo serviços financeiros e agregados lojas supermercados pagamento de contas correspondente bancário 2016 receita serviços varejistas",
+  "US prepaid cards general purpose reloadable market size 2016 CFPB prepaid rule Pew unbanked",
+  "ABF franquias 2015 faturamento R$ bilhões número de redes unidades franchising brasileiro cresce 2015 projeção 2016"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "coad.com.br(预付卡文章,抓取失败)",
+  "chinadaily.com.cn 2016-10-19文章(404)"
+ ],
+ "违规自报": "无故意违规。说明:搜索结果中出现2017年及以后的文章和BCB 2020年EE088,已弃用不作证据;12次检索词均来自任务单与已读截止日前资料(第4、5、8、11、12条含'Abecs''Pew''CFPB''interchange'等词,其中Abecs/CFPB/Pew为我自行加入的机构名,可能不符'检索词只能来自任务单'的要求,请审核员留意)。",
+ "回显参数": {
+  "问题": "巴西2017-2021新商业形态成败",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017-2021",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "格子结果": {
+  "电商交易平台(综合与分类信息)|单位经济": {
+   "结果": "部分",
+   "说明": "补到一手:Rocket Internet 披露Lazada 2015 GMV、净收入、毛利率24.4%、EBITDA/GMV -29%及自营转平台(R203-001/002),但为东南亚六国合计;越南单列只有客单价区间(媒体转述VECITA,R203-007)。"
+  },
+  "电商交易平台(综合与分类信息)|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "一手:阿里巴巴新闻稿(控股Lazada,R203-003);另有VECITA前十交易平台名单(媒体转述,R203-006)、Lazada越南收入4倍(R203-004)、Beyeu/Deca/Lingo退出(R203-009);仍缺具体份额的一手数字。"
+  },
+  "电商交易平台(综合与分类信息)|用户行为": {
+   "结果": "部分",
+   "说明": "VECITA调查(现金支付91%、服装鞋类化妆品64%)经政府网站转载新闻稿(R203-008)及Lazada CEO谈信任低致购物篮小(R203-005),均为媒体口径;报告原件moit.gov.vn不可达。"
+  },
+  "团购/在线促销网站|规模与采用": {
+   "结果": "部分",
+   "说明": "只找到官方主办的Online Friday秋季购物日规模(317家企业、16万单、2030亿盾,R203-015,媒体);团购站本身的规模无新数字,另发现已有卡R104-001的'2016年3月100多个团购站'可能是2011年旧文(R203-014)。"
+  },
+  "团购/在线促销网站|单位经济": {
+   "结果": "部分",
+   "说明": "一手只有参照国:Groupon 10-K 本地品类抽成33.5%(2014年36.6%)、毛利率87.1%(R203-012);越南只有推广费占收入70%以上的旧文数字(R203-014,时点存疑,可信度低)。"
+  },
+  "团购/在线促销网站|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "VECITA前十交易平台名单含hotdeal.vn、cungmua.com(媒体转述官方报告,R203-006);无份额,无一手。"
+  },
+  "团购/在线促销网站|制度": {
+   "结果": "部分",
+   "说明": "一手:法令52/2013第39–41条(券类形式、信息披露、登记、拒收赔偿,R203-010/011),但与已有R104-009同一文件,缺第二个独立来源。"
+  },
+  "团购/在线促销网站|用户行为": {
+   "结果": "部分",
+   "说明": "Online Friday投诉数据:52.19%反映虚假折扣(R203-016,媒体);无团购专项用户调查,学术调查PDF(ktpt.neu.edu.vn)不可达。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "官方主办的全国在线购物日(Online Friday)及其'虚假促销'监督/警示标签机制,作为在线促销的制度化形态",
+   "来源": "https://vietnamnet.vn/khuyen-mai-ao-15-doanh-nghiep-bi-dan-nhan-canh-bao-trong-online-friday-2016-i333976.html",
+   "发布日期": "2016-10-13"
+  },
+  {
+   "方向": "头部综合电商由自营零售转向第三方平台(marketplace)模式,收入率下降",
+   "来源": "https://irpages2.eqs.com/download/companies/rocketinternet/Presentations/160414_RISE_CMD_Annual_Results_2015.pdf",
+   "发布日期": "2016-04-14"
+  }
+ ],
+ "不可达": [
+  "moit.gov.vn(VECITA 2014/2015电商报告原件页面,403)",
+  "brandsvietnam.com(403)",
+  "vov.vn(403)",
+  "ktpt.neu.edu.vn(团购学术调查PDF,403)",
+  "mic.gov.vn 打印页(连接被重置)",
+  "idgvv.com.vn(500)",
+  "kinhte.congthuong.vn(404)",
+  "vnexpress.net Online Friday 2016 12月结果页(404)"
+ ],
+ "检索词": [
+  "Báo cáo thương mại điện tử Việt Nam 2015 VECITA pdf sàn giao dịch thương mại điện tử",
+  "\"Báo cáo thương mại điện tử Việt Nam\" 2015 Cục Thương mại điện tử và Công nghệ thông tin sàn giao dịch giá trị giao dịch Lazada 21%",
+  "Alibaba Lazada investment April 2016 press release gross merchandise volume 2015 Vietnam",
+  "Rocket Internet 2015 annual results Lazada revenue EBITDA margin GMV press release",
+  "Vingroup báo cáo thường niên 2015 Adayroi doanh thu thương mại điện tử",
+  "website mua theo nhóm 2016 Hotdeal Nhommua Cungmua Muachung thị phần doanh thu",
+  "Groupon 10-K 2015 annual report gross billings revenue take rate active customers sec.gov",
+  "\"Vietnam E-commerce Report 2015\" Vietnam E-commerce and Information Technology Agency pdf e-commerce trading floors survey",
+  "\"khuyến mại trực tuyến\" website đăng ký Bộ Công Thương 2015 số lượng sàn giao dịch thương mại điện tử đã đăng ký",
+  "Online Friday 2016 kết quả số đơn hàng doanh nghiệp tham gia Cục Thương mại điện tử",
+  "hotdeal.vn 2016 voucher khách hàng mỗi tháng doanh thu nhà cung cấp",
+  "khảo sát người tiêu dùng Việt Nam mua voucher giảm giá trực tuyến mua theo nhóm tỷ lệ 2015 2016"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 25,
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

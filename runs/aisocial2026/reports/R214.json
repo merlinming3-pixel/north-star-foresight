@@ -1,0 +1,155 @@
+{
+ "格子结果": [
+  {
+   "格子": "咨询与资本并购创作者代理与创作者主导业务(Accenture/Whalar、Compound 2.5 亿美元)|规模与采用",
+   "结果": "满足",
+   "说明": "Accenture 新闻室一手确认 2026-06-08 宣布、07-31 完成收购 Whalar(累计操盘 >6 亿美元);Compound 2.5 亿美元经 TheWrap 与 Manatt 两方确认(Weil、Tubefilter 403),R214-001~006"
+  },
+  {
+   "格子": "AI 经纪人(为无人代理的小创作者提供代理)|规模与采用",
+   "结果": "部分",
+   "说明": "No Logo 的 Lola 约 50 美元/月、对比 20–25% 佣金,仅约 100 名预测试用户;两篇均出自 Net Influencer,无一手来源,也无其他 AI 经纪人的采用规模,R214-007~009"
+  },
+  {
+   "格子": "AI 漫剧与 MCN 矩阵号:单位经济恶化、平台限流|规模与采用",
+   "结果": "满足",
+   "说明": "中国 AI 漫剧 2025 年 189.8 亿元(+276.3%),超 90% 公司不盈利、获客成本从几分涨到几元、过审率 60%→约 30%;抖音公告一手:处置 3.9 万条 / 6,000+ 账号(2026-08-11)及 113.5 万条 / 50.7 万账号(10-28,年份待核),R214-010~014"
+  },
+  {
+   "格子": "平台间抽成差异化(Substack 10% vs Beehiiv 0%+月费)与创作者平台迁移/定价战|规模与采用",
+   "结果": "部分",
+   "说明": "Substack 官方 FAQ 确认抽成 10%;Beehiiv 固定月费,付费订阅收入 800 万→1,900 万美元;从 Substack 迁出的创作者人数查无,R214-015~017"
+  },
+  {
+   "格子": "AI 主题付费通讯高流失(月流失13.33%),免费 AI 内容侵蚀付费层|规模与采用",
+   "结果": "部分",
+   "说明": "AI 类月流失 13.33%、财经类生命周期约 6 个月,只有 Press Gazette 转述的 Beehiiv 报告(原报告未打开),R214-018~019"
+  },
+  {
+   "格子": "美国州级 AI 披露立法(纽约合成表演者法已生效,加州聊天机器人披露法案 AB 1609 状态待核)|规模与采用",
+   "结果": "满足(卡归入'制度'面)",
+   "说明": "纽约 S.8420-A 于 2025-12-11 签署、2026-06-09 生效,罚款 1,000 / 5,000 美元;加州 AB 1609 于 2026-09-28 登记为第 733 章、2027-01-01 生效,只管大企业客服机器人,不针对社交内容;纽约参议院、加州 leginfo 均 403,R214-020~022"
+  },
+  {
+   "格子": "Reddit 与谷歌/OpenAI 授权协议将于 2027 上半年前后到期,续约价格是授权市场定价的检验点|规模与采用",
+   "结果": "满足",
+   "说明": "10-Q 一手:授权收入几乎全来自两家,协议'正接近期满';Q3 其他收入 4,796 万美元,剩余履约义务 6,240 万美元(2027 年 3,050 万);据 WSJ,谷歌协议每年 6,000 万美元、正在谈续约,R214-023~026"
+  },
+  {
+   "格子": "GEO 公司整合期:Scrunch 被 Sitecore 收购、Profound 估值 18 亿美元|规模与采用",
+   "结果": "满足",
+   "说明": "Profound 新闻稿一手:D 轮 1.8 亿美元、估值 18 亿美元、>1,000 家品牌;Scrunch 被 Sitecore 收购(约 2.25 亿美元,彭博报道);10 家公司合计融资约 6.19 亿美元,R214-027~029"
+  },
+  {
+   "格子": "AI 去标识/去水印黑灰产对标识制度的侵蚀|规模与采用",
+   "结果": "部分",
+   "说明": "中国去水印工具 9.9 元起至上千元定制、裁标识可绕过检测;美国侧有公开的开源去除工具(C2PA / SynthID / 可见水印);黑灰产市场规模查无,无一手来源,R214-030~032"
+  },
+  {
+   "格子": "Roblox AI 创作工具 Build(alpha,据称已有超 50 万用户发布 7 万款游戏)与 UGC 游戏 AI 化|规模与采用",
+   "结果": "满足",
+   "说明": "Roblox 股东信一手:Build 用户 >50 万、发布游戏 >7 万款,但只在新西兰、新加坡、塞尔维亚、泰国 alpha,不含美国;前 100 款游戏 >80% 用了 AI,R214-033~035"
+  },
+  {
+   "格子": "AI 短剧/漫剧产能暴增与上游短篇故事 IP 稀缺|规模与采用",
+   "结果": "部分",
+   "说明": "DataEye:2026 上半年抖音新上线 AI 剧 / 漫剧 22.19 万部、日均 >1,200 部;短篇 IP 1–3 天成片;只有第三方来源,R214-036~037(另见 R214-010)"
+  },
+  {
+   "格子": "州级社交媒体互操作与数据可携法案(犹他等)对去中心化社区的影响|规模与采用",
+   "结果": "部分(卡归入'制度'面)",
+   "说明": "犹他 HB 408 登记本一手:《数字选择法》生效日由 2026-07-01 推迟到 2027-07-01;州长签署只见追踪站摘要;去中心化社区的采用规模查无,R214-038~040"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "人工智能客服/聊天机器人'非真人'披露与人工客服接通时限(加州 AB 1609)对品牌 AI 客服与 AI 代理互动的约束",
+   "来源": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1609",
+   "发布日期": "2026-09-28"
+  },
+  {
+   "方向": "Roblox 'Roblox Everywhere'(创作者把游戏自发布到外部应用商店)与'Universal Player'(用 AI 导入任何游戏),预计 2027 上半年首期",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm",
+   "发布日期": "2026-10-29"
+  },
+  {
+   "方向": "出版商因 AI 答案减少引流而考虑封锁谷歌抓取(USA Today、Politico 等),谷歌自然搜索引荐大幅下降",
+   "来源": "https://www.shopifreaks.com/reddit-weighs-cutting-off-googles-ai-access-as-its-60m-a-year-licensing-deal-nears-renewal-and-search-traffic-collapses",
+   "发布日期": "2026-07-22"
+  }
+ ],
+ "检索词": [
+  "Utah HB 408 2026 social media data portability interoperability passed signed Digital Choice Act",
+  "Accenture newsroom acquire Whalar creator agency Accenture Song",
+  "Compound Creative Holdings CAA TPG Integrated Media Company $250 million creator-led businesses announcement",
+  "Sitecore acquires Scrunch AI search press release June 2026",
+  "Profound Series D $180 million $1.8 billion valuation AI search visibility",
+  "California AB 1609 2026 chatbot disclosure bill status",
+  "Roblox Q3 2026 shareholder letter AI creation Build alpha games published creators",
+  "No Logo Lola AI talent agent creators launch",
+  "Substack 10% fee paid subscriptions pricing creators support page",
+  "AI watermark removal tools strip content credentials C2PA SynthID study 2026",
+  "抖音 治理公告 AI 漫剧 低质 同质化 2026 限流 处置",
+  "Reddit content licensing renewal talks Google OpenAI AI training data deal 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "Digital Choice Act",
+   "出处": "记忆(HB0408 原文只写 Laws of Utah 2025 Chapter 468)"
+  },
+  {
+   "词": "Accenture Song",
+   "出处": "https://www.manatt.com/insights/newsletters/client-alert/the-next-phase-of-the-creator-economy-accenture-whalar-and-compound-deals"
+  },
+  {
+   "词": "Creative Artists Agency (CAA)、TPG、Integrated Media Company、Compound Creative Holdings",
+   "出处": "https://www.manatt.com/insights/newsletters/client-alert/the-next-phase-of-the-creator-economy-accenture-whalar-and-compound-deals"
+  },
+  {
+   "词": "Profound Series D $180 million / $1.8 billion",
+   "出处": "https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors"
+  },
+  {
+   "词": "Q3 2026 shareholder letter",
+   "出处": "任务单(MediaPost 2026 Q3 报道)"
+  },
+  {
+   "词": "No Logo、Lola",
+   "出处": "https://www.netinfluencer.com/the-state-of-talent-management-in-the-creator-economy-2026/"
+  },
+  {
+   "词": "C2PA、SynthID、content credentials",
+   "出处": "记忆"
+  },
+  {
+   "词": "抖音",
+   "出处": "https://eu.36kr.com/en/p/3894791817886978"
+  },
+  {
+   "词": "June 2026(Sitecore / Scrunch)",
+   "出处": "https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors"
+  }
+ ],
+ "可用工具": [
+  "SEC EDGAR 的 Archives 目录与 browse-edgar 列表能用取原文工具直接打开,可取美国上市公司 10-Q / 8-K 原文",
+  "CalMatters Digital Democracy 转载加州议案的已登记文本与状态(leginfo 拒绝程序访问时可用)"
+ ],
+ "不可达": [
+  "businesswire.com(403)",
+  "weil.com(403)",
+  "tubefilter.com(403)",
+  "sitecore.com 新闻稿(403)",
+  "leginfo.legislature.ca.gov(403)",
+  "nysenate.gov(403)",
+  "techrepublic.com(403)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 36,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

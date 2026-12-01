@@ -1,0 +1,122 @@
+{
+ "格子结果": [
+  {
+   "格子": "AI 生成视频社交应用与 AI 视频信息流|规模与采用",
+   "结果": "部分",
+   "说明": "有 Sora 下载与收入衰减、Vibes 日活(Similarweb、内部数据转述)、Meta 财报电话会定性表述;无 2026 年 Vibes 最新数字,一手仅财报定性"
+  },
+  {
+   "格子": "AI 生成视频社交应用与 AI 视频信息流|单位经济",
+   "结果": "部分",
+   "说明": "Sora 累计内购 140 万美元、月收入 36.7 万美元;成本数字口径冲突(日成本 100 万 vs 1000–1500 万美元)且来源低质;接口每秒价 0.03–0.70 美元只有营销页摘要"
+  },
+  {
+   "格子": "AI 生成视频社交应用与 AI 视频信息流|制度",
+   "结果": "部分",
+   "说明": "TAKE IT DOWN Act、加州 SB 942/AB 853、NO FAKES 状态均有,但均为律所或追踪站转述,法律原文和 congress.gov 未取到(拒绝程序访问)"
+  },
+  {
+   "格子": "AI 生成视频社交应用与 AI 视频信息流|用户行为",
+   "结果": "部分",
+   "说明": "仅有 Sora 下载衰减与 Vibes 内部日活转述;未找到调查类数据(为什么用或不用)"
+  },
+  {
+   "格子": "AI 伴侣与 AI 角色聊天|规模与采用",
+   "结果": "满足",
+   "说明": "Character.AI 2026-10 破产声明月活约 1200 万、人均 120 分钟(媒体转述声明);Appfigures 全品类下载与消费;伊隆大学 27% 成年人口径"
+  },
+  {
+   "格子": "AI 伴侣与 AI 角色聊天|单位经济",
+   "结果": "部分",
+   "说明": "Character.AI 2024/2025 财年与 2026-08 单月收入、广告占比、月亏损 800–900 万美元(转述声明);Appfigures 每下载收入 1.18 美元;各应用订阅价只有 SEO/联盟站摘要,未写卡"
+  },
+  {
+   "格子": "AI 伴侣与 AI 角色聊天|制度",
+   "结果": "部分",
+   "说明": "FTC 6(b)、加州 SB 243、联邦 GUARD Act 提案、Character.AI 自我限制;均为律所转述,法律原文未取;FTC 报告、2026 年新进展未查"
+  },
+  {
+   "格子": "AI 伴侣与 AI 角色聊天|用户行为",
+   "结果": "满足",
+   "说明": "Common Sense Media 青少年 72%(新闻稿原文)、伊隆大学成年人 27%、Verasight 92% 不考虑 AI 恋人(仅摘要)"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "AI 角色聊天走向广告变现并破产重组(Character.AI 2026-10 破产,广告占收入近一半,并设竞价程序):买家与资产去向、广告式伴侣商业模式",
+   "来源": "https://ppc.land/character-ai-loses-8m-a-month-despite-2-5m-in-monthly-ad-sales/",
+   "发布日期": "2026-10-13"
+  },
+  {
+   "方向": "大厂 AI 视频社交应用关停(OpenAI 2026-03 关闭 Sora 应用)与 AI 生成内容并入既有信息流(Meta 称将把 AI 内容加入推荐系统)的路线分化",
+   "来源": "https://www.ubergizmo.com/2026/03/openai-discontinues-sora/",
+   "发布日期": "2026-03"
+  },
+  {
+   "方向": "通用聊天机器人的情感与社交使用(27% 美国上网成年人)作为 AI 伴侣的主要渠道,而非专门伴侣应用",
+   "来源": "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/news-release-the-rise-of-ai-companions/",
+   "发布日期": "2026-09-02"
+  },
+  {
+   "方向": "平台来源数据与 AI 内容标识的 2027-01-01 合规节点(大型在线平台须检测并展示来源数据)",
+   "来源": "https://www.troutmanprivacy.com/2025/10/california-ai-transparency-act-amendments-signed-into-law/",
+   "发布日期": "2025-10-28"
+  }
+ ],
+ "检索词": [
+  "AI companion apps users revenue 2026 Character.AI Replika monthly active users",
+  "AI-generated video social app feed users downloads 2026",
+  "California SB 243 companion chatbots law signed requirements minors; FTC 6(b) inquiry AI companion chatbots",
+  "Pew OR Common Sense Media survey teens AI companions use percent",
+  "Character.AI under-18 open-ended chat ban revenue run rate 2026",
+  "Sora app Vibes standalone app 2026 daily active users retention shut down OR decline Appfigures Similarweb",
+  "AI video generation cost per second compute inference price Sora Veo subscription credits cost per video unit economics",
+  "NO FAKES Act digital replica law 2026 status; state law AI-generated video disclosure likeness Take It Down Act",
+  "adults AI companion survey 2026 romantic relationship with AI percent Americans study",
+  "Meta Vibes app 2026 users videos generated per day Zuckerberg earnings call Vibes",
+  "AI companion app subscription price per month Grok companions Replika Pro price ARPU 2026",
+  "California AI Transparency Act SB 942 effective date AI-generated content disclosure latent watermark; Take It Down Act platform compliance May 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "Character.AI、Replika、Sora、Vibes、Meta",
+   "出处": "任务单未列具名公司;检索词由品类'AI 伴侣''AI 视频社交应用'扩展时写入,属记忆,审核员请注意"
+  },
+  {
+   "词": "Pew、Common Sense Media",
+   "出处": "记忆"
+  },
+  {
+   "词": "SB 243、FTC 6(b)、NO FAKES Act、Take It Down Act、SB 942、Appfigures、Similarweb、Sensor Tower、Veo、Grok",
+   "出处": "记忆(首轮检索词);其后来源见各卡"
+  },
+  {
+   "词": "Zuckerberg、Veo、Grok companions、Replika Pro",
+   "出处": "记忆"
+  },
+  {
+   "词": "Appfigures、Similarweb(后续使用)",
+   "出处": "R103-001 / https://techcrunch.com/2025/08/12/ai-companion-apps-on-track-to-pull-in-120m-in-2025"
+  },
+  {
+   "词": "Sora 应用关停、Vibes、Replika(后续使用)",
+   "出处": "第一轮检索结果 https://getcoai.com/news/openai-launches-sora-app-for-ai-generated-videos-to-rival-tiktok/ 等搜索结果标题"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": "约 20 次(成功打开 TechCrunch 两篇、ContentGrip、PPC Land、Common Sense Media、DLA Piper、加州律师协会、伊隆大学、Ubergizmo、Troutman、WilmerHale、Sherwood、Meta 财报、PolicyRisk、activepieces;Yahoo、MediaPost、S&P、congress.gov 拒绝程序访问,不绕过)",
+ "不可达": [
+  "finance.yahoo.com(429)",
+  "mediapost.com(403)",
+  "spglobal.com(403)",
+  "congress.gov(403)"
+ ],
+ "说明": "第 12 次检索因预算用尽未执行;Vibes 2026 年最新数字、Meta 2026 年财报电话会、FTC 6(b) 幕僚报告、AI 视频生成各家官方价目表未查到,须后续补查。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

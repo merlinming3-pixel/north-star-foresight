@@ -1,0 +1,86 @@
+{
+ "格子结果": {
+  "便利店/迷你超市连锁|规模与采用": {
+   "结果": "部分",
+   "说明": "新增VCBS券商简报(VinMart+ 825家、零售板块半年收入4,398 tỷ、+256%);一手仍只有R101-024(Vingroup董事会报告,事后资料);USDA GAIN 渠道销售额未能打开原文。"
+  },
+  "便利店/迷你超市连锁|单位经济": {
+   "结果": "部分",
+   "说明": "新增VCBS(零售毛利率11.5%、估计亏损)、Shop & Go 2016年收入267 tỷ亏损近40 tỷ(事后媒体转引财报)、Vingroup债券说明书定性称零售利润率低;缺单店客单价/租金等一手数字。"
+  },
+  "便利店/迷你超市连锁|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "新增VCBS(VinMart+ 825家、3,000家计划推迟)与Shop & Go财务;份额类一手数字仍缺,Ministop/Circle K官方门店数查无。"
+  },
+  "便利店/迷你超市连锁|制度": {
+   "结果": "满足",
+   "说明": "取得08/2013/TT-BCT第7条全文转载(VCCI法规库):第二家起ENT、<500㎡已规划区免ENT,为一手;连同已有媒体卡构成≥2独立来源。"
+  },
+  "便利店/迷你超市连锁|用户行为": {
+   "结果": "查无",
+   "说明": "本轮未找到新的一手用户调查;Kantar Worldpanel '迷你店'文章两域名均连接被重置,不可达。"
+  },
+  "便利店/迷你超市连锁|参照国对应": {
+   "结果": "部分",
+   "说明": "新增每日经济新闻转引中国连锁经营协会/BCG:2016年销售1300亿元+13%、毛利率20-30%、净利率<5%;国家统计局分业态表未能取到(stats.gov.cn 2016年鉴404),仍缺一手。"
+  },
+  "大卖场/超市|单位经济": {
+   "结果": "部分",
+   "说明": "新增Big C越南EV/销售1.8倍、2015年收入5.86亿欧元、2015上半年3.12亿欧元+26%(媒体转引Casino),Fivimart累计亏损173 tỷ;无利润率一手数字。"
+  },
+  "大卖场/超市|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "新增Bangkok Post/ESM(Big C越南33大卖场、Central收购)、Tuoi Tre(Big C越南相对规模)、Vingroup债券说明书(Aeon、Lotte扩张,一手公司文件但无份额数字)。Saigon Co.op 2016收入原文打不开。"
+  },
+  "大卖场/超市|制度": {
+   "结果": "满足",
+   "说明": "08/2013/TT-BCT第7条全文转载为一手:大卖场(>500㎡)第二家起须ENT并经省级ENT委员会、工贸部同意。"
+  },
+  "大卖场/超市|用户行为": {
+   "结果": "查无",
+   "说明": "本轮检索次数用尽,未专门检索;无新增。"
+  },
+  "大卖场/超市|参照国对应": {
+   "结果": "查无",
+   "说明": "国家统计局分业态连锁零售表(含大型超市)未取到,stats.gov.cn 2016年鉴页404;无新增。"
+  }
+ },
+ "新方向": [],
+ "检索词": [
+  "Vingroup báo cáo thường niên 2015 VinMart+ doanh thu bán lẻ",
+  "Vingroup báo cáo tài chính hợp nhất giữa niên độ 2016 bộ phận bán lẻ doanh thu lỗ",
+  "Saigon Co.op tổng kết năm 2016 doanh thu Co.opmart Co.op Food số cửa hàng",
+  "Thông tư 08/2013/TT-BCT kiểm tra nhu cầu kinh tế cơ sở bán lẻ 500m2 toàn văn",
+  "Casino Group press release sale of Big C Vietnam Central Group 2016 enterprise value sales EBITDA",
+  "Big C Việt Nam lợi nhuận 2015 doanh thu biên lợi nhuận siêu thị",
+  "Ministop Vietnam stores number 2016 annual report overseas",
+  "USDA GAIN report Vietnam Retail Foods 2016 convenience stores supermarkets hypermarkets",
+  "国家统计局 连锁零售企业基本情况 按业态 便利店 大型超市 门店总数 商品销售额 2015年",
+  "cửa hàng tiện lợi Việt Nam 2016 chi phí mặt bằng doanh thu mỗi cửa hàng biên lợi nhuận Circle K Shop & Go lỗ",
+  "中国连锁经营协会 2016中国便利店发展报告 单店日均销售额 毛利率 门店数",
+  "Vingroup 9 tháng 2016 mảng bán lẻ doanh thu VinMart+ số cửa hàng 30/9/2016"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "brandsvietnam.com(403)",
+  "vietnamnews.vn(403)",
+  "vbpl.vn(403,08/2013通函原件)",
+  "thuvienphapluat.vn(403)",
+  "fas.usda.gov(403,USDA GAIN Retail Foods)",
+  "ckan.ali-sea.org(403,USDA报告转载)",
+  "kantarworldpanel.com / market.worldpanelbynumerator.com(连接重置)",
+  "sggp.org.vn(连接重置)",
+  "huxiu.com(502)",
+  "sohu.com(403)",
+  "vietnamcredit.com.vn(403)",
+  "stats.gov.cn 2016年鉴(404)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

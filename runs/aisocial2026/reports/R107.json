@@ -1,0 +1,123 @@
+{
+ "格子结果": {
+  "[全球头部] 字节跳动(TikTok)|主要玩家与格局": "满足:合资 2026-01 完成(已非剥离谈判),TikTok Shop 美国 H1 GMV 118 亿美元;均为媒体与第三方,无一手",
+  "[全球头部] Meta|主要玩家与格局": "满足:2026Q3 准备发言稿(一手)等,含规模、算法、合作广告、Muse;Vibes 无 2026 新数据",
+  "[全球头部] Alphabet(YouTube)|主要玩家与格局": "部分:YouTube 广告 112 亿美元、电视份额 15%,仅媒体转述,Alphabet 官方稿未取",
+  "[全球头部] OpenAI(ChatGPT、Sora)|主要玩家与格局": "部分:ChatGPT 广告跑率 10 亿美元;Sora 已于 2026-03 宣布关闭;均媒体来源,官方页未打开",
+  "[链条×层次] A技术与信息|中观|应用商店与分发": "部分:Muse 居 App Store 榜首(Meta 自述)、Instagram 上电视应用商店;应用商店政策与费用未查到(搜索额度用尽)",
+  "[链条×层次] A技术与信息|微观|头部公司技术路线与产品能力": "满足:Meta 生成式检索与 Muse Wonder(一手)、Sora 关闭、Veo 线索",
+  "[链条×层次] B商业形态|宏观|资本周期与外资": "部分:Meta 资本开支 1350–1450 亿美元、OpenAI 估值 8520 亿美元;创作者与 AI 视频创业融资未查到",
+  "[链条×层次] B商业形态|中观|行业结构": "部分:IAB 社交占数字广告 40%、合作广告跑率 150 亿美元;MCN 与机构整合未查到"
+ },
+ "新方向": [
+  {
+   "方向": "Meta 个人智能体 Muse 与购物(AI 智能体作为新入口)",
+   "来源": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Prepared-Remarks.pdf",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "社交平台电视端应用与客厅分发(Instagram 上 Apple TV 等)",
+   "来源": "https://thedesk.net/2026/10/instagram-new-apple-tv-app-youtube-challenge/",
+   "发布日期": "2026-10-26"
+  },
+  {
+   "方向": "AI 视频消费应用 Sora 关闭及 AI 视频格局",
+   "来源": "https://www.neowin.net/news/openai-to-shut-down-sora-app-and-apis-as-it-shifts-focus-to-coding-ai/",
+   "发布日期": "2026-03-25"
+  },
+  {
+   "方向": "Meta 青少年相关法律和解与判赔对平台治理的影响",
+   "来源": "https://www.news4jax.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/",
+   "发布日期": "2026-10-21"
+  }
+ ],
+ "检索词": [
+  "TikTok US joint venture Oracle deal closed 2026 TikTok Shop US sales",
+  "Meta third quarter 2026 results Reels revenue run rate Vibes AI video",
+  "YouTube Alphabet Q3 2026 earnings YouTube ads revenue subscriptions",
+  "OpenAI ChatGPT ads launch weekly active users Sora app 2026",
+  "Apple App Store Google Play top free apps ChatGPT Gemini Sora TikTok ranking downloads October 2026 Appfigures",
+  "Meta capital expenditures 2026 guidance creator economy venture funding AI video startups 2026 investment",
+  "Sora app Disney deal Veo Meta Vibes AI video apps users 2026 AI-generated video platform competition",
+  "creator economy industry structure 2026 US creators agencies consolidation influencer marketing spend IAB report",
+  "Instagram Apple TV app launch Reels 2026 Instagram monthly users 3 billion Threads users",
+  "OpenAI shuts down Sora app March 2026 official announcement compute",
+  "Meta Q3 2026 earnings call transcript Family daily active people Reels Threads Meta AI Vibes",
+  "App Store Google Play policy AI apps 2026 Epic ruling(额度用尽,未执行)"
+ ],
+ "具名词出处": [
+  {
+   "词": "Oracle",
+   "出处": "记忆(任务单只写剥离谈判,未写 Oracle)"
+  },
+  {
+   "词": "TikTok Shop",
+   "出处": "任务单"
+  },
+  {
+   "词": "Vibes",
+   "出处": "任务单"
+  },
+  {
+   "词": "Sora",
+   "出处": "任务单"
+  },
+  {
+   "词": "Appfigures",
+   "出处": "记忆"
+  },
+  {
+   "词": "Gemini",
+   "出处": "记忆"
+  },
+  {
+   "词": "Epic",
+   "出处": "记忆"
+  },
+  {
+   "词": "Disney",
+   "出处": "第四次检索结果摘要(OpenAI 与迪士尼合作)"
+  },
+  {
+   "词": "Veo",
+   "出处": "第四次/第七次检索前的搜索摘要中未见;记忆"
+  },
+  {
+   "词": "IAB",
+   "出处": "记忆"
+  },
+  {
+   "词": "Apple TV(Instagram)",
+   "出处": "第七次检索结果摘要之后才见;检索词中的 Apple TV 来自记忆"
+  },
+  {
+   "词": "Threads",
+   "出处": "记忆"
+  },
+  {
+   "词": "3 billion",
+   "出处": "记忆"
+  },
+  {
+   "词": "Meta Q3 2026(检索词)",
+   "出处": "第二次检索结果 investor.atmeta.com 标题"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 10,
+ "检索说明": "第 12 次检索因额度用尽未能执行;应用商店政策、创作者融资、MCN 整合三处需后续补查。",
+ "不可达": [
+  "investor.atmeta.com(403)",
+  "mediapost.com(403)",
+  "campaignlive.com(403)",
+  "axios.com(403)",
+  "letsdatascience.com(403)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

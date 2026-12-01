@@ -1,0 +1,53 @@
+{
+ "格子结果": {
+  "外部冲击|宏观|疫病": {
+   "结果": "满足",
+   "说明": "3 张卡:PAHO/OMS 6 月通报(一手,8165 例通报)、JB 转述卫生部 3 月数字、米纳斯州卫生厅 12 月统计(一手,登革热较 2015 近三倍);缺卫生部年末全国原件。"
+  },
+  "外部冲击|宏观|天气与农业": {
+   "结果": "满足",
+   "说明": "IBGE LSPA 6 月(一手,-8.4%)与 12 月预测(一手,事后发布)、Conab 经媒体(-10.3%)、食品通胀 +8.62%(事后报道);另有已有卡 R210-015 东北水库。"
+  },
+  "外部冲击|宏观|地缘政治": {
+   "结果": "部分",
+   "说明": "南共市暂停委内瑞拉(外交部声明经 Agência Brasil、Exame)、欧盟-南共市交换出价(CNA、Folha);外交部原文因人机验证不可达,无原件一手;未覆盖与中美的双边经贸冲击(仅已有卡 R120-016)。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "欧盟-南共市自贸谈判重启(2016-05 交换出价,农业敏感项被排除),可能影响 2017–2021 外贸与跨境电商环境",
+   "来源": "https://cna-portal-2022new.dotgroup.com.br/storage/arquivos/informativo-uniaoeuropeia-n_32_0.37503500201514916975.pdf",
+   "发布日期": "2016-05"
+  }
+ ],
+ "检索词": [
+  "Ministério da Saúde boletim epidemiológico zika microcefalia casos confirmados 2016",
+  "IBGE LSPA safra 2016 queda estiagem El Niño produção de grãos",
+  "Mercosul suspensão Venezuela dezembro 2016 Itamaraty nota",
+  "portalsaude boletim epidemiológico dengue chikungunya zika semana epidemiológica 2016 casos prováveis",
+  "Ministério da Saúde microcefalia dezembro 2016 casos confirmados informe",
+  "itamaraty.gov.br nota à imprensa Venezuela Mercosul cessação exercício direitos 2016",
+  "IBGE IPCA 2016 fecha ano alimentação e bebidas seca alta preços feijão leite",
+  "Mercosul União Europeia troca de ofertas maio 2016 acordo comercial"
+ ],
+ "检索次数": 8,
+ "打开原文次数": 15,
+ "不可达": [
+  "agenciadenoticias.ibge.gov.br(client_error)",
+  "poder360.com.br(站点屏蔽)",
+  "gov.br/mre(人机验证)"
+ ],
+ "违规自报": "检索词'El Niño'未出现在任务单原文,属一般气象常识而非截止后记忆;其余检索词来自任务单子项与截止前资料。打开原文 15 次中 4 次失败。",
+ "回显参数": {
+  "任务": "R305",
+  "地区": "巴西",
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "格子": [
+   "外部冲击|宏观|疫病",
+   "外部冲击|宏观|天气与农业",
+   "外部冲击|宏观|地缘政治"
+  ]
+ }
+}

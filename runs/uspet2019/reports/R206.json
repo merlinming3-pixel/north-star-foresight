@@ -1,0 +1,112 @@
+{
+ "格子结果": {
+  "高端/天然/功能宠物食品|主要玩家与格局": "满足:General Mills 8-K(一手)给出 Blue Buffalo FY2019 宠物净销售 14.3 亿美元、Q4 +38%、利润 2.68 亿,另有 Bloomberg 转载讲向大众渠道扩张(R206-001~004)",
+  "高端/天然/功能宠物食品|制度": "满足:FDA 2019-06-27 DCM 第三次进展(无谷/豆类配方点名品牌)与 FDA CPG 690.800 沙门氏菌零容忍,均为官方文件(R206-005、006)",
+  "高端/天然/功能宠物食品|参照国对应": "满足:Pets at Home 2019 年报(一手)——英国宠物护理市场 63 亿英镑、食品 27 亿;自有高级营养粮 2.101 亿英镑 +10.6%;食品份额约 16%(R206-007~009)",
+  "鲜食与冷冻定制宠物食品直送|制度": "部分:FDA CPG 690.800 明确生肉/生禽宠物配方含沙门氏菌即掺假(一手转载);未找到针对冷鲜熟食直送的专门条款,第二个独立来源仍是 R110-014",
+  "非处方药、保健品与安抚类产品|参照国对应": "部分:Pets at Home 年报(一手)有驱虫订阅模式与全渠道收入 +43%;英国 AVM-GSL 非处方兽药类别只看到 VMD 产品库检索摘要;缺英国该品类市场规模",
+  "CBD/大麻类宠物产品与替代疗法|规模与采用": "满足:Charlotte's Web 业绩公告(一手)犬用线约占 6950 万美元收入的 4%、+189%;NASC 称 149 种大麻类宠物产品;Packaged Facts 2019 调查 11%/8% 用过(事后发布)",
+  "CBD/大麻类宠物产品与替代疗法|单位经济": "部分:Charlotte's Web 全公司毛利率 75%、调整后 EBITDA 30%(一手,但非宠物线单列);未找到宠物 CBD 专营商的成本与利润数字",
+  "CBD/大麻类宠物产品与替代疗法|用户行为": "满足(无新一手):Packaged Facts 2019 调查 842 名养狗者——23%/20% 为焦虑、23%/19% 为疼痛有兴趣或已用;11%/8% 已用。调查类来源无官方一手可找",
+  "宠物专卖店实体零售|规模与采用": "满足:BLS 宠物商店(NAICS 45391)实际产出 2018 +9.7%、就业 12.78 万(官方统计,经 FRED,当前版本标事后)",
+  "宠物专卖店实体零售|单位经济": "部分:Bloomberg 报 PetSmart 2017 财年 Q4 不含 Chewy 毛利率 31.9%(上年 34%),只看了摘要;PetSmart、Petco 为私有公司无公开财报,未找到一手",
+  "宠物专卖店实体零售|用户行为": "部分:Packaged Facts 2017 调查 40% 宠物主线上购买(上年 37%);APPA 2019 渠道数据只对会员公开,未取到"
+ },
+ "新方向": [
+  {
+   "方向": "FDA 无谷粮/心肌病(DCM)调查并点名品牌,可能冲击无谷高端粮并推动'含谷'或兽医背书配方",
+   "来源": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-provides-third-status-report-investigation-potential-connection-between-certain-diets-and-cases",
+   "发布日期": "2019-06-27"
+  },
+  {
+   "方向": "英国零售商以订阅方式销售非处方驱虫药(Subscribe & Save、Easy Repeat),可对应美国零售/电商的驱虫药自动续购",
+   "来源": "https://cdn.financialreports.eu/financialreports/media/filings/4909/2019/10-K/4909_10-k_2019-03-28_8a6b1e1b-7794-4390-ab02-2b07d45eb5a0.pdf",
+   "发布日期": "2019-06-11"
+  }
+ ],
+ "检索词": [
+  "General Mills fiscal 2019 fourth quarter results Pet segment net sales Blue Buffalo",
+  "FDA investigation grain-free diets dilated cardiomyopathy dogs update June 2019",
+  "FDA Compliance Policy Guide Salmonella pet food raw pet food guidance",
+  "FDA Investigation into Potential Link between Certain Diets and Canine Dilated Cardiomyopathy (限 fda.gov)",
+  "PFMA UK pet food market size 2018 annual report premium dog food value",
+  "UK veterinary medicines AVM-GSL pet shop sale flea wormer market NOAH Veterinary Medicines Directorate",
+  "Pets at Home annual report 2019 pdf flea worm treatment Easy Repeat Puppy and Kitten Club health plans",
+  "Census Bureau Annual Retail Trade Survey \"pet and pet supplies stores\" 45391 sales 2017",
+  "2019 survey percent of dog owners purchased CBD for pet hemp pet products sales market estimate",
+  "hemp CBD pet products company revenue gross margin 2018 annual report 10-K pet tinctures treats",
+  "PetSmart Petco 2018 fiscal year net sales adjusted EBITDA comparable store sales results lenders",
+  "APPA National Pet Owners Survey 2019 where dog owners purchase pet food pet superstore online percent",
+  "(取数工具) 搜 pet stores retail sales United States / pet United States / consumer price index pets —— 无相关序列"
+ ],
+ "具名词出处": [
+  {
+   "词": "General Mills",
+   "出处": "卡片 R110-006"
+  },
+  {
+   "词": "Blue Buffalo",
+   "出处": "卡片 R110-006"
+  },
+  {
+   "词": "FDA",
+   "出处": "卡片 R110-014"
+  },
+  {
+   "词": "grain-free / dilated cardiomyopathy",
+   "出处": "记忆(品类与病名,非公司名;2019-02 dvm360 报道可证实截止日前已有)"
+  },
+  {
+   "词": "Compliance Policy Guide",
+   "出处": "记忆(FDA 文件类型名)"
+  },
+  {
+   "词": "PFMA",
+   "出处": "卡片 R108 系列(PFMA 2019 宠物数据)"
+  },
+  {
+   "词": "AVM-GSL、NOAH、Veterinary Medicines Directorate",
+   "出处": "记忆(英国兽药分类与机构名)"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "卡片 R101-014"
+  },
+  {
+   "词": "Easy Repeat、Puppy and Kitten Club",
+   "出处": "记忆(Pets at Home 服务名;Easy Repeat 后经年报原文证实)"
+  },
+  {
+   "词": "Census Bureau Annual Retail Trade Survey、45391",
+   "出处": "记忆(官方统计名与行业代码)"
+  },
+  {
+   "词": "APPA、National Pet Owners Survey",
+   "出处": "卡片 R110-003"
+  },
+  {
+   "词": "PetSmart、Petco",
+   "出处": "卡片 R111-006~009"
+  },
+  {
+   "词": "10-K",
+   "出处": "记忆(SEC 文件类型)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 21,
+ "不可达": [
+  "petfoodindustry.com(403 拒绝程序访问)",
+  "newswire.ca(403,改用全文转载)",
+  "investegate.co.uk(投资者声明门槛页,未绕过,改用年报 PDF)",
+  "fda.gov/media/86240/download(404)",
+  "bloombergquint.com(连不上)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

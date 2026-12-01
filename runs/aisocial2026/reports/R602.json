@@ -1,0 +1,93 @@
+{
+ "格子结果": [
+  {
+   "格子": "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|规模与采用",
+   "结果": "部分",
+   "说明": "ElevenLabs 声音市场累计分成 1,100 万→2,200 万美元(1 万余创作者)、名人声音库已有具名签约、Khaby Lame 9.75 亿美元数字分身交易有 SEC 一手文件;HeyGen/Synthesia/Captions 未见创作者收入分成计划,分成比例查无;美国数字分身直播带货试点效果查无。"
+  },
+  {
+   "格子": "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|制度",
+   "结果": "满足",
+   "说明": "NO FAKES Act 6 月委员会一致通过(参议员新闻稿,一手),之后未查到全院表决或众议院审议;加州 AB 2602/AB 1836 2025-01-01 生效、8 州立法、纽约合成表演者广告披露法;SAG-AFTRA 2026 合同进一步限制合成表演者;YouTube 肖像检测扩至娱乐业与全体成年创作者(官方博客)。"
+  },
+  {
+   "格子": "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|单位经济",
+   "结果": "部分",
+   "说明": "每条 AI 头像视频 0.39–3.90 美元对真人 UGC 平均 154 美元;Khaby Lame 交易截至 F-1 仍未交割、公司股价跌超 90%(失败案例);授权中介抽成比例、每小时直播成本、虚拟偶像停运数字查无。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "AI 生成音乐的创作者授权市场(声音市场分成模式扩展到音乐,按付费订户使用或授权分成)",
+   "来源": "https://www.musicbusinessworldwide.com/having-paid-11m-to-voice-creators-to-date-elevenlabs-launches-music-marketplace-to-let-its-users-monetize-their-ai-generated-tracks/",
+   "发布日期": "2026-03-23"
+  },
+  {
+   "方向": "纽约 S.8420A:广告含'合成表演者'须显著披露,品牌方使用虚拟人的合规成本",
+   "来源": "https://www.bytebacklaw.com/2026/08/a-federal-shift-in-ai-and-the-right-of-publicity-no-fakes-act-advances-in-congress/",
+   "发布日期": "2026-08-20"
+  },
+  {
+   "方向": "直播电商平台限制 AI 声音带货(TikTok Shop 规则),可能压制美国数字人直播",
+   "来源": "https://www.pulse.bot/ecommerce/blogs/tiktok-shop-bans-ai-generated-voices-and-static-image-content-from-its-promotional-livestreams-and-s-400e538f-a332-4423-8cbe-5f68486bf05b/",
+   "发布日期": "2026-06"
+  }
+ ],
+ "检索词": [
+  "NO FAKES Act Senate Judiciary Committee 2026 digital replica bill status",
+  "ElevenLabs voice library creators earned payouts 2026",
+  "YouTube likeness detection expands creators 2026",
+  "Khaby Lame digital twin AI deal",
+  "SAG-AFTRA 2026 TV theatrical tentative agreement AI digital replica provisions ratified",
+  "creators license AI avatar likeness revenue share program HeyGen Synthesia Captions 2026",
+  "California AB 2602 AB 1836 digital replica law effective January 1 2025 requirements",
+  "AI avatar livestream shopping US TikTok Shop digital human host pilot results 2026",
+  "NO FAKES Act Senate floor vote October 2026 House Judiciary markup",
+  "creator AI digital twin cost per video versus human influencer fee brand campaign 2026 survey",
+  "AI voice marketplace celebrity licensed voices brands deal 2026 talent agency",
+  "virtual influencer AI influencer agency shut down 2026 losses brands pull back",
+  "EDGAR 全文检索:\"Khaby\"(6-K、8-K)",
+  "EDGAR 全文检索:\"Step Distinctive\""
+ ],
+ "具名词出处": [
+  {
+   "词": "Step Distinctive",
+   "出处": "https://tribune.com.pk/story/2589299/tiktok-star-khaby-lame-sells-company-in-975m-deal-as-ai-digital-twin-plans-revealed(第 4 次检索结果摘要)"
+  },
+  {
+   "词": "October 2026 / House Judiciary markup",
+   "出处": "通用检索限定,House 版本来自 https://www.blackburn.senate.gov/2026/6/... 与第 1 次检索结果"
+  },
+  {
+   "词": "TikTok Shop",
+   "出处": "问题原文涉及带货与平台;TikTok 见任务单 M2(TikTok AI 标识)"
+  },
+  {
+   "词": "2026",
+   "出处": "截止年份,任务单"
+  },
+  {
+   "词": "January 1 2025",
+   "出处": "记忆(加州法生效日,检索后由 Covington 原文核实)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "elevenlabs.io(403)",
+  "sagaftra.org(403)",
+  "neilpatel.com(403)",
+  "collabstr.com(403)",
+  "pulse.bot(连接重置)"
+ ],
+ "可用工具": [
+  "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=... 可直接找外国私人发行人 6-K/F-1"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "格子结果": [
+  {
+   "格子": "Meta Muse 个人智能体与对智能体协助交易抽费(AI 智能体成为导购/分发入口)|规模与采用",
+   "结果": "满足",
+   "说明": "Meta 三季度电话会文字稿原件 + 10-Q(一手)给出 1000 万美加设置人数、25% 日用、购物超 25% 周活、客单价 >200 美元、对商家按交易收费的计划;Sensor Tower 估计(经 PPC Land)独立佐证;未披露费率与开始日期。"
+  },
+  {
+   "格子": "大厂 AI 视频社交应用关停(OpenAI 2026-03 关闭 Sora 应用)与 AI 生成内容并入既有信息流(Meta 称将把 AI 内容加入推荐系统)的路线分化|规模与采用",
+   "结果": "满足",
+   "说明": "Sora 关停公告与两阶段时间表(媒体引官方帖与帮助中心)+ Meta 文字稿原件(生成式召回覆盖一半 Reels 浏览)+ Engadget(扎克伯格'再加一个巨大内容库')+ Edits 制作内容占 Reels 近 10%;Meta 未披露 AI 生成内容在信息流中的份额。"
+  },
+  {
+   "格子": "Sora 应用 2026 年初下载与收入快速衰退并宣布关停,消费级 AI 视频社交应用变现失败案例|规模与采用",
+   "结果": "部分",
+   "说明": "多家媒体引 Appfigures:1 月下载降 45% 至 120 万、累计 960 万下载、140 万美元支出,关停前累计约 210 万美元;无一手来源(OpenAI 不公布下载与收入,只有第三方测算)。"
+  },
+  {
+   "格子": "国会与州级的数字复制品立法交叠(联邦 NO FAKES 保留州法)、对平台下架与反通知程序|规模与采用",
+   "结果": "满足(归制度面)",
+   "说明": "内容属制度,卡片归入同类别'|制度'面:GovInfo 法案报告文本原件(2026-06-24 出委员会;部分优先州法、保留 2025-01-02 前州法;反通知 14 天恢复;2.5 万美元虚假陈述赔偿;视为 230 条知识产权法)+ Manatt 律所解读。该格子没有'规模'类数字可写。"
+  },
+  {
+   "格子": "创作者营销平台融资低迷与整合并购(检索摘要称 2026 年前 5 月创作者经济融资约 5800 万美元对 2025 同期约 8.07 亿,并购活跃)|规模与采用",
+   "结果": "部分",
+   "说明": "5800 万 / 8.07 亿已核原文(ContentGrip 引 New Market Pitch),但 New Market Pitch 2026-09-22 最新一期显示近 12 个月 41.6 亿美元(可灵占 67%,剔除后 13.6 亿)、笔数 87→56:'低迷'只对中小轮成立;并购 2025 年 81 笔;均为第三方,无一手。"
+  },
+  {
+   "格子": "创作者营销测量与透明度缺口(ANA:61% 高管薪酬模式不透明或不明;67% 称测量最难;检索摘要称欺诈损耗 15%)|规模与采用",
+   "结果": "满足",
+   "说明": "已打开 ANA 2026 年 8 月报告原文:67% 测量最难;代理商收费 31% 不透明 + 30% 不知道(任务单'高管薪酬'应为'代理商收费');15% 欺诈为来源不明二手数;IAB 创作者广告支出 371→439 亿美元;Meta 文字稿伙伴广告 150 亿美元年化(一手)。ANA 为行业协会调查,严格说非一手。"
+  },
+  {
+   "格子": "Meta Advantage+ 与 AI 创意工具(年化运行率 750 亿、900 万小企业使用)作为 AI 生成广告素材的规模指标|规模与采用",
+   "结果": "满足",
+   "说明": "最新一期为三季度文字稿原件:近 1000 万广告主用生成式 AI 创意工具、视频生成采用环比 +25%;750 亿运行率与 900 万小企业来自二季度(PPC Land 转述,二季度文字稿 404、投资者站拒绝程序访问);视频生成工具 100 亿美元运行率(2025 四季度)。"
+  },
+  {
+   "格子": "AI 搜索使点击下降、发布者分成计划(Google AI Mode/Overviews 对出版商)|规模与采用",
+   "结果": "满足",
+   "说明": "Alphabet 10-Q 原件:付费点击 +8%、CPC +4%、Network 展示 -14%;PPC Land:搜索收入环比仅 +7900 万、Chartbeat 搜索占出版商浏览 21%→12%、AI 概览减点击 39.8%;Google AI 贡献试点约 100 家、中小站 <0.1% 广告收入(帮助页仅试点账户可见)。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "个人智能体与商家智能体之间的协议化交易(Meta 个人智能体协议,与沃尔玛、Shopify、Stripe 等合作)对比大零售平台封堵智能体下单",
+   "来源": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "Meta One 统一订阅(消费者、创作者、商家;订阅与试用合计超 1500 万)作为社交平台订阅变现的新形态",
+   "来源": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "创作者经济融资向 AI 内容生产大轮集中(可灵 27.95 亿美元重组增资,Higgsfield、Suno 等),中小创作者工具融资收窄",
+   "来源": "https://newmarketpitch.com/blogs/news/creator-economy-funding-analysis",
+   "发布日期": "2026-09-22"
+  }
+ ],
+ "检索词": [
+  "Meta Reports Third Quarter 2026 Results investor.atmeta.com",
+  "OpenAI Sora app shutdown help center timeline app and API 2026",
+  "congress.gov S.4591 NO FAKES Act of 2026",
+  "Meta second quarter 2026 earnings call transcript Advantage+ annual run rate 9 million small businesses generative AI creative tools",
+  "Meta AI-generated content recommendations Facebook Instagram feed Vibes AI video add to recommendation system 2026",
+  "Zuckerberg earnings call \"AI-generated content\" recommendation systems Facebook Instagram feeds new content type",
+  "ANA \"Influencer Marketing: Reducing Waste and Optimizing Investment\" report August 2026",
+  "Meta Q3 2026 earnings call transcript Zuckerberg Muse \"fee based on the transactions\"",
+  "Google pays publishers AI contribution pilot AI Overviews AI Mode Gemini 2026",
+  "creator economy venture funding first five months 2026 $58 million nine deals",
+  "support.google.com Search Console \"AI contribution pilot\" help",
+  "Appfigures Sora app downloads revenue decline 2026 OpenAI"
+ ],
+ "具名词出处": [
+  {
+   "词": "Meta",
+   "出处": "任务单"
+  },
+  {
+   "词": "investor.atmeta.com",
+   "出处": "记忆(Meta 投资者关系网址)"
+  },
+  {
+   "词": "S.4591",
+   "出处": "https://www.manatt.com/insights/newsletters/client-alert/congress-reintroduces-the-no-fakes-act-what-s-new-in-the-2026-bill"
+  },
+  {
+   "词": "congress.gov",
+   "出处": "记忆(国会官网)"
+  },
+  {
+   "词": "Advantage+ / 9 million small businesses",
+   "出处": "任务单(年化运行率 750 亿、900 万小企业)"
+  },
+  {
+   "词": "Vibes",
+   "出处": "记忆(Meta AI 视频信息流名称);后经检索结果证实"
+  },
+  {
+   "词": "Zuckerberg",
+   "出处": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/"
+  },
+  {
+   "词": "Influencer Marketing: Reducing Waste and Optimizing Investment",
+   "出处": "https://ppc.land/ana-finds-67-of-marketers-call-influencer-measurement-the-hardest-step/"
+  },
+  {
+   "词": "fee based on the transactions",
+   "出处": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/"
+  },
+  {
+   "词": "AI contribution pilot",
+   "出处": "https://ppc.land/google-search-sales-gain-just-79m-on-q2-as-query-growth-hits-5-year-high/"
+  },
+  {
+   "词": "$58 million nine deals",
+   "出处": "https://www.contentgrip.com/notable-influencer-marketing-funding-rounds-and-acquisitions/"
+  },
+  {
+   "词": "Appfigures",
+   "出处": "https://www.contentgrip.com/sora-app-decline-openai/"
+  },
+  {
+   "词": "support.google.com / Search Console",
+   "出处": "记忆(Google 帮助中心域名)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 27,
+ "不可达": [
+  "investor.atmeta.com(Meta 三季度新闻稿,403 网站拒绝程序访问,未绕过;改用 q4cdn 上的电话会文字稿 PDF 和 SEC 10-Q)",
+  "mediapost.com(403)",
+  "s21.q4cdn.com 上 Meta 二季度文字稿(按三季度路径猜测的网址 404,网页存档无)",
+  "Google Search Console AI 贡献试点帮助页(仅对试点账户可见)"
+ ],
+ "可用工具": [
+  "SEC EDGAR 提交记录接口 https://data.sec.gov/submissions/CIK<10位>.json 可列出美国上市公司 8-K、10-Q 原件网址,取数工具可直接取回",
+  "Meta 电话会文字稿 PDF 在 s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf(投资者站本身拒绝程序访问)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

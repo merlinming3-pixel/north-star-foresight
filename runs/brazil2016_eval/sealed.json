@@ -1,0 +1,144 @@
+[
+  {
+    "id": 1,
+    "形态": "纯手机端数字银行/数字账户(免年费信用卡+免费数字账户,如 Nubank、Inter、C6)",
+    "起量": "2018",
+    "结局": "成功",
+    "判断依据": "Nubank 2021年IPO前披露客户约4810万(零售4700万,另有约110万中小企业客户),2021年前9个月收入10.6亿美元、同比近翻倍;2021年12月在纽交所上市,目标估值至多500亿美元;自称为超过500万人提供了首个银行账户或信用卡。",
+    "来源": [
+      "https://www.fool.com/investing/2021/11/05/important-numbers-from-next-buffett-backed-ipo"
+    ],
+    "类型": "平台之上长出的形态"
+  },
+  {
+    "id": 2,
+    "形态": "面向小微商户和个体户的低价刷卡机/收单金融科技(如 PagSeguro、Stone、SumUp,'maquininha 之战')",
+    "起量": "2017",
+    "结局": "成功",
+    "判断依据": "PagSeguro 2018年1月纽交所IPO,发行规模约23–27亿美元、超额认购10倍以上;Stone 2018年10月纳斯达克IPO。Sebrae调查:小企业用刷卡机比例由2016年39%升至2018年46%;用Cielo或Redecard的比例由86%降至46%;PagSeguro在小微商户中份额35%;Cielo股价12个月跌51%,2018年三季度净利润同比降20.1%。",
+    "来源": [
+      "https://capitalaberto.com.br/empresas/2019/01/guerra-das-maquininhas-ameaca-cielo",
+      "https://moneytimes.com.br/pagseguro-estreia-em-ny-com-alta-de-36-no-maior-ipo-brasileiro-em-ny-desde-2013/"
+    ],
+    "类型": "其他"
+  },
+  {
+    "id": 3,
+    "形态": "央行主导的即时支付体系及其上的扫码/手机号转账(Pix)",
+    "起量": "2020",
+    "结局": "成功",
+    "判断依据": "2020年11月上线;一年内约1.052亿人使用(占人口61.4%),注册密钥超3.48亿,累计约70亿笔、约4万亿雷亚尔;2021年10月单月12亿笔;790万家企业使用;首年人均约30笔,远超智利此前纪录9笔。",
+    "来源": [
+      "https://www.infomoney.com.br/?p=1733054"
+    ],
+    "类型": "制度驱动的形态"
+  },
+  {
+    "id": 4,
+    "形态": "餐饮外卖聚合平台及其配送网络(如 iFood、Rappi、Uber Eats)",
+    "起量": "2018",
+    "结局": "成功",
+    "判断依据": "iFood 2018年获Movile、Naspers等5亿美元融资,估值超10亿美元成为独角兽;至2021年约每月6000万单、合作餐厅27万家(早期仅约每月20万单)。",
+    "来源": [
+      "https://forbes.com.br/forbes-tech/2021/08/o-mundo-dos-unicornios-ifood/"
+    ],
+    "类型": "平台本身"
+  },
+  {
+    "id": 5,
+    "形态": "网约车(私家车司机接单,如 Uber、99)",
+    "起量": "2017",
+    "结局": "成功",
+    "判断依据": "99 在2017年两轮融资间订单量增长约25倍,2018年1月被滴滴以约10亿美元估值全资收购,成为巴西首个独角兽;Uber 巴西收入由2016年2.36亿美元增至2018年9.59亿美元(翻两番),2019年约60万注册司机、2200万用户,为Uber全球第二大市场。",
+    "来源": [
+      "https://www.mobiletime.com.br/museu-movel/05/04/2024/como-a-99-surgiu-e-se-tornou-o-primeiro-unicornio-brasileiro/",
+      "https://diariodotransporte.com.br/2019/04/22/com-600-mil-motoristas-cadastrados-e-faturamento-de-r-37-bilhoes-brasil-e-segundo-maior-mercado-da-uber-no-mundo/"
+    ],
+    "类型": "平台本身"
+  },
+  {
+    "id": 6,
+    "形态": "线上投资平台/独立券商带动的散户入市(如 XP、Rico、Clear、BTG digital、NuInvest)",
+    "起量": "2019",
+    "结局": "成功",
+    "判断依据": "XP 2019年12月11日纳斯达克上市,首日市值约190亿美元,2019年底客户约150万;B3个人投资者账户至2021年底达500万个(独立CPF 420万),2021年一年增加150万人、增长56%。",
+    "来源": [
+      "https://neofeed.com.br/insiders/o-dia-em-que-benchimol-triunfou-na-nasdaq-e-a-xp-alcancou-us-19-bilhoes/",
+      "https://www.b3.com.br/pt_br/noticias/5-milhoes-de-contas-de-investidores.htm"
+    ],
+    "类型": "平台之上长出的形态"
+  },
+  {
+    "id": 7,
+    "形态": "手机钱包/二维码支付与返现(如 PicPay、Mercado Pago、Ame)",
+    "起量": "2019",
+    "结局": "成功",
+    "判断依据": "PicPay 2021年11月注册用户达6000万,2021年内增长54.6%、同比增长80.2%;2021年三季度活跃用户2790万(同比+56.7%)。",
+    "来源": [
+      "https://finsidersbrasil.com.br/noticias-sobre-fintechs/picpay-bate-60-milhoes-de-clientes-cadastrados-no-app"
+    ],
+    "类型": "平台本身"
+  },
+  {
+    "id": 8,
+    "形态": "移动端为主、低佣金招揽本地小卖家的电商市场平台(如 Shopee,以及跨境 AliExpress)",
+    "起量": "2020",
+    "结局": "成功",
+    "判断依据": "Shopee 约2019年进入巴西,2021年成为巴西下载量最高的购物App,分析师估计其销售额接近Magazine Luiza的三分之一;佣金起步6%(Mercado Livre为17%);2021年本地注册卖家数增长600%。",
+    "来源": [
+      "https://forbes.com.br/forbes-tech/2021/08/shopee-de-singapura-muda-o-jogo-do-setor-de-e-commerce-no-brasil/",
+      "https://olhardigital.com.br/2022/02/14/pro/numero-de-vendedores-brasileiros-na-shopee-cresce-600-em-2021/"
+    ],
+    "类型": "平台本身"
+  },
+  {
+    "id": 9,
+    "形态": "远程问诊/远程医疗(疫情期间临时立法放开)",
+    "起量": "2020",
+    "结局": "成功",
+    "判断依据": "2020年4月16日第13.989号法律授权疫情期间远程医疗;FenaSaúde 对其15家成员中8家的统计显示,2020年2月至2021年1月远程医疗服务约260万次;一周年时被报道为已'巩固'。",
+    "来源": [
+      "https://www.cnnbrasil.com.br/business/lei-da-telemedicina-completa-um-ano-saiba-como-funciona",
+      "https://www.correiobraziliense.com.br/brasil/2021/04/4919867-telemedicina-emergencial-se-consolida-um-ano-apos-a-aprovacao-de-lei.html"
+    ],
+    "类型": "制度驱动的形态"
+  },
+  {
+    "id": 10,
+    "形态": "无桩共享单车与共享电动滑板车(如 Yellow、Grin/Grow、Lime)",
+    "起量": "2018",
+    "结局": "失败",
+    "判断依据": "Yellow 2018年在圣保罗推出无桩单车,2018年9月获6300万美元A轮;2019年1月与墨西哥Grin合并为Grow;2020年1月Grow退出14个城市的滑板车业务并回收单车,Lime也在进入巴西约半年后于2020年初退出巴西。",
+    "来源": [
+      "https://forbes.com.br/negocios/2018/09/yellow-recebe-aporte-de-us-63-milhoes/",
+      "https://www.moneytimes.com.br/grow-encerra-operacao-com-patinetes-em-14-cidades-do-brasil-em-reestruturacao/"
+    ],
+    "类型": "其他"
+  },
+  {
+    "id": 11,
+    "形态": "以比特币'套利'/加密投资为名、承诺高额月息的线上集资平台(如 Atlas Quantum、GAS Consultoria、Braiscompany)",
+    "起量": "2018",
+    "结局": "失败",
+    "判断依据": "Atlas Quantum 约20万受害者、估计损失约70亿雷亚尔,2019年8月13日被CVM叫停,随后提现冻结;GAS Consultoria 2015–2021年流水约380亿雷亚尔、约9万客户(另一统计12.7万受害者、损失93亿),2021年8月26日'Kryptos行动'中被捣毁;InfoMoney统计近五年23起加密金字塔案共损失约384亿雷亚尔、约364万受害者。",
+    "来源": [
+      "https://www.infomoney.com.br/mercados/o-nebuloso-caso-da-atlas-quantum-e-o-limbo-juridico-das-criptomoedas/",
+      "https://www.infomoney.com.br/onde-investir/golpes-com-criptomoedas-causam-perda-de-r-40-bi-a-4-milhoes-de-brasileiros-em-5-anos-quem-ainda-cai/",
+      "https://www.gazetadopovo.com.br/ideias/ascensao-queda-faraos-bitcoins-esquema-piramide-enganou-milhares-brasileiros/"
+    ],
+    "类型": "其他"
+  },
+  {
+    "id": 12,
+    "形态": "社交通讯App内置支付(WhatsApp Pay,含个人转账与商户收款)",
+    "起量": "2020",
+    "结局": "失败",
+    "判断依据": "2020年6月15日在巴西首发(经Cielo处理、Visa/Mastercard通道),8天后6月23日被央行与CADE叫停;2021年5月仅以限额个人转账(单笔1000雷亚尔、每月5000雷亚尔、仅借记卡)重启,商户收款到2023年才获批;同期Pix已成为主流,WhatsApp 方面后称'从未想与Pix竞争',未公布使用数据。",
+    "来源": [
+      "https://forbes.com.br/forbes-insider/2020/07/o-curto-circuito-por-tras-da-estreia-frustrada-do-whatsapp-em-pagamentos-no-brasil/",
+      "https://mercadoeconsumo.com.br/2021/05/04/whatsapp-anuncia-servico-de-transferencia-de-dinheiro-entre-pessoas-fisicas/",
+      "https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/nunca-quisemos-competir-com-o-pix-diz-chefe-do-whatsapp-no-brasil"
+    ],
+    "类型": "平台之上长出的形态"
+  }
+]

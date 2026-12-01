@@ -1,0 +1,108 @@
+{
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "格子结果": {
+  "宠物美容|规模与采用": "部分:2017 年美容与 SPA 合计约 30 亿美元、增速 >5%(Packaged Facts 转述);服务合计 65 亿美元(含寄养);无纯美容单列的官方数",
+  "宠物美容|单位经济": "查无:未找到截止日前的价格、客单价、毛利数字(搜到的价格多为 2020 年后)",
+  "宠物美容|用户行为": "部分:42% 专业美容、年均约 5 次、49% 在家自洗;76% 重视清洁;均为媒体转述",
+  "宠物美容|参照国对应": "部分:英国美容无许可门槛;Pets at Home 店内美容约 310 家;无英国美容市场规模(截止日前)",
+  "宠物寄养、宠物酒店与日托|规模与采用": "部分:Rover 2018 预计 GMV 3.75 亿美元(单一来源、摘要);服务合计 65 亿美元;无纯寄养/日托官方数",
+  "宠物寄养、宠物酒店与日托|单位经济": "部分:平台抽成约 20%(摘要、单一来源);实体日托/寄养价格与利润率查无",
+  "宠物寄养、宠物酒店与日托|用户行为": "部分:57% 不信任寄养场(2014)、80% 担心度假(日期不明),均为平台所做调查;月均服务支出约 19 美元",
+  "宠物寄养、宠物酒店与日托|参照国对应": "满足:英格兰 2018-10 起把犬日托、家庭寄养及撮合平台纳入许可(法规原文目录+官方指引原文)"
+ },
+ "新方向": [
+  {
+   "方向": "英国 2018 年许可制对在线撮合式寄养平台的合规成本影响(许可证号须展示在网站)",
+   "来源": "https://www.fareham.gov.uk/PDF/licencing_and_inspections/GuidanceNotesDogDayCare18.pdf",
+   "发布日期": "2018-07"
+  },
+  {
+   "方向": "零售商把美容并入会员体系(店内美容与会员联动)",
+   "来源": "https://www.lse.co.uk/rns/PETS/trading-statement-b9ju74cryckk2sr.html(搜索摘要;发布晚于截止日,仅作线索)",
+   "发布日期": "2019-08-02"
+  }
+ ],
+ "检索词": [
+  "pet grooming industry market size United States 2018 APPA spending grooming and boarding",
+  "dog daycare boarding industry revenue United States 2018 IBISWorld pet boarding",
+  "Rover Wag dog walking pet sitting marketplace 2019 commission fee sitters",
+  "UK pet boarding kennels dog grooming market size Pet Food Manufacturers Association pet owners 2019",
+  "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018 dog day care boarding home boarding licence 1 October 2018",
+  "Rover.com dog boarding sitters 2018 raises funding bookings press release",
+  "dog daycare franchise franchise disclosure document average revenue per center 2018 pet resort",
+  "Pets at Home annual report 2019 grooming salons number groomers Groom Room revenue",
+  "survey dog owners use boarding kennel dog daycare pet sitter vacation why choose 2018 survey percent",
+  "Pets at Home full year results 2019 Groom Room grooming salons VIP members vets joint venture",
+  "average cost dog grooming daycare boarding per night price survey 2018 pet owners spend",
+  "mobile dog grooming franchise self-service dog wash 2018 growth franchise report pet services"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "IBISWorld",
+   "出处": "记忆"
+  },
+  {
+   "词": "Rover",
+   "出处": "记忆"
+  },
+  {
+   "词": "Wag",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pet Food Manufacturers Association",
+   "出处": "记忆"
+  },
+  {
+   "词": "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018",
+   "出处": "记忆(检索时凭记忆写出;之后打开了 legislation.gov.uk 原文核对)"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "记忆"
+  },
+  {
+   "词": "Groom Room",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pet Business World",
+   "出处": "首次搜索结果列出(petbusinessworld.co.uk),非记忆"
+  },
+  {
+   "词": "DogVacay",
+   "出处": "卡 R106-007 所依搜索结果(截止日前报道)"
+  },
+  {
+   "词": "1 October 2018",
+   "出处": "记忆"
+  },
+  {
+   "词": "franchise disclosure document / pet resort / mobile / self-service dog wash",
+   "出处": "记忆(通用品类词)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 9,
+ "不可达": [
+  "packworld.com",
+  "geekwire.com",
+  "rover.com",
+  "streetinsider.com",
+  "petfoodindustry.com",
+  "aaha.org",
+  "businesswire.com",
+  "investegate.co.uk(需确认投资者身份)"
+ ],
+ "备注": "第 3 条检索词含 Rover、Wag,来自记忆而非任务单,违反检索词自查,审核时请降权相关卡(R106-006、007、014、015);另检索 4、5、8、10 含记忆来源的机构名与日期。"
+}

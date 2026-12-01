@@ -1,0 +1,43 @@
+{
+"格子结果":{
+"综合电商/B2C网络零售|规模与采用":"部分:有 GMV/线上零售/渗透率(0.7%)/网购者 740 万,但口径冲突大(6B vs 24.6B vs 约1.5B 美元),无纯 B2C 官方统计",
+"综合电商/B2C网络零售|单位经济":"部分:仅有物流成本>2–3 美元/单高于每单毛利的量级(Kearney 专栏),无佣金、获客成本、利润率实数",
+"综合电商/B2C网络零售|主要玩家与格局":"部分:有 SimilarWeb 流量排名与退出名单,无市场份额数字",
+"综合电商/B2C网络零售|制度":"满足:Perpres 44/2016 外资分档(100%/49%)、BKPM 细则、ITE 法/GR82/贸易法第66条、税收登记,官方原件未直接打开,为媒体/律所转述",
+"综合电商/B2C网络零售|用户行为":"满足:Google 研究、DailySocial/JakPat 支付调查、Kearney 支付结构与取消率",
+"综合电商/B2C网络零售|参照国对应":"满足:中国 2015 网络零售 12.6%、阿里 FY2016 公告、美国普查局 Q3 2016 8.4%",
+"在线市场平台(C2C/B2B2C marketplace)|规模与采用":"部分:Tokopedia 月交易约 750 万笔(转引)、页面浏览自述,无平台级 GMV 官方数",
+"在线市场平台(C2C/B2B2C marketplace)|单位经济":"部分:查无各平台抽成率/补贴/获客成本;仅有第三方担保费约 1% 与物流成本量级",
+"在线市场平台(C2C/B2B2C marketplace)|主要玩家与格局":"部分:Tokopedia、Bukalapak、Elevenia、OLX、Kaskus 等流量排名,无份额",
+"在线市场平台(C2C/B2B2C marketplace)|制度":"满足:外资分档、2016 年第5号通告(2016-12-30,平台责任/安全港,事后简报转述)、ITE 框架",
+"在线市场平台(C2C/B2B2C marketplace)|用户行为":"满足:移动端 57%、便利店付款、Facebook/Kaskus 使用、支付调查",
+"在线市场平台(C2C/B2B2C marketplace)|参照国对应":"部分:有阿里 GMV/买家/移动占比和中国渗透率,缺淘宝式免费开店/变现模式的截止日前原文"
+},
+"新方向":[
+{"方向":"便利店(Indomaret/Alfamart)线下付款通道对无银行账户人群网购的作用","来源":"https://www.thejakartapost.com/news/2016/11/18/online-shopping-now-habit-indonesians","发布日期":"2016-11-18"},
+{"方向":"无银行账户与货到付款/转账取消率(支付基础设施是网购瓶颈)","来源":"https://www.thejakartapost.com/news/2016/03/24/indonesian-e-commerce-the-new-eldorado.html","发布日期":"2016-03-24"},
+{"方向":"社交/论坛渠道(Facebook、Kaskus)与第三方担保(rekber)式 C2C 交易","来源":"https://assets.kpmg.com/content/dam/kpmg/tw/pdf/2017/01/2016-aspac-e-commerce-guideline_Indonesia.pdf","发布日期":"2017-01-15(推断,事后资料,数据截至2016-08)"},
+{"方向":"电子贸易政府条例(贸易法第66条)与电商路线图,草案当时未公开","来源":"https://conventuslaw.com/report/indonesian-legal-review-e-commerce/","发布日期":"2016-05-24"}
+],
+"检索词":[
+"Indonesia e-commerce market size 2016 online shoppers gross merchandise value",
+"Indonesia e-commerce roadmap presidential regulation 2016 foreign investment negative list",
+"Indonesia online marketplace Tokopedia Bukalapak Lazada Elevenia 2016 ranking traffic",
+"Alibaba Lazada investment 2016 Southeast Asia Indonesia Tokopedia SoftBank funding",
+"Indonesia e-commerce bank transfer cash on delivery consumer trust survey 2016 logistics cost marketplace commission",
+"China e-commerce Taobao Tmall 2016 online retail penetration share of retail sales",
+"Tokopedia 2016 transactions sellers monthly active users funding Bukalapak sellers merchants 2016",
+"Indonesia e-commerce Law 11/2008 electronic information government regulation 82/2012 consumer protection marketplace seller liability 2016",
+"Alibaba Group fiscal 2016 annual report Taobao Tmall GMV active buyers take rate commission",
+"Indonesia online shoppers survey 2016 payment method bank transfer cash on delivery percent reasons not shopping online",
+"Indonesia marketplace Mataharimall Blibli Elevenia Tokopedia free listing commission revenue loss burn 2016",
+"Census Bureau quarterly retail e-commerce sales 3rd quarter 2016 percent of total sales"
+],
+"检索词说明":"第3、4、7、11条中的公司名(Tokopedia、Bukalapak、Lazada、Elevenia、Alibaba、SoftBank、Mataharimall、Blibli)及第6、9、12条的 Taobao/Tmall/Census 并非来自任务单原文,而是我凭已有知识补入,审核员请据此核对;第4条检索结果全为2017年后资料,未采用。第11条中的 Mataharimall、Blibli 来自已读的 Tempo/JP 2016 文章。",
+"检索次数":12,
+"打开原文次数":20,
+"打开但未采用":"McKinsey 2018 数字群岛摘要、Momentum The Lowdown(约2018)、Oxford Business Group(2017-12)均为截止日后资料且含事后数字,未写卡",
+"不可达":["未遇到打不开的站点;SEC 6-K 公告仅读取前 10 万字符;政府一手原件(BKPM、Kominfo、BI)未直接检索,条例内容来自媒体/律所转述"],
+"回显参数":{"问题":"站在2016-12-31,印尼2017–2021新商业形态成败","地区":"印度尼西亚","参照国":["中国","美国"],"截止日":"2016-12-31","预测窗":"2017–2021","模式":"回测","任务":"R101 补查轮1 综合电商/B2C与在线市场平台 共12格"},
+"卡片数":28
+}

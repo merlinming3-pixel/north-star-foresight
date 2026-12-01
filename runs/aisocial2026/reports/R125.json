@@ -1,0 +1,79 @@
+{
+ "格子结果": {
+  "C人群行为与需求|宏观|人口结构": "满足:Census Vintage 2025 中位年龄 39.4、区域年龄变化,皮尤按年龄分层(官方 + 学术)",
+  "C人群行为与需求|宏观|收入": "满足:Census 2025 年收入 87,460 美元(2026-09-15 最新),2024 年旧口径另卡",
+  "C人群行为与需求|微观|进入动机": "部分:皮尤 / 埃隆 / 青少年 AI 与新闻红人动机,均为学术调查,无官方一手;新闻红人一卡只读摘要",
+  "C人群行为与需求|宏观|城乡": "满足:皮尤 2026 社区类型表 + Census 都市 / 小城镇增长(官方)",
+  "C人群行为与需求|宏观|语言": "部分:Census 五年期 22% 非英语家庭语言;2024 一年期官方原文未取到,皮尤只有族裔拆分",
+  "C人群行为与需求|宏观|性别差异": "满足:皮尤 2026 性别表 + Census 性别中位年龄",
+  "D意识形态与观念|宏观|消费观念": "部分:密歇根消费者情绪 10 月终值(仅摘要)+ 皮尤 AI 态度;缺官方原文",
+  "D意识形态与观念|微观|家庭与社群观念": "部分:只有 Nextdoor 使用分布和 AI 伴侣调查,间接",
+  "D意识形态与观念|宏观|国家叙事": "部分:盖洛普国家自豪感 2026(经 AP 转载),无盖洛普原文",
+  "D意识形态与观念|宏观|民族主义与本土替代": "部分:仅有 TikTok 态度的检索摘要,未核实,可信度低"
+ },
+ "新方向": [
+  {
+   "方向": "AI 伴侣 / 情感型聊天机器人的用户规模与依赖(27% 成年网民有显著社交情感互动)",
+   "来源": "https://imaginingthedigitalfuture.org/reports-and-publications/the-rise-of-ai-companions/news-release-the-rise-of-ai-companions/",
+   "发布日期": "2026-09-02"
+  },
+  {
+   "方向": "社交媒体新闻红人成为 18–29 岁主要信息入口(38%)",
+   "来源": "https://www.pewresearch.org/chart/why-people-get-news-from-news-influencers/",
+   "发布日期": "2025(未确认具体日)"
+  }
+ ],
+ "检索词": [
+  "Pew Research 2025 teens social media use YouTube TikTok Instagram survey",
+  "Pew Research Center 2025 Americans attitudes artificial intelligence concerned excited survey",
+  "Census Bureau median household income 2024 report September 2025",
+  "Pew Research 2025 news influencers Americans get news from social media rural urban adults use TikTok YouTube",
+  "Census Bureau Vintage 2025 population estimates older adults children median age United States",
+  "Pew Research 2025 social media use by gender, community type rural suburban urban, Spanish-speaking Hispanic adults YouTube Instagram",
+  "survey 2026 why Americans use AI companion chatbots loneliness motivation social media creators reasons",
+  "University of Michigan consumer sentiment October 2026 final survey of consumers",
+  "Americans views of TikTok ban divestiture US ownership poll 2026 national security China apps",
+  "Census Bureau American Community Survey language spoken at home Spanish speakers 2024 1-year estimates",
+  "Gallup 2026 extremely proud to be American record low",
+  "Census Bureau rural urban population 2025 nonmetro counties population change Vintage 2025 metro"
+ ],
+ "具名词出处": [
+  {
+   "词": "Pew Research / 皮尤",
+   "出处": "记忆(机构名,用作检索词)"
+  },
+  {
+   "词": "Census Bureau",
+   "出处": "记忆(机构名)"
+  },
+  {
+   "词": "Gallup",
+   "出处": "记忆(机构名)"
+  },
+  {
+   "词": "University of Michigan",
+   "出处": "记忆(机构名)"
+  },
+  {
+   "词": "TikTok、YouTube、Instagram",
+   "出处": "记忆;任务单只写了'短视频、推荐算法'等品类"
+  },
+  {
+   "词": "Vintage 2025",
+   "出处": "记忆(人口普查年度估计的命名方式)"
+  },
+  {
+   "词": "2024 / 2025 / 2026-10 等年月",
+   "出处": "为取最新一期而设,来自说明的时效要求"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "格子结果": {
+  "传统湿货市场与夫妻店|规模与采用": "满足:Kantar 82% FMCG、工贸部 9000 个市场/100 万小店、Nielsen 湿货 -5%/小店 -17%;多为转述,工贸部/Kantar 原件未得",
+  "传统湿货市场与夫妻店|单位经济": "查无(检索词:Vietnam traditional market stall rent margin;未在截止日前资料中见到)",
+  "传统湿货市场与夫妻店|主要玩家与格局": "查无(传统市场无具名公司;只得小店数量 >100 万)",
+  "传统湿货市场与夫妻店|制度": "部分:第 02/2003 号议定书原文(一手);114/2009 修订只见搜索摘要,未打开",
+  "传统湿货市场与夫妻店|用户行为": "满足:Nielsen 2015(VietnamNews)转述;Adelaide 2016-17 城市消费者调查页面不可达(adelaide.edu.au)",
+  "传统湿货市场与夫妻店|参照国对应": "部分:南京 HCP 调查(中国),美国未查",
+  "商贸中心/购物中心|规模与采用": "部分:工贸部 160 家商场/购物中心、预测 300 家;无购物中心面积/交易额",
+  "商贸中心/购物中心|单位经济": "部分:Savills 2016Q3 租金与出租率(转述,未见原报告)",
+  "商贸中心/购物中心|主要玩家与格局": "满足:Aeon、Lotte、E-mart、Takashimaya、Saigon Co.op、Big C、Vingroup;缺 Vincom Retail 2016 数字(未检到)",
+  "商贸中心/购物中心|用户行为": "部分:仅 OBG 定性判断,无调查数字",
+  "现购自运批发|规模与采用": "满足:Metro 19 家店、销售 €507m、TCC 收购(Inside Retail 转述公司新闻稿;Metro 原公告未得)"
+ },
+ "新方向": [
+  {
+   "方向": "便利店/迷你超市快速扩张(Nielsen:便利店 147→348,迷你超市 863→1452)",
+   "来源": "https://bizhub.vietnamnews.vn/markets-losing-lead-over-convenience-stores-post11351.html",
+   "发布日期": "2015-05-29"
+  },
+  {
+   "方向": "电商作为便利需求的另一出口",
+   "来源": "https://bizhub.vietnamnews.vn/markets-losing-lead-over-convenience-stores-post11351.html",
+   "发布日期": "2015-05-29"
+  },
+  {
+   "方向": "外资收购与本土零售商退出(Big C、Metro 易主;Maximark、Citimart、Fivimart 退出)",
+   "来源": "https://vietnamnet.vn/en/vietnams-retail-sales-leap-to-us118-billion-E170681.html",
+   "发布日期": "2017-01-05(事后资料,述 2016 年事实)"
+  }
+ ],
+ "不可达": [
+  "hanoitimes.vn(401)",
+  "ckan.ali-sea.org USDA 报告(403)",
+  "kantarworldpanel.com(连接重置)",
+  "adelaide.edu.au 消费者调查(403)",
+  "vccinews.com(403)"
+ ],
+ "检索词": [
+  "Vietnam traditional markets share of retail 2016 modern trade supermarkets convenience stores",
+  "Vietnam shopping centers Hanoi Ho Chi Minh City retail space rents occupancy 2016 report",
+  "Metro Cash & Carry Vietnam stores 2016 wholesale",
+  "Vietnam consumers wet market vs supermarket survey fresh food shoppers 2016 Nielsen",
+  "Vietnam Decree 02/2003 market development and management traditional markets decree 114/2009 regulation",
+  "Vincom Retail 2016 annual report shopping malls GFA occupancy average rent Vincom Center",
+  "China wet markets share of fresh food sales supermarkets 2015 farmers markets decline",
+  "Vietnam retail 2016 Saigon Co.op Big C Aeon Lotte Mart market share modern retail ranking"
+ ],
+ "检索次数": 8,
+ "打开原文次数": 12,
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

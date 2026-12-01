@@ -1,0 +1,5873 @@
+{
+ "说明": "跨运行工具库(v3 L4.28,程序 tuiyan/tools.py)。'通用'由人工整理、不带时点信息,所有运行(或所列国家)都列;'条目'由程序从各运行检索报告的'可用工具'汇总(每轮合并后自动并入),带来源运行与其截止日,回测与灰色区只列截止日不晚于本次的条目。只记取原件的合规途径;伪装浏览器标识、绕开明确拒绝、绕过登录或付费墙的办法一律不收(L4.26)。",
+ "通用": [
+  {
+   "工具": "SEC EDGAR:data.sec.gov/submissions/CIK<10位>.json 列出美国上市公司(含在美上市的外国公司)的全部申报,再到 www.sec.gov/Archives 取 10-K、10-Q、8-K、6-K、20-F 原件;全文检索 efts.sec.gov/LATEST/search-index?q=<词>&forms=<表格>(免密钥)。公司投资者关系网站拒绝程序访问时,用它取同一份披露原件(取证阶梯第 ③ 级)",
+   "国家": []
+  },
+  {
+   "工具": "FRED 公开 CSV:fred.stlouisfed.org/graph/fredgraph.csv?id=<序列号>,可取 BLS、BEA、美联储等美国官方序列(DBnomics 的美国序列过旧时用)",
+   "国家": [
+    "美国"
+   ]
+  },
+  {
+   "工具": "港交所披露易 www1.hkexnews.hk:港股上市公司(含双重上市的中国公司)业绩公告与年报 PDF 原件",
+   "国家": [
+    "中国"
+   ]
+  },
+  {
+   "工具": "国家统计局官网从本环境常超时:网上零售、社零等月度数据用取数工具(DBnomics 的 NBS 数据集,如 NBS/M_A0706)",
+   "国家": [
+    "中国"
+   ]
+  },
+  {
+   "工具": "市场监管总局网站拒绝程序访问(不绕过):找中国政府网、法规库或官方媒体的全文转载",
+   "国家": [
+    "中国"
+   ]
+  },
+  {
+   "工具": "越南统计局 gso.gov.vn 从本环境连不上:先用取数工具查国际机构(IMF、世界银行、ADB)转载的越南数据,再找越南官方媒体的原样转载",
+   "国家": [
+    "越南"
+   ]
+  }
+ ],
+ "条目": [
+  {
+   "工具": "HKEX披露易(www1.hkexnews.hk)可取美团公告PDF;NIQ中国站PDF可取;同花顺(10jqka)403、新浪财经连接重置、虎嗅500。",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R102",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "CNNIC统计报告PDF(cnnic.cn/NMediaFile)可直接取;新华网、中新网、新浪财经转载可取;北京日报页面404",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R103",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 的 8-K 展示页可直接取(Shopify);Sierra 官方博客可取;Business Wire、Perplexity官方博客、retailtouchpoints 返回403(不可达)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R108",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "同花顺(10jqka.com.cn)拒绝程序访问;腾讯新闻、新京报、新华网、统计局、中新网可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R109",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "无新增;huxiu.com 返回502(不可达);网页存档站连不上",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R112",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "news.cn、woshipm 可由取原文工具打开;10jqka 返回403(网站拒绝程序访问,不可达,未绕过)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R113",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "news.cn、ndrc.gov.cn、chinatax.gov.cn省级站、yicai、bjnews 可取;10jqka、上海市监局docx返回403(不可达)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R122",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 目录页 https://www.sec.gov/Archives/edgar/data/<CIK>/<accession无横线>/ 可直接取中概股6-K业绩原文(阿里CIK 1577552,PDD CIK 1737806)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R201",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "港交所披露易 www1.hkexnews.hk 可直接取阿里等港股双重上市公司业绩公告PDF",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R202",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "DBnomics Eurostat/ISOC_EC_IBOS(网购卖家来源)只到2023年",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R202",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "叮咚买菜等美股中概新闻稿可从 placera.se、pr.timesofsandiego.com 的 PR Newswire 原样转载取得",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R204",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "东方财富 pdf.dfcfw.com 收录研究机构报告PDF原文,可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R204",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "港交所披露易(www1.hkexnews.hk)PDF可直接取,适合阿里、京东健康、腾讯等港股公司公告",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R206",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "港交所披露易PDF可直接取(www1.hkexnews.hk);美团公告PDF的东方财富镜像中文字体无法抽取,只能读数字",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R209",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 8-K新闻稿可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R209",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "港交所披露易 www1.hkexnews.hk 可直接取阿里公告PDF",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R210",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "q4cdn 托管的Instacart新闻稿PDF可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R210",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索接口 efts.sec.gov/LATEST/search-index 可按CIK与表格类型查中概股公告",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R212",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index(按关键词+表格类型查美国上市中概公司年报,免密钥)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R213",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR公司检索:https://www.sec.gov/cgi-bin/browse-edgar?company=<名>&type=6-K&action=getcompany 可直接取美股中概公司业绩6-K原文(ATRenew CIK 1838957)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R215",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov submissions 接口可列拼多多6-K/20-F(CIK 1737806),本轮取到2026Q2业绩6-K与2025年20-F,但无C2M专项数字",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R216",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "国家标准信息公共服务平台检索接口 https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=<标准号> 可直接返回标准性质、发布与实施日期(JSON)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R217",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR browse-edgar 列表可取阿里(CIK 1577552)、百度(CIK 1329099)、PDD(CIK 1737806)6-K/20-F原文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R218",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索接口 efts.sec.gov/LATEST/search-index?q=...&ciks=...&forms=... 可按关键词定位8-K/20-F原件",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R219",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov submissions JSON + 附件99.1 可直接取阿里季度业绩原文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R301",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=...&ciks=...&forms=8-K 可按公司定位业绩8-K",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R302",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov 可查外国参照公司(如Amazon)财报中的具体业务名",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R306",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索(efts.sec.gov)对阿里2026年文件检索'Qwen'+'AI shopping'无结果,可能是措辞不同",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R307",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索(efts.sec.gov,带forms与日期参数可用)取叮咚6-K;PMC(ncbi)对程序访问返回403",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R401",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "国家统计局 www.stats.gov.cn/xxgk/sjfb/zxfb2020/ 路径可程序访问",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R501",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "人民银行 pbc.gov.cn 中间价公告页可程序访问,可逐日取官方中间价",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R501",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "港交所披露易英文版业绩公告PDF文字层可读;中文版部分PDF字体编码只剩数字,优先取英文版",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aitrade2026/R503",
+   "截止日": "2026-11-11"
+  },
+  {
+   "工具": "Meta 业绩新闻稿 PDF 可从其 IR 托管域名 s21.q4cdn.com 取得",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R201",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "加州参议院司法委员会分析 PDF(sjud.senate.ca.gov)可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R201",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "人口普查局 census.gov 故事页可取;BTOS 下载页可打开",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R201",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR 可直接取美国上市公司 8-K 财报新闻稿原件(www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=<号>&type=8-K)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R202",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR 提交记录接口 https://data.sec.gov/submissions/CIK<10位>.json 可列出美国上市公司 8-K、10-Q 原件网址,取数工具可直接取回",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R203",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "Meta 电话会文字稿 PDF 在 s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf(投资者站本身拒绝程序访问)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R203",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "巨潮资讯网全文检索接口 https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名 报告名> 可用 GET 取得公告 PDF 地址(static.cninfo.com.cn/finalpage/...),适合中国上市公司出海业务一手数据",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R207",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "Mastodon 官方统计接口 https://api.joinmastodon.org/statistics(逐日月活、注册数、服务器数,免密钥)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R212",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR 10-Q/8-K 原文可取(Meta、Netflix 新闻稿官网不可达时的替代)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R213",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "商务部 mofcom.gov.cn 政策发布页可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R213",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR 的 Archives 目录与 browse-edgar 列表能用取原文工具直接打开,可取美国上市公司 10-Q / 8-K 原文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R214",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "CalMatters Digital Democracy 转载加州议案的已登记文本与状态(leginfo 拒绝程序访问时可用)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R214",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR:data.sec.gov/submissions/CIK<10位>.json 可列出公司申报,再取 sec.gov/Archives 原文,取原文工具可直接访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R215",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "联邦法规条文可用康奈尔 LII(law.cornell.edu/cfr/text/...)原样转载替代 eCFR",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R217",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "上市公司季报可直接从 SEC EDGAR(sec.gov/cgi-bin/browse-edgar 与 Archives 目录)取,IR 网站与 Business Wire 拒绝程序访问时用",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R217",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "DBnomics BEA/NIPA-T10101 系列已含 2026Q3 初值(数据集 LastRevised 2026-10-29),取数工具按常规时滞会丢弃,可用平台收录时间核实",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R304",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "AB 853 条文全文可从 ETO AGORA(agora.eto.tech/instrument/5006)取得",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R306",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "美联储 H.15 日度利率经 DBnomics FED/H15(平台版本只从 2026-09-11 起)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R306",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov/submissions 可查 IZEA(CIK 0001495231)、GameSquare(CIK 0001714562)文件列表",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R601",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=... 可直接找外国私人发行人 6-K/F-1",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "aisocial2026/R602",
+   "截止日": "2026-11-12"
+  },
+  {
+   "工具": "zapier.com/pricing.md 为机器可读官方定价页;Salesforce 官网定价页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R102",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 8-K 附件新闻稿可直接取(ServiceNow)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "微软投资者关系电话会文字稿页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索接口 efts.sec.gov/LATEST/search-index?q=...(免密钥,取美国上市公司与 SPAC 披露原文)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R203",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 8-K 附件 99.1 可直接用取原文工具抓取美国上市公司季度业绩原文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "Gartner 新闻稿在 gcom.pdo.aws.gartner.com 镜像域名可取(正文可能不全)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R206",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "微软财报电话会文字稿:microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R206",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 目录页 https://www.sec.gov/Archives/edgar/data/<CIK>/<accession>/ 可取美国上市公司 8-K 附件 99.1 原文(公司 IR 站拒绝时替代)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R208",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "last10k.com 原样转载 SEC 8-K 财报新闻稿,可替代被拒的财经转载站",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R210",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "census.gov BTOS 数据页可连,但图表数值需下载数据文件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R210",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 公司申报列表与 .txt 全文(browse-edgar?action=getcompany&CIK=...)可直接取上市公司 8-K/6-K 原文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 https://efts.sec.gov/LATEST/search-index?q=...(取原文工具可直接取,适合找美国上市公司 8-K/10-Q 原文)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R216",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "Upwork 新闻稿可经 SEC EDGAR 8-K 附件原文获取(sec.gov 可连)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "FedRAMP Marketplace 产品页可直接读取(fedramp.gov/marketplace/products/...)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R221",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "EveryCRSReport 原样转载 CRS 报告 PDF",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R221",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "BLS 新闻稿页 www.bls.gov/news.release/prod2.nr0.htm 可直接取最新一期;DBnomics 的 BLS/pr 只到 2024-Q4,不宜用于运行模式",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R223",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "FRED fredgraph.csv?id=<序列> 可取 BLS 最新月度序列(DBnomics 的 BLS 数据集只到 2025-01)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R301",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "Census BFS 月度全量 CSV:https://www.census.gov/econ/bfs/csv/bfs_monthly.csv(含 BA/HBA/WBA/CBA 与行业拆分,免密钥)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index(可按 CIK、表格、日期过滤)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "api.census.gov 需申请密钥(由总控申请)才能取 NES 2024",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "Gartner 新闻稿在 gartner.com 拒绝程序访问时,可用同一机构的 gcom.pdo.aws.gartner.com 域名取同一路径",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R306",
+   "截止日": "2026-11-13"
+  },
+  {
+   "工具": "巨潮资讯 static.cninfo.com.cn/finalpage/<日期>/<编号>.PDF 可直接取A股公告原件(文本抽取可能不全)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R109",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "data.py 对中国酒类产量只有FAO/FBS(澳门等),无国家统计局白酒产量序列;产量靠媒体转述",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R112",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "FranceAgriMer 月度行情说明PDF(franceagrimer.fr/sites/default/files/年-月/NCO-NOT-VIN-年-月.pdf)可直接取,数据源Circana;2026年版月报本轮未取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R115",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "fetch可取第一财经、钛媒体、界面、每经网、光明网、新华网、36氪、投资界、Xerfi、Réussir;同花顺(10jqka)主站403拒绝、虎嗅500、全国团体标准信息平台ttbz.org.cn PDF连接被重置",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R115",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "FranceAgriMer 产业概况 PDF(franceagrimer.fr/sites/default/files/年-月/08_FICHE_FILIERE_VIN_2026.pdf)可直接取原文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R116",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "jiemian.com、10jqka、sohu、huxiu 部分页面拒绝或重置连接;yicai.com、36kr.com、cls.cn、nbd.com.cn、chinanews.com.cn、lanjinger.com 可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R122",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "economie.gouv.fr、lsa-conso.fr、stock.10jqka.com.cn、stock.stockstar.com 拒绝或打不开;vinetur.com、oiv.int、yicai.com、cbndata.com、36kr.com、bjnews.com.cn 可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R129",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "m.huxiu.com 文章页(手机版)有时可直接取,www 版报 500",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R130",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "vinetur.com、reussir.fr、franceagrimer.fr 的 PDF 可直接取;lsa-conso.fr 拒绝程序访问(403);adelphe.fr 该 PDF 404",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R132",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "stats.gov.cn 2026-09 新闻稿页连接被重置(打不开),社零数据须用取数工具或转载",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R136",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "中国政府网 www.gov.cn/zhengce/<年月>/content_<编号>.htm 可直接取中央文件全文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "中国证券报电子版 epaper.cs.com.cn/zgzqb/images/<年-月>/<日>/<版>/*.pdf 可直接取版面PDF(含官方政策报道)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "LVMH 官网新闻稿 lvmh.com/en/publications/... 可直接取季度收入公告",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富研报PDF pdf.dfcfw.com/pdf/H3_AP*.pdf 可直接取(券商与评级机构报告)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富数据中心 pdf.dfcfw.com/pdf/H2_AN<日期><编号>_1.pdf 原样转载A股公司公告与投资者关系记录表PDF,可直接取;H3_AP 开头为券商研报",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "DREETS 等法国大区政府网站(*.dreets.gouv.fr)的法规说明PDF可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯全文检索接口 http://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名+报告名>&sortName=pubdate&sortType=desc&pageNum=1 (GET,返回JSON,含adjunctUrl);再取 static.cninfo.com.cn/<adjunctUrl> 得A股定期报告PDF原件,不用占用搜索额度",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "茅台2025年报在巨潮资讯的 1225114733.PDF 是英文版(Overseas 分地区表可用),中文版为同日其他编号",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯全文检索接口 https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名>&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1(GET 返回 JSON,含 adjunctUrl,再拼 static.cninfo.com.cn/<adjunctUrl> 取公告 PDF 原件;带'2026年第三季度报告'的长关键词会返回 0 条,用公司简称)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R205",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询接口:POST http://www.cninfo.com.cn/new/hisAnnouncement/query(参数 stock=代码,gssh0代码 / searchkey / seDate / column=sse 或 szse,免密钥),返回 adjunctUrl,拼 static.cninfo.com.cn/ 即公告PDF原件;可按代码列出酒企全部定期报告与季度经营数据公告",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R206",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "沪市酒企季度'主要经营数据公告'(按酒制造行业指引)披露分档次、分渠道(直销/批发,个别含电商或线上)、分区域收入与经销商数,季度更新",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R206",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "pdf.dfcfw.com/pdf/H2_AN<编号>_1.pdf 可直接取A股公告PDF原件(东方财富公告镜像)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R207",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE<号>.pdf 法国国民议会书面质询及政府答复原件可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R207",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "news.qq.com/rain/a/<编号> 腾讯新闻文章经工具渲染可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R207",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名+报告名>(GET,返回adjunctUrl,拼 static.cninfo.com.cn/<adjunctUrl> 取PDF原件)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R207",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询接口:POST http://www.cninfo.com.cn/new/hisAnnouncement/query(参数stock=代码,orgId;tabName=fulltext为公告、relation为投资者关系记录;seDate=起~止),免密钥,返回adjunctUrl,再到static.cninfo.com.cn/取PDF原件;已验证600519、600809、600779、600702、000568、000858",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R208",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯全文检索接口 http://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司简称 报告名>&sortName=pubdate&sortType=desc&pageNum=1 (GET,返回JSON含adjunctUrl),再取 static.cninfo.com.cn/<adjunctUrl> 得A股公告PDF原件",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R209",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "douane.gouv.fr 海关通函PDF可直接取原文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R209",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "pdf.dfcfw.com/pdf/H2_AN<编号>_1.pdf:东方财富 A 股公告原件镜像可直接取(上交所/巨潮之外的替代入口)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R211",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "www.shm.com.cn/szb/hxjb/:华夏酒报电子版 PDF 可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R211",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "huanqiu.com、lanjinger.com、tmtpost.com、eastmoney.com 文章页可直接取;news.10jqka.com.cn、c.m.163.com 403;bjnews.com.cn、m.mp.oeeee.com 连接重置;www.huxiu.com 500",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R211",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司> <报告名> 可取公告列表(adjunctUrl),但 static.cninfo.com.cn PDF 本次连接被重置;东方财富公告列表 np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&client_source=web&stock_list=<代码> 给 art_code,再取 pdf.dfcfw.com/pdf/H2_<art_code>_1.pdf",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R211",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富公告接口 np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=<6位代码> 列出A股公告与art_code,再取 pdf.dfcfw.com/pdf/H2_<art_code>_1.pdf 得公告原件PDF(巨潮查询接口返回500时替代)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R212",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询接口 POST http://www.cninfo.com.cn/new/hisAnnouncement/query(stock=代码,orgId;orgId 用 /new/information/topSearch/query?keyWord=代码 取),返回A股公告PDF路径,配合 static.cninfo.com.cn/finalpage/ 取原件",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易:www1.hkexnews.hk/search/prefix.do 取stockId,再 titleSearchServlet.do 列公告;在审上市申请清单 www1.hkexnews.hk/ncms/json/eds/appactive_app_sehk_c.json(可查某公司是否在审);港股中文PDF文本抽取可能乱码",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "每日经济新闻 nbd.com.cn 连接被重置时,同文可在 www.mrjjxw.com/articles/<同路径> 取到",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "chinanews.com.cn、paper.cnstock.com 本轮连接被重置;10jqka 拒绝程序访问;www.huxiu.com 打不开、m.huxiu.com 部分文章可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易按股票取公告:先 www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<5位代码>&market=SEHK 取 stockId,再 www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=<id>&documentType=-1&fromDate=YYYYMMDD&toDate=YYYYMMDD&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=50&lang=zh 得到 PDF 路径(取原文工具可直接取;部分 PDF 中文字体无法抽取,只能读数字)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R214",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "pdf.dfcfw.com/pdf/H2_AN<编号>_1.pdf 为东方财富转载的A股公告原件全文,cninfo 找不到时可用",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R214",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "DBnomics NBS/M_A070401/A0704010M(限上烟酒类零售累计)只更新到2026-02,最新月份须取国家统计局官网新闻稿(stats.gov.cn/xxgk/sjfb/zxfb2020/<年月>/ 可直接取)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R214",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家税务总局主站 fgk.chinatax.gov.cn 拒绝程序访问(403),省局官网(如 jiangsu.chinatax.gov.cn/art/...)可直接取总局公告的官方解读原文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "财政部月度财政收支新闻稿:m.gmw.cn 原样转载(注'转自财政部网站')可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家统计局季度居民收支:stats.gov.cn、m.gmw.cn、news.sina.cn 均连接被重置时,finance.ifeng.com 有原样转载;月度CPI新闻稿 news.cn、news.bjd.com.cn 原样转载可取(无细项附表)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "ccdi.gov.cn 连接被重置;中纪委月报可在 china.huanqiu.com 找全文转载",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "fas.usda.gov 拒绝程序访问(403)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索 cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司+报告名> 返回JSON中adjunctUrl,拼static.cninfo.com.cn取PDF,三季报分地区收入表可抽取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R216",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "FRED/DCOILBRENTEU 经取数工具可取布伦特日度油价(工具只返回2026-09以后观测)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R216",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口去掉 sdate/edate 或用宽日期、isfulltext=false、关键词写'公司名 报告名'(如'酒鬼酒 2025年年度报告')能返回 adjunctUrl;带完整'2026年第三季度报告'且限定日期时可能返回0条",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R217",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "BCG 报告 PDF 在 web-assets.bcg.com 可直接取原文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R217",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?type=A&name=<股票代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=zh|en 返回公告PDF链接;中文版PDF文字抽取可能乱码,改取英文版(文件号通常差1)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 POST hisAnnouncement/query 用 --data-urlencode 'searchkey=公司简称 报告名' 并带 column=sse/szse 可检索定期报告(fulltextSearch 对部分词返回空)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "欧盟法院新闻稿 curia.europa.eu/site/upload/docs/application/pdf/<年-月>/cpXXXXXXfr.pdf 可直接取;EUR-Lex 条例页从本环境被重定向到当日公报首页、取不到条文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "法国国民议会书面问题与答复 PDF(questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE<号>.pdf)可直接取;legifrance.gouv.fr 拒绝程序访问(403)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "新华网 news.cn 原样全文转载部委规章(注明来源市场监管总局网站),可替代拒绝访问的 cac.gov.cn",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "OIV 年度行业报告 PDF:先打开 oiv.int/press/<新闻页>,从页面 href 里取 sites/default/files/<年-月>/...pdf;猜测的 PDF 网址会被重定向到首页",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易免密钥接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<代码> 取stockId,再 titleSearchServlet.do?stockId=..&fromDate=..&toDate=..&lang=en 列公告;中文版PDF文本抽取可能乱码,改取英文版(去掉_c后缀的另一编号)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R219",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 fulltextSearch/full?searchkey=<公司名+报告名> 可直接列半年报PDF(本轮洋河、五粮液、水井坊均可取)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R219",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "cac.gov.cn 连接被重置;网信办/市场监管总局令全文可在新华网 news.cn 原样转载取到",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R219",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 POST https://www.cninfo.com.cn/new/hisAnnouncement/query(stock=600519,gssh0600519&category=category_sjdbg_szsh / category_bndbg_szsh / category_ndbg_szsh&seDate=...)可直接列出茅台季报、半年报、年报 adjunctUrl,再取 static.cninfo.com.cn PDF;按地区分部'国外'收入在'主营业务分地区'表",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "新加坡警察部队 police.gov.sg 酒类执照收费页可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯 fulltextSearch 接口可检索中国中免、五粮液2026年半年报,static.cninfo.com.cn PDF 可直接取全文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R221",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 POST https://www.cninfo.com.cn/new/hisAnnouncement/query(searchkey=公司名+报告名)可列 A 股公告,adjunctUrl 拼 static.cninfo.com.cn 取 PDF 原文(舍得、迎驾、酒鬼酒、水井坊 2026 三季报已验证)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R222",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "Vinetur 法文版 AMP 页(vinetur.com/fr/amp/...)可直接取,转引 Comité Champagne、FranceAgriMer 数据",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R222",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 fulltextSearch/full?searchkey=<公司名+2025年年度报告> 列出年报 adjunctUrl,拼 static.cninfo.com.cn 用取原文工具可取全文(茅台、汾酒、泸州老窖、五粮液年报均成功,含产能与半成品酒库存表)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R223",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "Agreste 年度综述 PDF:agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/SynVit26448/consyn448202604_Viti.pdf 可直接取;Infos rapides 按编号猜 detail 页返回错误页,需从检索结果拿准确编号",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R223",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 POST https://www.cninfo.com.cn/new/hisAnnouncement/query 需带 stock=<代码>,<orgId>(orgId 由 POST /new/information/topSearch/query?keyWord=<代码> 取得,如百润 002568 → 9900018893),可按日期列出全部公告;fulltextSearch 对部分公司季报检索不到时用此法",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R225",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "AICV 欧洲苹果酒与果酒协会年度报告 PDF(aicv.org/files/attachments/...)可直接取,含各国苹果酒消费量与人均",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R225",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "全国标准信息公共服务平台 std.samr.gov.cn/gb/search/gbQueryPage?searchText=<标准号或中文词> 返回 JSON(标准名、状态、发布/实施日期),可直接取;openstd.samr.gov.cn 标准列表页也可取(市场监管总局主站虽拒绝,标准平台可用)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R226",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "FAO FAOLEX faolex.fao.org/docs/pdf/chn<编号>.pdf 原样收录中国法规/地方规章 PDF,可作法规原文转载入口",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R226",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司简称+报告名>(GET,免密钥)返回adjunctUrl,可取A股年报半年报与对外投资公告原件",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R228",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "ASX公告PDF announcements.asx.com.au/asxpdf/<日期>/pdf/<编号>.pdf 可直接取澳大利亚上市酒企(如TWE)业绩原件",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R228",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "LVMH官网新闻稿 www.lvmh.com/en/publications/<标题> 可直接取季度与年度分部收入",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R228",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "江苏省税务局官网 jiangsu.chinatax.gov.cn 可直接取原文,原样转载国家税务总局公告解读(总局 chinatax.gov.cn 本次未试)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "douane.gouv.fr 酒类税率页 /fiche/droits-des-alcools-et-boissons-alcooliques 可直接取当年税率表",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "santepubliquefrance.fr 报告页可直接取(部分新文章页只有PDF链接)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "assets.kpmg.com 中酒协/毕马威白酒报告PDF可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯全文检索 https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司+报告名>&isfulltext=false 返回adjunctUrl,拼 static.cninfo.com.cn 可取茅台、水井坊定期报告PDF;经销商数量表在部分PDF文本抽取中丢失",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R231",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "毕马威/中酒协《2026中国白酒市场中期研究报告》PDF可直接取:assets.kpmg.com/content/dam/kpmgsites/cn/pdf/zh/2026/06/2026-chinese-baijiu-market-mid-term-research-report.pdf",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R231",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "民政部 mca.gov.cn 统计页连接被重置;婚姻登记数据用界面、第一财经转载",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R231",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 fulltextSearch 接口对'公司简称+经营数据'可返回A股'与行业相关的定期经营数据公告'(酒企分价位带、分地区收入),PDF用 static.cninfo.com.cn/finalpage/... 取;取原文工具对茅台季报表格抽取不全时,直接下载PDF后用 pdftotext -layout 可读出表格数字",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R232",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易:prefix.do?name=<股票代码> 取 stockId,再 titleSearchServlet.do?stockId=..&lang=zh/en 列公告(免密钥);部分中文PDF文字抽取乱码,改取 lang=en 列出的英文版 PDF",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R233",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "法国农业部新闻稿 PDF:agriculture.gouv.fr/telecharger/<编号> 可直接取;新阿基坦大区/省政府 prefectures-regions.gouv.fr 返回403或连不上",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R233",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司简称+2026年第三季度报告> 可直接返回adjunctUrl,再取static.cninfo.com.cn PDF(茅台、汾酒三季报已验证)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R234",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家统计局数据发布栏 www.stats.gov.cn/sj/zxfb/ 及月度社零新闻稿页本次可直接取(含烟酒类分项)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R234",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "fzmq.gov.cn 等地方政府网站有白酒国标全文PDF转载(凤香型GB/T 10781.6)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R234",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "EUR-Lex 2026-11-15 暂不完全可用(eli 与 CELEX 链接都跳到当日公报页),欧盟条例原文要等恢复后再取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "法国农业部官方公报 info.agriculture.gouv.fr/boagri/document_administratif-<id>/telechargement 可直接取 FranceAgriMer 决定 PDF 原件",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口 cninfo.com.cn/new/fulltextSearch/full?searchkey=贵州茅台 2026年第三季度报告 返回 adjunctUrl,拼 static.cninfo.com.cn 可取茅台季报 PDF,含渠道收入、i茅台收入与经销商增减表",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R236",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "agriculture.gouv.fr 的 CGAAER 报告页可直接取(含摘要与PDF下载);prefectures-regions.gouv.fr/nouvelle-aquitaine 文章页403拒绝、其 PDF 跳转 nouvelle-aquitaine.gouv.fr 连不上",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R237",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "ugvc.fr 转载 BNIC 原始文件 PDF 可直接取;reussir.fr 旧链接会跳转到 reussir.fr/articles/<slug> 可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R237",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索 searchkey 对'打酒铺''散酒'等非标题词无结果,只能按公司简称+报告名搜",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R237",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "人民银行支付结算司'支付体系运行总体情况'栏目 pbc.gov.cn/zhifujiesuansi/128525/128545/128643/index.html 可直接取,季度 PDF 链接在详情页 HTML 中(.pdf),fetch 可取原文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R238",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家邮政局统计信息栏目 spb.gov.cn/gjyzj/c100276/common_list.shtml 可取,月度运行情况全文页在 /gjyzj/c100015/c100016/<年月>/ 下",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R238",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "CNNIC 统计报告栏目 cnnic.cn/6/86/88/index.html 可取,报告 PDF 在 cnnic.cn/NMediaFile/ 下可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R238",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "工信部 miit.gov.cn 连接被重置、信通院 caict.ac.cn 返回412:通信与手机数据用 IT之家/凤凰网/DoNews 整理稿",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R238",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码> 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=en(或zh)&rowRange=60 列公告 PDF;中文公告 PDF 文本抽取常丢字,用 lang=en 的英文版",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R239",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家标准全文公开系统 openstd.samr.gov.cn/bzgk/gb/std_list?p.p2=<标准号> 可直接取标准发布与实施日期(std.samr.gov.cn 打不开)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R239",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<简称+报告名> 可直接返回 adjunctUrl,再取 static.cninfo.com.cn PDF(本轮取水井坊、茅台三季报,五粮液、皇台公告均成功)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R240",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "federalregister.gov 文章页拒绝程序访问,但其官方API https://www.federalregister.gov/api/v1/documents.json?conditions[term]=...&conditions[agencies][]=trade-representative-office-of-united-states 可列文号与摘要,全文PDF从 GPO 官方 https://www.govinfo.gov/content/pkg/FR-<日期>/pdf/<文号>.pdf 直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R241",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家统计局 stats.gov.cn/xxgk/sjfb/zxfb2020/<年月>/t<日期>_<编号>.html 信息公开路径可直接取月度工业利润分行业表(表3含酒饮料和精制茶制造业)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R241",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 fulltextSearch 接口按'公司简称+报告名'可列定期报告 adjunctUrl",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R241",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富公告接口 np-anotice-stock.eastmoney.com/api/security/ann?stock_list=<代码> 列公告编号,pdf.dfcfw.com/pdf/H2_<编号>_1.pdf 可取原件(巨潮该PDF连接被重置时替代,五粮液半年报已验证)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R245",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "江苏省税务局 jiangsu.chinatax.gov.cn 可直接取,并全文转载国家税务总局政策解读(总局官网原文未检到时用)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R245",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "中证指数官网估值文件可直接下载:oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/<指数代码>indicator.xls(近20个交易日市盈率、股息率,需xlrd读取)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "财政部财政数据栏目 www.mof.gov.cn/gkml/caizhengshuju/ 可取(列表含原文链接 gks.mof.gov.cn/tongjishuju/<年月>/t<日期>_<编号>.htm,可直接取);gks.mof.gov.cn/tongjishuju/ 列表页502",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "观研天下 chinabaogao.com/data/ 月度产量页(转载统计局葡萄酒、啤酒等)可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家统计局 stats.gov.cn/sj/zxfb/ 发布列表本次可取,可用于确认某月数据是否已发布",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "vins-bordeaux.fr SSL失败、bordeaux.com 数据页404;swsresearch.com 连接失败;thepaper、163 拒绝程序访问",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 fulltextSearch 接口可检索茅台定期报告,static.cninfo.com.cn PDF 可直接取(2026一季报、半年报、三季报)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富公告列表 np-anotice-stock.eastmoney.com + pdf.dfcfw.com/pdf/H2_<编号>_1.pdf 可取茅台临时公告(调价公告)原件",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "m.gelonghui.com 快讯页、m.thepaper.cn、nbd.com.cn 可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "法国 DREETS 大区局 PDF(nouvelle-aquitaine.dreets.gouv.fr)可取,可替代403的 economie.gouv.fr DGCCRF 页面",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "agrinfo.eu 欧盟法规说明页可取;eur-lex.europa.eu 条例页被重定向到当日公报首页,读不到正文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "ttbz.org.cn PDF 504/连接被重置;wjw.guizhou.gov.cn PDF 连接被重置;www-rec.franceagrimer.fr 连不上;news.china.com 转载页正文缺失",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "中国货币网 LPR 官方数据接口 https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/bk-lpr.json 可直接取最新一期 LPR",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "人民银行 LPR 公告栏目 pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/index.html 可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "商务部网站附件(api-gateway download 链接)用取原文工具可取 PDF 原件;直接 curl 返回 403",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "财政部关税司 gss.mof.gov.cn 税委会公告原文可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "chinacdc.cn 报 445 连接错误、ndcpa.gov.cn 转载页 404;economie.gouv.fr 403;EUR-Lex 条例页被重定向到当日公报首页,取不到正文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "海关总署统计数据在线查询平台 stats.customs.gov.cn 拒绝程序访问(403),分国别出口数据只能找商会/行业媒体转述或请用户导出",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R302",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "govinfo.gov 联邦公报原件:www.govinfo.gov/content/pkg/FR-<YYYY-MM-DD>/html/<文号>.htm 可直接取(federalregister.gov 网页拒绝程序访问,但其 API www.federalregister.gov/api/v1/documents/<文号>.json 可取元数据与摘要)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R304",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "USITC 美国税则接口 hts.usitc.gov/reststop/search?keyword=<税号> 免密钥返回JSON(最惠国税率、脚注)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R304",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 hisAnnouncement 查询接口 POST http://www.cninfo.com.cn/new/hisAnnouncement/query(stock=600519,gssh0600519;column=sse;seDate=起~止;searchkey=季度报告)可按代码和时段列出定期报告与差错更正公告 adjunctUrl,拼 static.cninfo.com.cn 取原件,用于按季拆分累计数",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R305",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富公告列表接口 np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=50&page_index=1&ann_type=A&client_source=web&stock_list=<代码>,再取 pdf.dfcfw.com/pdf/H2_<art_code>_1.pdf;本次巨潮 www.cninfo.com.cn 与 static.cninfo.com.cn 均连接被重置",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R306",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口对 ST椰岛、金种子酒、百润股份、顺鑫农业可直接返回 2026 年三季报与半年报 adjunctUrl;static.cninfo.com.cn 偶发连接重置,改用 http:// 重试即可取到",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R309",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "prefectures-regions.gouv.fr 的新闻稿 PDF、news.cn 2026 年文章页、wap.stockstar.com 本次取原文工具打不开;bbtnews.com.cn 拒绝程序访问",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R309",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索:www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<5位代码>&market=SEHK 取stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&rowRange=100&lang=zh 返回JSON(含FILE_LINK),拼 www1.hkexnews.hk 取公告PDF;GEM公司同样适用",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R310",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "中国互联网法务网 www.elawcn.com/rule/<年>/<月日>/<编号>.html 原样转载部委规范性文件全文(证监会官网拒绝程序访问时可用)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R310",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "葡萄酒信息网 winechina.com 原样转载酒业政策全文(如《酿酒产业提质升级指导意见》);商务部picpolicy PDF打不开",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R310",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家统计局规上工业利润月度新闻稿 stats.gov.cn/xxgk/sjfb/zxfb2020/<年月>/t<日期>_<编号>.html 可直接取,文末表3含'酒、饮料和精制茶制造业'营收、成本、利润累计值与同比",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R311",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家税务总局江苏省税务局 jiangsu.chinatax.gov.cn/art/<年>/<月>/<日>/art_*.html 可直接取税务总局公告与本省试点公告的官方解读全文(如白酒消费税申报表、一品式试点)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R314",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "欧洲议会新闻稿 europarl.europa.eu/news/en/press-room/<编号>/ 可直接取欧盟立法(如葡萄酒一揽子)要点",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R314",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易 titleSearchServlet.do?stockId=<id>&lang=en(先用 search/prefix.do?name=<代码>&type=A&market=SEHK 取 stockId):中文版PDF常丢字,同一公告的英文版(文件号少1、无_c)可完整抽取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R316",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "全国标准信息公共服务平台 std.samr.gov.cn/gb/search/gbQueryPage?searchText=<标准号>:返回JSON,可直接查国标现行/废止状态",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R316",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询接口 POST https://www.cninfo.com.cn/new/hisAnnouncement/query,参数 stock=000568,gssz0000568&tabName=relation&column=szse&seDate=...,可列出深市公司'投资者关系管理信息'(调研/分析师会议记录表)PDF原件,拼 static.cninfo.com.cn/<adjunctUrl>",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "路透社报道在SCMP、xm.com拒绝程序访问时,asiantrader.biz 有原样全文转载可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "快科技 news.mydrivers.com 可取(刊登过Just So Soul研究院报告全文);36kr.com 部分文章及 eu.36kr.com 镜像只返回火山引擎安全检测页;数英 digitaling.com 拒绝程序访问;界面新闻 jiemian.com 文章页可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富 wap.eastmoney.com 文章页常无正文,同编号改开 finance.eastmoney.com/a/<编号>.html 可取全文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "北京商报 bbtnews.com.cn(www 与 m 两个域名)连接被重置;界面财经号、腾讯新闻(news.qq.com/rain/a/)常有酒业媒体原文转载",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "网易 c.m.163.com 拒绝程序访问;meininger.de 拒绝程序访问;just-drinks.com 正文在付费墙后",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "赢商网 m.winshang.com、投资界 news.pedaily.cn 可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家税务总局法规库 fgk.chinatax.gov.cn 拒绝程序访问;各省税务局网站(如 jiangsu.chinatax.gov.cn)转载税务总局公告解读可直接取(取证阶梯③/④)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V303",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家统计局 stats.gov.cn 的 zxfbhjd 解读页本次可直接取(此前曾连接重置)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V303",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "m.huxiu.com 文章页本次可取;www.huxiu.com 报500;c.m.163.com、digitaling.com 拒绝程序访问;news.sina.cn、news.pedaily.cn、cls.cn、eeas.europa.eu 可取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V303",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富公告列表 np-anotice-stock.eastmoney.com/api/security/ann?stock_list=<代码>&ann_type=A&page_size=100 可按标题筛出巨潮全文检索搜不到的临时公告(如金徽酒补缴税款公告),再取 pdf.dfcfw.com/pdf/H2_<art_code>_1.pdf",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R402",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "东方财富公告接口 np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=50&page_index=1&ann_type=A&client_source=web&stock_list=<代码> 列出A股公司公告编号,再取 pdf.dfcfw.com/pdf/H2_<编号>_1.pdf 原件(本次取金徽酒、华致酒行、汾酒、舍得公告,不占搜索额度)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R404",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "税务总局法规库 fgk.chinatax.gov.cn 拒绝程序访问(403):总局公告原文可取各省税务局官网转载,如 guangdong.chinatax.gov.cn/gdsw/zjfg/...;政策解读可取县级政府网转载",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R404",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "entreprendre.service-public.fr/vosdroits/<编号>:法国政府企业办事官方网站,可直接取(economie.gouv.fr 拒绝程序访问时的同级官方入口),如 F23211 付款期限规则",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R407",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "live.euronext.com/en/products/equities/company-news/<日期>-<标题>:泛欧交易所公司公告原文(法国上市公司如保乐力加),可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R407",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询接口 POST http://www.cninfo.com.cn/new/hisAnnouncement/query(stock=600519,gssh0600519&column=sse&seDate=起~止)可按日期段列茅台全部公告,含调价'重大事项公告'与关联交易公告原件,不占搜索额度",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R408",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "中国证券报电子版版面PDF epaper.cs.com.cn/zgzqb/images/<年-月>/<日>/<版>/*.pdf 分栏抽取会错行,引用原话时要按栏核对",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R408",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "FAOLEX faolex.fao.org/docs/pdf/chn<编号>.pdf 原样收录中国地方性法规全文 PDF,可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R416",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "Vin & Société vinetsociete.fr/wp-content/uploads/<年>/<月>/*.pdf 法国葡萄酒行业研究新闻稿可直接取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R416",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "ariva.de/news 原样转载 Business Wire 法国上市公司销售公告(人头马等),公司官网未取时可用",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R416",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询 POST http://www.cninfo.com.cn/new/hisAnnouncement/query 加 seDate=YYYY-MM-DD~YYYY-MM-DD 可取上年同期季度经营数据公告(做同比基数),全文检索接口对长关键词返回空",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R417",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "新京报 www.bjnews.com.cn 连接被重置时,手机版 m.bjnews.com.cn/detail/<编号>.html 可直接取同一文章",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R417",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "pleinchamp.com 可取 FEVS 年度出口数据的详细转述",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R417",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "FEVS 官网 www.fevs.info 首页列出新闻稿PDF(wp-content/uploads/年/月/...pdf,空格需编码为%20),可直接取法国葡萄酒与烈酒年度出口报告原件;thespiritsbusiness.com 拒绝程序访问",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R417",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易 titleSearchServlet.do?stockId=<id>&lang=en&fromDate=..&toDate=.. 返回JSON(stockId 用 search/prefix.do?name=<代码> 取),英文版PDF文本完整;怡园酒业8146中文PDF抽取丢字",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R418",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "商务部全球法规网 picpolicy.mofcom.gov.cn/file/<日期>/<编号>.pdf 可直接取部委政策文件原文PDF",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R418",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "cls.cn 电报页、m.gmw.cn、cbgc.scol.com.cn、cnfin.com、m.163.com、datan.fr(法国议会投票记录)、assemblee-nationale.fr 修正案与文本 PDF 可直接用取原文工具打开;bjnews.com.cn 本轮连接重置/超时(存档也取不到)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R419",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易 titleSearchServlet.do 接口:先 search/prefix.do?type=A&name=<代码> 取 stockId,再 titleSearchServlet.do?stockId=...&lang=zh/en 列公告,中文 PDF 抽字为空时改取同编号减1的英文版(如蜜雪 2026082700177.pdf)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R421",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索 searchkey='百润股份 募集说明书' 可取 2026-10-16 修订稿 1225606546.PDF",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R421",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&rowRange=100&lang=zh(或 en)列公告与 FILE_LINK;中文PDF丢字时 lang=en 取英文版",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R424",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯公告查询接口 POST http://www.cninfo.com.cn/new/hisAnnouncement/query 参数 stock=000568,gssz0000568&tabName=relation&column=szse&seDate=起~止,可按代码列出投资者关系管理信息(调研记录表),免检索额度",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U401",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯 POST http://www.cninfo.com.cn/new/hisAnnouncement/query 用 tabName=relation(stock=000568,gssz0000568, column=szse)可列出深市公司'投资者关系管理信息'(调研记录)PDF;tabName=fulltext 列定期报告与经营数据公告;fulltextSearch 接口本次连接被重置",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "江苏省税务局 jiangsu.chinatax.gov.cn/art/... 可直接取白酒'一品式'试点公告原文及解读",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "m.huxiu.com 文章页重试可打开(首次可能 'Response ended prematurely'),www.huxiu.com 报 500 或超时",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "winshang.com、caiwennews.com、caifuhao.eastmoney.com、cn.chinadaily.com.cn、news.cn 可直接取;bbtnews.com.cn、cj.sina.com.cn、news.sina.cn、21jingji.com 连接被重置;c.m.163.com、news.10jqka.com.cn 403;wap.stockstar.com 567;ttbz.org.cn PDF 连接重置/504",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家税务总局法规库 fgk.chinatax.gov.cn 拒绝程序访问(403);同一公告与解读可从各省税务局官网取,如 shanghai.chinatax.gov.cn/zcfw/zcjd/<年月>/t<编号>.html、shenzhen.chinatax.gov.cn",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R501",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=en 列公告;中文PDF丢字时用 lang=en 得英文版链接",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R502",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易免密钥接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码>&market=SEHK 得 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&rowRange=40&lang=en 列公告(英文版文件名为中文版编号减1,不带_c),中文PDF丢字时用英文版",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R503",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "std.samr.gov.cn(国家标准信息公共服务平台)从本环境连接被重置,国标原文需找转载或用户提供",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R504",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "nbd.com.cn 文章打不开时可用同站镜像 www.mrjjxw.com/articles/<日期>/<编号>.html 取同一篇原文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R504",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<代码>&market=SEHK 取 stockId,再 search/titleSearchServlet.do?stockId=<stockId>&fromDate=&toDate=&rowRange=200&lang=zh(或 en)列出全部公告 PDF 链接,免密钥",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U501",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所中文版 PDF 用 fetch 抽取时中文字符丢失,改取同日英文版(lang=en 列出)可正常抽取",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U501",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "21jingji.com 与 m.21jingji.com 从本环境连接被重置/493,其报道可找东方财富网 finance.eastmoney.com 的转载",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/U501",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易中文PDF用pdftotext抽取丢字(缺Adobe-CNS1字库)时,改用PyMuPDF(pip install pymupdf)可完整抽取繁体中文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V501",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 hisAnnouncement/query 加 searchkey=经营数据 与 seDate 可直接定位酒企季度主要经营数据公告",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V501",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯中文版2025年年报 static.cninfo.com.cn/finalpage/2026-04-17/1225114741.PDF 连接被重置时,同日英文版 1225114733.PDF 含完整销售渠道、线上平台、分地区表;www.huxiu.com 报500时 m.huxiu.com 同文可取;wap.eastmoney.com 可取业绩说明会问答整理",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R602",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "国家税务总局法规库 fgk.chinatax.gov.cn 拒绝程序访问(403);江苏省税务局 jiangsu.chinatax.gov.cn/art/<年>/<月>/<日>/art_*.html 可直接取总局政策解读全文(含填表示例)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R604",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "法国海关 douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques 可直接取当年酒类消费税与社保税税率表",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R604",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "Moodie Davitt Report(moodiedavittreport.com)可直接取茅台进出口公司高管采访全文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R604",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 static.cninfo.com.cn 的 https 偶发连接重置时,改用 http://static.cninfo.com.cn/<adjunctUrl> 可取同一PDF;hisAnnouncement/query 加 tabName=relation 可列深市公司投资者关系活动记录表",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R606",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯 fulltextSearch 接口用'公司简称+补缴'(如'华致酒行 补缴')可直接找到补税公告;接口偶发连接重置,重试即可",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R607",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=en 列公告(JSON,含FILE_LINK);中文PDF丢字时用lang=en得英文版",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R608",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "全国标准信息公共服务平台 std.samr.gov.cn/gb/search/gbQueryPage?searchText=<标准号> 返回JSON(id),再 gbDetailed?id=<id> 可取归口单位与起草单位;openstd.samr.gov.cn 可查标准状态与日期",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R608",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "amr.nanjing.gov.cn 拒绝程序访问(403);中国政府网国务院公报 www.gov.cn/gongbao/ 可取总局令全文",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R608",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易 titleSearchServlet:先 www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<5位代码>&market=SEHK 得 stockId,再 www1.hkexnews.hk/search/titleSearchServlet.do?...&stockId=<id>&fromDate=&toDate=&rowRange=200&lang=zh 列全部公告(JSON),中文PDF丢字时自行下载用PyMuPDF抽取(英文版文件编号不同,直接改后缀404)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R610",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "深交所监管函件查询接口:https://www.szse.cn/api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=main_wxhj&TABKEY=tab1&txtZqdm=<代码>(GET,返回JSON,列出问询函/关注函/监管函,免密钥)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R611",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易:https://www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=<代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=E 列公告PDF(海伦司中期业绩可直接取)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R611",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮 hisAnnouncement/query POST 需 column=szse 且 stock=000858,gssz0000858 才能列深市公司公告",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R611",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮资讯全文检索接口 https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=贵州茅台+第三季度报告&isfulltext=false&sortName=pubdate&sortType=desc&pageNum=1 可直接返回茅台2026Q3报告adjunctUrl(finalpage/2026-10-31/1225649896.PDF)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/R612",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<5位代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=..&toDate=..&lang=en 列公告;中文版 *_c.pdf 文本丢字时改取同编号减一的英文版(如美团业绩公告 2026082800435.pdf)",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V601",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "巨潮全文检索接口用'公司简称 2025年年度报告'可直接返回年报 adjunctUrl;单独用简称时偶有连接重置",
+   "国家": [
+    "中国",
+    "法国"
+   ],
+   "来源": "未公开运行/V601",
+   "截止日": "2026-11-15"
+  },
+  {
+   "工具": "fetch可取:digitaling.com、nbd.com.cn、cls.cn、news.cn、thepaper.cn、lanjinger.com、ithome.com、tmtpost.com、chinanews.com.cn;cnnic.cn PDF(2026/0304)404、businesswire.com 与 10jqka 403拒绝程序访问",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R103",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取:新华网、中新网、36氪、潮新闻、投资界、CBNData、科技日报、东方财富研报PDF(pdf.dfcfw.com);cac.gov.cn 连接被重置(打不开)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R104",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 中文新闻稿 idc.com/resource-center/press-releases/ 可直接取;钛媒体 tmtpost.com、人人都是产品经理 woshipm.com、第一财经 yicai.com、新华网、投资界 news.pedaily.cn、36kr.com 可取;10jqka 新闻页、mixed-news.com、counterpointresearch.com 洞察页拒绝程序访问(403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R105",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR:sec.gov/Archives/edgar/data/<CIK>/<编号>/ 的 8-K 附件 99.1 可直接取 Meta 财报原文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R106",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 中国官网 idc.com/resource-center/blog/ 可直接取季度跟踪报告摘要文章",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R106",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "cbgc.scol.com.cn 川观新闻可取法规全文转载;yicai.com、36kr.com、cbndata.com、cls.cn、mrjjxw.com 可取;mixed-news.com 403 拒绝",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R106",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "digitaling.com 拒绝程序访问(403);ithome.com 部分页面404;huxiu.com 500或超时;regulations.ai 403",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R108",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取:瑞财经 rccaijing、投资界 pedaily、界面 jiemian、凤凰网、CBNData、东方财富、36kr 中文页、IT之家、人人都是产品经理 woshipm.com/ai 页、新京报;huxiu 500、36kr p/3848718593332231 渲染失败",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R110",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "https://blog.google/.../alphabet-earnings-q3-2026/ 可直接取谷歌官方CEO发言",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R114",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "techcrunch.com、cls.cn、lanjinger.com、thepaper.cn、sacra.com、pulse2.com可直接取;businesswire.com与dealroom.co(429)拒绝程序访问",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R114",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "cnnic.cn/NMediaFile PDF 可直接取(第57次报告);news.cn、bjd.com.cn、tmtpost.com、eu.36kr.com、m.jiemian.com、idc.com/resource-center 可直接取;cac.gov.cn 与 scmp.com 拒绝程序访问(403);m.gmw.cn 部分页面连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R117",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "news.cn、cs.com.cn、36kr.com、yicai.com、thenextweb.com、techcrunch.com、the-decoder.com、ithome.com 可直接取;cac.gov.cn(中国网信网)与 digitalmusicnews.com 拒绝程序访问;jiemian.com 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R121",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch可取:chinanews.com.cn、news.cn(fortune/ 及年月日路径)、cbndata.com、news.pedaily.cn(部分)、eu.36kr.com、apptopia.com、sd18.senate.ca.gov;拒绝或重置:emarketer.com、techspot.com、pirg.org(403)、news.cn 部分页面连接重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R122",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 的 Oura S-1 可直接取(www.sec.gov/Archives/edgar/data/2133022/...d119865ds1.htm,约百万字,用 --找 取段落)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R124",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 中国官网 idc.com/resource-center/blog/ 季度新闻稿可直接取;news.10jqka.com.cn 返回403,虎嗅 www 版500",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R124",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR www.sec.gov/Archives/... 10-Q 原文可直接取(Meta投资者关系站investor.atmeta.com对程序403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R125",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC中国博文 idc.com/resource-center/blog/... 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R125",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "司法部国家法律法规数据库 www.moj.gov.cn/pub/sfbgw/flfggz/ 与各省网信网(如 jswx.gov.cn)可取国家网信办法规全文,cac.gov.cn 主站本环境连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R126",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取 chinadaily.com.cn、woshipm.com、cnfin.com、chinanews.com.cn、nbd.com.cn、techinsights.com、fi.co;gmauthority.com 与 shanghai.gov.cn 的 PDF 返回403,ithome.com 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R127",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "cac.gov.cn 主站与知乎、CNBC 拒绝程序访问(403);国家广电总局 nrta.gov.cn 转载网信办办法原文可直接取;新华网、腾讯新闻、艾媒网、OFweek、快科技、什么值得买可取;新浪财经转载页与 synthesia.io 部分页面打不开",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R129",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "data.sec.gov/submissions/CIK0000891103.json 列Match Group申报,Archives下 mtch8-k<日期>ex991.htm 为新闻稿(表格数字取不全)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R131",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR efts.sec.gov/LATEST/search-index?q=<词>&forms=8-K 可直接用于查美国公司最新股东信(Duolingo 2026Q3 已取到)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R133",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取:a16z.com、36kr.com、news.cn、m.cls.cn、news.qq.com、pedaily、pingwest、mrjjxw.com",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R135",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 403 拒绝:stock.10jqka.com.cn、businesswire.com",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R135",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR browse-edgar?action=getcompany&company=<名>&type=6-K&output=atom 可取公司申报列表(data.sec.gov submissions 需正确CIK,有道CIK未知)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R135",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取 钛媒体、数英、美图相关的中证报/中国日报/界面、人人都是产品经理、每经网、TechCrunch、Khaleej Times、Vellum;x.ai 拒绝程序访问(403);abcnews 页 404;eastmoney wap 与 eu.36kr 页只返回壳无正文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R137",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "stats.gov.cn 2026-10 sj/zxfbhjd 新闻稿页可直接取(数字被拆散,配合中国网转载核对);static.itjuzi.com PDF可直接取;ithome、cls.cn、nbd.com.cn、cnfin.com、thepaper.cn湃客号、finance.sina.com.cn(部分)可取;eeo.com.cn 403、sohu.com 403、huxiu 500、163.com/21jingji.com 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R141",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取:news.cn、cnfin.com、sfccn.com、nbd.com.cn、cn.chinadaily.com.cn、bjnews.com.cn、zhonglun.com;cac.gov.cn 403、chinalawtranslate.com 403、m.gmw.cn / epaper.cena.com.cn 连接重置、huxiu 超时",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R143",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "中国货币网接口 www.chinamoney.com.cn/ags/ms/cm-u-bk-ccpr/CcprHisNew?startDate=&endDate=&currency=USD/CNY&pageNum=1&pageSize=15 可直接取人民币对美元中间价日序列",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R144",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "新华网转载国家统计局解读(news.cn/fortune/<日期>/…)可取;stats.gov.cn 新闻稿页连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R144",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "hf-mirror.com 为国内常用 Hugging Face 镜像(第三方说法,未取证)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R146",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "CNNIC 统计报告栏目 https://www.cnnic.cn/6/86/88/index.html 可直接取(列出各报告发布日期,可用来核对最新一期)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯新闻页 https://www.tencent.com/en-us/media/news.html(跳转 /newsroom/all-news/)与业绩新闻稿PDF https://www.tencent.com/wp-content/uploads/<年>/<月>/Tencent-Announces-...-Results.pdf 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 苹果 data.sec.gov/submissions/CIK0000320193.json 与 10-K 原件可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "ir.mi.com、tirto.id 拒绝程序访问(403);m.c114.com.cn 500;bjnews.com.cn www 版连接被重置(m 版可取)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "中国支付清算协会官网 www.pcac.org.cn 首页可取(列出自律公约通知标题),但具体通知页 /pcac/zcfg/zlgz/<编号>/index.html 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "阿里巴巴董事会会议通知 6-K(SEC EDGAR)写明下季业绩公布日,可用来判断'最新一期'",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯投资者页 www.tencent.com/zh-cn/investors.html 与 www.tencent.com/wp-content/uploads/<年>/<月>/腾讯公布...业绩.pdf 可直接取季度业绩公告原件(另列下次业绩日期)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R203",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯云文档 cloud.tencent.com/document/product/1831/134333、134334 可取 WorkBuddy 企业版计费原件;1831/134332 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R203",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "claude.com/pricing 与 claude.com/product/cowork 可直接取;openai.com 博客 403",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R203",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "东方财富公告接口 np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=50&page_index=1&ann_type=A&stock_list=<6位代码> 可列A股公司公告及art_code,再取 pdf.dfcfw.com/pdf/H2_<art_code>_1.pdf 原件(巨潮 cninfo.com.cn 从本环境连接被重置时用)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R204",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "美图公告原件可从 corp-static.meitu.com 与港交所披露易直接取;快手投资者关系站 kuaishou.gcs-web.com 对程序403,改用 www1.hkexnews.hk 业绩公告",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R204",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易的上市申请版本(Application Proof)递交满 6 个月后链接 404(XREAL 2026-04 版已不可取);需在有效期内取或找聆讯后资料集",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R205",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Steam 硬件调查页 store.steampowered.com/hwsurvey 可直接取月度 VR 头显结构",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R205",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国家标准委公告原件可从各省市场监管局网站附件取(如 scjgj.xinjiang.gov.cn/.../files/*.pdf)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R205",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "stdaily.com 科技日报可取商务部消费市场情况原文转载;ithome.com 本次连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R205",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国家统计局:主站 www.stats.gov.cn/sj/zxfb/ 常连接被重置,但同站信息公开路径 www.stats.gov.cn/xxgk/sjfb/zxfb2020/index.html 可取(列表靠脚本渲染,原始HTML里有 ./202611/t2026xxxx_xxxxxxx.html 链接),月度工业发布正文含'规模以上工业主要产品产量'表(服务机器人、工业机器人等)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R206",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "巨潮资讯网公告查询接口:POST https://www.cninfo.com.cn/new/hisAnnouncement/query(参数 searchkey=公司简称+报告名、seDate=起~止),返回 adjunctUrl,原件在 https://static.cninfo.com.cn/<adjunctUrl>,fetch 可直接取A股定期报告PDF",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R206",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "加州立法信息网 leginfo.legislature.ca.gov 拒绝程序访问(403);州长官网 gov.ca.gov 与参议员官网 sdNN.senate.ca.gov 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R206",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易 PDF(www1.hkexnews.hk/listedco/listconews/sehk/...)可直接取 MiniMax 业绩公告原文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R207",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Webull 新闻页 webull.com/news/<id> 全文转载 Business Wire 公司新闻稿,可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R207",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "皮尤研究中心 pewresearch.org 图表页可直接取(含分组数字)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R207",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "ppc.land 可直接取(逐句引述美国法院文件)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R207",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR:data.sec.gov/submissions/CIK0001842827.json 列看准科技(BOSS直聘)全部6-K,季度业绩在附件ex99-1;CIK0000789019 为微软(10-Q 含LinkedIn口径)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R210",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易 www1.hkexnews.hk/listedco/listconews/sehk/<年>/<月日>/<编号>.pdf 可直接取同道猎聘中期/年度业绩原件",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R210",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 可直接取微软电话会全文;zh.wikisource.org 可取中国法律全文转载(人大网旧链接跳转首页、chinatax法规库403);ilga.gov 连接失败,agora.eto.tech 有美国法案文本;bjnews.com.cn 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R210",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "广东省人社厅 hrss.gd.gov.cn 政务公开页、福建人社厅 rst.fujian.gov.cn PDF、cnnic.cn/NMediaFile PDF 可直接取;pwccn.com(普华永道中国,含PDF与新闻稿)与 finance.technews.tw 拒绝程序访问(403);qbitai.com、news.pedaily.cn/202607/ 部分页面连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R211",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易:先用 www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再用 /search/titleSearchServlet.do?...&stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&lang=zh(或 lang=en)列出公告与PDF链接;中文版PDF文字可能提取失败,改取英文版",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R212",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "科技日报 stdaily.com 可取国务院办公厅文件全文转载;国家科技传播中心 ncsti.gov.cn 与同花顺 10jqka 拒绝程序访问(403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R212",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "美通社 prnewswire.com/apac/zh/news-releases/ 可直接取港股AI公司(如MiniMax)业绩新闻稿全文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R214",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "hao.cnyes.com(钜亨号)、m.huxiu.com(虎嗅移动版)、163.com 科技频道、pulse2.com 可直接取;01net.it、citybiz.co、technews.tw、businesswire.com 对程序403",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R214",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "cbgc.scol.com.cn(川观新闻)与 m.dzplus.dzng.com(大众新闻)可取网信办规章全文转载;idc.com/resource-center/blog/ 中文季度博文可取;donews.com 可取QuestMobile季度报告全文转载",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R216",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=%22词%22&forms=8-K,10-Q&dateRange=custom&startdt=..&enddt=..&ciks=<10位CIK> 可直接返回申报编号,用于定位 Meta 等财报原件",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R217",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯投资者关系页 https://www.tencent.com/zh-cn/investors/ 可直接取(列出业绩发布日程与公告);SEC EDGAR 取 Meta 2026Q3 8-K 附件 99.1 与 10-Q 原文可直接取;tmtpost.com 可取 QuestMobile 三季度 AI 应用报告授权转载;eu.36kr.com/zh/p/4033570288948355 正文渲染为空;technobezz.com、cases.stretto.com 403;m.c114.com.cn 连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R218",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "OpenAI 帮助中心 help.openai.com 对程序403,同机构官方社区 community.openai.com 可直接取官方客服声明(取证阶梯③)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R219",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "tencent.com/zh-cn/investors/financial-news.html 渲染后跳转到 financial-reports 页(仅列中期/年报),季度业绩页 /en-us/investors/results.html 404",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R219",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "QuestMobile 季度报告全文由钛媒体 tmtpost.com 授权发表,可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R219",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "axios.com 403;wap.eastmoney.com 资讯页正文需App,取不到;lanjinger.com 部分页面连接重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R219",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "cases.stretto.com/<案件简称>(如 chartech):美国破产案理赔代理的案件网站可直接取,含案号、法院日程、竞价程序与文件目录(法庭文件一手)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R220",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "webull.com/news/<编号>:原样转载Business Wire新闻稿全文,businesswire.com拒绝程序访问时可用",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R220",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "数英 digitaling.com/articles/ 本次可直接取(QuestMobile 报告摘要转载),与 R108 记录的 403 不同,可能时好时坏",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R221",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "川观新闻 cbgc.scol.com.cn 可取网信办规章条文全文转载(拟人化互动服务办法)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R221",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "大众新闻 m.dzplus.dzng.com 可取国家网信办等部门规章全文转载(cac.gov.cn 与 chinalawtranslate.com 对程序返回403时用)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R222",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "瑞财经 m.rccaijing.com、每经 mrjjxw.com、科技日报 stdaily.com、川观 cbgc.scol.com.cn 可直接取;eeo.com.cn 返回403",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R222",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国家统计局 stats.gov.cn/sj/zxfb/ 列表页可直接取(本次未超时),列表 HTML 里有 ./202611/t2026xxxx_xxxxxxx.html 链接,可据此打开当月新闻稿原文;DBnomics 的 NBS/M_A0706 序列只更新到 2026 年初,最新月度以官网为准",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R223",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "CNNIC 统计报告栏目 www.cnnic.cn/6/86/88/index.html 可直接取,列出各期报告及 NMediaFile PDF 链接(含《生成式人工智能应用发展报告(2026)》)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R223",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯业绩公告 PDF 可从 www.tencent.com/wp-content/uploads/<年>/<月>/腾讯公布二零二六年第X季业绩.pdf 直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R223",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "news.bjd.com.cn(京报网)原样转载财政部网站公告全文,可取;m.gmw.cn 光明网转载商务部网站答记者问可取;mofcom.gov.cn(含 english.mofcom.gov.cn)与 cnfin.com 本环境连接被重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R224",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "ustr.gov 新闻稿原件可直接用取原文工具取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R224",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR:百度(CIK 1329099)季度业绩为6-K附件ex99.1,可直接取 www.sec.gov/Archives/edgar/data/1329099/<编号>/*dex991.htm;Alphabet(CIK 1652044)8-K附件googexhibit991q<季>.htm 可直接取;苹果10-K可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R225",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "联想投资者关系 investor.lenovo.com/en/financial/results/press_<财年>_q<季>.pdf 业绩稿PDF可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R225",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "工信部 miit.gov.cn 与 wap.miit.gov.cn 拒绝程序访问(403);中国信通院 caict.ac.cn 返回412;工信部文件全文可在 secrss.com(安全内参)取得转载,信通院月度手机报告可在 donews.com 取全文转载",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R225",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯官网 www.tencent.com/wp-content/uploads/<年>/<月>/Tencent-Announces-<年>-<季>-Quarter-Results.pdf 可直接取季度业绩公告原文;www.tencent.com/investors/ 显示下期业绩排期",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R226",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 阿里巴巴(CIK 0001577552)6-K 附件 ex99-1 即季度业绩公告原文;Meta(CIK 0001326801)季度业绩在 8-K 附件 meta-<期>xexhibit991.htm",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R226",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "快手 ir.kuaishou.com 与 kuaishou.gcs-web.com 均对程序返回403(不绕过),快手业绩改取港交所披露易或媒体转述",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R226",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "巨潮资讯网公告查询接口:POST http://www.cninfo.com.cn/new/hisAnnouncement/query(参数 searchkey=公司名、category=category_sjdbg_szsh 季报 / category_ndbg_szsh 年报、seDate=起~止),返回 adjunctUrl,原件在 http://static.cninfo.com.cn/<adjunctUrl>,A 股定期报告 PDF 可直接取(免密钥)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R232",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "福建省工信厅 gxt.fujian.gov.cn 国家政策法规栏目可直接取工信部文件全文转载(miit.gov.cn 连接被重置、app.www.gov.cn 超时、ncsti.gov.cn 403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R235",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "AXA 报告 PDF 在 www-axa-com.cdn.prismic.io 可直接取;idfpr.illinois.gov 新闻稿 PDF、democrats.senate.gov 新闻稿可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R235",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "bjnews.com.cn、news.bjd.com.cn、m.tech.china.com、caixinglobal.com(免费部分)可取;mp.ofweek.com、m.thepaper.cn、dwt.com、insider.fitt.co 拒绝程序访问(403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R235",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码>&market=SEHK 取stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&lang=E&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=100 列出公告PDF(fetch可取)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R236",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国务院公报 www.gov.cn/gongbao/ 可取网信办等部门规章全文(cac.gov.cn拒绝程序访问时用)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R236",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 有道 CIK 1781753、网易 CIK 1110646 的6-K附件可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R236",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=en 列公告;中文 PDF 用 pdftotext 字体缺失,改取英文版(文件号通常差 1)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R239",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 百度 CIK 1329099:6-K 附件 99.1 可直接取季度业绩原文(2026-11-16 已发三季度)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R239",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "[中国、美国] news.cn/politics/<日期>/ 与 news.cn/tech/ 可取网信办新规通稿与负责人答问(cac.gov.cn 不通时用);cpc.people.com.cn、peopleapp.com、cnfin.com、finance.sina.cn、news.sina.cn、decrypt.co、pulse2.com、thenextweb.com 可直接取;eu.36kr.com 与 tmtpost.com/8175750 返回空正文;m.huxiu.com 及其存档连接重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R241",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "21经济网 m.21jingji.com 返回 493,同一文章改用 www.21jingji.com 域名可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R243",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "安全内参 secrss.com 可取中国网络空间安全协会等文件的全文转载",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R243",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "adweek.com、ppc.land 可直接取(channelinsider.com、fourweekmba.com 拒绝程序访问;finance.sina.com.cn 连接被重置;huxiu.com 打不开)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R243",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯官网新闻列表 tencent.com/zh-cn/media/news.html 可直接取,用于确认业绩公告是否已发",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R243",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "人民银行'支付体系运行总体情况'栏目 www.pbc.gov.cn/zhifujiesuansi/128525/128545/128643/index.html 可直接取,季度PDF原件链接在各期 index.html 内",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R244",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=...&forms=6-K&ciks=0001577552 可定位阿里巴巴季度业绩6-K附件99.1",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R244",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "工信部 miit.gov.cn 拒绝程序访问(403);通信业经济运行数据用 IT之家/凤凰网整理稿与财联社快讯转述",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R244",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易按股票查公告:先 www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再 www1.hkexnews.hk/search/titleSearchServlet.do?sortDir=0&sortByOptions=DateTime&category=0&market=SEHK&stockId=<stockId>&documentType=-1&fromDate=YYYYMMDD&toDate=YYYYMMDD&title=&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=60&lang=zh 列出公告 PDF(返回 JSON 含控制字符,用正则取 FILE_LINK/TITLE);MiniMax 的 stockId 为 1000286746;部分中文 PDF 抽不出中文字",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R245",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯季度业绩新闻稿 PDF:www.tencent.com/wp-content/uploads/<年>/<月>/Tencent-Announces-<年>-<季>-Quarter-Results.pdf 可直接取;业绩列表 www.tencent.com/investors/results/",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R245",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "CNNIC 报告列表 www.cnnic.cn/6/86/88/index.html 可取(只有标题和日期);第 57 次报告 PDF(NMediaFile/2026/0304/...)现返回 404",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R245",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国家统计局季度收入消费发布:stats.gov.cn 连接被重置,用光明网 m.gmw.cn 转载央视网全文;DBnomics 的 NBS/Q_A0501 只到 2025Q4",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R245",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "财政部国库司统计数据栏目 gks.mof.gov.cn/tongjishuju/ 可直接取,列出月度财政收支与中央政府收支数据新闻稿",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R246",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "全国人大常委会公报扫描 PDF 可从 npcobserver.com/wp-content/uploads/<年>/<月>/ 取(立法工作计划原文)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R246",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "税务总局法规库 fgk.chinatax.gov.cn 拒绝程序访问(403),省税务局(如 jiangsu.chinatax.gov.cn)转载的政策解读可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R246",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "光明网 m.gmw.cn 可取商务部、外交部答问与国新办发布会转载(部分页面连接重置);中国金融信息网 cnfin.com 可取人民银行月度金融统计原文转载;stdaily.com 可取;9to5google.com 可取;tech.ifeng.com 可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R247",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 亚马逊(CIK 0001018724)季度8-K附件 amzn-YYYYMMDDxex991.htm 可直接取,含Alexa for Shopping采用指标;沃尔玛(CIK 0000104169)8-K附件 earningsreleasefy27qN.htm 可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R248",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "OpenRouter 官方月度数据回顾 openrouter.ai/zh-CN/data/<month>-2026 可直接取(token总量、开放权重占比、价格、留存)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R248",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 中国 idc.com/?p=<id> 自动跳转到博文可取;news.sina.cn 手机版可取,finance.sina.com.cn 与 huxiu.com 连接重置/500",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R248",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取:tmtpost.com(QuestMobile 季度报告全文)、idc.com/resource-center/blog、tech.ifeng.com、ithome.com/0/968/809.htm、technode.com;bbtnews.com.cn 连接被重置;mobileworldlive.com 拒绝程序访问(403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Similarweb 官网博客(similarweb.com/blog/...most-visited-websites/)可直接取月度全球前100网站访问量",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "钛媒体 tmtpost.com 刊发 QuestMobile 署名季度报告全文可取;eu.36kr.com 的 QuestMobile 秋季大报告可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "ir.kuaishou.com 与 kuaishou.gcs-web.com、macaubusiness.com、fourweekmba.com 对程序403",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "cbgc.scol.com.cn 川观新闻可取国家网信办《人工智能拟人化互动服务管理暂行办法》全文转载(7477053)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "otter.ai/blog 与 otter.ai/press 可直接取Otter官方新闻稿(businesswire 403时用)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "developers.openai.com 文档与changelog可取(openai.com、help.openai.com 403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "stdaily.com、cls.cn、jiemian.com、yicai.com、tech.ifeng.com、shobserver.cn、pulse2.com、sacra.com、ai-market-watch.com、apps.apple.com/cn 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "拒绝或打不开:technode.global、crowdfundinsider.com、cfotech.asia、citybiz.co、secure.businesswire.com、genspark.ai、pirg.org、uspirg.org(403);shyp.gov.cn、cdn.shanghai.gov.cn、news.cn/politics 部分页面连接重置;fireflies.ai/press 404",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V201",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "巨潮资讯网全文检索接口 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名+报告名> 返回 adjunctUrl,再取 static.cninfo.com.cn/<adjunctUrl> 得A股(含科创板)定期报告PDF原件,免密钥",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "feishu.cn/content/article 可直接取;飞书文章编号右移32位即发布时间戳",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "bbtnews.com.cn 连接被重置;cls.cn、36kr.com、mrjjxw.com 可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V202",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易最新公告 JSON:www1.hkexnews.hk/ncms/json/eds/lcisehk1relsdc_1.json(及 _2),免密钥列出近两日全部公告标题、股票代码与 PDF 路径,可用来确认业绩公告是否已出",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易标题检索接口 www1.hkexnews.hk/search/titleSearchServlet.do?stockId=7609&fromDate=YYYYMMDD&toDate=YYYYMMDD&lang=zh 可直接取腾讯(00700)公告列表,用于核对业绩是否已发布",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch可取:thestar.com.my(路透转载)、m.chinaventure.com.cn、stdaily.com、m.sfccn.com、peopleapp.com、chinanews.com.cn、woshipm.com、news.pedaily.cn;itbrief.com.au/itbrief.co.uk拒绝程序访问,yzwb.net与mexc.com打不开",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易标题检索:www1.hkexnews.hk/search/prefix.do?type=A&name=<股票代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=en 列公告;中文版PDF(_c)pdftotext常乱码,改取英文版(编号通常少1)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Kimi帮助中心 www.kimi.com/help/membership/membership-pricing 可直接取官方会员价格;腾讯云文档 cloud.tencent.com/document/product/1831/134333 可取WorkBuddy计费;美图官网 corp-static.meitu.com 业绩PDF可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "MiniMax Agent 定价页 agent.minimaxi.com/pricing 渲染后无正文;qbitai.com 拒绝程序访问(403);eu.36kr.com 部分文章正文渲染为空",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Stretto 破产案件页 cases.stretto.com/<案件简称>(如 chartech)可直接取美国第11章案件的案号、关键日期与文件号(法院授权通知代理)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R304",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "QuestMobile 官网 www.questmobile.com.cn/research/reports 研究报告列表可直接取,用于核对报告标题与发布日期(全文需在转载处取)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R304",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Apple App Store 中国区 apps.apple.com/cn/app/id<编号> 可直接取开发者自述与订阅价格",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R304",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov/submissions/CIK0001527636.json(汽车之家)与 CIK0001835724.json(知乎)可列 6-K,Archives 下 ex99 业绩原件可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R305",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国家标准委强制性国标计划通知 PDF 可经地方市场监管局网站转载取得(如 scjgj.xinjiang.gov.cn 的 tzgg 栏目)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R305",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "secrss.com(安全内参)全文转载工信部通知可直接取;oppo.com/cn/newsroom 新闻稿可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R305",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "tencent.com/wp-content/uploads/<年>/<月>/Tencent-Announces-<年>-<季>-Quarter-Results.pdf 可直接取腾讯季度业绩公告原件(二季度已取;三季度按同路径 404)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R306",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "各省市场监管局网站(如 scjgj.xinjiang.gov.cn)转载国标委强制性国标计划通知 PDF 原件,可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R306",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "donews.com、eu.36kr.com/zh、ifanr.com、9to5mac.com、nbd.com.cn 可直接取;eu.36kr.com/zh/p/4033570288948355 返回空页",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R306",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "加州州议员官网 sd18.senate.ca.gov/node/<编号> 可取法案新闻稿;leginfo.legislature.ca.gov 法案原文对程序403,改用州长办公室 gov.ca.gov 公告与议员新闻稿",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R307",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "support.claude.com 与 claude.com/pricing 可直接取Anthropic官方价目;kimi.com/help 可取Kimi官方帮助页;stdaily.com 可取NVDB提示转载",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R307",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov/submissions/CIK0001781753.json 可列网易有道全部申报,确认季报6-K是否已发布",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R308",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "国家统计局 www.stats.gov.cn/xxgk/sjfb/zxfb2020/<年月>/ 月度工业生产发布稿可直接取(含服务机器人、工业机器人产量表)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R308",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Stretto 破产案件页 cases.stretto.com/<案件简称>:美国第11章破产案日程、竞价程序与出售听证(Character.AI 为 chartech),fetch 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R309",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "腾讯投资者网站 www.tencent.com/zh-cn/investors/ 可直接取,含业绩发布日程",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R309",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易标题检索接口可直接取:www1.hkexnews.hk/search/titleSearchServlet.do?market=SEHK&stockId=<内部编号,腾讯=7609>&fromDate=YYYYMMDD&toDate=YYYYMMDD&rowRange=30&lang=E,返回JSON公告列表(可核对业绩是否已发布)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R310",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 6-K 附件可按 <文件号>_ex99-1.htm 直接取(目录页返回SEC导航壳,不列文件)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R310",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Webull 新闻页(webull.com/news/<id>)可取智通财经英文转载,同花顺 10jqka 403 时可用;qbitai.com 403 拒绝程序访问;m.bjnews.com.cn 连接重置而 www.bjnews.com.cn 可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R310",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易 JSON 接口:www1.hkexnews.hk/search/prefix.do?callback=callback&lang=EN&type=A&name=<股票代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?...&stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&title=<词>&lang=en 列公告与PDF链接(fetch 可取);中文版业绩PDF常无法抽取文字时改用英文版(编号通常小1)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R311",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=<词>&forms=8-K&ciks=<CIK> 可定位Alphabet季度新闻稿附件(abc.xyz 403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R311",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "巨潮资讯 hisAnnouncement/query 用 GET 返回500(需POST),fetch工具取不到;中国信通院 caict.ac.cn 返回412,其手机月报可用格隆汇全文转载(注明来自信通院)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R311",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "巨潮资讯网公告原件 static.cninfo.com.cn/finalpage/<日期>/<编号>.PDF 可直接取(恒玄三季报)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R312",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "新华网 www.news.cn/<年月日>/<id>/c.html 原样转载商务部公告全文(含附件名),cac/mofcom 不可达时可用",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R312",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "格隆汇 m.gelonghui.com 有注明'本文来自:国家数据局'的方案全文转载",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R312",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 官网 www.idc.com/?p=<编号> 中文新闻稿可直接取;news.10jqka.com.cn 仍 403,wap.stockstar.com 打不开",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R312",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "巨潮资讯网公告查询:POST https://www.cninfo.com.cn/new/hisAnnouncement/query(searchkey=公司简称, category=category_sjdbg_szsh 等, seDate=起~止)可列定期报告;PDF 用 http://static.cninfo.com.cn/finalpage/... 可取(https 版连接被重置)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R313",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch 可取:m.gelonghui.com(信通院月报转载)、minimax.io 新闻页、jiangsu.chinatax.gov.cn、mee.gov.cn(国务院文件转载)、secrss.com(人大网法律转载)、cpc.people.com.cn、scjgj.xinjiang.gov.cn PDF(标准委公告转载)、store.steampowered.com/hwsurvey、automaton-media.com、sacra.com、data.sec.gov(有道 CIK 1781753);拒绝或打不开:ncsti.gov.cn 403、m.thepaper.cn 403、lanjinger.com 连接重置",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R314",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&lang=zh(或 en)列出公告与 PDF 链接;中文 PDF 汉字常抽不出,数字可取,英文版(lang=en)全文可读",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R315",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Meta 10-Q 原文:data.sec.gov/submissions/CIK0001326801.json 列申报,www.sec.gov/Archives/edgar/data/1326801/<编号>/meta-20260930.htm 可直接取;cov.com 406、stocktwits 与 firstonline.info 403 拒绝程序访问",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R315",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再用 search/titleSearchServlet.do?stockId=<id>&fromDate=&toDate=&lang=zh|en 列公告;中文版 PDF 文字提取可能乱码,改取 lang=en 的英文版",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R316",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR 全文检索 efts.sec.gov/LATEST/search-index?q=\"<词>\"&dateRange=custom&startdt=&enddt= 可按产品名找到 8-K/10-Q 原件(本次用来定位 Warby Parker 8-K)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R316",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 官网短链 www.idc.com/?p=<编号> 可直接取中文博文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/R316",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "港交所披露易 titleSearchServlet.do(stockId 由 prefix.do 查,腾讯=7609)可列公司公告,含董事会会议日期通告,用于判断季度业绩是否已发布",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "CNNIC 官网'统计报告'栏目 https://www.cnnic.cn/6/86/88/index.html 可直接取,可核对第N次报告是否已发布",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "盖世汽车英文站 autonews.gasgoo.com/search?keyword=smart cockpit component suppliers 可直接取月度智能座舱供应商排行(含语音交互份额)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 官网站内检索 https://www.idc.com/?s=<词> 可直接取,核对中国季度跟踪最新一期",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "Otter 官网 otter.ai/press 列全部新闻稿,稿件在 otter.ai/blog/<标题slug>",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "中消协 cca.org.cn 与 cca.cn 本环境连接被重置;腾讯官网季度业绩页 404",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "m.huxiu.com 移动版可直接取(www.huxiu.com 500);news.sina.cn 可取;wap.stockstar.com 打不开(567);ithome.com/0/974/774.htm 404",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "aicpb.com 公开页可取,但只展示 2026-06 版榜单",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "IDC 中国新闻稿 idc.com/resource-center/press-releases/ 可直接取(含上年 Q3 智能眼镜发布于 2025-12-12,可据此判断季度发布时滞)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "洛图科技官网 www.runto.com.cn 连接被重置(打不开);洛图数据的转载可在凤凰网 tech.ifeng.com、C114 m.c114.com.cn、36氪取到",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "澎湃 thepaper.cn、IT之家 ithome.com 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/U303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "www.ithome.com 与 m.ithome.com 可取(ithome.com 无 www 时连接被重置)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "sina.cn 文章页对取原文工具只返回导航,正文取不到",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "zqb.cyol.com 中国青年报电子版与 chinanews.com.cn 可取调查原文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "eu.36kr.com 易观机构账号可取易观季度 GEO 数据",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "imaginingthedigitalfuture.org 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "m.gmw.cn 该网信办备案公告页可取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "news.ycwb.com 渲染后只得栏目页",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V301",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "fetch可取:hznews.hangzhou.com.cn(多页稿件第2页为 content_<id>_2.htm)、idc.com/resource-center/blog、shobserver.cn 上观号、163.com、yicai.com、news.cn、m.gelonghui.com、sacra.com、sciencenews.org、westword.com、ithome.com、tech.huanqiu.com、opcquan.com、cj.sina.com.cn、caifuhao.eastmoney.com、neurable.com、choosemuse.com、emotiv.com",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "拒绝或打不开:shanghai.gov.cn cmsres 下 PDF/DOC(403)、cdn.shanghai.gov.cn(连接重置)、file.digitaling.com PDF(403)、news.sina.cn(连接重置)、eurekalert.org(403)、trendhunter.com(403)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V302",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov/submissions/CIK0001610601.json 可列挚文集团(Hello Group)全部申报,6-K 附件 99.1 为季度业绩公告原文",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "虎嗅 www 版 500 时,m.huxiu.com 同一文章可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "中国政府网 gov.cn/zhengce/zhengceku 文件页只含发文信息、正文在附件;elawcn.com 可取部委文件全文转载",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "benzinga.com、statementdog.com、financialfilings.com、marketbeat.com 拒绝程序访问(403);quartr.com、allinvestview.com 可取(为 AI 生成业绩会摘要)",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "gamesradar.com、news.qq.com、m.thepaper.cn 可直接取",
+   "国家": [
+    "中国",
+    "美国"
+   ],
+   "来源": "aiperson2026/V303",
+   "截止日": "2026-11-18"
+  },
+  {
+   "工具": "FRED/TEMPHELPS 取数工具可取美国临时帮助服务业月度就业",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R101",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR efts 全文检索与 data.sec.gov submissions 可直接取;staffingindustry.com 新闻页可直接取(会员报告仅摘要)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R101",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Workday 投资者关系站 403;改取 newsroom.workday.com 同一新闻稿可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R102",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR 8-K 附件 99.1(Insperity)可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R102",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "newsroom.workday.com 可取 Workday 新闻稿(investor.workday.com 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R103",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "financialfilings.com、financialcontent.com 可取 ADP、Paychex 财报新闻稿转载",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R103",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "pin.com、mordorintelligence.com、icims.com/company/newsroom、gibsondunn.com、techcrunch.com 可直接取;gusto.com、resumegenius.com、finance.yahoo.com 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R103",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR 的 Upwork、ZipRecruiter 8-K/10-Q 原件可直接取;recruit-holdings.com IR 摘要页可直接取;staffingindustry.com、littler.com、news.linkedin.com、greenhouse.com/newsroom 可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R107",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "FRED/IHLIDXUS(取数工具)可取 Indeed 职位发布指数日度序列",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R107",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "FRED公开CSV经取数工具可取JOLTS/临时帮手就业,但镜像滞后BLS原件一期(FRED到2026-08,BLS已发布2026-09)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R109",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bls.gov/news.release/archives/jolts_MMDDYYYY.htm 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R109",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "fetch 可取:ir.kornferry.com SEC备案附件、sec.gov Archives、staffingindustry.com 新闻页(正文可读,研究报告付费)、dol.ny.gov、cpc.people.com.cn、finance.ifeng.com;huntscanlon.com 页面取回为空",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R111",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "FRED 取数:FRED/CES6056130001(就业服务业)、FRED/TEMPHELPS(临时帮助)可用,最新两期截止日未公布",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R112",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "investor.wedbush.com 转载 Business Wire 财报全文可直接取;ariva.de 转载 TriNet 新闻稿可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R112",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Upwork IR与fiverr.com、dol.gov 对程序403;改取 SEC EDGAR 8-K/6-K 附件可得原件;staffingindustry.com、hrdive.com、checkr.com、proof.com、cls.cn、news.cn 可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R114",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "appsruntheworld.com 与 investor.workday.com 对程序 403;Workday 新闻稿改取 newsroom.workday.com 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R115",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR 8-K 附件 99.1(First Advantage)可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R115",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "pin.com、icims.com 新闻稿、fadv.com、klgates.com、joneswalker.com、biometricupdate.com、chinanews.com.cn、news.cn、idc.com 中文新闻稿可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R115",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR sec.gov/Archives 的 8-K 财报稿可直接取(HealthEquity 已取);ADP 10-K 网址 sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm 本次未打开",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R116",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "investor.paychex.com 新闻稿可直接取;nasdaq.com 与 barchart.com 对本环境打不开或 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R116",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "news.cn、futurumgroup.com、retailtechinnovationhub.com、joinhomebase.com、fountain.com、shrm.org 可直接取;ukg.com、accessnewswire.com、news.10jqka.com.cn 对程序403拒绝",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R117",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "sec.gov Archives 可取 Docebo 6-K;joshbersin.com 与 info.joshbersin.com PDF、sacra.com/c/、calcalistech.com、news.pedaily.cn 可直接取;gtlaw.com、dwt.com、gartner.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R119",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "news.cn、chinanews.com、hirevue.com、lhh.com、mordorintelligence.com、joinleland.com、thenextweb.com、hrdive.com、peerspot.com 可直接取;streetinsider.com 403、huxiu.com 500;Adecco 业绩用 kyodonewsprwire.jp 转载",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R120",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Recruit 官网 recruit-holdings.com/en/ir/library/upload/recruit_<财年><季>_summary_en/ 可直接取业绩摘要",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R121",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "staffingindustry.com 新闻页可直接取;huntscanlon.com、businesswire.com 返回403拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R121",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "FRED IHLIDXUS 为 Indeed 职位指数日度序列,可用取数工具取;recruit-holdings.com/en/ir/library/upload/recruit_<财年><季>_earnings_en/ 财报页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R122",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "FRED 公开 CSV(fredgraph.csv?id=ECOMPCTSA)可取普查局电商占比;docs.fcc.gov/public/attachments/FCC-26-55A1.txt 可取 FCC 报告全文文本;pewresearch.org 事实表、techinsights.com、eia.gov STEO、federalreserve.gov 新闻稿、gsa.gov、macrumors.com 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R128",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Recruit IR recruit-holdings.com/en/ir/library/upload/recruit_<FY><季>_earnings_en/ 可直接取财报全文;ADP电话会实录 s205.q4cdn.com/887941133/files/content_files/Transcript-FY27-Q1.pdf 可直接取;blog.workday.com、techcrunch.com可取;凤凰网、财联社、界面可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R129",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "whitehouse.gov、federalreserve.gov、bls.gov、cdc.gov、littler.com、taxnews.ey.com、dlapiper.com 可直接取;dol.gov 新闻稿 403 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R131",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR efts全文检索可按公司名+表格6-K+日期范围列出看准科技(BZ)公告,再取www.sec.gov/Archives 附件99.1财报原文(可直接取)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R136",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?...&stockId=<id>&lang=en 列公告;人瑞人才中文 PDF 文字抽取乱码,改取同一公告英文版(文件号差 1)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "巨潮资讯 static.cninfo.com.cn/finalpage/<日期>/<id>.PDF 季报原件可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "randstad.com/s3fs-media/rscom/public/<年-月>/Q3_2026_Earnings_Call_Transcript.pdf 业绩电话会实录可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "checkr.com/pricing 与 checkr.com/resources/articles 可直接取;withpersona.com、experian.com 博客对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gartner.com 新闻稿对程序 403;同一新闻稿可在 Gartner 官方域名 gcom.pdo.aws.gartner.com/en/newsroom/press-releases/<同路径> 直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "cppa.ca.gov、calcivilrights.ca.gov、news.sap.com、newsroom.workday.com、greenhouse.com/newsroom、ashbyhq.com/pricing、workable.com/pricing、hkexnews.hk 年报 PDF 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "dhr.illinois.gov AI 就业页 404,ilga.gov 与 www.ilga.gov 从本环境连接失败;shrm.org 研究报告全文需会员登录",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "港交所披露易:www1.hkexnews.hk/search/prefix.do?lang=ZH&type=A&name=<5位代码>&market=SEHK 取 stockId,再 titleSearchServlet.do?stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&lang=zh 列公告与 PDF 链接(北森 stockId 1000189878)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R203",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "联邦公报官方 API:www.federalregister.gov/api/v1/documents.json?conditions[term]=<词>&conditions[agencies][]=<机构>&order=newest 查规则;documents/<文号>.json?fields[]=effective_on 取生效日(免密钥)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R203",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Gartner 新闻稿:gartner.com 主站 403 时,同一路径换 gcom.pdo.aws.gartner.com 可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R203",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "纽约州法案进程:nysenate.gov 对程序 403,改用 nyassembly.gov/leg/?bn=S0xxxx&term=2025&Summary=Y&Actions=Y 可取摘要与全部进程",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Gartner 新闻稿:gartner.com 对程序 403,同一新闻稿在 gcom.pdo.aws.gartner.com/en/newsroom/press-releases/<同路径> 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "缅因州法条:legislature.maine.gov/legis/statutes/<编>/title<编>sec<条>.html 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "伊利诺伊 ilga.gov 从本环境连不上,justia 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R204",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Gartner 新闻稿:gartner.com 主站 403 时,同一新闻稿可在 Gartner 官方另一域名 gcom.pdo.aws.gartner.com/en/newsroom/press-releases/<同一路径> 直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R205",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "BLS OEWS:职业页 bls.gov/oes/current/oesXXXXXX.htm 会被重定向到目录页;全部职业就业与工资表用新闻稿 PDF bls.gov/news.release/pdf/ocwage.pdf(当期)与 bls.gov/news.release/archives/ocwage_MMDDYYYY.pdf(往期)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R205",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Hackett Group 新闻稿:businesswire.com 403 时取 thehackettgroup.com/?p=<id> 官网同一稿",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R205",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "data.sec.gov/submissions/CIK<10位>.json 可查 Kelly(0000055135)、Insperity(0001000753)申报日期与 10-Q 原件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R205",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "storage.courtlistener.com/recap/gov.uscourts.<法院>.<案件号>/... 的 RECAP PDF 可直接取联邦法院卷宗原件(xAI v. Weiser 已取);cppa.ca.gov 公告可直接取;blog.workday.com 与 workday.com 产品页可直接取;akingump.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R206",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "recruit-holdings.com/en/ir/library/upload/recruit_<YYYYMM>Q<n>_call-transcript_en/ 可直接取 Recruit 业绩电话会英文文字稿(含 ARPJ、职位数、AI 产品采用数字)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R209",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "reginfo.gov/public/do/eoDetails?rrid=<号> 可直接取 OIRA 规则审查记录(联邦规则送审、结束日期、是否重大规则),劳工部 dol.gov 拒绝程序访问时可用",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R209",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bls.gov/news.release/jolts.t04.htm 可直接取 JOLTS 辞职分行业原表(含前几期修订值)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R209",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "justice.gov/ag/media/<号>/dl 司法部长备忘录 PDF 可直接取;leg.colorado.gov 406、dockets.justia.com 403、courtlistener.com API 401、hrexecutive.com 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R209",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "federalregister.gov API:https://www.federalregister.gov/api/v1/documents.json?conditions[term]=<词>&conditions[agencies][]=<机构slug>&conditions[publication_date][gte]=<日期>&fields[]=title&fields[]=type&fields[]=effective_on,可取美国联邦规章(拟议 / 最终)标题、摘要、生效日、评论截止日;单篇用 /api/v1/documents/<文档号,可逗号分隔>.json",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R210",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "联邦公报官方 API:www.federalregister.gov/api/v1/documents.json?conditions[term]=<词>&conditions[agencies][]=<机构>,及 /api/v1/documents/<文号>.json 取生效日、引文;dol.gov 对程序 403 时用它取劳工部规章(JSON 需 strict=False 解析)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R211",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "EDGAR efts 全文检索 q=\"permanent placement\"&forms=8-K 可快速列出各用工公司财报附件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R211",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "federalregister.gov 官方 API:www.federalregister.gov/api/v1/documents.json?conditions[term]=<词>&order=newest 列出联邦公报文件,/api/v1/documents/<文号>.json 取摘要、刊登日、生效日、FR 引注(dol.gov 403 时取劳工部规则的替代官方入口)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "whitehouse.gov/presidential-actions/ 总统公告与行政令原文可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "acec.org 研究栏目与 resource 摘要页可直接取(季度全文 PDF 网址需从页面链接取,猜测网址 404)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "financialcontent.com 可取 ACCESS Newswire 新闻稿全文转载(accessnewswire.com 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gov.cn 政策原文、yicai.com 可直接取;fgk.chinatax.gov.cn 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "upwork.com 新闻稿、investors.upwork.com、finviz.com 拒绝程序访问;Upwork 研究报告改看 staffingindustry.com 报道",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R213",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "港交所披露易标题检索接口:www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<股票代码>&market=SEHK 取 stockId,再用 www1.hkexnews.hk/search/titleSearchServlet.do?stockId=<stockId>&fromDate=YYYYMMDD&toDate=YYYYMMDD&category=0&market=SEHK&documentType=-1&searchType=0&t1code=-2&t2Gcode=-2&t2code=-2&rowRange=50&lang=zh&sortDir=0&sortByOptions=DateTime&title= 列出公告与 PDF 链接(北森 09669 已用)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R214",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "ic3.gov FBI 公共服务公告原文可直接取;cac.gov.cn、withpersona.com、streetinsider.com 对程序 403;peopleapp.com、cn.chinadaily.com.cn、taxnews.ey.com、biometricupdate.com 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R214",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "mgaleg.maryland.gov 的法案文本 PDF(/2026RS/bills/sb/sb0094F.pdf)与法案状态页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "ukg.com 新闻室(含 /for-llms/ 路径)对程序 403;UKG 新闻稿可取 webull.com/news 的 Business Wire 全文转载",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "faegredrinker.com、americanbar.org 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "kff.org 新闻稿、connecteam.com/pricing、gov.cn 政策解读、m.jiemian.com、cnfin.com、finance.sina.cn 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R215",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "港交所披露易查询接口:www1.hkexnews.hk/search/prefix.do?callback=callback&lang=ZH&type=A&name=<股份代号>&market=SEHK 取 stockId,再 titleSearchServlet.do?...&stockId=<id>&fromDate=YYYYMMDD&toDate=YYYYMMDD&rowRange=50&lang=zh 列出该公司公告 PDF 链接(北森 9669 的 stockId=1000189878)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R216",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Gartner 新闻稿:gartner.com 对程序 403,同一新闻稿在官方镜像域名 gcom.pdo.aws.gartner.com/en/newsroom/press-releases/<同一路径> 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R216",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR efts 全文检索可找外国公司 6-K(如 Pearson 收购 Workera 在 2026-10-22 的 6-K)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R216",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "challengergray.com 月报 PDF 可直接取:www.challengergray.com/wp-content/uploads/<年>/<月>/Challenger-Report-<Month>-<年>.pdf",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "adeccogroup.com 季报 PDF 可直接取(pdf-files/<年-月缩写>/Adecco-Group-Q<n>-<yy>-Results-Press-Release.pdf);Q3 2026 PDF 按同规则路径 404",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "edd.ca.gov(加州 WARN 通知与 WSIN)可直接取;leginfo.legislature.ca.gov 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "人社部十五五规划:news.cn 页对程序拒绝,中国政府网 gov.cn/lianbo 转载可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "businesswire.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R218",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "纽约州参议院 nysenate.gov 与其开放 API 对程序 403/401;同一立法机关的众议院检索 nyassembly.gov/leg/?bn=S0xxxx&term=2025&Summary=Y&Actions=Y 可直接取法案摘要与动作记录",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "cppa.ca.gov 规则页与批准规则 PDF(cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf)可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "data.sec.gov 可取 ZipRecruiter(CIK 1617553)、Kanzhun(CIK 1842827)申报列表;10-Q、6-K 原件可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "help.instawork.com 商家定价说明可直接取;cupahr.org、ogletree.com 可取;dol.gov、servicenow.com、plansponsor.com、psca.org、polsinelli.com 对程序 403;wonolo.com 博客 404",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R220",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "CourtListener 接口 www.courtlistener.com/api/rest/v4/search/ 对无密钥程序访问返回 401;aitrainer.work/court-docket 汇总 AI 训练平台诉讼案号与进展(据 CourtListener 案卷),可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R221",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "国家网信办 cac.gov.cn 对程序 403;同一规章的全文可取司法部官网 www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/ 栏目",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R221",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "dealroom.co/news 新闻页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R221",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Federal Register 官方 API:www.federalregister.gov/api/v1/documents/<文号>.json 可取拟议 / 最终规则元数据(摘要、意见数、截止日、PDF 链接),免密钥",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R222",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "加州法规 leginfo.legislature.ca.gov 对程序 403;california.public.law/codes/civil_code_section_<条号> 可取法条全文转载",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R222",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "港交所披露易同道猎聘中期公告 PDF 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R222",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "media.zinnov.com 报告 PDF 可取但部分字体乱码",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R222",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR:Korn Ferry(CIK 0000056679)10-Q 与 8-K/A 附件 99.1(AMS 2025 年经审计报表)可直接取;Hudson Global 已更名 Star Equity Holdings(CIK 0001210708,strr-*.htm),RPO 在 Business Services 分部",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R224",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "news.cn 与 m.gmw.cn(教育部通报转载)可直接取;ihire.com/soor26 可直接取全文,vendordirectory.shrm.org 对程序 403;bamboohr.com 数据报告页可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R224",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR:Fiverr(CIK 0001762301)6-K 附件 exhibit_99-1.htm、Upwork(CIK 0001627475)10-Q 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R226",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Adecco Group 财报新闻稿:prnewswire.com/news-releases/the-adecco-group-q3-2026-results-302936956.html 与 adeccogroup.com/our-group/media/press-releases/q3-2026-results 可取(只有要点);streetinsider.com 转载 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R226",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "legis.ga.gov/Legislation/20252026/<编号>.pdf 与 /api/legislation/document/20252026/<编号> 可取佐治亚法案原文;legislation.nysenate.gov/pdf/bills/2025/<法案号> 可取纽约州法案原文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R226",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "newsroom.workday.com、slack.com/intl/en-sg/blog、visier.com 新闻稿、prnewswire.com 可直接取;ainowinstitute.org、nurse.org、gartner.com、ukg.com 新闻页对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R226",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov/content/pkg/BILLS-<号>/html/... 可直接取联邦法案原文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R227",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gov.ca.gov 加州州长新闻稿可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R227",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gallup.com/file/analytics/... 调查新闻稿 PDF 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R227",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "learn.microsoft.com/connectors/<名> 可取厂商官方连接器文档(如 ADP MCP)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R227",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "leg.colorado.gov 对程序 406;skadden.com、gtlaw.com、mayerbrown.com、hklaw.com 对程序 403;cbsnews.com 科罗拉多页可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R227",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "recruit-holdings.com/en/ir/library/upload/recruit_<财年末YYYYMM>Q<n>_earnings_en/ 可直接取 Recruit 季度业绩原文(FY2026 第二季度为 recruit_202703Q2_earnings_en)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R228",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "staffingindustry.com/system/files/<年-月>/*.pdf 研讨会幻灯片可直接取;remote.com/pricing、deel.com/pricing、mercor.com/blog、thomabravo.com 新闻稿、blog.workday.com、nvca.org 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R228",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "EDGAR efts 全文检索加 sics 参数不生效(返回 0 条),按 CIK 取 data.sec.gov submissions 更可靠",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R228",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bls.gov/news.release/<代码>.nr0.htm(wkyeng 季度周收入、empsit 月度就业、empsit.t01 表 A-1、atus 时间利用、cesan 消费支出、forbrn 外国出生劳动者)均可用取原文工具直接取,比 FRED 镜像新一到两期",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R229",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "data.census.gov/table/ACSST1Y2025.S1601?g=010XX00US 这类表页面取原文工具经无头渲染可读出 ACS 表数值(api.census.gov 取数据需密钥,变量清单 variables.json 免密钥)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R229",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "ers.usda.gov 农村就业专题页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R229",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gallup.com 指标页、novoresume.com 报告页可直接取;clutch.co、www.cbo.gov 的 PDF 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R229",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "data.bls.gov/timeseries/<序列号> 可用取原文工具直接取 BLS 序列最新一期(比 FRED 镜像新两期)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R229",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "sca.isr.umich.edu 首页可直接取密歇根消费者信心最新月度值(FRED/UMCSENT 授权滞后约 3 个月)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov 联邦公报 HTML 全文可直接取(行政令、拟议规则)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "coag.gov/ai 可取科罗拉多 AI/ADMT 法与细则进展",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "storage.courtlistener.com 的 RECAP 法院文件 PDF 可直接取(courtlistener.com 主站与 clearinghouse.net 对程序 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gartner.com 新闻稿对程序 403,可取 prwire.com.au 等原样转载",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gcom.pdo.aws.gartner.com(高德纳官方域名)可取 gartner.com 新闻室同一新闻稿(主站对程序 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R230",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "巨潮资讯网全文检索接口 www.cninfo.com.cn/new/fulltextSearch/full?searchkey=<公司名 报告名>&sdate=&edate= 可取 A 股公告列表(JSON),PDF 原件在 static.cninfo.com.cn/<adjunctUrl>,免密钥",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R232",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "census.gov/hfp/btos/data 可取 BTOS 关键指数(数据到 2026-11-15),但 AI(现称 SI)使用率只在图表中,需另取下载文件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R232",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR data.sec.gov/submissions/CIK0001842827.json 可取看准科技(BOSS直聘)6-K 业绩稿与董事会通知原件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R233",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "FRED/CUSR0000SEHF01(取数工具)可取美国 CPI 电力分项月度序列",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R233",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "e-verify.gov、gsa.gov、eia.gov、shift.hks.harvard.edu、newsroom.workday.com、unleash.ai、idc.com(?p=编号)可直接取;ukg.com、businesswire.com、m.sohu.com、c.m.163.com 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R233",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bls.gov/news.release/cpi.nr0.htm 与 cpi.t02.htm 可直接取 CPI 最新一期原件(含分项)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R233",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bls.gov/news.release/cpi.t02.htm 可直接取 CPI 细项(无线电话、宽带、智能手机、电脑、电力)最新月",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "census.gov/retail/mrts/www/data/pdf/ec_current.pdf 可直接取季度电商原件(取数工具按时滞会漏掉刚发布的一期)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "frbservices.org/wp-content/uploads/<日期>-quarterly-<季>-fednow-ascii.txt 可取 FedNow 季度量值",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "eia.gov/outlooks/steo/report/elec_coal_renew.php 可直接取 STEO 电力章节",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "pewresearch.org 文章加 /markdown 后缀可取全文含表格数据",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "ntia.gov、broadbandusa.ntia.gov、appleinsider.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R235",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "announcements.asx.com.au 的 Seek 公告 PDF 原件可直接取(FY2026 年报、业绩演示)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bhsg.com、phaidoninternational.com 新闻稿可直接取(转述 SIA 榜单);rothstaffing.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "instawork.com/newsroom 可直接取(只列媒体报道)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "m.tech.china.com 可取 IDC 报告的厂商转载稿",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/U201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "NLC 状态:mass.gov 对程序 403,改取 NCSBN 官网 nursecompact.com 与 nursecompact.com/files/NLC_Map.pdf 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "pub.njleg.gov 新泽西法案原文可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Alight 官网新闻稿 alight.com/about/newsroom 可取(getattachment PDF 404)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "新华网 xinhuanet.com、news.cn 可取美团骑手社保报道;news.10jqka.com.cn 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Instawork 新闻稿经 newswire.com 可取;wonolo.com 首页可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "teksystems.com 与 gusto.com(含 support.gusto.com)对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V201",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s<编号>.xml 可直接取国会法案状态与 CRS 摘要(congress.gov、govtrack.us 对程序 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "ca1.uscourts.gov 第一巡回上诉法院命令 PDF 可直接取(jurist.org 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "juicebox.ai/blog 公司博客可直接取;businesswire.com 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "moreno.senate.gov 新闻稿可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "appsruntheworld.com、gartner.com/en/documents 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V202",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Recruit Holdings 季度财报 PDF 原件可直接取:file.recruit-holdings.com/files/en/Recruit_<财年末年月>Q<季>_earnings_en.pdf(FY2026 Q2 为 Recruit_202703Q2)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "联邦公报接口 www.federalregister.gov/api/v1/documents/<文档号>.json 可直接取规则元数据(生效日、意见截止、意见数);全文页对程序要求验证时改取 www.govinfo.gov/content/pkg/FR-<日期>/pdf/<文档号>.pdf;按行政令号查:documents.json?conditions[executive_order_numbers][]=<号>",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "storage.courtlistener.com/recap/... 联邦法院案卷 PDF 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "bls.gov/news.release/archives/ocwage_<MMDDYYYY>.pdf 可取往年 OEWS 全国表作对照;bls.gov/emp/tables/ 就业预测表可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "leg.colorado.gov 对程序返回 406、cga.ct.gov 连接失败;hklaw.com、hsfkramer.com、thenewstack.io 403;ebglaw.com、cooley.com、littler.com、hrdive.com、dealroom.co、thestar.com.my(路透转载)、aitrainer.work 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R303",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "investors.upwork.com 与 upwork.com 对程序拒绝访问;Upwork 新闻稿改取 financialcontent.com 的 GlobeNewswire 原样转载,财报取 SEC EDGAR 8-K 附件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R306",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gibsondunn.com、dlapiper.com、swlaw.com、wilmerhale.com、littler.com、irs.gov/pub/irs-drop PDF、workday.com 博客、kut.org(NPR)、abc7.com、aitrainer.work 可直接取;letsdatascience.com 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R306",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov/content/pkg/BILLS-119hr<号>rh/html/BILLS-119hr<号>rh.htm 可直接取美国国会法案各版本原文(含报告版)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R307",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "everycrsreport.com/files/<日期>_<编号>_<哈希>.html 可取国会研究处报告原文(ed.gov 对程序 403 时用)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R307",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "mgaleg.maryland.gov 法案详情页可直接取;sd29.senate.ca.gov 加州参议员新闻稿可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R307",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "faegredrinker.com、trainingindustry.com、ed.gov、businesswire.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R307",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "federalregister.gov 对程序返回访问验证页;联邦公报同一文件可从 govinfo.gov/content/pkg/FR-<日期>/html/<文件号>.htm 直接取官方 HTML",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R308",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "newsroom.servicenow.com 对程序 403;ServiceNow 新闻稿 PDF 可从 IR 托管 s205.q4cdn.com/537566246/files/doc_news/ 直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R308",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "googlecloudpresscorner.com 可取谷歌云合作新闻稿;challengergray.com 月报博客页可取(10 月报告页未在列表中)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R308",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov/content/pkg/FR-<日期>/html/<文件号>.htm 可取联邦公报正式版全文(federalregister.gov 对程序返回 Request Access 页)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R309",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "public-inspection.federalregister.gov/<文件号>.pdf 可取联邦公报公开查阅版 PDF 原文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R309",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "census.gov/newsroom/press-releases/2026/btos-<月>-<日>.html 为 BTOS 每期发布提示单(无数字);census.gov/hfp/btos/about 可取口径说明",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R309",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "frbservices.org/wp-content/uploads/<日期>-quarterly-<季>-fednow-ascii.txt 可直接取 FedNow 季度笔数与金额(纯文本)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R312",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "login.gov/docs/login-gov-roadmap-<月份>-<年>.pdf 可取 Login.gov 用户与接入规模",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R312",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SHRM 完整报告页需会员,shrm.org/executive-network/insights 下的同一研究解读页可经取原文工具读取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "press.roberthalf.com 新闻稿可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "media.zinnov.com 的 Zinnov-Nasscom GCC 报告 PDF 可直接取;thesouthfirst.com 对程序 403",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "hfsresearch.com 研究页可直接取(?p= 短链会跳转)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "newmarketpitch.com AI 招聘融资追踪页可直接取,持续更新",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "mordorintelligence.com、intelmarketresearch.com 报告摘要页可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gartner.com/doc 与 gartner.com/en/documents 对程序 403;nakisa.com 转述页可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "news.qq.com/rain 原链 404 时,新浪财经 t.cj.sina.com.cn 同文可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V301",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "SEC EDGAR 8-K 附件 99.1 可直接取 Kforce、Robert Half 季度业绩新闻稿原件",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "federalregister.gov/api/v1/documents/<文件号>.json 可直接取联邦公报通知元数据与全文链接;consumerfinance.gov 撤回指导页可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "financialcontent.com 可取 Business Wire 新闻稿全文转载(businesswire.com 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "openclassactions.com 可取诉讼进展整理页(CourtListener 接口 401、akingump.com 403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "nces.ed.gov/surveys/piaac/2023/national_results.asp 可取 PIAAC 全国结果文字",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "163.com 网易号文章与 news.cn 可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V302",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "finance.ifeng.com 可直接取科锐国际季报发布稿",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V303",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "news.10jqka.com.cn、stock.10jqka.com.cn、m.sohu.com 对程序403;m.jiemian.com/article/14765750.html 404",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V303",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "联邦公报官方 API:federalregister.gov/api/v1/documents.json?conditions[term]=<词>&conditions[agencies][]=<机构> 与 /api/v1/documents/<文号>.json?fields[]=effective_on 可取刊登日、生效日(federalregister.gov 网页对程序要求验证时用);全文用 govinfo.gov/content/pkg/FR-<日期>/html/<文号>.htm",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R401",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "storage.courtlistener.com/recap/gov.uscourts.cand.408645/ 可直接取 Mobley v. Workday 法院文书 PDF;clearinghouse.net 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R401",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "联邦公报官方 API:www.federalregister.gov/api/v1/documents.json?conditions[term]=<词>&conditions[agencies][]=<机构 slug>&order=newest,可取最新规则文件号与 govinfo PDF 原件(dol.gov 对程序 403 时用)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R402",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "reginfo.gov/public/do/eoDetails?rrid=<号> 可直接取 OIRA 审查记录(是否重大规则、审结日)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R402",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "gcom.pdo.aws.gartner.com:Gartner 官方镜像域名,www.gartner.com 新闻稿对程序 403 时用同一路径 /en/newsroom/press-releases/<稿名> 可直接取全文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R403",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "加州法案:leginfo.legislature.ca.gov、legiscan.com、calmatters.digitaldemocracy.org 均对程序 403;mintz.com、natlawreview.com 律所 / 法律媒体解读可取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R403",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "paraform.com/blog、betterup.com、americanstaffing.net、siliconangle.com、thenextweb.com、36kr.com、littler.com、foley.com、aitrainer.work 可直接取;港交所披露易 PDF 可取同道猎聘公告",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R403",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "storage.courtlistener.com/recap/gov.uscourts.<法院>.<案号>/... 可取联邦法院 PACER 文件的 RECAP 转载 PDF(xAI v. Weiser Doc.22 已取)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R404",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov/content/pkg/FR-<日期>/html/<文号>.htm 可取联邦公报全文",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R404",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "coag.gov/ai/ 科罗拉多州检察长 AI 规则制定页可直接取(含各阶段草案与通过日期)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R405",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "Workable 定价页 www.workable.com/pricing 与 help.workable.com 帮助中心可直接取(积分单价与条款)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R405",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "leginfo.legislature.ca.gov 加州法案原文页对程序 403(不绕过);enterprise.chime.com 403;huxiu.com 返回 500",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R405",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "上海政府采购网 jpg.zfcg.sh.gov.cn 招标文件PDF可直接取(rsj.sh.gov.cn、shanghai.gov.cn PDF对程序403)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R406",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "福建人社厅 rst.fj.gov.cn 政府信息公开PDF可直接取;fgk.chinatax.gov.cn 对程序403;重庆人社局 rlsbj.cq.gov.cn 连接被重置",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R406",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "lni.wa.gov、insurance.ca.gov 官方PDF可直接取",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/R406",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "govinfo.gov 可取众议院法案原文 XML 与委员会报告 HTML(congress.gov 403 时用)",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "juicebox.ai/blog、phenom.com 新闻稿、hirevue.com 新闻稿、withorb.com 博客、beri.net 可直接取;businesswire.com、wtwco.com(429)、finviz、nclc.org、metaintro.com(429)、startupresearcher.com 拒绝程序访问",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-24"
+  },
+  {
+   "工具": "WTW 新闻稿全文转载可取 insurance-canada.ca",
+   "国家": [
+    "美国",
+    "中国"
+   ],
+   "来源": "未公开运行/V401",
+   "截止日": "2026-11-24"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "格子结果": {
+  "[定制补查] 宠物医疗保险|规模与采用": {
+   "结果": "满足",
+   "说明": "NAPHIA 2018、2019 年版给出美国投保宠物 183 万(2017)→216 万(2018,+18%)、美国毛保费 2013–2017 序列(年均 +19.8%)、狗占保费 88.9%;Trupanion 10-K/8-K 一手给出公司投保量;Packaged Facts 预测 2022 年 20 亿美元(预测)。按犬/猫分的投保率只有 APPA 调查口径(狗 10%、猫 5%,与 NAPHIA 投保量冲突);各州、年龄段分布查无。"
+  },
+  "[定制补查] 宠物医疗保险|用户行为": {
+   "结果": "满足",
+   "说明": "Trupanion 10-K 一手:月留存 98.60%、兽医+会员推荐占线索 73%;NAPHIA 2016 调查:兽医主动推荐可使购买意愿多 50%,购买动机以情感与安心为主;Packaged Facts:不买主因是觉得不必要或太贵,理赔被拒导致退保;JAVMA 2017:仅 23% 兽医例行讨论宠物险(只读摘要)。"
+  },
+  "[定制补查] 宠物医疗保险|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "一手:Trupanion 投保量、ARPU 54.34 美元、获客成本 164 美元、收入结构、Territory Partners 模式;Synchrony 收购 Pets Best(12.5 万份保单);C&F/ASPCA 承保结构;NAPHIA 会员名单显示 MGA+承保公司与联名分销;Embrace 被 NSM 收购(原文不可达)。各品牌市场份额与 Nationwide 投保量查无(只找到截止日以后的份额数据,未采用)。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "宠物险与兽医消费信贷合并(消费金融公司收购宠物险,险+贷组合付费)",
+   "来源": "https://investors.synchrony.com/news-events/financial-news/detail/130/synchrony-acquires-pets-best-to-expand-carecredit-platform-in-rapidly-growing-pet-market",
+   "发布日期": "2019-03-06"
+  },
+  {
+   "方向": "雇主福利 / 会员福利渠道的宠物险(Trupanion 其他业务 2018 年收入 4,022 万美元,同比 +65%;Packaged Facts 列雇主渠道为增长趋势)",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1371285/000137128519000039/a10-k2018.htm",
+   "发布日期": "2019-02"
+  }
+ ],
+ "检索词": [
+  "NAPHIA State of the Industry 2019 pet health insurance North America total premiums insured pets",
+  "Trupanion 10-K 2018 annual report subscription enrolled pets monthly retention Territory Partners",
+  "survey pet owners why not buy pet insurance too expensive awareness 2018",
+  "Packaged Facts pet insurance in the U.S. report 2018 forecast market growth penetration",
+  "study veterinary clients pet health insurance purchase willingness survey United States journal JAVMA",
+  "pet insurance company acquired 2019 announcement Embrace Pets Best acquisition",
+  "White Mountains 10-Q 2019 NSM acquired Embrace purchase price; Synchrony CareCredit acquires Pets Best 2019 press release",
+  "Nationwide pet insurance largest U.S. pet insurer pets insured 2018 market share",
+  "ASPCA Pet Health Insurance underwritten Crum & Forster United States Fire Insurance Company pet insurance premiums",
+  "Trupanion first quarter 2019 financial results total enrolled pets subscription revenue press release",
+  "APPA National Pet Owners Survey 2017-2018 percentage dog owners cat owners have pet insurance",
+  "NAPHIA State of the Industry 2019 report insured pets by state California average age accident illness growth 2014-2018",
+  "pet insurance managing general agent underwriter relationship U.S. carriers Markel Independence Holding pet insurance gross written premiums 2018 annual report"
+ ],
+ "具名词出处": [
+  {
+   "词": "Embrace",
+   "出处": "任务单"
+  },
+  {
+   "词": "Pets Best",
+   "出处": "记忆(检索 6;之后 R601-022 原文证实)"
+  },
+  {
+   "词": "White Mountains",
+   "出处": "检索 6 结果页(investor.whitemountains.com NSM 收购 Embrace 新闻,2019-04-01)"
+  },
+  {
+   "词": "NSM",
+   "出处": "检索 6 结果页;Packaged Facts 2018-11-13 新闻稿(R601-012)"
+  },
+  {
+   "词": "Synchrony",
+   "出处": "检索 6 结果页(Synchrony 2019-03-06 新闻稿)"
+  },
+  {
+   "词": "CareCredit",
+   "出处": "检索 6 结果页"
+  },
+  {
+   "词": "Nationwide",
+   "出处": "NAPHIA 2018 年版报告会员名单(R601-025 来源 PDF)"
+  },
+  {
+   "词": "Crum & Forster",
+   "出处": "NAPHIA 2018 年版报告会员名单(R601-025)"
+  },
+  {
+   "词": "United States Fire Insurance Company",
+   "出处": "记忆(检索 9;随后 C&F 2017-08-24 新闻稿证实,R601-026)"
+  },
+  {
+   "词": "ASPCA",
+   "出处": "任务单"
+  },
+  {
+   "词": "Markel",
+   "出处": "Packaged Facts 2018-11-13 新闻稿(R601-012)"
+  },
+  {
+   "词": "Independence Holding",
+   "出处": "NAPHIA 2019-06-11 新闻稿('The IHC Group')与 Packaged Facts 2018-11-13 新闻稿(Independence American)"
+  },
+  {
+   "词": "APPA",
+   "出处": "任务单"
+  },
+  {
+   "词": "JAVMA",
+   "出处": "记忆(期刊名,检索 5)"
+  },
+  {
+   "词": "California",
+   "出处": "记忆(检索 12,为找州分布;未得到截止前结果)"
+  },
+  {
+   "词": "2014-2018",
+   "出处": "检索 12 自拟年份范围"
+  }
+ ],
+ "检索次数": 13,
+ "打开原文次数": 16,
+ "不可达": [
+  "investor.whitemountains.com(403)",
+  "insurancenewsnet.com(403)",
+  "theinsurer.com(401)",
+  "pubmed.ncbi.nlm.nih.gov(403)"
+ ],
+ "备注": "检索第 12、13 次为州/年龄分布与承保方保费的补查,超出预算 1 次(共 13 次)。检索结果中出现的截止日以后数据(2019 年全年 NAPHIA 数字、后来的份额与交易)一律未写卡。LendEDU 调查页面发布于 2019-08-13 且样本投保率 39% 明显偏离行业数据,未采用。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

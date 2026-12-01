@@ -1,0 +1,78 @@
+{
+ "格子结果": {
+  "宠物健康与营养类应用|规模与采用": "部分:仅有早期融资(280万、450万美元)与使用者占比,无用户数/交易额;R117-003/005/006",
+  "宠物健康与营养类应用|单位经济": "部分:仅 Fuzzy 订阅价每月39美元起,无成本利润;R117-005",
+  "宠物健康与营养类应用|用户行为": "满足:Banfield 1,029人调查与 Michelson 1000人调查;R117-001/002/003",
+  "宠物健康与营养类应用|参照国对应": "部分:英国宠物科技采用率(零售商调查,低可信)与 Mintel 口径含宠物科技;未找到英国健康营养应用同类;R117-008/012",
+  "宠物DNA检测|规模与采用": "查无:检索词 pet DNA test market 2018 2019、dog DNA test kit sales growth、at-home DNA test dogs 2018 consumer genetics;截止日前未取得销量/用户数,结果多为事后市场报告",
+  "宠物DNA检测|单位经济": "部分:仅 DDC 公司自述价格(犬种检测89美元、60-170美元区间),无成本利润;R117-007",
+  "宠物DNA检测|用户行为": "查无:检索词 canine DNA test 2018 owners accuracy、dog DNA test kits popular owners mixed breed;截止日前的调查未取得(NPR 2019-12 属事后资料,AP 2019-02 报道网站拒绝程序访问:newsinfo.inquirer.net)",
+  "英国:09.3.4/5 Pets and related products including veterinary and other services for pets|规模与采用": "满足:Mintel 宠物护理17亿英镑(2018)、AMA 全市场65亿英镑(2017);R117-008/010",
+  "英国:Pet food products get healthier and more human|规模与采用": "部分:宠物食品26.5亿英镑(2017,二手)与千禧一代'人类风格'食品兴趣38%;无细分(有机/生食/鲜食)规模;R117-009/010",
+  "英国:More alternative therapies available for pets|规模与采用": "部分:只有VMD监管表态(搜索摘要,低可信),无规模数字;petfoodindustry.com 网站拒绝程序访问;R117-011",
+  "英国:Ecommerce stores on the rise|规模与采用": "查无:检索词 UK online pet food sales share internet retailers 2018;只找到Mintel报告目录页(无数字)和事后IBISWorld估计;Mintel 目录称亚马逊是热门网购宠物食品渠道,未取到数字",
+  "英国:The rise of 'pet tech'|规模与采用": "部分:零售商调查48%买过宠物科技(低可信);Mintel 宠物护理口径含宠物科技但无单列规模;R117-008/012"
+ },
+ "新方向": [
+  {
+   "方向": "连锁兽医把远程兽医聊天做进自家App,绑定健康计划会员(兽医连锁数字化)",
+   "来源": "https://www.prnewswire.com/news-releases/banfield-pet-hospital-launches-24-hour-access-to-pet-health-advice-with-vet-chat-300861603.html",
+   "发布日期": "2019-06-04"
+  },
+  {
+   "方向": "订阅制宠物健康会员(上门体检+疫苗+远程医疗,月费39美元起)",
+   "来源": "https://www.pets.care/news/2017/12/fuzzy-pet-health-subscription-based-pet-healthcare-company-raises-4-5m/",
+   "发布日期": "2017-12-24"
+  },
+  {
+   "方向": "英国宠物保险未普及:45%宠物主人无保险(猫主人50%),36%认为不划算",
+   "来源": "https://www.mintel.com/press-centre/retail-press-centre/uk-pet-care-buyers-would-rather-cut-back-spending-on-themselves-than-on-their-pet",
+   "发布日期": "2018-10-16"
+  }
+ ],
+ "检索词": [
+  "pet DNA test market dog breed test consumers 2018 2019",
+  "pet health app veterinary telehealth pet owners survey 2018 2019 pet tech",
+  "UK pet market size 2018 pet food pet care Mintel pet tech ecommerce",
+  "dog DNA test kit price owners 2019 breed health genetic testing sales growth company press",
+  "UK pet CBD cannabis products pets 2019 market online pet retail share",
+  "pet nutrition app pet owners downloads subscription pet health app 2018 funding",
+  "canine DNA test 2018 news dog owners genetic breed test cost veterinarians accuracy",
+  "UK pet tech smart collar GPS cat tracker pet camera Britain 2018 sales survey pet owners",
+  "\"dog DNA\" test kits popular owners mixed breed shelter AP February 2019 million dogs tested",
+  "UK online pet food sales share internet retailers 2018 pet owners buying online",
+  "Veterinary Medicines Directorate cannabidiol CBD pets veterinary medicine position 2018",
+  "at-home DNA test dogs growing business 2018 consumer genetics pets article(参数错误未执行)"
+ ],
+ "具名词出处": [
+  {
+   "词": "Mintel",
+   "出处": "记忆(检索结果前已出现于任务单格子参照国的行业分类之外,属研究机构名)"
+  },
+  {
+   "词": "AP February 2019",
+   "出处": "记忆(第7次检索结果中出现的 Inquirer 2019-02 AP 报道,检索词为第9次自拟)"
+  },
+  {
+   "词": "Veterinary Medicines Directorate / VMD",
+   "出处": "第5次检索结果(globalpetindustry/prohibitionpartners 摘要)"
+  },
+  {
+   "词": "CBD",
+   "出处": "任务单格子(CBD与大麻类)"
+  },
+  {
+   "词": "Banfield, Michelson Found Animals, Fuzzy, BabelBark",
+   "出处": "仅出现在检索结果与已读网页,未用作检索词"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

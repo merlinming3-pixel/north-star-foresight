@@ -1,0 +1,77 @@
+{
+ "格子结果": {
+  "AI 回答可见度优化服务(品牌与媒体)|规模与采用": "满足:Profound C/D 轮(公司公告+Fortune)、Semrush AI 产品 ARR >3,800 万美元(财报,最后一期单独披露)、Adobe 收购 Semrush;预算从 SEO/内容挪来的比例只有二手调查(约 24%),Scrunch/Peec/Athena/Brandlight 等未单查,纯业务服务商收入未披露。",
+  "AI 回答可见度优化服务(品牌与媒体)|用户行为": "部分:Adobe(经媒体转述)显示 AI 引荐零售流量 2026-07 同比 +62%、转化高 60%;PYMNTS 2026-08 调查 23.2% 把 AI 当购物研究起点但 60% 在 Amazon 成交;Peec 引用来源排名 Reddit、YouTube 居首;缺严格一手(Adobe 原报告不可达)。",
+  "AI 回答可见度优化服务(品牌与媒体)|主要玩家与格局": "满足:Google AI Mode 新广告与 Direct Offers 规则(官方博客)、FTC 2026-07-01 拟议政策声明(原文)、ChatGPT 广告规则(仅摘要)、Perplexity 商家计划(仅摘要,费率未披露);FTC 专门针对 AI 回答中赞助内容的声明查无;挤占 SEO/创作者预算的直接证据只有二手调查。"
+ },
+ "新方向": [
+  {
+   "方向": "AI 可见度服务商向'AI 营销代理/内容批量生产'平台转型(Profound 推出 AI Marketer、Agents,称品牌需'非人量级'的内容覆盖),与内容生产替代交叉",
+   "来源": "https://www.tryprofound.com/newsroom/profound-raises-usd180m-series-d-at-usd1-8b-valuation-to-build-the-ai-platform-for-marketing-teams",
+   "发布日期": "2026-09-15"
+  },
+  {
+   "方向": "研究转向 AI、成交仍回到 Amazon 等大平台:AI 可见度的价值可能被成交端账户、支付与配送优势截流",
+   "来源": "https://www.pymnts.com/study_posts/from-prompt-to-purchase-who-wins-the-ai-shopper/",
+   "发布日期": "2026-10(推断)"
+  }
+ ],
+ "检索词": [
+  "Profound AI visibility funding Series 2025 2026 generative engine optimization",
+  "Adobe Analytics generative AI traffic retail sites 2025 holiday conversion",
+  "Semrush AI SEO toolkit ARR quarterly results 2026",
+  "Adobe AI traffic report 2026 generative AI referrals U.S. retail sites year over year",
+  "OpenAI ChatGPT ads launch United States 2026 rules answers not influenced by ads",
+  "most cited domains in AI answers Reddit YouTube share study 2026 ChatGPT Google AI Overviews citations",
+  "Google AI Mode ads advertisers rollout 2026 Direct Offers shopping ads in AI Mode",
+  "FTC AI chatbot advertising disclosure sponsored content AI answers 2026 statement",
+  "marketers budget generative engine optimization survey 2026 shift from SEO budget percentage AI visibility",
+  "survey share of US consumers using AI chatbots for shopping research purchase decisions 2026 Bain OR McKinsey OR Pew OR Gartner",
+  "Perplexity merchant program free shopping PayPal checkout merchants fees 2026",
+  "FTC artificial intelligence advertising deceptive recommendation chatbot(限 ftc.gov)"
+ ],
+ "具名词出处": [
+  {
+   "词": "AI SEO toolkit",
+   "出处": "记忆"
+  },
+  {
+   "词": "Adobe Analytics",
+   "出处": "记忆(Adobe 在任务单内,Analytics 产品名来自记忆)"
+  },
+  {
+   "词": "AI Overviews",
+   "出处": "记忆"
+  },
+  {
+   "词": "Direct Offers",
+   "出处": "记忆"
+  },
+  {
+   "词": "PayPal",
+   "出处": "记忆"
+  },
+  {
+   "词": "OpenAI",
+   "出处": "记忆(ChatGPT 在任务单内,其公司名)"
+  },
+  {
+   "词": "2025 / 2026 年份",
+   "出处": "任务单截止日与时间窗"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 17,
+ "不可达": [
+  "business.adobe.com(Adobe AI 流量报告 PDF,连接失败)",
+  "openai.com(403 拒绝程序访问)",
+  "searchengineland.com(403)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

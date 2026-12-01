@@ -1,0 +1,102 @@
+{
+ "格子结果": {
+  "短视频平台|用户行为": "部分:Nielsen 2026-08 YouTube 占美国电视时长 15.8%(9、10 月因方法调整未发布);Verasight 概率样本 80% 在社交媒体看到 AI 内容;TikTok 官方 AIGC 滑块(调比例不降权);仍缺手机端短视频人均时长与留存、跳过/屏蔽行为测量。换角度:改用电视屏测量机构与平台官方新闻稿,反向从用户回避态度调查查证。",
+  "AI 生成视频社交应用与 AI 视频信息流|规模与采用": "部分:TikTok 官方累计 AI 标签视频超 13 亿条(全球,2025-11),欧盟半年新增标注 870 万+550 万;TikTok 短剧时长 40% 为 AI 内容(经 DataEye 转述);缺美国曝光占比、YouTube 标签数、Edits 与 AI 配音使用量。",
+  "AI 生成视频社交应用与 AI 视频信息流|用户行为": "部分:Verasight(概率样本,2026-05)80% 看到 AI 内容;Incogni 27% 因 AI 内容想少上网、48% 更难辨真伪(婴儿潮 59%);缺按年龄分组的 AI 娱乐接受度(Pew 2025-09 只有总体态度)与屏蔽功能使用率。",
+  "微短剧/竖屏短剧应用|用户行为": "部分:换中文、换来源类型(中国出海数据机构 DataEye):美国为海外短剧内购收入第一、下载仅占 4%;AI 剧受众偏 18–35 岁女性;仍无美国 AI 剧与实拍剧付费率、留存、ARPU 拆分及美国观众态度调查。",
+  "AI 伴侣与 AI 角色聊天|规模与采用": "部分(接近满足):换为相邻主体与应用数据商:Appfigures 2026H1 按应用收入(Zeta 3,300 万美元等,全球口径);Sensor Tower 美国伴侣应用 2026Q1 约 7.05 亿小时;Verasight 美国成人 35% 用过、8% 频繁使用;缺美国国别按应用收入与月活。",
+  "AI 伴侣与 AI 角色聊天|单位经济": "部分:Character.ai 2026-09 新增 4.99 美元 lite 档、c.ai+ 9.99 美元/月、免费档插播广告(第三方整理);RevenueCat AI 应用试用转付费 8.5%、月 LTV 18.92 美元;缺毛利与其他伴侣应用付费率,通用 AI 助手对陪伴、记忆收费无官方资料。",
+  "AI 网红、虚拟人与创作者数字分身(肖像与声音授权)|用户行为": "部分:Gartner(1,006 美国消费者)35% 因 AI 少依赖网红、Clutch 45% 不信任 AI 网红(两者原文均拒绝程序访问,只读摘要);MIDiA 称品牌放弃 AI 网红转向真人;缺概率样本和互动率、转化率实测。",
+  "E制度|宏观|重大法律与政策": "部分:截至 2026-11-04 未见工作组起诉加州 AB 853/SB 1000 或纽约伴侣法,唯一行动为介入 xAI 诉科罗拉多;商务部名单逾期未公开;FCC 程序与联邦优先立法(讨论稿)均未落地;二手汇总,未核法院卷宗。"
+ },
+ "新方向": [
+  {
+   "方向": "Character.ai 2026-02 起免费档插播广告、2026-09 推出低价 lite 档:伴侣应用由纯订阅转向广告+分档订阅",
+   "来源": "https://usagepricing.com/blueprint/character-ai",
+   "发布日期": "2026-11-02"
+  },
+  {
+   "方向": "TikTok 2026 起向短剧创作方分账(H1 累计 8,200 万美元),短视频平台直接争夺短剧产能,AI 剧占短剧时长 40%",
+   "来源": "https://www.baijing.cn/article/56268",
+   "发布日期": "2026-08-06"
+  },
+  {
+   "方向": "用户愿为无追踪、无算法信息流付费(近 3 成),可能催生“无算法/无 AI”付费社交形态",
+   "来源": "https://blog.incogni.com/attitudes-toward-internet-stressed-exposed/",
+   "发布日期": "2026-08-03"
+  }
+ ],
+ "检索词": [
+  "Pew Research 2025 Americans AI-generated videos social media survey age groups",
+  "2026 survey U.S. adults AI-generated content social media feeds \"AI slop\" percent want less, by age",
+  "TikTok control how much AI-generated content in For You feed setting labels number of videos labeled",
+  "TikTok newsroom AI-generated content labeled videos billion invisible watermarking AI literacy fund",
+  "AI companion apps revenue 2026 Appfigures top apps United States downloads consumer spending",
+  "Sensor Tower AI companion apps hours dating apps US Q1 2026",
+  "海外短剧 美国市场 2026 付费率 ARPU AI短剧 留存 数据",
+  "DOJ AI Litigation Task Force lawsuit state AI law California New York companion 2026 Commerce Department list onerous state AI laws",
+  "\"AI Litigation Task Force\" files lawsuit against state October 2026",
+  "2026 survey US consumers trust virtual influencers AI influencers brand endorsement engagement rate study",
+  "Nielsen The Gauge September 2026 YouTube share of TV viewing",
+  "AI companion app subscription price per month paying user conversion rate 2026 report"
+ ],
+ "具名词出处": [
+  {
+   "词": "AI slop",
+   "出处": "记忆(通用说法,非公司名)"
+  },
+  {
+   "词": "invisible watermarking / AI literacy fund",
+   "出处": "https://techcrunch.com/2025/11/18/tiktok-now-lets-you-choose-how-much-ai-generated-content-you-want-to-see/"
+  },
+  {
+   "词": "billion(TikTok 标注数量)",
+   "出处": "检索 3 的搜索结果摘要"
+  },
+  {
+   "词": "dating apps(对比)",
+   "出处": "检索 5 的搜索结果摘要(Sensor Tower 伴侣 vs 约会时长)"
+  },
+  {
+   "词": "Q1 2026",
+   "出处": "检索 5 的搜索结果摘要"
+  },
+  {
+   "词": "October 2026",
+   "出处": "检索 8 结果(工作组进展需最新一期,按截止日月份)"
+  },
+  {
+   "词": "Commerce Department list onerous",
+   "出处": "任务单'商务部州法评估名单'的英文说法"
+  },
+  {
+   "词": "Nielsen The Gauge",
+   "出处": "任务单写 Nielsen;The Gauge 为其月度产品名,来自记忆"
+  },
+  {
+   "词": "September 2026",
+   "出处": "按截止日推最新一期月份"
+  },
+  {
+   "词": "2025(Pew)",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "可用工具": [],
+ "不可达": [
+  "gartner.com(403 拒绝程序访问)",
+  "clutch.co(403)",
+  "cmotech.news(403)",
+  "data.verasight.io 一个页面 404"
+ ],
+ "换角度说明": "第三次尝试的格子:短视频用户行为改用电视屏测量机构(Nielsen)与平台官方新闻稿、并从用户回避态度反向查证;短剧改用中文检索、中国出海数据机构来源;AI 伴侣规模改查相邻主体(应用数据商 Appfigures、Sensor Tower 时长对比约会应用)和概率样本使用率;单位经济改查订阅工具商行业基准与价格整理站;虚拟网红改查市场研究与咨询机构调查。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

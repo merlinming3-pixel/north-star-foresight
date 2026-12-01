@@ -1,0 +1,107 @@
+{
+ "格子结果": [
+  {
+   "格子": "反方补查:AF06A|降可信度",
+   "结果": "部分",
+   "说明": "截止前只找到警示后约两个月的数据:截至 2018-09 无谷品类仍同比 +9.6%(约 29 亿美元),头部天然粮公司当季 +14%,支持'舆论只拖慢增速、不立即转负'的反面情景;2019 年上半年零售额、主人对 DCM 的认知调查和 2019 年一季度财报中对无谷的表述均未找到(转负数据都在截止日后,未写卡)。倾向:支持降为低。"
+  },
+  {
+   "格子": "反方补查:AF20|降可信度",
+   "结果": "部分",
+   "说明": "连锁在扩张:MUTTS 2019 年签约奥斯汀 3 家、DFW 2 家,并计划进入亚利桑那、内华达;全美门店总数和亚特兰大、纳什维尔、奥斯汀的分区/卫生许可规定没找到。倾向:支持反方,把可信度降回低。"
+  },
+  {
+   "格子": "反方补查:AF24|降可信度",
+   "结果": "部分",
+   "说明": "Edge:Wag 2018 年约 200 万美元,份额可忽略,但亚马逊同时推出更便宜的 Solimo 狗粮(扩线);亚马逊占线上宠物买家 55%。2019 年上半年的销售、排名、SKU 数据没找到。倾向:支持降为低。"
+  },
+  {
+   "格子": "反方补查:AS02|改为不确定",
+   "结果": "查无",
+   "说明": "找到的州兽医委员会紧急豁免当面检查要求的先例都是截止日以后的,截止前的(飓风等灾害)先例未找到。"
+  },
+  {
+   "格子": "反方补查:AS03|改为不确定",
+   "结果": "部分",
+   "说明": "2008 年衰退时的芝加哥收容所研究显示领养低于预测、老年犬弃养上升,是反向证据;居家时间与领养关系的研究没找到。倾向:支持改为不确定,或拆出领养部分。"
+  },
+  {
+   "格子": "反方补查:AS03|降可信度",
+   "结果": "部分",
+   "说明": "同上(R401-009)。"
+  },
+  {
+   "格子": "反方补查:BF04|改为不确定",
+   "结果": "部分",
+   "说明": "同 AF24:首年基数小,但出现第二个自有品牌,平台流量大;复购和评价数据、2019 年上半年 SKU 扩展未找到。倾向:支持改为不确定。"
+  },
+  {
+   "格子": "反方补查:BF17|收窄",
+   "结果": "部分",
+   "说明": "规模有一手数据(2018 年美国在保 216 万只,+18%;NAPHIA 称有新进入者和收购,但没点名);按公司的份额在付费报告里,没取到;渠道方面只有意向调查(兽医主动推荐时愿投保者多 50%,但兽医推荐普遍被动),没有实际渠道构成。倾向:支持把'新进入者以直销取得份额'拆到观察名单。"
+  },
+  {
+   "格子": "反方补查:BF20|降可信度",
+   "结果": "满足",
+   "说明": "截止时点的交易数据(事后发布):2019 年二季度以遛狗为主的平台同比 −12%,以寄宿为主的平台 +24%;一年留存约两成;另有 2018-12 融资 3 亿美元。'遛狗按需平台转冷'在截止时已有苗头,但只到 2019 年二季度,支持不了具体的冷却年份;走访员流失率和抽成没找到。倾向:方向可保留,具体年份应删,可信度维持中或降为低。"
+  }
+ ],
+ "新方向": [
+  {
+   "方向": "会员制狗公园 + 餐厅酒吧通过特许经营连锁扩张(MUTTS,目标前 40 大市场)",
+   "来源": "https://www.franchising.com/news/20190207_mutts_canine_cantinareg_signs_first_multiunit_fran.html",
+   "发布日期": "2019-02-07"
+  },
+  {
+   "方向": "按需宠物服务平台分化:以寄宿看护为主的平台增长、以遛狗为主的平台下滑(按服务类型拆分)",
+   "来源": "https://secondmeasure.com/datapoints/wag-rover-dog-walking-sales/",
+   "发布日期": "2019-08-26(数据至 2019-Q2)"
+  }
+ ],
+ "检索词": [
+  "grain-free dog food sales FDA DCM Nielsen 2019",
+  "NAPHIA 2019 state of industry pet insurance policies in force premiums",
+  "2008 recession animal shelter intake surrenders adoptions increase study",
+  "pet insurance market share by company United States 2018 policies leading insurers",
+  "pet food earnings call first quarter 2019 grain-free sales FDA impact",
+  "dog park bar off-leash bar permit health code city 2018 2019 Atlanta Nashville Austin",
+  "state veterinary board emergency declaration waive veterinarian-client-patient relationship hurricane telemedicine",
+  "Amazon Wag dog food private label 2019 sales ranking SKUs",
+  "pet owners survey grain-free dog food heart disease FDA aware switched food 2019",
+  "pet insurance how owners purchase veterinarian recommendation employee benefit survey 2018",
+  "on-demand dog walking app growth 2018 2019 walkers turnover commission downloads",
+  "dog bar off-leash beer opening new locations franchise 2019 expansion states"
+ ],
+ "具名词出处": [
+  {
+   "词": "Amazon",
+   "出处": "R204-010"
+  },
+  {
+   "词": "Wag(亚马逊自有狗粮)",
+   "出处": "R204-010 所在格子名'零售商自有品牌高端宠物食品(Amazon 自有品牌 Wag/Solimo)'"
+  },
+  {
+   "词": "2008 recession",
+   "出处": "任务单'2008–09 衰退期间'"
+  },
+  {
+   "词": "hurricane",
+   "出处": "任务单'紧急状态(自然灾害等)'的通用说法,非具名词"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 13,
+ "不可达": [
+  "petfoodindustry.com(拒绝程序访问)",
+  "manufacturing.net(拒绝程序访问)",
+  "npr.org(连不上,改用 NHPR 转载)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

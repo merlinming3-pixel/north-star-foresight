@@ -1,0 +1,1816 @@
+{
+ "汇总": {
+  "R101": {
+   "检索数": 9,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R102": {
+   "检索数": 8,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R103": {
+   "检索数": 13,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "CMA",
+    "PDSA",
+    "Study",
+    "Usage",
+    "Wellbeing"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 2
+  },
+  "R104": {
+   "检索数": 11,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "CMA",
+    "Code",
+    "Conduct",
+    "Evidensia",
+    "IVC",
+    "Joii",
+    "Medivet",
+    "Vet-AI"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 3
+  },
+  "R105": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Code",
+    "NCOIL"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 1
+  },
+  "R106": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Activities",
+    "England",
+    "Involving",
+    "Licensing",
+    "Manufacturers",
+    "Welfare"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R107": {
+   "检索数": 11,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "BorrowMyDoggy",
+    "Britain",
+    "DogBuddy",
+    "Furbo",
+    "Pawshake",
+    "Series"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 2
+  },
+  "R108": {
+   "检索数": 11,
+   "带嫌疑词的检索": 5,
+   "高嫌疑": 1,
+   "具名词": [
+    "Competition",
+    "Instacart",
+    "Nestle",
+    "PFMA"
+   ],
+   "数字": [
+    "72.56"
+   ],
+   "深挖": 0,
+   "记忆": 2
+  },
+  "R109": {
+   "检索数": 10,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R110": {
+   "检索数": 9,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Nestle"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R111": {
+   "检索数": 11,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R112": {
+   "检索数": 12,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R113": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "CMA",
+    "Evidensia",
+    "IVC",
+    "Medivet"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 3
+  },
+  "R114": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "British",
+    "CMA",
+    "Competition",
+    "Insurers",
+    "Royal",
+    "Surgeons"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R115": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "Coalition",
+    "Dogtopia",
+    "England",
+    "Federation",
+    "Trainers"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 1
+  },
+  "R116": {
+   "检索数": 12,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R117": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Britain",
+    "Directorate",
+    "Medicines",
+    "参数错误未执行"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R118": {
+   "检索数": 12,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Nederland"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R119": {
+   "检索数": 12,
+   "带嫌疑词的检索": 7,
+   "高嫌疑": 0,
+   "具名词": [
+    "Americans",
+    "Apple",
+    "Broadband",
+    "Deployment",
+    "OpenSignal",
+    "RightScale",
+    "Sheet"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 2
+  },
+  "R120": {
+   "检索数": 13,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R121": {
+   "检索数": 13,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "无结果"
+   ],
+   "数字": [],
+   "深挖": 1,
+   "记忆": 0
+  },
+  "R122": {
+   "检索数": 11,
+   "带嫌疑词的检索": 6,
+   "高嫌疑": 1,
+   "具名词": [
+    "Code",
+    "Cosmetic",
+    "Court",
+    "Cuts",
+    "Jobs",
+    "Modernization",
+    "Section",
+    "Supreme",
+    "Tax"
+   ],
+   "数字": [
+    "494"
+   ],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R123": {
+   "检索数": 11,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Canada",
+    "Mexico",
+    "Midwest",
+    "USMCA"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R201": {
+   "检索数": 11,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 1,
+   "具名词": [
+    "BLS/cu",
+    "BLS/cu/CUUR0000SS61031",
+    "Balance"
+   ],
+   "数字": [
+    "61031"
+   ],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R202": {
+   "检索数": 13,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "BLS/ce",
+    "BLS/cu"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R203": {
+   "检索数": 11,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Quality",
+    "Seal"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R204": {
+   "检索数": 12,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R205": {
+   "检索数": 11,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R206": {
+   "检索数": 13,
+   "带嫌疑词的检索": 5,
+   "高嫌疑": 0,
+   "具名词": [
+    "AVM-GSL",
+    "Cardiomyopathy",
+    "Certain",
+    "Compliance",
+    "Dilated",
+    "Directorate",
+    "Investigation",
+    "Kitten",
+    "Link",
+    "Medicines",
+    "NOAH",
+    "Potential",
+    "Salmonella",
+    "无相关序列"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R207": {
+   "检索数": 12,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Series"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R208": {
+   "检索数": 13,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 1,
+   "具名词": [
+    "BLS/cu/CUUR0000SS62053"
+   ],
+   "数字": [
+    "62053"
+   ],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R209": {
+   "检索数": 13,
+   "带嫌疑词的检索": 5,
+   "高嫌疑": 0,
+   "具名词": [
+    "Activities",
+    "Doggie",
+    "England",
+    "Francisco",
+    "Involving",
+    "Licensing",
+    "PetsHotel",
+    "Public",
+    "Spaces",
+    "Trainers",
+    "Welfare"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R210": {
+   "检索数": 12,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "AAA",
+    "Charities",
+    "DOT"
+   ],
+   "数字": [],
+   "深挖": 1,
+   "记忆": 1
+  },
+  "R211": {
+   "检索数": 12,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "England"
+   ],
+   "数字": [],
+   "深挖": 1,
+   "记忆": 0
+  },
+  "R212": {
+   "检索数": 12,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Crematories"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R213": {
+   "检索数": 11,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Activities",
+    "Agriculture",
+    "England",
+    "Improvement",
+    "Involving",
+    "Licensing",
+    "WalmartPetRx",
+    "Welfare"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 1
+  },
+  "R214": {
+   "检索数": 14,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "England",
+    "IMF/IFS/M.US.FPOLM",
+    "Maryland",
+    "WB/WDI/A-BX.KLT.DINV.CD.WD-USA"
+   ],
+   "数字": [],
+   "深挖": 1,
+   "记忆": 1
+  },
+  "R215": {
+   "检索数": 13,
+   "带嫌疑词的检索": 3,
+   "高嫌疑": 0,
+   "具名词": [
+    "Americans",
+    "EG.USE.ELEC.KH.PC",
+    "IT.CEL.SETS.P2",
+    "IT.NET.BBND.P2",
+    "IT.NET.USER.ZS",
+    "WB/WDI"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R216": {
+   "检索数": 1,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R301": {
+   "检索数": 13,
+   "带嫌疑词的检索": 5,
+   "高嫌疑": 1,
+   "具名词": [
+    "Americans",
+    "Arizona",
+    "BLS/cx",
+    "BLS/cx/CXUPETSLB0401",
+    "Colorado",
+    "Michigan",
+    "Numbers"
+   ],
+   "数字": [
+    "0401",
+    "0408"
+   ],
+   "深挖": 0,
+   "记忆": 1
+  },
+  "R302": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Americans",
+    "Commission",
+    "Competition"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R303": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "FOMC",
+    "Zignature"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R304": {
+   "检索数": 12,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R305": {
+   "检索数": 13,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Vietnam"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 1
+  },
+  "R306": {
+   "检索数": 10,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "Code",
+    "London",
+    "Scheme",
+    "Standards"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 1
+  },
+  "R307": {
+   "检索数": 12,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "British",
+    "Facebook",
+    "YouTube"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R308": {
+   "检索数": 11,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "Kitten"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R401": {
+   "检索数": 12,
+   "带嫌疑词的检索": 1,
+   "高嫌疑": 0,
+   "具名词": [
+    "SKUs"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  },
+  "R601": {
+   "检索数": 13,
+   "带嫌疑词的检索": 2,
+   "高嫌疑": 0,
+   "具名词": [
+    "Crum",
+    "Fire",
+    "Forster",
+    "Independence"
+   ],
+   "数字": [],
+   "深挖": 1,
+   "记忆": 0
+  },
+  "R602": {
+   "检索数": 12,
+   "带嫌疑词的检索": 4,
+   "高嫌疑": 0,
+   "具名词": [
+    "Allianz",
+    "Competition",
+    "FCA",
+    "Regulator",
+    "Sweden"
+   ],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 2
+  },
+  "R603": {
+   "检索数": 11,
+   "带嫌疑词的检索": 0,
+   "高嫌疑": 0,
+   "具名词": [],
+   "数字": [],
+   "深挖": 0,
+   "记忆": 0
+  }
+ },
+ "明细": [
+  {
+   "检索员": "R103",
+   "检索词": "CMA veterinary services market UK vets consolidation corporate groups number of practices 2019",
+   "具名词": [
+    "CMA"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R103",
+   "检索词": "dog owners vet visits decline 2018 survey reasons cost pet owners skip veterinary care Bayer Veterinary Care Usage Study",
+   "具名词": [
+    "Study",
+    "Usage"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R103",
+   "检索词": "PDSA Animal Wellbeing report 2019 UK pet owners buy pet food online vets registration",
+   "具名词": [
+    "PDSA",
+    "Wellbeing"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "UK veterinary group consolidation CMA veterinary telemedicine RCVS remote prescribing 2019",
+   "具名词": [
+    "CMA"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "RCVS guidance remote prescribing telemedicine veterinary surgeons under care 2018 2019 Code of Professional Conduct",
+   "具名词": [
+    "Code",
+    "Conduct"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "veterinary practice acquisitions 2018 private equity IVC Evidensia Medivet CVS Group UK practices number corporate share",
+   "具名词": [
+    "Evidensia",
+    "IVC",
+    "Medivet"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R104",
+   "检索词": "Vet-AI Joii pet telemedicine UK launch online vet video consultation Pets at Home 2018",
+   "具名词": [
+    "Joii",
+    "Vet-AI"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R105",
+   "检索词": "pet insurance state insurance regulation model act pet insurance NCOIL model law 2018 2019",
+   "具名词": [
+    "NCOIL"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R105",
+   "检索词": "California Insurance Code pet insurance law 2014 veterinary insurance disclosure requirements chapter 9.5 legislative text",
+   "具名词": [
+    "Code"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R106",
+   "检索词": "UK pet boarding kennels dog grooming market size Pet Food Manufacturers Association pet owners 2019",
+   "具名词": [
+    "Manufacturers"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R106",
+   "检索词": "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018 dog day care boarding home boarding licence 1 October 2018",
+   "具名词": [
+    "Activities",
+    "England",
+    "Involving",
+    "Licensing",
+    "Welfare"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "UK pet tech smart pet feeder camera GPS tracker sales Britain pet owners 2018 2019",
+   "具名词": [
+    "Britain"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "DogBuddy BorrowMyDoggy Pawshake UK launch bookings sitters walkers funding",
+   "具名词": [
+    "BorrowMyDoggy",
+    "DogBuddy",
+    "Pawshake"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "pet camera treat-tossing sales units pet tracker startup funding raised Series 2018 2019",
+   "具名词": [
+    "Series"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R107",
+   "检索词": "Petcube Bites Furbo dog camera price review $ treat dispenser subscription cloud",
+   "具名词": [
+    "Furbo"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R108",
+   "检索词": "Competition and Markets Authority veterinary services market UK vets consolidation corporate groups 2019",
+   "具名词": [
+    "Competition"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R108",
+   "检索词": "APPA industry spending 2018 $72.56 billion pet industry expenditures 2019 projected humanization premium natural",
+   "具名词": [],
+   "数字": [
+    "72.56"
+   ],
+   "出处": "未说明",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R108",
+   "检索词": "pet food market share Mars Nestle Purina J.M. Smucker General Mills Blue Buffalo acquisition 2018 pet food industry structure",
+   "具名词": [
+    "Nestle"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R108",
+   "检索词": "UK pet ownership PFMA 2019 pet population households dogs cats spending vet consultations",
+   "具名词": [
+    "PFMA"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R108",
+   "检索词": "Petco same-day delivery Instacart pet food retailers warehouse distribution fulfillment e-commerce pet 2019",
+   "具名词": [
+    "Instacart"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R110",
+   "检索词": "pet food market share General Mills Mars Nestle Purina premium natural pet food 2018 annual report",
+   "具名词": [
+    "Nestle"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R113",
+   "检索词": "CMA UK veterinary services market investigation corporate vet groups share of practices 2019",
+   "具名词": [
+    "CMA"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R113",
+   "检索词": "UK corporate veterinary groups CVS Group Medivet IVC Evidensia acquisitions independent practices share 2018 annual report",
+   "具名词": [
+    "Evidensia",
+    "IVC",
+    "Medivet"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R113",
+   "检索词": "CVS Group plc annual results 2018 number of veterinary practices UK acquisitions Vets4Pets Medivet",
+   "具名词": [
+    "Medivet"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R114",
+   "检索词": "UK pet insurance market 2018 gross written premium Association of British Insurers pets insured",
+   "具名词": [
+    "British",
+    "Insurers"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R114",
+   "检索词": "UK veterinary prescriptions online pharmacy CMA veterinary market 2018 pet owners",
+   "具名词": [
+    "CMA"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R114",
+   "检索词": "UK online vet medicines retailers written prescription fee vets 2018 Competition and Markets Authority Royal College of Veterinary Surgeons",
+   "具名词": [
+    "Competition",
+    "Royal",
+    "Surgeons"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "Camp Bow Wow Dogtopia franchise locations 2018 dog daycare franchise growth",
+   "具名词": [
+    "Dogtopia"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "UK dog training pet services market Association of Pet Dog Trainers UK licensing dog boarding regulations 2018 England",
+   "具名词": [
+    "England",
+    "Trainers"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "veterinary practices payment plan option third-party financing pet owners unable to afford care study 2018 Access to Veterinary Care Coalition",
+   "具名词": [
+    "Coalition"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R115",
+   "检索词": "UK dog training industry unregulated dog trainers number of trainers pet services market worth 2018 Pet Industry Federation",
+   "具名词": [
+    "Federation"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R117",
+   "检索词": "UK pet tech smart collar GPS cat tracker pet camera Britain 2018 sales survey pet owners",
+   "具名词": [
+    "Britain"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R117",
+   "检索词": "Veterinary Medicines Directorate cannabidiol CBD pets veterinary medicine position 2018",
+   "具名词": [
+    "Directorate",
+    "Medicines"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R117",
+   "检索词": "at-home DNA test dogs growing business 2018 consumer genetics pets article(参数错误未执行)",
+   "具名词": [
+    "参数错误未执行"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R118",
+   "检索词": "Petbnb hondenoppas platform Nederland 2018 hondenopvang oppassers",
+   "具名词": [
+    "Nederland"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "Pew Research smartphone ownership share of Americans 2019 Mobile Fact Sheet",
+   "具名词": [
+    "Americans",
+    "Sheet"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "FCC 2019 Broadband Deployment Report Americans without fixed broadband",
+   "具名词": [
+    "Americans",
+    "Broadband",
+    "Deployment"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "Pew Research 2019 mobile payments Americans use smartphone to pay",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "Apple Pay Google Pay mobile wallet users United States 2019 eMarketer proximity mobile payment",
+   "具名词": [
+    "Apple"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "Pew Research 2019 online shopping Americans smartphone apps 2018 survey",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "public cloud adoption United States enterprises 2019 survey RightScale State of the Cloud 2019",
+   "具名词": [
+    "RightScale"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R119",
+   "检索词": "5G rollout United States mobile carriers launch 2019 cities wireless coverage OpenSignal 4G availability",
+   "具名词": [
+    "OpenSignal"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R121",
+   "检索词": "personal income per capita USA(取数,无结果)",
+   "具名词": [
+    "无结果"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R122",
+   "检索词": "FDA Center for Veterinary Medicine pet food regulation Federal Food Drug and Cosmetic Act AAFCO",
+   "具名词": [
+    "Cosmetic"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R122",
+   "检索词": "Tax Cuts and Jobs Act 2017 corporate tax rate 21% retail sales tax online sellers Wayfair 2018",
+   "具名词": [
+    "Cuts",
+    "Jobs",
+    "Tax"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R122",
+   "检索词": "Supreme Court opinion 17-494 physical presence sales tax remote sellers June 21 2018 supremecourt.gov OR law.cornell.edu",
+   "具名词": [
+    "Court",
+    "Supreme"
+   ],
+   "数字": [
+    "494"
+   ],
+   "出处": "未说明",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R122",
+   "检索词": "FDA Food Safety Modernization Act preventive controls for animal food final rule September 2015 pet food compliance dates 2018 2019",
+   "具名词": [
+    "Modernization"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R122",
+   "检索词": "tariffs on imports from China 2018 2019 Section 301 list pet products USTR",
+   "具名词": [
+    "Section"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R122",
+   "检索词": "pet insurance California law 2014 Insurance Code pet insurance disclosures A Regulator's Guide to Pet Insurance NAIC April 2019",
+   "具名词": [
+    "Code"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R123",
+   "检索词": "2019 spring flooding Midwest corn soybean planting USDA crop progress prices",
+   "具名词": [
+    "Midwest"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R123",
+   "检索词": "USMCA Canada Mexico steel aluminum tariffs retaliation agricultural exports June 2019",
+   "具名词": [
+    "Canada",
+    "Mexico",
+    "USMCA"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R123",
+   "检索词": "White House statement May 30 2019 tariff on all goods from Mexico illegal immigration",
+   "具名词": [
+    "Mexico"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R201",
+   "检索词": "J.M. Smucker fiscal 2019 10-K U.S. Retail Pet Foods segment net sales Nutrish Natural Balance",
+   "具名词": [
+    "Balance"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R201",
+   "检索词": "取数工具:搜 'pet food CPI United States';搜 'consumer price index BLS';列 BLS/cu 'pet food';列 BLS/cu 'pet';取 BLS/cu/CUUR0000SS61031",
+   "具名词": [
+    "BLS/cu",
+    "BLS/cu/CUUR0000SS61031"
+   ],
+   "数字": [
+    "61031"
+   ],
+   "出处": "未说明",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R202",
+   "检索词": "取数工具:veterinarian services consumer price index United States / consumer price index BLS / consumer price / CPI United States / pet;列 BLS/cu pet services、veterinarian;列 BLS/ce pet care",
+   "具名词": [
+    "BLS/ce",
+    "BLS/cu"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R203",
+   "检索词": "National Animal Supplement Council NASC Quality Seal member companies 2019 audit",
+   "具名词": [
+    "Quality",
+    "Seal"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "FDA Compliance Policy Guide Salmonella pet food raw pet food guidance",
+   "具名词": [
+    "Compliance",
+    "Salmonella"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "FDA Investigation into Potential Link between Certain Diets and Canine Dilated Cardiomyopathy (限 fda.gov)",
+   "具名词": [
+    "Cardiomyopathy",
+    "Certain",
+    "Dilated",
+    "Investigation",
+    "Link",
+    "Potential"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "UK veterinary medicines AVM-GSL pet shop sale flea wormer market NOAH Veterinary Medicines Directorate",
+   "具名词": [
+    "AVM-GSL",
+    "Directorate",
+    "Medicines",
+    "NOAH"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "Pets at Home annual report 2019 pdf flea worm treatment Easy Repeat Puppy and Kitten Club health plans",
+   "具名词": [
+    "Kitten"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R206",
+   "检索词": "(取数工具) 搜 pet stores retail sales United States / pet United States / consumer price index pets —— 无相关序列",
+   "具名词": [
+    "无相关序列"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R207",
+   "检索词": "direct-to-consumer fresh dog food subscription company raises Series funding 2019 press release customers revenue growth",
+   "具名词": [
+    "Series"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R208",
+   "检索词": "取数工具:pet services consumer price index United States / consumer price index BLS / veterinarian services;序列 BLS/cu/CUUR0000SS62053、CUUR0000SS62054、CUUR0000SA0",
+   "具名词": [
+    "BLS/cu/CUUR0000SS62053"
+   ],
+   "数字": [
+    "62053"
+   ],
+   "出处": "未说明",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "San Francisco professional dog walker permit ordinance requirements",
+   "具名词": [
+    "Francisco"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018 dog day care home boarding",
+   "具名词": [
+    "Activities",
+    "England",
+    "Involving",
+    "Licensing",
+    "Welfare"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "PetSmart 10-K services sales grooming training PetsHotel boarding Doggie Day Camp number of hotels",
+   "具名词": [
+    "Doggie",
+    "PetsHotel"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "professional dog walker licence council Public Spaces Protection Order maximum six dogs 2018",
+   "具名词": [
+    "Public",
+    "Spaces"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R209",
+   "检索词": "Association of Professional Dog Trainers member survey rates charged private lesson group class income trainers",
+   "具名词": [
+    "Trainers"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "DOT Air Travel Consumer Report animals transported 2018 incidents death injury airlines",
+   "具名词": [
+    "DOT"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "survey percent of pet owners travel with their pets 2018 AAA OR APPA dog owners vacation",
+   "具名词": [
+    "AAA"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R210",
+   "检索词": "survey reasons people acquire pet from breeder vs shelter adoption barriers study 2017 2018 PetSmart Charities OR ASPCA",
+   "具名词": [
+    "Charities"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R211",
+   "检索词": "electronic training collars ban England government announcement 2018",
+   "具名词": [
+    "England"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R212",
+   "检索词": "International Association of Pet Cemeteries and Crematories members pet aftercare industry growth 2017 news",
+   "具名词": [
+    "Crematories"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R213",
+   "检索词": "Walmart launches online pet pharmacy May 2019 WalmartPetRx",
+   "具名词": [
+    "WalmartPetRx"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R213",
+   "检索词": "FDA statement Agriculture Improvement Act 2018 hemp cannabidiol unlawful animal food interstate commerce December 2018",
+   "具名词": [
+    "Agriculture",
+    "Improvement"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R213",
+   "检索词": "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018 impact assessment cost to business home boarding licence fee",
+   "具名词": [
+    "Activities",
+    "England",
+    "Involving",
+    "Licensing",
+    "Welfare"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R214",
+   "检索词": "England ban third-party puppy kitten sales regulations laid 2019 come into force April 2020",
+   "具名词": [
+    "England"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R214",
+   "检索词": "Maryland pet store dog cat sales ban law 2018 second state puppy mill localities ordinances number",
+   "具名词": [
+    "Maryland"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R214",
+   "检索词": "取数:foreign direct investment net inflows United States(WB/WDI/A-BX.KLT.DINV.CD.WD-USA)",
+   "具名词": [
+    "WB/WDI/A-BX.KLT.DINV.CD.WD-USA"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R214",
+   "检索词": "取数:policy rate United States(IMF/IFS/M.US.FPOLM_PA)",
+   "具名词": [
+    "IMF/IFS/M.US.FPOLM"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R215",
+   "检索词": "2019 broadband deployment report Americans lacking access fixed broadband 25/3 Mbps",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R215",
+   "检索词": "survey 2019 Americans consider pets part of the family pet parents poll",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R215",
+   "检索词": "取数工具:internet users United States;WB/WDI IT.NET.USER.ZS / IT.NET.BBND.P2 / IT.CEL.SETS.P2 / EG.USE.ELEC.KH.PC(USA)",
+   "具名词": [
+    "EG.USE.ELEC.KH.PC",
+    "IT.CEL.SETS.P2",
+    "IT.NET.BBND.P2",
+    "IT.NET.USER.ZS",
+    "WB/WDI"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R301",
+   "检索词": "Arizona 2019 bill veterinarian telemedicine veterinarian-client-patient relationship electronic signed governor",
+   "具名词": [
+    "Arizona"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R301",
+   "检索词": "Colorado State Board of Veterinary Medicine telehealth policy VCPR 2018 2019 Michigan veterinary telehealth bill",
+   "具名词": [
+    "Colorado",
+    "Michigan"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R301",
+   "检索词": "Harris Poll pets family members percent Americans survey 2015 2018",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R301",
+   "检索词": "Bureau of Labor Statistics consumer expenditure survey spending on pets by age group 2017 Beyond the Numbers",
+   "具名词": [
+    "Numbers"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R301",
+   "检索词": "取数工具:搜 pets expenditure age United States;搜 consumer expenditure survey;列 BLS/cx pets;取 BLS/cx/CXUPETSLB0401–0408M",
+   "具名词": [
+    "BLS/cx",
+    "BLS/cx/CXUPETSLB0401"
+   ],
+   "数字": [
+    "0401",
+    "0408"
+   ],
+   "出处": "未说明",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R302",
+   "检索词": "poll percent of Americans consider their pets members of the family",
+   "具名词": [
+    "Americans"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R302",
+   "检索词": "UK online pet pharmacy market share written prescriptions veterinary medicines Competition Commission",
+   "具名词": [
+    "Commission",
+    "Competition"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R303",
+   "检索词": "FOMC summary of economic projections June 2019 federal funds rate median",
+   "具名词": [
+    "FOMC"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R303",
+   "检索词": "\"grain-free\" dog food heart disease FDA names brands June 2019 Acana Zignature veterinarians pet owners switch",
+   "具名词": [
+    "Zignature"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R305",
+   "检索词": "pet hard goods made in China percent imports 2018 tariffs pet supplies manufacturers sourcing shift Vietnam",
+   "具名词": [
+    "Vietnam"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R306",
+   "检索词": "Texas Legislature 2019 enrolled bill dogs outdoor dining area food establishment Health and Safety Code",
+   "具名词": [
+    "Code"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R306",
+   "检索词": "Food Standards Agency dogs allowed in pubs cafes restaurants food business decision UK law",
+   "具名词": [
+    "Standards"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R306",
+   "检索词": "Pet Travel Scheme number of pets entering UK per year DEFRA statistics pet passports",
+   "具名词": [
+    "Scheme"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R306",
+   "检索词": "UK dog cafe opens London dog-friendly pubs number booming 2018 2019",
+   "具名词": [
+    "London"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R307",
+   "检索词": "animal pet video digital media publisher monthly video views 2018 Facebook YouTube",
+   "具名词": [
+    "Facebook",
+    "YouTube"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R307",
+   "检索词": "British pets social media account survey per cent owners Instagram 2017 OR 2018 UK",
+   "具名词": [
+    "British"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R308",
+   "检索词": "Pets at Home preliminary results 2019 joint venture vet practices Puppy and Kitten Club health plan members",
+   "具名词": [
+    "Kitten"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R401",
+   "检索词": "Amazon Wag dog food private label 2019 sales ranking SKUs",
+   "具名词": [
+    "SKUs"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R601",
+   "检索词": "ASPCA Pet Health Insurance underwritten Crum & Forster United States Fire Insurance Company pet insurance premiums",
+   "具名词": [
+    "Crum",
+    "Fire",
+    "Forster"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R601",
+   "检索词": "pet insurance managing general agent underwriter relationship U.S. carriers Markel Independence Holding pet insurance gross written premiums 2018 annual report",
+   "具名词": [
+    "Independence"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R602",
+   "检索词": "\"Regulator's Guide to Pet Insurance\" NAIC white paper veterinarians insurance producer license wellness",
+   "具名词": [
+    "Regulator"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R602",
+   "检索词": "UK pet insurance market share 2018 Petplan Allianz largest insurer distribution vets retailers banks Competition",
+   "具名词": [
+    "Allianz",
+    "Competition"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  },
+  {
+   "检索员": "R602",
+   "检索词": "Sweden pet insurance penetration percent of dogs insured highest in world compared UK United States 2018",
+   "具名词": [
+    "Sweden"
+   ],
+   "数字": [],
+   "出处": "未说明",
+   "嫌疑": "一般"
+  },
+  {
+   "检索员": "R602",
+   "检索词": "FCA veterinary practices selling pet insurance introducer appointed representative rules UK vets insurance distribution",
+   "具名词": [
+    "FCA"
+   ],
+   "数字": [],
+   "出处": "记忆",
+   "嫌疑": "高"
+  }
+ ]
+}

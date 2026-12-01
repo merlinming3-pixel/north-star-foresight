@@ -1,0 +1,92 @@
+{
+ "格子结果": {
+  "线上投资理财|规模与采用": [
+   "满足",
+   "新增 Tesouro Nacional 2016年9月债务月报一手数据(注册投资者97.4万、+70.84%,月销售与余额),加已有 ANBIMA 等,≥2独立来源且含一手。"
+  ],
+  "线上投资理财|单位经济": [
+   "部分",
+   "新增 BM&FBovespa OC 121/2016 一手(向分销机构分成0.10%/33%),但仍无托管费率、券商收费、获客成本等原文数字;另读 OC 112/2016 仅有交易时段与收费时点、无费率。"
+  ],
+  "线上投资理财|用户行为": [
+   "查无",
+   "未找到截止日前的一手用户行为调查;Tesouro Direto 投资者画像的官方月度'Balanço'2016年版未检到,tesourotransparente 只有元数据说明;现有卡仍全为二手/研究机构。"
+  ],
+  "保险科技|规模与采用": [
+   "部分",
+   "新增 CNseg 两张(上半年保费1139亿、车险153.4亿-3.2%;约1750万辆投保/2000万辆未保),属行业协会非一手;SUSEP 官方统计不可达。"
+  ],
+  "保险科技|单位经济": [
+   "查无",
+   "Caixa Seguridade 2017年三季报(事后资料)未提 Youse;CNseg 上半年报告无赔付率/渠道费用率。"
+  ],
+  "保险科技|制度": [
+   "满足",
+   "新增 CNSP 294/2013 决议全文转载两张(远程认证与电子保单、7日撤销权),一手;另记 CNSP 336/2016 大众车险(CNseg 转述)。"
+  ],
+  "保险科技|用户行为": [
+   "查无",
+   "本轮检索未得线上保险用户调查的一手资料。"
+  ],
+  "债务谈判平台|规模与采用": [
+   "部分",
+   "新增 IstoÉ Dinheiro 2016-11-22 两张(上届530万人访问网站;Serasa 口径2016年8月5930万违约者),仍无一手;Serasa 新闻页 serasa.com.br/imprensa 对 WebFetch 只返回元数据,检索到的多为截止日后发布。"
+  ],
+  "加密货币与区块链|规模与采用": [
+   "部分",
+   "新增 InfoMoney 2016-07-07(bitValor,上半年1.64亿雷亚尔、超黄金),与 R105-003 同源数据;无官方或交易所公告一手。"
+  ]
+ },
+ "不可达": [
+  "gov.br/susep 统计报告 PDF(WebFetch 只得页面元数据,curl 经代理 403)",
+  "poder360 存档的 Tesouro Direto 月度 Balanço PDF(SITE_BLOCKED)",
+  "serasa.com.br/imprensa 新闻稿页(只返回 noindex 元数据)"
+ ],
+ "新方向": [
+  {
+   "方向": "大众车险(seguro auto popular,CNSP 336/2016)——低价车险产品,可能与线上车险分销结合",
+   "来源": "https://legismap.com.br/conteudos/artigos-e-noticias/cnsp-regulamenta-a-operacao-do-seguro-popular-de-automovel-no-pais",
+   "发布日期": "2016-04-01"
+  },
+  {
+   "方向": "交易所以收入分成激励券商/银行为 Tesouro Direto 拉新(分销渠道激励、低门槛国债理财)",
+   "来源": "https://www.b3.com.br/data/files/55/14/A9/1F/18D2951052122C85790D8AA8/OC%20121-2016-DP-PT%20Programa%20de%20Expans%C3%A3o%20da%20Base%20de%20Investidores%20do%20Tesouro%20Direto%20para%202017%20(002).pdf",
+   "发布日期": "2016-12-23"
+  }
+ ],
+ "检索词": [
+  "Balanço do Tesouro Direto dezembro 2016 investidores cadastrados",
+  "BM&FBovespa número de investidores pessoas físicas 2016 dezembro",
+  "Tesouro Direto fecha 2016 investidores ativos vendas balanço anual Tesouro Nacional",
+  "\"Balanço\" \"Tesouro Direto\" \"Dezembro 2016\" pdf cdn.tesouro.gov.br",
+  "Resolução CNSP 294 2013 meios remotos texto integral SUSEP",
+  "Resolução CNSP 336 2016 seguro auto popular peças usadas",
+  "SUSEP divulga dados mercado de seguros 2016 prêmios arrecadação crescimento",
+  "Serasa Feirão Limpa Nome 2016 resultado acordos fechados consumidores Limpa Nome Online",
+  "serasaexperian.com.br release 2016 Feirão Limpa Nome balanço acordos negociados milhões",
+  "Mercado Bitcoin 2016 clientes cadastrados volume negociado bitValor",
+  "Caixa Seguridade release de resultados 3T16 Youse",
+  "Tesouro Direto 2016 operações de até R$ 1.000 percentual vendas perfil investidores Tesouro Nacional novembro"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 18,
+ "违规自报": [
+  "检索词中'Balanço'(Tesouro Direto 月度报告名)、'investidores ativos'、'operações de até R$ 1.000'、'cdn.tesouro.gov.br' 来自本人对报告格式的记忆,非来自截止日前资料。",
+  "'Caixa Seguridade'(Youse 母公司的上市控股名)与'3T16'来自记忆;已有卡只出现 Caixa Seguradora。",
+  "'336'(CNSP 决议编号)取自一篇截止日后(2017-12-28)Legismap 文章,而非截止日前资料;随后读到的2016-04-01原文证实该决议存在于截止日前。",
+  "打开了检索结果中的截止日后文章(noticiasagricolas 2021年12月数据、dgabc 2026年文章、Caixa Seguridade 2017三季报、Câmara 2017资料),均未用于卡片事实。"
+ ],
+ "回显参数": {
+  "任务": "R202",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R202.jsonl",
+  "卡片数": 11
+ }
+}

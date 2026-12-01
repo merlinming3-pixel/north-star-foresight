@@ -1,0 +1,83 @@
+{
+ "格子结果": {
+  "C人群行为与需求|宏观|收入": "满足:BLS 官方 2017 收入五等分表 + Pet Age 对 CE 的收入分解(收入是宠物支出最重要因素)",
+  "C人群行为与需求|微观|典型用户的时间与预算分配": "部分:BLS 官方 2015 年宠物支出分项与按家庭人数分布;时间分配未查到截止日前一手数据",
+  "C人群行为与需求|微观|进入动机": "部分:仅 zulily 公司自述调查(媒体转述),缺一手/学术来源",
+  "C人群行为与需求|宏观|城乡": "部分:Pet Age 分析(农村 2017 年增速最快)+ AVMA/APPA 摘要;无官方分城乡宠物数据",
+  "C人群行为与需求|宏观|语言": "部分:Packaged Facts 西语裔研究(新闻稿 403,仅摘要);无苗头显示语言差异形成新形态",
+  "C人群行为与需求|宏观|性别差异": "部分:仅 zulily 调查中男女礼物频率差异",
+  "D意识形态与观念|宏观|对数字、隐私和外资的态度": "部分:线上购买接受度数字(摘要);隐私未查到;外资态度见中国产零食卡",
+  "D意识形态与观念|中观|行业声誉与信任": "部分:Packaged Facts 2018 兽医信任高于厂商(摘要)+ 2015 年安全顾虑(已开原文)",
+  "D意识形态与观念|微观|家庭与社群观念": "部分:Harris 2015 95% 视宠物为家人(摘要,原站 403)",
+  "D意识形态与观念|宏观|国家叙事": "查无:未单独检索(预算用于其他格子);无证据",
+  "D意识形态与观念|宏观|民族主义与本土替代": "满足:Packaged Facts 2015 原文 + Petco 下架中国产零食原文,两者均为媒体或公司自述口径,无官方一手"
+ },
+ "新方向": [
+  {
+   "方向": "兽医作为宠物食品信息的最可信渠道(兽医推荐驱动品牌购买)",
+   "来源": "https://www.petfoodindustry.com/articles/7276-pet-owners-trust-vets-and-buy-recommended-dog-cat-food",
+   "发布日期": "2018(推断)"
+  },
+  {
+   "方向": "产地/本土原料安全作为宠物食品零食卖点(中国产零食事件后)",
+   "来源": "https://www.prnewswire.com/news-releases/packaged-facts-pet-food-recalls-return-spotlight-to-pet-product-safety-300112874.html",
+   "发布日期": "2015-07-14"
+  }
+ ],
+ "检索词": [
+  "APPA National Pet Owners Survey 2019 pet ownership households income spending",
+  "pet owners millennials why they get a pet survey 2018 reasons companionship",
+  "pet ownership urban rural suburban households survey 2018 United States",
+  "Consumer Expenditure Survey 2017 pets spending by income quintile BLS",
+  "pet owners trust veterinarians pet food brands survey 2018 trust in pet food industry",
+  "Hispanic pet owners spanish-language pet marketing 2018 pet ownership Hispanic households",
+  "Harris Poll pets family members percent pet owners consider pet part of family 2015",
+  "disposable income United States(取数)",
+  "pet owners concern made in China pet treats jerky made in USA pet food consumer preference survey",
+  "women men pet owners differences spending purchase decisions pet products survey 2018",
+  "pet owners time spent with pets hours per day American Time Use Survey pets",
+  "pet owners buy pet products online share of pet owners 2018 survey e-commerce concerns subscription autoship",
+  "personal income per capita USA(取数,无结果)"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆(行业协会通称),搜索结果标题首次确认"
+  },
+  {
+   "词": "BLS / Consumer Expenditure Survey",
+   "出处": "记忆(官方统计名称)"
+  },
+  {
+   "词": "Harris Poll",
+   "出处": "记忆"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "记忆"
+  },
+  {
+   "词": "American Time Use Survey",
+   "出处": "记忆"
+  },
+  {
+   "词": "Hispanic",
+   "出处": "通用人群词"
+  }
+ ],
+ "检索次数": 13,
+ "打开原文次数": 8,
+ "不可达": [
+  "petfoodindustry.com(403)",
+  "globenewswire.com(403)",
+  "petmd.com(403)",
+  "atwork.avma.org(连接失败)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

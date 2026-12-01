@@ -1,0 +1,70 @@
+{
+ "格子结果": {
+  "货运匹配与物流科技|规模与采用": "部分:有 CargoX 的 10–15 万司机/卡车网络、57% 月增速等数字,均为公司自述经媒体转述,无一手公司公告",
+  "货运匹配与物流科技|单位经济": "部分:只有渠道 50% 利润分成、降本最多 30% 承诺、司机月收入 R$3900–4100 基线;平台抽成率/毛利率查无",
+  "货运匹配与物流科技|主要玩家与格局": "部分:只有 CargoX 一家具名,无份额或排名;其他玩家未在截止日前资料中读到",
+  "货运匹配与物流科技|制度": "满足:第 13.103/2015 号法条款(驾驶时间、运费支付、等候费、TAC 非雇佣),来自众议院法规库;非平台专项规则",
+  "货运匹配与物流科技|用户行为": "部分:仅有 40% 空驶、30–35 万过剩车辆的创始人说法;司机用不用 App 的调查查无(CNT 已打开页面未含)",
+  "数字医疗预约|规模与采用": "部分:Practo 5300–5500 医生、Consulta do Bem 2000 专业人员/800 诊所,以及 TIC Saúde 2015 机构数字化数字;无巴西用户数、预约量",
+  "数字医疗预约|单位经济": "部分:Practo Ray R$750/月且 C 端免费、Consulta do Bem 每次 R$58–150;抽成、获客成本、收入查无",
+  "数字医疗预约|主要玩家与格局": "部分:具名 Practo、Consulta do Bem,份额/排名查无;本土大玩家未在截止日前资料中读到",
+  "数字医疗预约|制度": "部分:CFM 决议与伦理守则条款来自 2016-12 法律文章(二手),决议原件未打开;预约撮合专项规则查无",
+  "数字医疗预约|用户行为": "查无:用户预约/不用的调查数据未找到(TIC Saúde 2015 打开文本不含数据表)"
+ },
+ "新方向": [
+  {
+   "方向": "CargoX 的合作代表/销售渠道分成模式(平台获客靠线下代表而非纯线上)",
+   "来源": "https://www.baguete.com.br/noticias/cargox-oferta-agressiva-em-fretes",
+   "发布日期": "2016-08-11"
+  },
+  {
+   "方向": "货运平台与 2016 年货运需求下滑(CNT:上半年 -10%)和 1930 年代以来最严重衰退的关系",
+   "来源": "https://www.en.investe.sp.gov.br/news/post/goldman-sachs-leads-second-round-of-investment-in-brazil-startup",
+   "发布日期": "2016-07-21"
+  },
+  {
+   "方向": "预约平台以 SaaS 诊所管理工具(电子病历、排班、计费)变现,而非向患者收费",
+   "来源": "https://www.mobiletime.com.br/noticias/17/03/2016/ferramenta-de-prontuario-do-paciente-e-marcacao-de-consultas-practo-chega-ao-brasil/",
+   "发布日期": "2016-03-17"
+  },
+  {
+   "方向": "线上问诊的伦理边界(CFM 第 1643/2002、1958/2010 号决议,伦理守则第 37 条)",
+   "来源": "https://jus.com.br/artigos/54127/a-responsabilidade-civil-e-etica-do-medico-no-atendimento-a-distancia",
+   "发布日期": "2016-12-19"
+  },
+  {
+   "方向": "以闲置时段变现、定位为医保替代品的低价预约付费平台",
+   "来源": "https://legismap.com.br/conteudos/artigos-e-noticias/consulta-do-bem-expande-suas-atividades-e-cresce-135-em-seis-meses",
+   "发布日期": "2016-10-10"
+  }
+ ],
+ "检索词": [
+  "Brazil freight matching app truck drivers startup 2016 logistics technology",
+  "Brazil online doctor appointment booking app startup 2016 digital health",
+  "Brasil lei 13.103 motorista profissional transporte rodoviário de cargas CIOT ANTT piso mínimo frete 2016",
+  "telemedicina regulamentação Brasil Conselho Federal de Medicina 2016 resolução consulta online",
+  "caminhoneiros autônomos pesquisa CNT perfil 2016 aplicativo frete retorno vazio",
+  "pesquisa brasileiros agendamento online consulta médica internet saúde TIC Saúde 2015 CGI.br",
+  "ANS beneficiários planos de saúde dezembro 2016 mercado saúde suplementar número de consultas",
+  "CargoX Brazil trucking startup 2016 shippers commission margin per freight",
+  "Practo Brazil São Paulo doctors competitors online booking market 2016 consulta médica agendamento"
+ ],
+ "检索次数": 9,
+ "打开原文次数": 23,
+ "不可达": [
+  "planalto.gov.br(访问阻断,改用 www2.camara.leg.br 法规库)",
+  "tiinside.com.br 2017 页面(抓取失败)",
+  "forbes.com.br 2016-04 Practo 页面(抓取失败)"
+ ],
+ "违规自报": "检索词第 3 行含 'lei 13.103'、'CIOT'、'ANTT'、'piso mínimo frete',第 4 行含 'Conselho Federal de Medicina' 'CFM',第 8、9 行含 CargoX、Practo:前两行的法规编号/机构词出自我自己对巴西监管的认知而非任务单或截止日前资料,属于违规;CargoX、Practo 是在第 1、2 次检索结果的 2016 年资料里先读到的。另 Agility、Bunge/Vector、Frete.com、Trato、Doctoralia 等页面因日期晚于截止日而未用为证据。",
+ "回显参数": {
+  "问题": "站在 2016-12-31,巴西 2017–2021 新商业形态",
+  "地区": "巴西",
+  "参照国": "中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017–2021",
+  "模式": "回测",
+  "任务": "R109 补查轮1:货运匹配与物流科技、数字医疗预约各 5 面",
+  "卡片": "cards/R109.jsonl 共 17 张"
+ }
+}

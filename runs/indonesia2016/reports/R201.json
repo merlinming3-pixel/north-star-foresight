@@ -1,0 +1,98 @@
+{
+ "格子结果": {
+  "综合电商/B2C网络零售|规模与采用": {
+   "结果": "满足",
+   "说明": "新增 Rocket Internet 年报材料中 Lazada GMV/收入(一手,但为东南亚六国合计)与内阁秘书处 2020 年 1300 亿美元官方预测;加已有卡共多个独立来源。"
+  },
+  "综合电商/B2C网络零售|单位经济": {
+   "结果": "满足",
+   "说明": "新增 Lazada 毛利率 24.4%、EBITDA 约 -29% GMV(公司一手,区域口径),与已有 R101-003 物流成本卡构成两源;无印尼单列数字。"
+  },
+  "综合电商/B2C网络零售|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "新增阿里巴巴 SEC 6-K 公告约 10 亿美元控股 Lazada(一手)。"
+  },
+  "综合电商/B2C网络零售|制度": {
+   "结果": "满足",
+   "说明": "新增 Perpres 44/2016 原文对照本、经济政策包 XIV 官方稿、PBI 18/40/2016 原文、Kominfo SE 5/2016 法规库记录,均为官方文件。"
+  },
+  "综合电商/B2C网络零售|用户行为": {
+   "结果": "部分",
+   "说明": "新增 APJII 2016 调查网购比例(媒体转述);未找到官方统计或 APJII 原件一手来源。"
+  },
+  "在线市场平台(C2C/B2B2C marketplace)|规模与采用": {
+   "结果": "部分",
+   "说明": "新增 Tokopedia 商家/销量、Bukalapak 2016 交易额与卖家数(均为公司自述经媒体)及官方预测;无官方统计或公司正式财报。"
+  },
+  "在线市场平台(C2C/B2B2C marketplace)|单位经济": {
+   "结果": "部分",
+   "说明": "新增 Lazada 转平台模式下的毛利/亏损率(一手,区域)与 Bukalapak 收入增长 7 倍(媒体);仍缺印尼 C2C 平台抽成率、客单价、获客成本。"
+  },
+  "在线市场平台(C2C/B2B2C marketplace)|主要玩家与格局": {
+   "结果": "满足",
+   "说明": "阿里巴巴控股 Lazada 公告(一手)+ Tokopedia、Bukalapak 卖家规模。"
+  },
+  "在线市场平台(C2C/B2B2C marketplace)|制度": {
+   "结果": "满足",
+   "说明": "Kominfo SE 5/2016 官方法规库记录(正文 PDF 不可达)及 PBI 18/40、政策包 XIV 官方文件。"
+  },
+  "在线市场平台(C2C/B2B2C marketplace)|用户行为": {
+   "结果": "部分",
+   "说明": "新增 APJII 网购交易比例与 Tokopedia 75% 移动端访问(均媒体);无一手来源。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "支付网关与电子钱包牌照制度(BI 许可、30 万活跃用户门槛、境内处理)对电商支付环节和平台自建钱包的影响",
+   "来源": "https://peraturan.go.id/files/pbi18-40-2016bt.pdf",
+   "发布日期": "2016-11-09"
+  },
+  {
+   "方向": "电商物流:政府路线图拟振兴 PT Pos Indonesia、建设村到城物流与电商物流外包设施",
+   "来源": "https://setkab.go.id/?p=102396",
+   "发布日期": "2016-11-11"
+  },
+  {
+   "方向": "电商初创税收:年营业额 <48 亿印尼盾适用 1% 最终税,及国内外电商同等纳税",
+   "来源": "https://setkab.go.id/?p=102396",
+   "发布日期": "2016-11-11"
+  }
+ ],
+ "检索词": [
+  "Alibaba Lazada investment announcement 2016 GMV press release",
+  "Rocket Internet annual report 2015 Lazada EBITDA margin net revenue",
+  "Peraturan Presiden 44 Tahun 2016 daftar bidang usaha pdf perdagangan eceran melalui internet",
+  "Surat Edaran Menteri Komunikasi dan Informatika Nomor 5 Tahun 2016 batasan tanggung jawab penyedia platform dan pedagang (merchant) perdagangan elektronik user generated content",
+  "APJII survei penetrasi dan perilaku pengguna internet Indonesia 2016 infografis pdf belanja online",
+  "Paket Kebijakan Ekonomi XIV e-commerce peta jalan siaran pers November 2016",
+  "Telkom Indonesia annual report 2016 Form 20-F Blanja.com e-commerce eBay",
+  "Tokopedia 2016 jumlah merchant penjual transaksi per bulan William Tanuwijaya gratis tanpa komisi",
+  "Bank Indonesia peraturan penyelenggaraan pemrosesan transaksi pembayaran November 2016 payment gateway e-commerce",
+  "MatahariMall 2016 laporan keuangan pendapatan rugi Lippo",
+  "Bukalapak 2016 jumlah pelapak transaksi per hari Achmad Zaky"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 17,
+ "不可达": [
+  "irpages2.eqs.com、makarim.com、dpmptsp.dumaikota.go.id(curl 被代理拒绝,改用 WebFetch 成功读取前两者)",
+  "peraturan.bpk.go.id/Details/40374(站点错误)",
+  "pasal.id/api/pdf/20272(站点错误)",
+  "jdih.komdigi.go.id 正文 PDF 下载(robots 拒绝,仅读到元数据页)",
+  "SEC Telkom 2016 20-F(读取截断,未找到 Blanja.com 内容)",
+  "Lippo Karawaci 2016 年报(无 MatahariMall 内容)"
+ ],
+ "检索词说明": "'Paket Kebijakan Ekonomi XIV''Bank Indonesia...payment gateway''Telkom...Blanja/eBay''Lippo''William Tanuwijaya''Achmad Zaky''Rocket Internet''Alibaba' 等来源:R101-023(Blanja/eBay/Rocket)、R101-012(Kominfo SE 5/2016)、R101-008(Perpres 44/2016)、R101-016(MatahariMall);Telkom 来自 R106/R107 卡;Lippo、Alibaba、William Tanuwijaya、Achmad Zaky、Paket XIV 与 PBI 的检索方向存在使用自身背景知识的风险,请审核员复核。",
+ "回显参数": {
+  "任务": "R201",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡片文件": "cards/R201.jsonl",
+  "卡数": 13
+ }
+}

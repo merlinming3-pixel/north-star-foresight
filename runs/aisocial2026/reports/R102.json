@@ -1,0 +1,64 @@
+{
+ "格子结果": {
+  "短视频平台|规模与采用": "部分:有 Pew 分年龄使用率(一手类调查),TikTok 美国月活仅有二手估算(136–170M),未找到 YouTube Shorts/Reels 美国规模官方数",
+  "短视频平台|单位经济": "部分:Meta 合作伙伴广告年化 150 亿美元(转述);YouTube 分成 45%、TikTok 每千次收益为第三方估算,无官方价格/抽成原件",
+  "短视频平台|主要玩家与格局": "部分:TikTok 美国合资结构(Axios 摘要);未找到各平台美国份额排名数字",
+  "短视频平台|制度": "部分:FTC TAKE IT DOWN Act 执法(一手);TikTok 合规争议与 YouTube 2027 规则为二手摘要,newscaststudio.com、axios.com 不可达",
+  "短视频平台|用户行为": "部分:Pew 分年龄使用率;Meta Instagram 时长两位数增长(转述);无美国日均时长或不用原因的调查",
+  "微短剧/竖屏短剧应用|规模与采用": "满足:Appfigures、Apptopia、Sensor Tower 三个独立研究机构,均为第三方估算,无一手",
+  "微短剧/竖屏短剧应用|单位经济": "部分:有份额与收入变化(Apptopia),缺价格、客单价、获客成本;未找到,预算耗尽",
+  "微短剧/竖屏短剧应用|用户行为": "部分:Apptopia 跨应用重叠与时长;eMarketer 原文拒绝程序访问,无美国用户调查原文"
+ },
+ "新方向": [
+  {
+   "方向": "传统流媒体推出竖屏短内容流(Netflix Clips、Disney+ Verts、Prime Video Clips)",
+   "来源": "https://apptopia.com/en/insights/microdrama-apps-scaling-not-hurting-netflix/",
+   "发布日期": "2026-07"
+  },
+  {
+   "方向": "Meta Muse 个人智能体与对智能体协助交易抽费(AI 智能体成为导购/分发入口)",
+   "来源": "https://ppc.land/metas-ads-with-creators-gain-97-to-a-15bn-annual-run-rate/",
+   "发布日期": "2026-10-21"
+  },
+  {
+   "方向": "短剧竞争由头部应用转向新进入者(DramaReels 背靠昆仑万维)与广告变现",
+   "来源": "https://apptopia.com/en/insights/microdrama-apps-scaling-not-hurting-netflix/",
+   "发布日期": "2026-07"
+  }
+ ],
+ "检索词": [
+  "TikTok US monthly active users 2026",
+  "micro drama vertical short drama apps US revenue downloads 2026",
+  "YouTube Shorts daily views creator revenue share 2026",
+  "Pew Research Center 2025 TikTok YouTube Instagram share of U.S. adults use social media fact sheet",
+  "TikTok USDS joint venture Oracle ownership closing algorithm retrain 2026",
+  "TikTok Creator Rewards Program RPM payout per 1000 views US creators 2026",
+  "Sensor Tower short drama apps in-app revenue global 2026 report ReelShort DramaBox ARPU",
+  "Take It Down Act signed platforms 48 hours removal deadline May 2026 FTC enforcement; state AI-generated content disclosure law social media",
+  "Meta Reels annual revenue run rate Instagram Reels time spent 2026 earnings Q3"
+ ],
+ "具名词出处": [
+  {
+   "词": "Oracle/Silver Lake/MGX/Adam Presser",
+   "出处": "搜索摘要(Axios/Variety 报道)"
+  },
+  {
+   "词": "Sensor Tower、Pew、Reels、Take It Down Act、Meta、ReelShort、DramaBox",
+   "出处": "R102-001/008 等:均先出现在前面检索结果中的截止日前资料(Apptopia、eMarketer 搜索结果);Pew、Sensor Tower、Take It Down Act、Reels 的检索词来自记忆/通用品类知识"
+  },
+  {
+   "词": "USDS、DataReportal",
+   "出处": "搜索结果摘要"
+  }
+ ],
+ "检索次数": 9,
+ "打开原文次数": 8,
+ "提前停止说明": "计划 12 次检索,第 10 次起检索额度被系统耗尽(不再允许搜索),实际 9 次成功;短视频与短剧格子仍缺官方份额、单位经济和美国用户调查,需补查。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

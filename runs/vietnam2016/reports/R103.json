@@ -1,0 +1,56 @@
+{
+ "格子结果": {
+  "自营电商网站|规模与采用": "部分:有2015年B2C总额/占比、网站数量(1万个+)和中小企业网站率,均为媒体转述,无一手原文;2016全年数字未取到",
+  "自营电商网站|单位经济": "查无:未找到自营网站价格、成本、获客成本或利润率数字",
+  "自营电商网站|主要玩家与格局": "查无:未找到自营网站(如Thegioididong等)的具名份额或排名",
+  "自营电商网站|制度": "部分:1563号决定、47/2014通函(英文转载,一手性有限);法令52/2013全文不可达",
+  "自营电商网站|用户行为": "部分:社交媒体参考比例、渠道偏好、障碍(2条,其中1条事后资料)",
+  "电商交易平台(综合与分类信息)|规模与采用": "部分:2015年B2C总额与2020目标(官员数字经媒体转述),无平台级GMV/用户数",
+  "电商交易平台(综合与分类信息)|单位经济": "查无:未找到抽成、客单价、获客成本;仅有Lingo累计亏损1500亿越南盾一例,Lazada/Tiki/Sendo的2016亏损数字只在事后资料搜索摘要中出现,未采用",
+  "电商交易平台(综合与分类信息)|主要玩家与格局": "部分:2016年Lazada被阿里接管、Zalora卖给Central、VNG入股Tiki 38%、Lingo停运、Vingroup推adayroi;无具名份额",
+  "电商交易平台(综合与分类信息)|制度": "部分:47/2014通函中平台责任条款;一手全文未取得",
+  "电商交易平台(综合与分类信息)|用户行为": "部分:同自营格(品类、关注点、COD),含事后资料",
+  "电商交易平台(综合与分类信息)|参照国对应": "部分:阿里FY2016财报(一手)给出淘宝/天猫GMV、买家数、移动占比;美国未查;中国对比占比18.4%来自官员转述"
+ },
+ "新方向": [
+  {
+   "方向": "社交网络(Facebook等)作为销售渠道,60%受访者偏好论坛与社交网络",
+   "来源": "https://en.vietstock.vn/2016/11/vn-targets-$10b-worth-of-ecommerce-by-2020-38-246506.htm",
+   "发布日期": "2016-11-03"
+  },
+  {
+   "方向": "第三方配送服务(Viettel Post、VNPost、Giaohangnhanh等)支撑电商履约",
+   "来源": "https://legacy.export.gov/article?id=Vietnam-eCommerce",
+   "发布日期": "不详(页面含2018年数据,事后资料,仅供线索)"
+  }
+ ],
+ "检索词": [
+  "Vietnam e-commerce 2016 Ministry of Industry and Trade e-commerce white paper online shopping users revenue",
+  "Vietnam e-commerce marketplaces Lazada Tiki Sendo Chotot 2016 market share",
+  "Decree 52/2013/ND-CP e-commerce websites registration notification Ministry of Industry and Trade e-commerce trading floor sales website",
+  "Vietnam online shopping survey 2016 consumers cash on delivery reasons not shopping online Nielsen OR Google OR VECOM OR YouNet",
+  "Alibaba Taobao Tmall fiscal 2016 annual results GMV China retail marketplaces 443 million active buyers commission",
+  "Vietnam Lazada Tiki Sendo Chotot Adayroi 2016 online retailers ranking visitors losses",
+  "Vietnam e-commerce 2016 Lazada Tiki Sendo Zalora Vatgia Chotot Rongbay Muachung Hotdeal competition consolidation article"
+ ],
+ "检索次数": 8,
+ "打开原文次数": 13,
+ "不可达": [
+  "vietnamnews.vn",
+  "thuvienphapluat.vn",
+  "thelowdown.momentum.asia",
+  "medium.com",
+  "m.hanoitimes.vn"
+ ],
+ "备注": "检索词中的Adayroi、Rongbay、Muachung、Hotdeal、Vatgia、Zalora等并非来自任务单或截止日前资料(取自检索员自身记忆),审核员请标记;搜索摘要里出现的2017年后数字(各平台亏损、份额)未入卡。第一次检索尝试因域名限制报错,未计次。",
+ "回显参数": {
+  "地区": "越南",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

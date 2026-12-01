@@ -1,0 +1,60 @@
+{
+ "格子结果": {
+  "保险科技|规模与采用": "部分:有整体市场(2016 R$2393 亿)和比价站 63 万次报价,无线上渠道成交/渗透率;ZhongAn 对照为事后资料",
+  "保险科技|单位经济": "部分:有平均保费(ComparaOnline,公司自述)和旅游险点击价 R$8,无佣金/赔付率/利润率",
+  "保险科技|主要玩家与格局": "部分:点名 Youse、Minuto Seguros、Seguro Auto、ComparaOnline、Thinkseg,无份额或排名",
+  "保险科技|制度": "满足:CNSP 294/13 远程销售框架(转述)+ Youse 2016-11 禁令;未取得 CNSP/SUSEP 原文",
+  "保险科技|用户行为": "满足:新客占 70%-80%/75%,画像,线上障碍;均为公司或行业自述,无独立消费者调查",
+  "保险科技|参照国对应": "部分:中国 ZhongAn 规模与模式(有一张事后资料);美国同类未查",
+  "债务谈判平台|规模与采用": "部分:违约人数 5830 万(事后资料)、Limpa Nome 2015 参与数与增速;无线上协商成交额",
+  "债务谈判平台|单位经济": "部分:对消费者免费(Experian 一手),企业动机为替代电话催收(定性);无折扣率、成本、费用数字",
+  "债务谈判平台|制度": "查无:未找到巴西线上债务协商相关法规/监管文件",
+  "债务谈判平台|用户行为": "部分:SPC 2016-08 调查违约原因与支付能力;缺少用户如何使用线上协商的数据(36% 与债权人协商那篇打不开)"
+ },
+ "新方向": [
+  {
+   "方向": "无经纪人线上保险与保险经纪人联合会的司法冲突(Youse 禁令)",
+   "来源": "https://www.migalhas.com.br/quentes/249281/plataforma-digital-youse-e-proibida-de-vender-seguros-e-renovar-apolices",
+   "发布日期": "2016-11-22"
+  },
+  {
+   "方向": "线上保险获客成本高、早期项目(Seguro Barato)关闭、Thinkseg 等新进入者",
+   "来源": "https://legismap.com.br/conteudos/artigos-e-noticias/seguro-evolui-no-e-commerce-mas-atrair-consumidor-e-o-maior-desafio",
+   "发布日期": "2016-10-04"
+  },
+  {
+   "方向": "信用局面向消费者的 App 与正面征信(positive data)选项同捆绑线上债务协商",
+   "来源": "https://www.experian.com/blogs/news/2016/07/08/serasa-launches-free-online-credit-check-consumers/",
+   "发布日期": "2016-07-08"
+  }
+ ],
+ "检索词": [
+  "insurtech Brazil 2016 insurance online market size",
+  "Brazil online debt negotiation platform defaulters 2016",
+  "SUSEP seguros venda online internet resolução CNSP 2016",
+  "Serasa Limpa Nome renegociação de dívidas online resultados 2016",
+  "seguro online comparador corretoras internet participação prêmios 2016 pesquisa consumidor",
+  "inadimplentes Brasil milhões SPC Serasa dezembro 2016 número de consumidores negativados",
+  "Youse seguradora digital Caixa Seguradora lançamento 2016 seguro 100% online",
+  "ZhongAn online insurer China 2016 premiums users Lemonade insurtech US 2016",
+  "CNseg arrecadação mercado de seguros 2016 prêmios R$ bilhões crescimento SUSEP",
+  "renegociação de dívidas online desconto custo cobrança call center credores plataforma Limpa Nome Idec consumidor",
+  "Zhong An online insurance 2016 Alibaba Tencent Ping An policies sold Singles Day",
+  "SPC Brasil pesquisa inadimplentes negociar dívida acordo credor motivos não pagar 2016"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 16,
+ "不可达": [
+  "tiinside.com.br(20/01/2015 债务谈判工具文章,fetch 失败)",
+  "monitormercantil.com.br(36% 逾期者与债权人协商文章,fetch 失败)"
+ ],
+ "违规自报": "检索词中出现 Lemonade、ZhongAn、Singles Day、Youse、Serasa Limpa Nome、Idec:Youse/Limpa Nome/Idec/Serasa 来自前几轮搜索结果(截止日前资料),ZhongAn/Lemonade/Singles Day 来自我自己的记忆(参照国对应格子,非任务单/资料所给),应视为违规;另有一张 ZhongAn 卡和未使用的 Finch 来源日期为推断",
+ "回显参数": {
+  "问题": "站在2016-12-31 巴西移动互联网与数字支付新商业形态",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017-2021",
+  "模式": "回测",
+  "任务": "R104 补查轮1"
+ }
+}

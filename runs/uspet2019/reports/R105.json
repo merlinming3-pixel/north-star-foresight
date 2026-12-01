@@ -1,0 +1,107 @@
+{
+ "格子结果": {
+  "宠物处方药与线上药房|规模与采用": "部分:有线上渗透率 12%(2017,二手)和 PetMed 销售额与新客数、Chewy 药房 2018-07 上线,缺药房自身的交易额",
+  "宠物处方药与线上药房|单位经济": "部分:PetMed 毛利率 33.6% 及降价原因、Chewy 对 PetSmart 子公司 25% 服务费;缺客单价外的获客成本",
+  "宠物处方药与线上药房|制度": "满足:Chewy S-1 与 PetMed 10-K 说明州级配药与兽医授权要求,S.1290 提案原文",
+  "宠物处方药与线上药房|用户行为": "部分:UVSA 2019 调查比价与线上购买倾向,缺主人为何仍在兽医处购药的数据",
+  "宠物医疗保险|规模与采用": "满足:NAPHIA 2017、2018 两年规模,Trupanion 10-K",
+  "宠物医疗保险|单位经济": "满足:NAPHIA 均价,Trupanion 月均收入、获客成本、生命周期价值、留存",
+  "宠物医疗保险|制度": "部分:查到加州 AB 2056 原文;其他州与联邦层面截止日以前的监管文件未查到(搜到的 NAIC 白皮书为 2019-08 后资料,未采用)",
+  "宠物医疗保险|用户行为": "部分:仅有 APPA 经 Chewy S-1 引述的态度信号与 UVSA 渠道偏好;缺不买保险原因的截止日前调查"
+ },
+ "新方向": [
+  {
+   "方向": "零售平台自营处方药房与实体零售进入线上宠物药房(Walmart 2019 年 5 月上线)",
+   "来源": "https://www.modernretail.co/retailers/chewy-looks-to-healthcare-private-brands-to-fuel-its-growth-as-a-public-company/",
+   "发布日期": "2019-06-14"
+  },
+  {
+   "方向": "兽医服务进驻宠物专卖店与综合零售(UVSA 调查显示接受度高)",
+   "来源": "https://uvsa.memberclicks.net/assets/docs/IndustryInsights/UVSA%20Survey%201%20Highlights%20press%20release%204.3.19.pdf",
+   "发布日期": "2019-04-03"
+  },
+  {
+   "方向": "兽医处方可携带立法(Fairness to Pet Owners Act 2019)对兽医药房收入的影响",
+   "来源": "https://www.congress.gov/116/bills/s1290/BILLS-116s1290is.htm",
+   "发布日期": "2019-05-02"
+  }
+ ],
+ "检索词": [
+  "pet insurance North America NAPHIA state of the industry 2018 premiums insured pets",
+  "online pet pharmacy prescription veterinarian authorization FDA pet medications 2018 market",
+  "pet insurance state insurance regulation model act pet insurance NCOIL model law 2018 2019",
+  "Trupanion 10-K 2018 annual report subscription pets average revenue per pet retention acquisition cost",
+  "Chewy S-1 2019 pharmacy prescriptions Chewy Pharmacy vet pet owners prescription share of sales",
+  "Fairness to Pet Owners Act veterinarian must provide written prescription pet owners FTC",
+  "survey pet owners buy medications online versus veterinarian clinic 2018 2019 percent veterinary pharmacy sales lost to online",
+  "PetMed Express 10-K fiscal 2019 net sales gross profit margin average order value new customers",
+  "pet owners why not buy pet health insurance survey percent of dog owners cost not worth it 2018",
+  "pet insurance regulation states patchwork insurance commissioners white paper regulator's guide to pet insurance",
+  "California Insurance Code pet insurance law 2014 veterinary insurance disclosure requirements chapter 9.5 legislative text",
+  "APPA National Pet Owners Survey 2019 percent dog owners cat owners with pet health insurance spending veterinary care"
+ ],
+ "具名词出处": [
+  {
+   "词": "NAPHIA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Trupanion",
+   "出处": "记忆"
+  },
+  {
+   "词": "Chewy",
+   "出处": "记忆"
+  },
+  {
+   "词": "PetMed Express",
+   "出处": "记忆"
+  },
+  {
+   "词": "NCOIL",
+   "出处": "记忆"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆"
+  },
+  {
+   "词": "Fairness to Pet Owners Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "FDA",
+   "出处": "记忆"
+  },
+  {
+   "词": "California AB 2056 / Insurance Code",
+   "出处": "记忆(第 11 次检索前由第 3 次检索摘要仅提及 California,实为记忆)"
+  },
+  {
+   "词": "regulator's guide to pet insurance / NAIC",
+   "出处": "记忆"
+  },
+  {
+   "词": "年份 2018、2019",
+   "出处": "任务单截止日推出"
+  },
+  {
+   "词": "fiscal 2019",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 10,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "另:第 8 条卡中 NAIC 白皮书、模型法案等来自截止日后的搜索摘要,未写卡。未打开 JAVMA 页(不可达:atwork.avma.org)。"
+}

@@ -1,0 +1,60 @@
+{
+ "格子结果": {
+  "线上捐赠|规模与采用": "部分:仅Cetic.br(2017-12发布,事后资料)给出2016年6%非营利组织收到网络捐赠;无捐赠额/捐赠者数;另搜到的Digital for Good/IDIS为2022年发布且覆盖2015-2020,未采用",
+  "免费 Wi-Fi 共享|规模与采用": "满足:Instabridge巴西约20万用户/16万热点(2016-06);Oi 200万热点、月接入670万、应用500万下载(2016-02),230万热点、日接入10万(2016-10);均为媒体转述,无官方原件",
+  "网络安全|规模与采用": "满足:Norton 2016巴西4240万受害者、损失103亿美元(公司原件PDF);Kaspersky威胁暴露数据;IDC预测安全占IT预算+2点",
+  "网络安全|单位经济": "查无:检索词'Brasil mercado de segurança digital faturamento...'等未找到价格/成本/客单价/利润率的截止日前数据",
+  "网络安全|主要玩家与格局": "部分:仅有Trend Micro(巴西6000客户、H1 2016营收+40%)、Kaspersky、Norton具名,无份额或排名",
+  "网络安全|制度": "部分:Decreto 8.771/2016(仅摘要页)、Marco Civil 2014、GSI 2015-2018战略(经ARTIGO 19分析);官方原文未打开",
+  "网络安全|用户行为": "满足:Norton 2016巴西调查(钓鱼识别44%、VPN、62%觉得更难保安全)两份来源(PDF原件+IT Forum转述)",
+  "人工智能/大数据/机器学习应用|规模与采用": "部分:IDC预测2016巴西大数据/分析8.11亿美元(转述);Gartner全球48%投资;未找到巴西AI/机器学习规模数字",
+  "人工智能/大数据/机器学习应用|单位经济": "查无:检索词'Brasil big data analytics 2016 ...preço investimento retorno'、'inteligência artificial aplicações Brasil 2016...'未找到价格/成本数据;datacenterdynamics的'US$243 mi'一文不可达",
+  "人工智能/大数据/机器学习应用|用户行为": "部分:Gartner全球调查显示ROI不明导致大数据优先级下降(非巴西样本);无巴西消费者AI使用调查(搜到的多为2017年后)"
+ },
+ "新方向": [
+  {
+   "方向": "企业级对话式/认知AI平台(Stefanini Sophie,文本+语音渠道、面向呼叫中心替代)",
+   "来源": "https://tiinside.com.br/20/06/2016/stefanini-lanca-assistente-virtual-que-interage-com-clientes/",
+   "发布日期": "2016-06-20"
+  },
+  {
+   "方向": "广告支持型公共/运营商Wi-Fi(用户同意看横幅广告换免费上网)",
+   "来源": "https://teletime.com.br/04/10/2016/oi-registra-100-mil-acessos-por-dia-em-servico-de-wi-fi-gratuito/",
+   "发布日期": "2016-10-04"
+  },
+  {
+   "方向": "勒索软件对企业的冲击及托管安全服务需求",
+   "来源": "https://itforum.com.br/?p=117410",
+   "发布日期": "2016-11-03"
+  }
+ ],
+ "检索词": [
+  "Brazil online donations crowdfunding donation platform 2016 statistics",
+  "Brazil free Wi-Fi sharing app users 2016",
+  "Brazil cybersecurity market size 2016 cibersegurança mercado Brasil",
+  "Brazil cybercrime consumers survey 2016 Norton report Brazilians victims cost",
+  "Brasil segurança da informação mercado IDC 2016 fornecedores participação antivírus market share",
+  "Brasil legislação segurança cibernética estratégia governo 2016 proteção de dados regulamentação Marco Civil decreto",
+  "Brasil big data analytics inteligência artificial machine learning mercado 2016 empresas adoção IDC",
+  "Brasil mercado de segurança digital faturamento empresas líderes antivírus Kaspersky Symantec Trend Micro participação 2016",
+  "doações online Brasil 2016 plataforma financiamento coletivo valor arrecadado doadores",
+  "Brasil big data analytics 2016 pesquisa empresas usam análise de dados preço investimento retorno",
+  "inteligência artificial aplicações Brasil 2016 consumidores pesquisa uso assistentes virtuais"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 22,
+ "不可达": [
+  "monitormercantil.com.br(两篇,client_error)",
+  "datacenterdynamics.com/br(大数据US$243mi一文,client_error)",
+  "abes.com.br PDF(不在白名单)"
+ ],
+ "违规自报": "无;搜索词'Norton'、'Kaspersky'、'Symantec'、'Trend Micro'、'IDC'中,Norton首次出现于检索词4(来自我对2016年报告类型的判断,非任务单/资料),Kaspersky/Symantec/Trend Micro出现于检索词8,前一轮结果(检索词3)已出现Symantec/McAfee/Trend Micro相关标题;审核员请核对。",
+ "回显参数": {
+  "问题": "巴西2017-2021新商业形态",
+  "地区": "巴西;参照国:中国、美国",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "轮次": "补查轮1",
+  "任务": "R114"
+ }
+}

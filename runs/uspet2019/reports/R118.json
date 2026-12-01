@@ -1,0 +1,94 @@
+{
+ "格子结果": [
+  {
+   "格子": "Butternut Box (UK)|规模与采用",
+   "结果": "满足",
+   "说明": "英国卡(融资1500万英镑、收入年增700%公司自述)+本国对应订阅鲜食狗粮The Farmer's Dog(2019-01 B轮3900万美元),各一张媒体卡,无一手来源"
+  },
+  {
+   "格子": "PawSquad (UK)|规模与采用",
+   "结果": "部分",
+   "说明": "本国2015年已有视频问诊应用(VetOnDemand),受VCPR须面诊的州法限制,缺合法远程建立VCPR与开处方部分;子品类:视频分诊问诊、远程二次意见、病例笔记共享给线下兽医、远程开处方;截止前问诊量未查到"
+  },
+  {
+   "格子": "Petbnb (Netherlands)|规模与采用",
+   "结果": "部分",
+   "说明": "本国对应为宠物看护/遛狗撮合(Rover、Wag,2017年Rover与DogVacay合并,2018年各获亿美元级融资),APPA服务类合计61.1亿美元;无一手原文(Rover站点拒绝访问)"
+  },
+  {
+   "格子": "Oupet (Finland)|规模与采用",
+   "结果": "部分",
+   "说明": "本国对应同上(看护撮合);Oupet自身仅有目录摘要和早期计划数字,无实绩规模;EU-Startups拒绝程序访问"
+  }
+ ],
+ "新方向": [],
+ "检索词": [
+  "Butternut Box fresh dog food delivery UK funding 2019",
+  "PawSquad video vet consultation UK 2019",
+  "Petbnb dog sitting platform Netherlands 2019",
+  "Oupet pet care platform Finland",
+  "fresh dog food subscription delivery United States startup raises 2019",
+  "telehealth for pets veterinary video consultation United States state law veterinarian-client-patient relationship 2019",
+  "dog walking pet sitting marketplace app United States bookings 2018 2019 pet boarding",
+  "APPA pet industry spending 2018 total US $72 billion pet services boarding",
+  "pet sitting dog walking app raises funding 2018 US on-demand dog walkers boarding network",
+  "lemmikin hoitaja palvelu Oupet",
+  "online veterinarian chat video pet telehealth app launches US startup 2018 vets by video",
+  "Petbnb hondenoppas platform Nederland 2018 hondenopvang oppassers"
+ ],
+ "具名词出处": [
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "$72 billion",
+   "出处": "记忆"
+  },
+  {
+   "词": "veterinarian-client-patient relationship",
+   "出处": "记忆"
+  },
+  {
+   "词": "Netherlands/hondenoppas 等荷兰语通用词",
+   "出处": "记忆(通用词)"
+  },
+  {
+   "词": "lemmikin hoitaja",
+   "出处": "记忆(芬兰语通用词)"
+  },
+  {
+   "词": "Rover",
+   "出处": "本轮检索结果摘要(检索词中未使用,仅出现在卡片)"
+  },
+  {
+   "词": "Wag",
+   "出处": "本轮检索结果摘要(检索词中未使用,仅出现在卡片)"
+  },
+  {
+   "词": "DogVacay",
+   "出处": "本轮检索结果摘要(检索词中未使用,仅出现在卡片)"
+  },
+  {
+   "词": "The Farmer's Dog",
+   "出处": "本轮检索结果摘要(检索词中未使用,仅出现在卡片)"
+  },
+  {
+   "词": "VetOnDemand",
+   "出处": "本轮检索结果摘要(检索词中未使用,仅出现在卡片)"
+  },
+  {
+   "词": "Airvet",
+   "出处": "本轮检索结果摘要(检索词中未使用,仅出现在卡片)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 19,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

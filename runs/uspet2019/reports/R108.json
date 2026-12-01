@@ -1,0 +1,98 @@
+{
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "格子结果": {
+  "[参照国有对应] 英国:RCVS:远程医疗与远程开处方试点推迟,先审查'受兽医照护'与24小时急诊规定(2019-06-13)|规模与采用": "部分:英国RCVS审查卡(R108-001)和英国宠物人口卡(002);无美国兽医远程医疗对应品类规模卡,英国规模无数字",
+  "A技术与信息|中观|物流": "满足:Shipt-Petco公司公告(一手,003)+Retail Dive(004)+Petco-Instacart(005,低)",
+  "B商业形态|中观|行业结构": "满足:Petfood Industry食品集中度(006,二手)+AVMA/Brakke兽医公司化率(008);无一手",
+  "B商业形态|中观|产业链与渠道": "部分:线上渠道、兽医渠道下滑、订阅(010,011,均为2020年版AAHA引用二手,事后资料)",
+  "B商业形态|中观|整合并购": "部分:通用磨坊-Blue Buffalo(007),Mars-VCA及兽医整合(009);均媒体二手,无一手公告",
+  "C人群行为与需求|宏观|人口结构": "部分:APPA调查(012,转载新闻稿)+Packaged Facts引用(013,事后资料);无官方统计",
+  "C人群行为与需求|中观|各人群在特定场景的使用与付费习惯": "部分:APPA支出数字(014);千禧代付费意愿只有协会表述",
+  "D意识形态与观念|宏观|消费观念": "部分:APPA表述和调查新增问题(015-017),均为行业协会观念信号,无抽样调查结果数字"
+ },
+ "新方向": [
+  {
+   "方向": "兽医业滚动整合与私募股权进入(公司化率、并购标准)",
+   "来源": "https://www.avma.org/javma-news/2018-12-01/corporatization-veterinary-medicine",
+   "发布日期": "2018-11-14"
+  },
+  {
+   "方向": "鲜粮与订阅配送(APPA预期推高食品支出)",
+   "来源": "https://goodnewsforpets.com/appa-reports-americans-are-spending-72-billion-on-pets/",
+   "发布日期": "2019-03-23"
+  },
+  {
+   "方向": "门店履约的第三方即时配送(宠物用品)",
+   "来源": "https://corporate.shipt.com/news/shipt-launches-same-day-delivery-from-petco",
+   "发布日期": "2019-04-10"
+  },
+  {
+   "方向": "英国兽医远程医疗/远程开处方监管审查(远程兽医服务)",
+   "来源": "https://dev.veterinary-practice.com/2019/rcvs-council-agrees-to-review-guidance-on-under-care-and-24-7-cover",
+   "发布日期": "2019-06-14"
+  }
+ ],
+ "检索词": [
+  "RCVS telemedicine remote prescribing under care 24-hour emergency cover review June 2019",
+  "Competition and Markets Authority veterinary services market UK vets consolidation corporate groups 2019",
+  "APPA 2019 National Pet Owners Survey pet ownership households millennials percent",
+  "pet industry consolidation acquisition veterinary clinics corporate consolidators 2019 independent practices share",
+  "pet food e-commerce online share of pet supplies sales subscription autoship 2019 retail channel shift",
+  "same-day delivery pet supplies last mile retailers pet food delivery 2019",
+  "APPA industry spending 2018 $72.56 billion pet industry expenditures 2019 projected humanization premium natural",
+  "pet owners treat pets as family members survey millennials willing to spend premium food health 2019 poll",
+  "pet food market share Mars Nestle Purina J.M. Smucker General Mills Blue Buffalo acquisition 2018 pet food industry structure",
+  "UK pet ownership PFMA 2019 pet population households dogs cats spending vet consultations",
+  "Petco same-day delivery Instacart pet food retailers warehouse distribution fulfillment e-commerce pet 2019"
+ ],
+ "具名词出处": [
+  {
+   "词": "RCVS",
+   "出处": "任务单格子名"
+  },
+  {
+   "词": "Competition and Markets Authority",
+   "出处": "记忆"
+  },
+  {
+   "词": "APPA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Chewy",
+   "出处": "记忆(2019年前已知的宠物电商,搜索词未用,卡中引自AAHA原文)"
+  },
+  {
+   "词": "Petco",
+   "出处": "记忆"
+  },
+  {
+   "词": "Mars / Nestle Purina / J.M. Smucker / General Mills / Blue Buffalo",
+   "出处": "记忆"
+  },
+  {
+   "词": "PFMA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Instacart",
+   "出处": "记忆"
+  },
+  {
+   "词": "$72.56 billion",
+   "出处": "记忆(来自搜索词,非说明或已读资料)"
+  },
+  {
+   "词": "Shipt",
+   "出处": "检索结果(同一轮搜索 same-day delivery 的结果页)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 14
+}

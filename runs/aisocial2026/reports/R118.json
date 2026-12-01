@@ -1,0 +1,141 @@
+{
+ "格子结果": {
+  "内容真实性、深度伪造识别与 AI 内容标识服务|规模与采用": "部分:有多种口径悬殊的市场规模估计和 TikTok/SynthID 二手数字,无官方统计",
+  "内容真实性、深度伪造识别与 AI 内容标识服务|单位经济": "查无:只见中国去标识工具价格,未找到检测服务定价、成本或利润率(检索词:deepfake detection pricing per minute revenue)",
+  "内容真实性、深度伪造识别与 AI 内容标识服务|制度": "满足:加州 SB 942/AB 853、NO FAKES、Take It Down 状态(Starling 原文)",
+  "内容真实性、深度伪造识别与 AI 内容标识服务|用户行为": "满足:Pew 5023 人概率样本、Verasight 1509 人调查",
+  "内容真实性、深度伪造识别与 AI 内容标识服务|主要玩家与格局": "部分:具名公司与融资额,无份额排名",
+  "内容真实性、深度伪造识别与 AI 内容标识服务|参照国对应": "满足:中国办法条款与执行情况(新华网转载),网信办官网不可达",
+  "UGC 游戏与虚拟世界社交|规模与采用": "满足:Roblox Q3 2026 日活 1.38 亿等(二手财报摘要),Fortnite 二手",
+  "UGC 游戏与虚拟世界社交|单位经济": "部分:Roblox 开发者兑换费、Epic 分成比例,多为二手",
+  "UGC 游戏与虚拟世界社交|制度": "部分:Roblox 州诉讼与和解、年龄验证,来源为搜索摘要",
+  "UGC 游戏与虚拟世界社交|用户行为": "部分:仅有年龄验证对日活影响的公司说法,无用户调查",
+  "UGC 游戏与虚拟世界社交|主要玩家与格局": "部分:Roblox、Fortnite 相对规模来自博客,无份额数字",
+  "UGC 游戏与虚拟世界社交|参照国对应": "部分:和平精英、原神、蛋仔派对数字来自搜索摘要,未打开原文"
+ },
+ "新方向": [
+  {
+   "方向": "AI 去标识/去水印黑灰产对标识制度的侵蚀",
+   "来源": "https://www.news.cn/fortune/20260113/fdd10a2e5c8d43839d7fa3d130b24af4/c.html",
+   "发布日期": "2026-01-13"
+  },
+  {
+   "方向": "Roblox AI 创作工具 Build(alpha,据称已有超 50 万用户发布 7 万款游戏)与 UGC 游戏 AI 化",
+   "来源": "搜索摘要(MediaPost 2026 Q3 报道,403 未打开)",
+   "发布日期": "2026-10-30"
+  }
+ ],
+ "检索词": [
+  "deepfake detection market size 2025 2026 content authenticity C2PA content credentials adoption",
+  "Roblox Q3 2026 earnings daily active users bookings creators payouts",
+  "TAKE IT DOWN Act NO FAKES Act California AI Transparency Act SB 942 watermark disclosure requirements 2026",
+  "Pew OR Reuters Institute survey Americans AI-generated content labels trust deepfakes 2026",
+  "China AI-generated content labeling measures effective September 1 2025 platforms implicit explicit labels enforcement",
+  "Fortnite Epic Games UEFN creator payouts 2026 Roblox vs Fortnite Minecraft user-generated games market share",
+  "deepfake detection startup funding round 2026 Reality Defender Hive GetReal Pindrop revenue pricing per minute",
+  "元梦之星 OR 蛋仔派对 UGC 创作者 收入 分成 2026 用户数 用户生成内容游戏",
+  "Roblox age verification lawsuits state attorneys general child safety 2026 facial age estimation chat requirement",
+  "TikTok YouTube Meta AI-generated content label C2PA invisible watermark SynthID number of users detector 2026",
+  "中国 深度伪造 检测 公司 市场规模 AI生成合成内容标识 办法 实施后 平台 处置 数据 2026"
+ ],
+ "具名词出处": [
+  {
+   "词": "Roblox",
+   "出处": "记忆"
+  },
+  {
+   "词": "Fortnite",
+   "出处": "记忆"
+  },
+  {
+   "词": "Epic Games",
+   "出处": "记忆"
+  },
+  {
+   "词": "UEFN",
+   "出处": "记忆"
+  },
+  {
+   "词": "Minecraft",
+   "出处": "记忆"
+  },
+  {
+   "词": "Reality Defender",
+   "出处": "记忆"
+  },
+  {
+   "词": "Hive",
+   "出处": "记忆"
+  },
+  {
+   "词": "GetReal",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pindrop",
+   "出处": "记忆"
+  },
+  {
+   "词": "C2PA",
+   "出处": "记忆"
+  },
+  {
+   "词": "SynthID",
+   "出处": "记忆"
+  },
+  {
+   "词": "TikTok",
+   "出处": "记忆"
+  },
+  {
+   "词": "YouTube",
+   "出处": "记忆"
+  },
+  {
+   "词": "Meta",
+   "出处": "记忆"
+  },
+  {
+   "词": "元梦之星",
+   "出处": "记忆"
+  },
+  {
+   "词": "蛋仔派对",
+   "出处": "记忆"
+  },
+  {
+   "词": "TAKE IT DOWN Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "NO FAKES Act",
+   "出处": "记忆"
+  },
+  {
+   "词": "SB 942",
+   "出处": "记忆"
+  },
+  {
+   "词": "Pew",
+   "出处": "记忆"
+  },
+  {
+   "词": "Reuters Institute",
+   "出处": "记忆"
+  },
+  {
+   "词": "Content Credentials",
+   "出处": "记忆"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 8,
+ "备注": "检索员说明未设可用工具之外的限制;用满 11 次(预算 12);WebSearch 返回的是摘要,多数卡只据摘要。网信办官网、Tubefilter、MediaPost 拒绝程序访问(403),未绕过。具名词全部来自记忆(检索词里的公司/法案名),审核请留意。",
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ }
+}

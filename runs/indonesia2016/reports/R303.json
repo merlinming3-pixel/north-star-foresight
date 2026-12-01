@@ -1,0 +1,85 @@
+{
+ "格子结果": {
+  "C人群行为与需求|宏观|语言": {
+   "结果": "部分",
+   "说明": "JakPat社交媒体语言调查(R303-002/003,同源)与EF英语指数媒体转述(R303-004),共2个独立来源但无一手;BPS人口普查语言数据仅检到2020/2022年版本(截止日后,未收)。"
+  },
+  "C人群行为与需求|宏观|性别差异": {
+   "结果": "满足",
+   "说明": "一手:Kominfo 2015 ICT个人调查(R303-006,上网率男女几乎无差,手机拥有男78.8%/女75.2%);另有Web Foundation(R303-007,ITU仅20%女性上网;雅加达贫困社区31% vs 50%)与JakPat语言性别差(R303-003);口径冲突已注明。"
+  },
+  "D意识形态与观念|宏观|国家叙事": {
+   "结果": "部分",
+   "说明": "一手:内阁秘书处2016-02-18'2020年东南亚最大数字经济体、1300亿美元'(R303-001),与已有R118-001构成两独立来源;另有宗教-族群动员信号(R303-023,与R303-018同源)。"
+  },
+  "D意识形态与观念|微观|家庭与社群观念": {
+   "结果": "部分",
+   "说明": "仅JakPat 2015小样本调查(48.35%受亲友推荐影响,R303-022),无一手来源;已有R110-004/R207-021涉及社群,但不是直接测量。"
+  },
+  "外部冲击|宏观|疫病": {
+   "结果": "满足",
+   "说明": "卫生部原文(R303-008,11省15县市登革热KLB)与Republika转述卫生部月度数据(R303-009);两处病例数冲突;未找到疫病影响数字商业的证据。"
+  },
+  "外部冲击|宏观|天气与农业": {
+   "结果": "满足",
+   "说明": "BPS新闻稿标题(R303-011,仅标题)、央行2016经济报告(R303-013,拉尼娜+低CPO使农业增速降至3.3%,事后资料)、Jakarta Post转述BPS厄尔尼诺影响(R303-010)、农业部长40万吨盈余(R303-012)。"
+  },
+  "外部冲击|宏观|地缘政治": {
+   "结果": "部分",
+   "说明": "纳土纳扣船事件(R303-019)与驻华大使谈中国投资者疑虑及上半年中国投资10.1亿美元(R303-018),均为Jakarta Post,无一手;美国大选冲击见已有R118-016/017。"
+  },
+  "外部冲击|中观|冲击对各行业的传导": {
+   "结果": "满足",
+   "说明": "央行2016经济报告(R303-014/015/016,事后资料,一手):采矿、制造、建筑、批发零售分行业传导,并明说电商推动交通零售就业;另有BPS三季度地区增速(R303-017,媒体转述)。"
+  },
+  "外部冲击|微观|冲击对头部公司与人群的直接影响": {
+   "结果": "部分",
+   "说明": "11月4日示威对雅加达批发中心与零售商的冲击:Kadin估损5,000亿盾(R303-020)、Apindo称销售最多降40%(R303-021),两独立来源但均为商协会口径经媒体,无一手;未找到冲击对数字平台头部公司的直接数据。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "2016年末宗教-政治大规模集会(11月4日等)作为外部冲击:线下批发零售停摆、外国(中国)投资者政治风险认知上升;可考察是否推动线上/配送替代",
+   "来源": "https://english.kontan.co.id/news/demonstration-caused-rp-500-billion-loss ; https://www.thejakartapost.com/news/2016/12/06/chinese-businesspeople-want-to-know-if-indonesias-safe-for-them-ambassador.html",
+   "发布日期": "2016-11-04 / 2016-12-06"
+  },
+  {
+   "方向": "性别与语言交叉:女性网民更常用英语、男性更常用地方语言,影响产品本地化与内容策略",
+   "来源": "https://insight.jakpat.net/language-preference-on-social-media-survey-report/",
+   "发布日期": "2016-04-25"
+  }
+ ],
+ "检索词": [
+  "Widodo Indonesia largest digital economy 2020 130 billion speech 2016",
+  "APJII survei 2016 pengguna internet bahasa perempuan laki-laki",
+  "Indonesia gender gap women mobile phone internet use account ownership Findex 2016",
+  "Indonesia internet users language Bahasa Indonesia local content English proficiency 2016",
+  "BPS sensus penduduk bahasa sehari-hari bahasa Indonesia bahasa daerah persentase penduduk",
+  "Profil Perempuan Indonesia 2016 BPS KPPPA persentase perempuan mengakses internet telepon seluler",
+  "Kementerian Kesehatan 2016 KLB wabah demam berdarah kasus Indonesia",
+  "BPS produksi padi 2016 angka ramalan kenaikan persen cuaca kemarau basah BMKG",
+  "Indonesia China relations tension 2016 investment security Jakarta Post",
+  "Bank Indonesia 2016 commodity prices impact mining sector Kalimantan Sumatra regional economy consumption",
+  "November 4 2016 rally Jakarta impact businesses shops closed Go-Jek drivers retailers sales",
+  "JakPat survey 2016 Indonesians family friends recommendation trust online shopping decision"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 22,
+ "不可达": [
+  "https://www.bps.go.id/pressrelease/2016/07/01/1272/produksi-padi-tahun-2015-naik-6-42-persen.html(client_error)",
+  "https://ekonomi.bisnis.com/read/20161003/12/589024/2016-tidak-ada-impor-beras-bawang-cabe(client_error)"
+ ],
+ "回显参数": {
+  "任务": "R303",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测",
+  "卡数": 23,
+  "id范围": "R303-001至R303-023"
+ }
+}

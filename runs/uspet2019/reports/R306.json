@@ -1,0 +1,95 @@
+{
+ "格子结果": {
+  "[关键格子] 宠物友好社交俱乐部/共享空间|制度": "满足:得州 S.B. 476 原文与法案分析(一手,2019-05 通过、9-01 生效、禁止市级加码),另有纽约 2015、Pew 2018(9 州合法)、丹佛和坦帕分区/卫生执法案例;方向:制度在放开,但狗公园酒吧仍卡在地方分区。",
+  "[关键格子] 宠物友好社交俱乐部/共享空间|规模与采用": "部分:只查到头部玩家 Fetch Park 2018 年 1 店、2019 年计划第 2 店,BARK 试运营后暂停;未找到门店总数统计和融资报道,仍缺全国门店数、会员数、融资额。",
+  "[探针] 宠物友好社交俱乐部/共享空间|规模与采用": "有苗头:截止日前已有亚特兰大、纳什维尔、丹佛、坦帕等地狗公园酒吧,头部开始跨城扩张,但均为单店级。",
+  "[探针] 宠物友好社交俱乐部/共享空间|单位经济": "有苗头:Fetch Park 会员 20 美元/月或 240 美元/年、日票 10 美元;无成本和利润数字。",
+  "[探针] 宠物友好社交俱乐部/共享空间|主要玩家与格局": "有苗头:Fetch Park、BARK 的 BarkPark、51 Dog Park 等,均无份额数据。",
+  "[探针] 宠物友好社交俱乐部/共享空间|制度": "有苗头:同关键格子,州法放开趋势明确。",
+  "[探针] 宠物友好社交俱乐部/共享空间|用户行为": "有苗头:俄亥俄 1.2 万人请愿、酒庄周六≥10% 访客带狗(业主口述),无抽样调查。",
+  "[探针] 宠物友好社交俱乐部/共享空间|参照国对应": "有苗头:英国由经营者自定是否允许狗(页面为 2024 年更新)、伦敦 2017 年主题狗咖啡馆按次收费 5 英镑。",
+  "[探针] 宠物运输|单位经济": "有苗头:2019 年中航司宠物客舱 75–125 美元/程、货舱约 200 美元(事后一个月的媒体资料)。",
+  "[探针] 宠物运输|参照国对应": "有苗头:英国官方数据显示经宠物旅行计划入境的狗 2016 年 27.6 万、2017 年 28.8 万,由获批承运商检查。"
+ },
+ "新方向": [
+  {
+   "方向": "宠物品牌公司试水线下会员制狗社交空间(BARK 在纳什维尔试运营 BarkPark)",
+   "来源": "https://www.nashvillescene.com/news/pithinthewind/atlanta-company-to-open-dog-park-bar-in-germantown/article_f1d16237-d48c-5ec3-a3df-31321cedecc5.html",
+   "发布日期": "2019-01-31"
+  },
+  {
+   "方向": "酿酒厂/酒庄以'允许带狗'为引流手段,并推动州法豁免(弗吉尼亚 2018)",
+   "来源": "https://www.route-fifty.com/management/2018/07/dogs-dining-patios-are-illegal-interlopers-no-more/149939",
+   "发布日期": "2018-07-22"
+  }
+ ],
+ "检索词": [
+  "state law allows dogs restaurant outdoor dining patio bill signed",
+  "Texas Legislature 2019 enrolled bill dogs outdoor dining area food establishment Health and Safety Code",
+  "dog park bar membership off-leash beer opening locations expansion 2018",
+  "\"dog bar\" off-leash dog park bar opens memberships health department permit 2019",
+  "Fetch Park Atlanta dog park bar membership opening 2018",
+  "Food Standards Agency dogs allowed in pubs cafes restaurants food business decision UK law",
+  "airline pet fees in-cabin cargo cost comparison 2019 pet shipping relocation service price",
+  "Pet Travel Scheme number of pets entering UK per year DEFRA statistics pet passports",
+  "survey dog owners bring dog to restaurant bar brewery percent pet-friendly 2018",
+  "UK dog cafe opens London dog-friendly pubs number booming 2018 2019"
+ ],
+ "具名词出处": [
+  {
+   "词": "Texas",
+   "出处": "https://www.fox7austin.com/news/law-allows-texas-patrons-to-dine-with-dogs-in-certain-areas(检索 1 结果)"
+  },
+  {
+   "词": "Health and Safety Code",
+   "出处": "记忆(法规名称,用于定位原文)"
+  },
+  {
+   "词": "Fetch Park",
+   "出处": "检索 3 结果摘要(https://coloradobiz.com/membership-based-dog-park-and-bar-to-open-in-rino/ 等,事后页面)"
+  },
+  {
+   "词": "Atlanta",
+   "出处": "检索 3 结果摘要(同上)"
+  },
+  {
+   "词": "Food Standards Agency",
+   "出处": "记忆(英国主管机构名)"
+  },
+  {
+   "词": "Pet Travel Scheme",
+   "出处": "记忆(英国制度名)"
+  },
+  {
+   "词": "DEFRA",
+   "出处": "记忆(英国主管部门名)"
+  },
+  {
+   "词": "London",
+   "出处": "记忆(地名)"
+  },
+  {
+   "词": "2018、2019",
+   "出处": "任务单截止日附近年份"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 29,
+ "不可达": [
+  "riverfronttimes.com(403)",
+  "pewtrusts.org(403,改用 Route Fifty 原样转载)",
+  "parallelparliament.co.uk(403)",
+  "mrcvs.co.uk(连接被重置)",
+  "scotsman.com / portsmouth.co.uk / farminglife.com(403)",
+  "cateringtoday.co.uk(连接失败)",
+  "scmp.com(403)"
+ ],
+ "备注": "检索 10 次(未用满 12 次:关键格子的制度面已满足,规模面已换'门店/扩张、会员定价、融资'三个角度未找到统计);打开原文 29 次,其中 10 次因 403 或连接失败未取到。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

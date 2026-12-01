@@ -1,0 +1,114 @@
+{
+ "格子结果": {
+  "兽医全科诊疗(动物医院与诊所)|单位经济": {
+   "结果": "满足",
+   "说明": "VCA 10-K(一手:每单 183.44 美元、年提价 3–6%、毛利率 16.3%)+ 劳工统计局 CPI(一手:兽医服务同比 +3.89%)+ AVMA 调查(每次常规就诊 138 美元)。"
+  },
+  "兽医全科诊疗(动物医院与诊所)|用户行为": {
+   "结果": "部分",
+   "说明": "AVMA 2017–18 资料手册(27% 养宠家庭全年不看兽医、就诊频次十年不变、一成去宠物店做常规保健、不就诊原因)与已有卡 R103-015 构成两个独立来源,但都不是一手(行业协会调查);AVMA 原报告 PDF 打不开。"
+  },
+  "宠物医疗保险|用户行为": {
+   "结果": "满足",
+   "说明": "Trupanion 10-K(一手:月留存 98.6%、兽医加会员推荐占线索 73%)+ NAPHIA(98% 选意外加疾病险、平均保费)。"
+  },
+  "遛狗与上门看护(按需平台)|规模与采用": {
+   "结果": "满足",
+   "说明": "劳工统计局就业(一手,三年 +29.8%)、人口普查局(一手,2017 年 58 亿美元、十年翻倍,事后资料)、APPA 服务支出 2018 年 −0.8%、Second Measure 平台销售三年 3 倍(事后资料);各口径方向不一,已在备注说明。"
+  },
+  "遛狗与上门看护(按需平台)|单位经济": {
+   "结果": "部分",
+   "说明": "劳工统计局宠物服务 CPI(一手,但为大类)、人口普查局遛狗看护企业平均年收入 23.6 万美元(一手,2012 年)、BuzzFeed Wag 价格与遛狗员收入;平台抽成没有一手来源(Rover 官网拒绝程序访问)。"
+  },
+  "遛狗与上门看护(按需平台)|用户行为": {
+   "结果": "部分",
+   "说明": "Second Measure 交易面板(使用频次、客单、留存,事后资料);Rover 自家调查新闻稿与 AAHA 报道均拒绝程序访问,未找到截止日前的一手调查。"
+  },
+  "宠物智能设备|单位经济": {
+   "结果": "部分",
+   "说明": "Engadget 2019、TechCrunch 2017 两个独立媒体来源给出硬件价加月费;无一手来源(相关公司多为私有或被并购)。"
+  },
+  "零售商以'清洁标签'标准下架含人工成分的宠物食品(渠道主导的天然化)|规模与采用": {
+   "结果": "满足",
+   "说明": "Petco 新闻稿(一手:2019-05-01 在 1,500 多家店完成下架、40 多种成分)+ 美联社(约 1 亿美元/年受影响销售、Nielsen 品类增速)+ Petco 顾客换粮调查。"
+  }
+ },
+ "新方向": [],
+ "检索词": [
+  "Petco no longer sell dog cat food artificial colors flavors preservatives announcement",
+  "Petco press release November 2018 artificial ingredients dog cat food treats nutrition standards",
+  "VCA Inc 10-K 2016 animal hospital same-store revenue gross margin average revenue per order",
+  "AVMA report on the market for veterinary services 2018 practice gross revenue per veterinarian profit margin",
+  "Trupanion 10-K 2018 average monthly retention rate enrolled pets veterinary hospital referral",
+  "survey pet owners why don't buy pet insurance percent 2018 2019 United States",
+  "NAPHIA State of the Industry 2019 report pets insured 2018 North America premiums",
+  "Wag dog walkers pay cut fee change 2019 walker keeps percent",
+  "APPA National Pet Owners Survey 2017-2018 dog owners used dog walker pet sitter percent",
+  "GPS dog tracker collar price monthly subscription fee review 2018",
+  "techcrunch smart dog collar GPS launches price subscription 2018",
+  "Rover survey 2019 dog owners percent hire dog walker pet sitter reasons",
+  "取数工具:veterinarian services consumer price index United States / consumer price index BLS / consumer price / CPI United States / pet;列 BLS/cu pet services、veterinarian;列 BLS/ce pet care"
+ ],
+ "具名词出处": [
+  {
+   "词": "Petco",
+   "出处": "https://globalpetindustry.com/news/how-pet-food-market-entering-premium-space/(任务单新方向来源)"
+  },
+  {
+   "词": "VCA",
+   "出处": "记忆"
+  },
+  {
+   "词": "AVMA",
+   "出处": "R103-014、R103-015(已有卡来源为 avma.org)"
+  },
+  {
+   "词": "Trupanion",
+   "出处": "记忆"
+  },
+  {
+   "词": "NAPHIA",
+   "出处": "记忆"
+  },
+  {
+   "词": "Wag",
+   "出处": "R107-001"
+  },
+  {
+   "词": "Rover",
+   "出处": "R107-003"
+  },
+  {
+   "词": "APPA",
+   "出处": "R105-008"
+  },
+  {
+   "词": "techcrunch",
+   "出处": "R107-001(来源 techcrunch.com)"
+  },
+  {
+   "词": "BLS",
+   "出处": "取数工具说明(美国官方统计)"
+  }
+ ],
+ "不可达": [
+  "petfoodprocessing.net(403)",
+  "startribune.com(403)",
+  "foodmanufacturing.com(403)",
+  "avma.org 2016 年经济报告 PDF(404)",
+  "atwork.avma.org(连不上)",
+  "rover.com(403,含社区问答与新闻稿)",
+  "aaha.org(403)",
+  "metro.us(连不上)"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 28,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "备注": "打开原文 28 次含失败 11 次;取数工具 5 个序列另计。检索词中 VCA、Trupanion、NAPHIA 来自记忆(行业常识中的上市公司与行业协会),审核时请留意。"
+}

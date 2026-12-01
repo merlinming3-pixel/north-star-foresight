@@ -1,0 +1,54 @@
+{
+ "回显参数": {"任务":"R201 补查轮 2","地区":"巴西","参照国":["中国","美国"],"截止日":"2016-12-31","预测时间窗":"2017–2021","模式":"回测","卡片文件":"cards/R201.jsonl","卡数":19},
+ "格子结果": {
+  "数字支付与收单(支付机构/maquininhas)|制度": {"结果":"满足","说明":"新增 6 张一手卡:Lei 12.865 第 6/9/12 条(众议院官方库)、Circular 3.683 原件、Circular 3.815 央行原件(为 R101-009 补一手来源)、央行 SPB 2015 监督报告中的 Circular 3.765 和授权在审数(R201-001~006)。"},
+  "数字银行与后付费卡发行(数字信用卡)|单位经济": {"结果":"部分","说明":"本轮没有新增合格卡;想用央行官方循环利率统计替代二手报道,但央行新闻稿未检索到,folhavitoria、okai 转述页打不开;已有 5 张卡全是二手来源。"},
+  "数字银行与后付费卡发行(数字信用卡)|主要玩家与格局": {"结果":"部分","说明":"新增 LAVCA 转引 NYT(R201-009,与 TechCrunch 独立,含 392 名员工和投资方)与 Forbes Brasil(R201-010,对手约 15 万客户的相对规模);仍然没有一手来源和份额数据。"},
+  "数字银行与后付费卡发行(数字信用卡)|制度": {"结果":"满足","说明":"R201-001/002/003/005 一手(支付机构定义、禁做金融专属业务、后付费发行方牌照与 200 万资本、封闭后付费安排 200 亿上限)+ R201-007 CMN 4.480 电子开户(LegisWeb 转载)+ R201-008 央行 2016 年报(事后资料)。"},
+  "数字银行与后付费卡发行(数字信用卡)|用户行为": {"结果":"部分","说明":"新增 Febraban 2017 调查(R201-011/012,事后资料,行业协会)与 SPC 调查原件(R201-013,信用卡逾期 23%);本格的一手来源只有已有的 R101-002(央行)。"},
+  "数字银行与后付费卡发行(数字信用卡)|参照国对应": {"结果":"满足","说明":"腾讯 2015 年报原文(R201-014,一手)+ 新华社网商银行一年数据(R201-016)+ 每经民营银行资产(R201-017)。"},
+  "个人与小企业财务管理|单位经济": {"结果":"查无","说明":"检索词 'GuiaBolso empréstimo pessoal taxa de juros receita modelo de negócio 2016'、'ContaAzul planos preço por mês R$ 2016 ...' 没有找到截止日前的价格或收入数字;IFC 披露页与 Forbes 2017-01 都没写收入模式;ContaAzul 官网只有现行价格,不能用。"},
+  "线上借贷|主要玩家与格局": {"结果":"部分","说明":"新增《圣保罗州报》2016-07-11(R201-018)点名 Geru、Bom Pra Crédito、BankFacil,并给出它们与五大银行的利率对比;没有份额或排名,也没有一手来源。"},
+  "线上借贷|用户行为": {"结果":"部分","说明":"新增 R201-019(GuiaBolso 借款者 46% 用于置换债务)、R201-013(SPC 原件,贷款逾期 7.7%,不分渠道);没有一手来源。"},
+  "线上借贷|参照国对应": {"结果":"满足","说明":"LendingClub 2015 年业绩公告原文(R201-015)、腾讯 2015 年报原文(R201-014)两份一手来源,加上新华社网商银行数据(R201-016)。"}
+ },
+ "新方向": [
+  {"方向":"央行限制以后付费账户为基础的封闭支付安排(Circular 3.765,12 个月 200 亿雷亚尔上限),这会影响数字发卡方能否自建封闭卡组织","来源":"https://bcb.gov.br/content/estabilidadefinanceira/spb_docs/Relatorio_de_Vigilancia_do_SPB_2015.pdf","发布日期":"2016-04"},
+  {"方向":"巴西 fintech 有担保线上贷款(不动产或汽车担保,1.05%+IPCA/月、最长 240 个月)与无担保贷款分化","来源":"https://abac.org.br/sistema/noticiasTextuais/1_(201607281351)o_estado_de_sp.pdf","发布日期":"2016-07-11"},
+  {"方向":"参照国制度:中国远程开户未放开,纯线上银行无法做结算、只能主要做融资(可对照巴西 2016 年放开电子开户)","来源":"https://finance.ifeng.com/a/20160629/14539053_0.shtml","发布日期":"2016-06-29"}
+ ],
+ "检索词": [
+  "Lei 12.865 de 2013 arranjos de pagamento instituições de pagamento texto",
+  "Circular 3.815 dezembro 2016 Banco Central arranjos de pagamento",
+  "resolução CMN abril 2016 abertura e encerramento de conta de depósitos por meio eletrônico",
+  "Banco Central nota de política monetária e operações de crédito novembro 2016 juros rotativo cartão de crédito",
+  "Nubank anuncia rodada série D DST Global dezembro 2016 comunicado",
+  "Febraban Pesquisa de Tecnologia Bancária 2016 mobile banking transações",
+  "腾讯 民营银行 2015年 年报 净利润 个人客户",
+  "LendingClub 2015 annual report 10-K loan originations revenue net loss",
+  "GuiaBolso empréstimo pessoal taxa de juros receita modelo de negócio 2016",
+  "ContaAzul planos preço por mês R$ 2016 pequenas empresas gestão financeira",
+  "SPC Brasil pesquisa 2016 empréstimo pela internet aplicativo consumidores motivos",
+  "互联网银行 民营银行 开业一年 2016 客户数 贷款余额 无网点"
+ ],
+ "检索词来源": {
+  "Lei 12.865":"R101-010","Circular 3.815":"R101-009","CMN 4 月开户数字化":"lists.json L1","rotativo":"R101-025","Nubank/DST":"R102-016","腾讯 民营银行":"R101-016","LendingClub":"R102-022","GuiaBolso":"R102-005","ContaAzul":"R113-002","SPC Brasil":"R104-013/R104-016","Circular 3.683 原件链接":"lists.json L4","TIC Domicílios 链接":"lists.json L3"
+ },
+ "检索次数": 12,
+ "打开原文次数": 25,
+ "打开原文说明": "共尝试 25 次 WebFetch,成功 20 次;失败 5 次:planalto.gov.br 和 bcb.gov.br/pre/normativos/res 不在允许列表,okai.com.br、folhavitoria.com.br 站点报错,web.archive.org 不在允许列表。",
+ "不可达": [
+  "planalto.gov.br(Lei 12.865 原文;改用众议院官方法规库 camara.leg.br)",
+  "bcb.gov.br/pre/normativos/res/2016/pdf/res_4480_v1_O.pdf(按 L4 链接格式拼出的地址,不在允许列表;改用 LegisWeb 全文转载)",
+  "okai.com.br(央行与司法部 2016-11 信用卡公报的摘要页)",
+  "folhavitoria.com.br(2016-12 央行利率报道)",
+  "web.archive.org(ContaAzul 2016 年价格页)"
+ ],
+ "违规自报": [
+  "检索词 'Febraban Pesquisa de Tecnologia Bancária' 的报告名来自我自己的背景知识,不是来自任务单、源清单或已有卡。",
+  "检索词 'nota de política monetária e operações de crédito'(央行信贷新闻稿名称)来自我自己的背景知识;这次检索没有产出卡。",
+  "检索词中的'互联网银行''开业一年'是通用词,但选择查中国纯线上银行这个方向受到背景知识影响;得到的网商银行数据均来自截止日前的资料。",
+  "试拼的 web.archive.org/contaazul.com/planos 路径来自我自己的推测(失败,没有产出卡)。",
+  "R201-008、R201-011、R201-012 是事后资料,只用来证明 2016 年及以前的事实。"
+ ]
+}

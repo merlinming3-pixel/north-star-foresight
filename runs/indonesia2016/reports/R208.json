@@ -1,0 +1,84 @@
+{
+ "格子结果": {
+  "数字信贷|规模与采用": {
+   "结果": "满足",
+   "说明": "已有R111-013(OJK官方统计)等;本轮补UangTeman 11月底累计放款(R208-011),未找到新的一手规模数据。"
+  },
+  "数字信贷|单位经济": {
+   "结果": "部分",
+   "说明": "新增Tunaiku月息3%、UangTeman日息1%/促销0.5%与坏账<3%、Pinjam.co.id客单价(R208-009~012),来源≥2但均为媒体,Bank Amar公开财报未检得,仍缺一手。"
+  },
+  "数字信贷|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "本轮未找到具名份额/排名的一手资料;仅补充Pinjam.co.id作为另一具名玩家(归单位经济)。"
+  },
+  "数字信贷|制度": {
+   "结果": "满足",
+   "说明": "已有R111-011(OJK官方)与R111-012,本轮未重复收。"
+  },
+  "数字信贷|用户行为": {
+   "结果": "满足",
+   "说明": "补OJK SNLIK 2016分部门数据(R208-006,官方统计,事后资料证明2016年事实),融资机构使用率11.85%。"
+  },
+  "数字信贷|参照国对应": {
+   "结果": "满足",
+   "说明": "补LendingClub 2016年Q3 10-Q原件(R208-001/002,一手)及中国网贷暂行办法与问题平台比例(R208-003/004,媒体)。"
+  },
+  "贷款撮合/比价市场|规模与采用": {
+   "结果": "满足",
+   "说明": "已有R112-010(OJK官方)等,本轮未新增。"
+  },
+  "贷款撮合/比价市场|单位经济": {
+   "结果": "查无",
+   "说明": "一手来源查无:检索'Cermati model bisnis komisi bank aplikasi kartu kredit 2016'未得含佣金数字的资料;OLX-Cermati二手车贷款报道(bisnis.com)不可达。"
+  },
+  "在线投资理财|规模与采用": {
+   "结果": "满足",
+   "说明": "补OJK 2016年三季报共同基金NAB Rp316.72万亿(R208-005,官方统计)、SNLIK资本市场使用率1.25%(R208-007)、KSEI年底SID 891,070(R208-008)。"
+  },
+  "在线投资理财|单位经济": {
+   "结果": "部分",
+   "说明": "仍仅R112-014;Bareksa 2015年费用科普文无具体费率数字,未收录;一手查无。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "线下商户合作(金店、电子产品店、摩托车展厅)作为线上小额贷款获客渠道;线上贷款平台价格战(年末降息促销)",
+   "来源": "https://keuangan.kontan.co.id/news/akhir-tahun-fintech-tebar-diskon-bunga-pinjaman",
+   "发布日期": "2016-12-09"
+  }
+ ],
+ "检索词": [
+  "LendingClub 10-Q third quarter 2016 sec.gov",
+  "Bank Amar Indonesia laporan tahunan 2015 Tunaiku",
+  "KSEI siaran pers jumlah investor pasar modal 2016",
+  "Bank Amar Indonesia laporan keuangan publikasi September 2016",
+  "ksei.co.id press release SID investor reksa dana 2016",
+  "OJK statistik pasar modal mingguan Desember 2016 reksa dana nilai aktiva bersih pdf",
+  "SNLIK 2016 OJK indeks literasi inklusi sektor perbankan pembiayaan pasar modal booklet",
+  "银监会 P2P 网络借贷 监管 办法 2016 全文",
+  "Bareksa biaya pembelian reksa dana online 2016 fee",
+  "Cermati model bisnis komisi bank aplikasi kartu kredit 2016",
+  "UangTeman bunga per hari biaya pinjaman 2016"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 14,
+ "不可达": [
+  "ojk.go.id 统计PDF(Statistik Desember Mgg 4 2016.pdf):WebFetch服务器错误,curl经代理403;ojk.go.id季报PDF经WebFetch可读",
+  "finansial.bisnis.com/read/20160530/89/552681(OLX-CNAF-Cermati):客户端错误",
+  "chinalawandpractice.com 暂行办法全文:付费墙",
+  "Bank Amar 2016年公开财报:未检得原件"
+ ],
+ "备注": "打开原文14次中2次失败;KSEI官网新闻稿未找到,用媒体转述。未读取eval目录及其他brief。",
+ "回显参数": {
+  "任务": "R208",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

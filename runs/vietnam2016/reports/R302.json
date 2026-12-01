@@ -1,0 +1,90 @@
+{
+ "格子结果": {
+  "Facebook等社交平台上的C2C/社交电商(占网购交易近半)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到第二、三个独立口径:VECITA 2016 全国调查 60% 偏好社交/论坛(export.gov 转述)、Bizweb 5000 店全国卖家端 Facebook 效果 33.8%、Asia Plus 两城 47%;均按人或按店,仍无按金额/订单的交易占比,VECITA 原报告未取到。"
+  },
+  "Facebook等社交平台上的C2C/社交电商(占网购交易近半)|单位经济": {
+   "结果": "部分",
+   "说明": "有卖家年营收分布(均值 15 亿越南盾)与营销投入(均 2000 万/月,VECITA 口径约 1000 万/年),无利润率、抽成、客单价;样本为建站中小店。"
+  },
+  "Facebook等社交平台上的C2C/社交电商(占网购交易近半)|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "只有渠道对比(Facebook 51% vs 平台 29%;33.8% vs 11.9%)和 Shopee 模仿互动,缺具名卖家/平台份额。"
+  },
+  "Facebook等社交平台上的C2C/社交电商(占网购交易近半)|制度": {
+   "结果": "部分",
+   "说明": "第 47/2014/TT-BCT 号通知设第 6 条管社交网络经营(只见条目标题);纳税义务与执行难只有标题+摘要。"
+  },
+  "Facebook等社交平台上的C2C/社交电商(占网购交易近半)|用户行为": {
+   "结果": "部分",
+   "说明": "Asia Plus 原因调查、Shopee 71% 买前对话、VECITA 48% 认为网购不便;无一手来源。"
+  },
+  "Facebook等社交平台上的C2C/社交电商(占网购交易近半)|参照国对应": {
+   "结果": "部分",
+   "说明": "中国微商 2016 年 >3500 亿元、>1000 万卖家及监管乱象;美国查无(未专门检索)。"
+  },
+  "第三方配送服务(Viettel Post、VNPost、Giaohangnhanh等)支撑电商履约|单位经济(关键格子)": {
+   "结果": "部分",
+   "说明": "有 Viettel Post 2016 营收+47%/税前利润+72%(仅摘要)、VNPost 上半年利润 620 亿(仅标题)、大促 5 折运费与 COD 24h 回款、COD 占 85–90%;电商件占比、单件收入、COD 服务费、拒收率均查无;年报未取到。"
+  },
+  "第三方配送服务(Viettel Post、VNPost、Giaohangnhanh等)支撑电商履约|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "具名玩家清单;VNPost 第一、Viettel Post 第二 21.3%(仅摘要,低可信)。"
+  },
+  "第三方配送服务(Viettel Post、VNPost、Giaohangnhanh等)支撑电商履约|制度": {
+   "结果": "部分",
+   "说明": "第 1563/QĐ-TTg 号决定(一手)要求 2020 年建成覆盖全国的电商配送网络;邮政法与快递牌照条款未查。"
+  },
+  "第三方配送服务(Viettel Post、VNPost、Giaohangnhanh等)支撑电商履约|用户行为": {
+   "结果": "部分",
+   "说明": "COD 占 85–90%、配送质量是主要顾虑、网店 87.7% 用到店自提;无一手来源。"
+  },
+  "第三方配送服务(Viettel Post、VNPost、Giaohangnhanh等)支撑电商履约|参照国对应": {
+   "结果": "部分",
+   "说明": "中国 2016 年快递 300 亿件、60% 以上服务电商、1–11 月收入 3544.1 亿元;美国查无(未专门检索)。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "快递企业向卖家端延伸:免费仓储、销售与库存管理软件、自营特产销售网站(配送+卖家工具一体化)",
+   "来源": "https://vietnamnet.vn/viettel-post-se-tung-hang-loat-uu-dai-trong-online-friday-2016-i333257.html",
+   "发布日期": "2016-10-03"
+  }
+ ],
+ "检索词": [
+  "VECITA Vietnam e-commerce report 2016 social network Facebook selling percentage",
+  "Báo cáo Thương mại điện tử Việt Nam 2016 Cục TMĐT và CNTT mạng xã hội bán hàng tỷ lệ doanh nghiệp",
+  "\"Chỉ số Thương mại điện tử Việt Nam 2016\" VECOM bán hàng qua mạng xã hội giao hàng thu tiền",
+  "Viettel Post 2016 doanh thu lợi nhuận báo cáo thường niên thương mại điện tử COD",
+  "thị trường bưu chính 2016 thị phần VNPost Viettel Post doanh thu bưu chính Bộ Thông tin và Truyền thông",
+  "Giaohangnhanh 2016 đơn hàng mỗi ngày tỷ lệ hoàn hàng COD thương mại điện tử giao hàng",
+  "2016 quản lý thuế bán hàng qua Facebook cá nhân kinh doanh online Nghị định 52/2013 mạng xã hội Bộ Công Thương",
+  "Thông tư 47/2014/TT-BCT quản lý website thương mại điện tử mạng xã hội sàn giao dịch toàn văn",
+  "2016年 中国 微商 市场规模 从业人数 报告 社交电商",
+  "国家邮政局 2016年 快递业务量 312.8亿件 电商快递 占比 统计公报",
+  "Quyết định 1563/QĐ-TTg 2016 phê duyệt Kế hoạch tổng thể phát triển thương mại điện tử 2016-2020 giao nhận chuyển phát toàn văn",
+  "Bizweb 2016 khảo sát chủ shop online bán hàng Facebook giá trị đơn hàng trung bình chi phí quảng cáo"
+ ],
+ "自拟检索词标记": [
+  "第 7 次中的'Nghị định 52/2013'来自记忆,检索时未在说明或已读资料中出现(违反自查规则,特此标记)",
+  "第 8 次中的'Thông tư 47/2014/TT-BCT'来自第 7 次搜索结果摘要,非已打开原文",
+  "第 10 次中的'312.8亿件'来自记忆(违反自查规则,特此标记);相关卡片只采用截止日当天人民日报海外版原文的'300 亿件',未采用 312.8 亿"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 30,
+ "不可达": [
+  "medium.com(403)",
+  "brandsvietnam.com(403,多篇)",
+  "moit.gov.vn(403)",
+  "hoatieu.vn(403)",
+  "vnbusiness.vn、baodautu.vn、baodauthau.vn、viettimes.vn、vneconomy.vn、tapchicongthuong.vn、sggp.org.vn(可访问但正文无法提取,只得到标题/日期)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2016 年 12 月 31 日,越南的零售业和餐饮业正在变化。三到五年内(2017–2021 年),越南的零售和餐饮会出现哪些新的业态和商业形态?哪些会成功,哪些会失败,为什么?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "格子结果": {
+  "兽医健康计划(订阅式预防保健)|规模与采用": "部分:VHMA 调查 11.5%(2014)→20%(2015)→11.5%(2017)、dvm360 2017 年 4–18%(事后资料);头部连锁 200 万+只宠物仅公司自述且无日期;第三方管理服务商诊所数查无。",
+  "兽医健康计划(订阅式预防保健)|单位经济": "部分:案例研究医疗支出 +58%、单店约 41 美元/客户/月、续约 90%,均为转述或单店口径,无成本与利润率,缺一手来源。",
+  "兽医健康计划(订阅式预防保健)|用户行为": "部分:就诊 3.3→5.5 次/年、单店续约 90%、诊所反映客户理解难与接受度低于预期;全国性主人使用与续费调查查无(AVCC 2018 报告 403)。",
+  "宠物订阅盒|规模与采用": "部分:头部 50 万订阅户/留存 95%(公司自述,2018-04)、订阅电商近 40% 曾取消;行业订阅户第三方估计与宠物盒单独取消率查无。",
+  "宠物订阅盒|主要玩家与格局": "部分:头部 2017-08 进 Target 门店、Petco 2017-11 收购 PupBox、竞争者名单;零售渠道收入占比查无;无一手来源。",
+  "C人群行为与需求|宏观|人口结构": "满足:BLS 消费者支出调查分年龄宠物支出(一手,2013–2017)+ Harris Poll 2015 视宠物为家人 95%(2007 年 88%)+ Zulily 千禧一代数据;家庭组建(结婚/生育推迟)人口统计和经济压力下削减意愿查无。",
+  "宠物处方药与线上药房|规模与采用": "满足:FTC 2015 官方报告(2011 网上 7%→2014 年 13%,兽医 63%→58%)+ 2018 起诉书非兽医渠道约 1/3–40%(独立口径)+ Packaged Facts 2018 网上 15%(事后资料);药企供货政策见起诉书。",
+  "宠物处方药与线上药房|参照国对应": "部分:仅查到英国竞争委员会 2003 年报告结论(经 FTC 转述);英国线上药房份额、处方书面化制度后变化查无,英国原报告存档打不开。"
+ },
+ "新方向": [
+  {
+   "方向": "二级批发(secondary distribution)是线上/零售药房货源基础,兽医连锁+批发商并购(2018 年起诉书)可能左右线上药房供货",
+   "来源": "https://www.appliedantitrust.com/14_merger_litigation/cases_private/petiq_vip2018/vip_ndcal_complaint4_4_2018.pdf",
+   "发布日期": "2018-04-04"
+  },
+  {
+   "方向": "美国联邦层面处方可携带立法提案(2011 年起多次提出)与 FTC 2015 年建议,对线上药房的制度影响",
+   "来源": "https://www.ftc.gov/system/files/documents/reports/competition-pet-medications-industry-prescription-portability-distribution-practices/150526-pet-meds-report.pdf",
+   "发布日期": "2015-05-26"
+  }
+ ],
+ "检索词": [
+  "veterinary practices offering wellness plans percentage survey 2018",
+  "pet subscription box subscribers cancellation rate 2018 survey",
+  "pet medications sales by channel veterinary clinic online retail share 2018",
+  "veterinary hospital chain annual report wellness plan members 2018 10-K",
+  "pet owners monthly preventive care plan survey use renew veterinary 2018",
+  "dog subscription box company retail stores revenue share 2019",
+  "pet subscription box startup shut down OR acquired 2018",
+  "poll percent of Americans consider their pets members of the family",
+  "BLS consumer expenditure survey pet spending by age of reference person",
+  "Harris Poll 2015 pets members of the family 95% pet owners",
+  "UK online pet pharmacy market share written prescriptions veterinary medicines Competition Commission",
+  "animal health manufacturer will not sell to online pet pharmacies distribution policy veterinarians 2018"
+ ],
+ "具名词出处": [
+  {
+   "词": "BLS",
+   "出处": "记忆(美国劳工统计局为消费者支出调查发布机构,属任务单'消费者支出调查'的机构名)"
+  },
+  {
+   "词": "Harris Poll",
+   "出处": "第 8 次检索结果摘要(faunalytics/yougov 等页面提到 2015 Harris Poll)"
+  },
+  {
+   "词": "95%",
+   "出处": "第 8 次检索结果摘要(2015 Harris Poll 95%)"
+  },
+  {
+   "词": "2015",
+   "出处": "第 8 次检索结果摘要"
+  },
+  {
+   "词": "Competition Commission",
+   "出处": "记忆(英国竞争主管机构名;后在 FTC 2015 报告中读到 2003 年英国竞争委员会报告)"
+  },
+  {
+   "词": "10-K",
+   "出处": "记忆(美国上市公司年报类型名,非公司名)"
+  },
+  {
+   "词": "2018/2019 年份",
+   "出处": "任务单(2018–2019 年变化)"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 20,
+ "不可达": [
+  "maddiesfund.org(AVCC 2018 报告 PDF,403)",
+  "cnbc.com(403)",
+  "subscriptioninsider.com(403)",
+  "petfoodindustry.com(403)",
+  "aaha.org(403)",
+  "webarchive.nationalarchives.gov.uk(英国竞争委员会 2003 报告,405/无存档)",
+  "digitalcommerce360.com(付费墙,只见标题)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

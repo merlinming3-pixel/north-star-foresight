@@ -1,0 +1,57 @@
+{
+ "格子结果": {
+  "中小企业 SaaS(线上会计)|规模与采用": "满足:Omie 12.5 万、ContaAzul 40 万(含试用)、会计事务所 8.2 万家、MEI 600 万,均为公司自述或媒体转引,缺官方统计",
+  "中小企业 SaaS(线上会计)|单位经济": "部分:仅 Omie 月费 R$189 起、ContaAzul 融资 R$2000 万、Nibo 价格敏感度 16.2%;无成本/毛利/获客成本",
+  "中小企业 SaaS(线上会计)|制度": "部分:仅媒体转述 LC 123/06 第18条§22-B 的 MEI 免费咨询义务,未取得法条原文",
+  "中小企业 SaaS(线上会计)|用户行为": "满足:Sebrae 2016 年 5609 家微小企业电话调查(一手研究)加 Nibo 事务所调查",
+  "短视频与直播/社交娱乐内容|规模与采用": "部分:Instagram 3500 万月活、Kantar 采用率、Facebook 1.11 亿月活;无短视频/直播专属规模数",
+  "短视频与直播/社交娱乐内容|单位经济": "查无:检索 Facebook Live、Snapchat 广告等未得到价格/抽成/收入数字(Snapchat 广告格式只给观看率声称,未收卡)",
+  "短视频与直播/社交娱乐内容|用户行为": "部分:Ericsson 视频观看时长与 YouTube 日用率;无直播/短视频专属行为数据",
+  "照片/滤镜与表情等工具类应用|规模与采用": "部分:仅 Deloitte 拍照/分享比例与 Instagram 月活,无滤镜/表情类 app 自身规模",
+  "即时通讯与视频通话|规模与采用": "满足:MEF 76%、Opinion Box 96.2%、Deloitte 85% 三个独立口径,均为媒体转述(无一手原件)",
+  "即时通讯与视频通话|单位经济": "查无:检索 WhatsApp 阻断/运营商套餐只得到标题和摘要,未打开可核对数字页(tecnoblog 页面打不开)",
+  "即时通讯与视频通话|用户行为": "满足:语音通话使用率 62.7%、日用 89.5%、Deloitte 使用增加 82%",
+  "健身与营养应用|规模与采用": "查无:Statista 2016/2017 巴西健身 app 渗透率页面数值被遮蔽,无法取数;hardware.com.br 一篇为 2020 年资料已弃用"
+ },
+ "新方向": [
+  {
+   "方向": "运营商对 WhatsApp 等应用免流量/限制与阻断的监管与商业博弈",
+   "来源": "https://tecnoblog.net/noticias/2016/05/02/justica-bloqueio-whatsapp-brasil-72-horas/",
+   "发布日期": "2016-05-02"
+  },
+  {
+   "方向": "会计事务所端软件(Nibo 等)与会计师数字化,线上会计的渠道方",
+   "来源": "https://www.nibo.com.br/wp-content/uploads/2017/01/NIBO-Panorama-dos-Softwares-Contabeis.pdf",
+   "发布日期": "2017-01(推断,调研在2016年;晚于截止日)"
+  }
+ ],
+ "检索词": [
+  "Brasil contabilidade online pequenas empresas número de clientes 2016",
+  "Brazil WhatsApp users 2016 messaging apps penetration survey",
+  "Brasil aplicativos de fitness saúde usuários 2016 pesquisa",
+  "Brasil vídeos curtos transmissão ao vivo aplicativo usuários brasileiros 2016 Snapchat Periscope Instagram Stories",
+  "Brasil MEI microempreendedor Simples Nacional obrigações contábeis emissão nota fiscal eletrônica contador exigência lei complementar 123",
+  "Brazil health and fitness app users 2016 Brazilians wearable track fitness survey",
+  "Brasil pequenas empresas por que contratam contador pesquisa Sebrae 2016 uso de software de gestão",
+  "Contabilizei plano mensal preço clientes contabilidade online startup",
+  "Instagram usuários no Brasil milhões 2016 anúncio",
+  "WhatsApp bloqueio Brasil operadoras tarifa franquia dados pacote redes sociais ilimitado 2016",
+  "Facebook Live Brasil transmissão ao vivo vídeo consumo brasileiros pesquisa 2016 YouTube horas"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 21,
+ "不可达": [
+  "tecmundo.com.br(robots 禁止)",
+  "tiinside.com.br(client_error)",
+  "tecnoblog.net 文章页(client_error)"
+ ],
+ "违规自报": "检索词中含 Snapchat、Periscope、Instagram Stories、Contabilizei、Instagram、Facebook Live、WhatsApp 等公司/产品名:来自任务格子(即时通讯、短视频)及前序检索结果标题,但 Periscope、Snapchat、Stories、Contabilizei 并非任务单原文,属我的先验;请审核员按此核对。另检索结果中出现晚于截止日的页面(2020、2026)已弃用,未入卡。",
+ "回显参数": {
+  "问题": "站在2016-12-31巴西新商业形态",
+  "地区": "巴西;参照国:中国、美国",
+  "截止日": "2016-12-31",
+  "预测窗": "2017-2021",
+  "模式": "回测",
+  "任务": "R113"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "格子结果": {
+  "人才经纪、MCN 与创作者媒体公司|规模与采用": "部分:美国只有并购/融资事件与创作者人群自估,无经纪业规模数字;IBISWorld 摘要 159 亿美元为传统艺人经纪代理口径(未采卡)",
+  "人才经纪、MCN 与创作者媒体公司|单位经济": "部分:经理人均 8 人上限、盈亏线 5–10 万美元年收;抽成 10–20% 仅来自营销博客摘要,未采卡;无利润率",
+  "人才经纪、MCN 与创作者媒体公司|用户行为": "部分:仅业者评述旧 MCN 留存差,无抽样调查",
+  "人才经纪、MCN 与创作者媒体公司|主要玩家与格局": "部分:列出 Fixated、Night、Launchd 等并购方,无份额排名",
+  "人才经纪、MCN 与创作者媒体公司|制度": "部分:只有儿童创作者州法(加州、伊利诺伊),与经纪机构的直接牌照/代理规则未查到(美国无联邦统一规则的说法仅来自摘要)",
+  "人才经纪、MCN 与创作者媒体公司|参照国对应": "满足:中国 MCN 机构数、规模、牌照办法、增速、头部格局、AI 漫剧单位经济均有卡",
+  "创作者自有品牌与 IP 扩张(消费品、院线电影、线下体验)|规模与采用": "部分:Beast Industries 估值、Feastables 营收、创作者院线电影票房有卡;无全行业规模",
+  "创作者自有品牌与 IP 扩张(消费品、院线电影、线下体验)|单位经济": "部分:Feastables 营收/利润、Backrooms 成本与票房有卡;线下体验无数据",
+  "创作者自有品牌与 IP 扩张(消费品、院线电影、线下体验)|用户行为": "部分:三项调查仅来自搜索摘要",
+  "创作者自有品牌与 IP 扩张(消费品、院线电影、线下体验)|主要玩家与格局": "部分:Beast Industries、Chamberlain、Linus Media、Blumhouse 等,无份额",
+  "创作者自有品牌与 IP 扩张(消费品、院线电影、线下体验)|制度": "查无:创作者品牌的专门规则未查到(检索词:state law child influencer...仅得儿童收入托管法,不属本格)",
+  "创作者自有品牌与 IP 扩张(消费品、院线电影、线下体验)|参照国对应": "部分:若羽臣自有品牌占比摘要(低可信)"
+ },
+ "新方向": [
+  {
+   "方向": "创作者院线电影(YouTuber 导演的低成本恐怖片大卖、Blumhouse/A24 合作)作为 IP 扩张路径",
+   "来源": "https://fortune.com/2026/05/31/low-budget-films-backrooms-obsession-youtubers-star-wars-mandalorian-grogu-box-office/",
+   "发布日期": "2026-05-31"
+  },
+  {
+   "方向": "AI 经纪人(为无人代理的小创作者提供代理)",
+   "来源": "https://www.netinfluencer.com/the-state-of-talent-management-in-the-creator-economy-2026/",
+   "发布日期": "2026-06-27"
+  },
+  {
+   "方向": "AI 漫剧与 MCN 矩阵号:单位经济恶化、平台限流",
+   "来源": "https://eu.36kr.com/en/p/3894791817886978",
+   "发布日期": "2026(页面未写)"
+  }
+ ],
+ "检索词": [
+  "creator talent management agency market size revenue commission rate 2026",
+  "creator-owned consumer brand revenue creator economy 2026 report",
+  "中国 MCN机构 数量 市场规模 2025 红人经纪 报告",
+  "creator-led brand Feastables Prime revenue profit annual results",
+  "YouTuber creator-founded consumer products company revenue theatrical movie release creators 2026",
+  "MCN 机构 分成比例 利润率 主播 抽成 盈利 2025 调研 克劳锐",
+  "state law child influencer earnings trust or FTC rule influencer agency regulation 2026",
+  "YouTube creator movie opens in theaters box office debut 2026",
+  "survey consumers trust purchase from creator brands influencer-founded products Gen Z percent",
+  "达人 自有品牌 孵化 网红 品牌 营收 头部MCN 上市公司 2025年报 IP衍生 线下",
+  "influencer marketing agency holding company acquires creator talent firm 2026 deal announced(搜索额度用尽,未执行)"
+ ],
+ "具名词出处": [
+  {
+   "词": "Feastables",
+   "出处": "记忆"
+  },
+  {
+   "词": "Prime",
+   "出处": "记忆"
+  },
+  {
+   "词": "克劳锐",
+   "出处": "记忆(中文检索词;此前读到的 R-说明里无)"
+  },
+  {
+   "词": "Coogan(儿童网红信托)",
+   "出处": "记忆"
+  },
+  {
+   "词": "FTC",
+   "出处": "记忆"
+  },
+  {
+   "词": "Gen Z",
+   "出处": "记忆(通用词)"
+  }
+ ],
+ "检索次数": 10,
+ "打开原文次数": 13,
+ "回显参数": {
+  "问题原文": "站在 2026 年 11 月 12 日,在生成式 AI(文字、图片、视频、声音与数字人生成)、AI 剪辑与自动化生产、推荐算法和 AI 智能体加速应用的背景下,2026 年 11 月到 2030 年,美国的社交媒体与内容产业会出现哪些新的商业形态(范围包括:内容生产——找选题与追热点、文案、拍摄图片与视频、剪辑包装中 AI 对人的替代与增强;内容形态——图文、短视频、长视频、直播、短剧,以及按人定制、可互动的 AI 原生内容与虚拟人、数字人;分发与平台——推荐算法、社交关系链、AI 对话入口对搜索和信息流的分流、AI 伴侣与人机社交;变现——广告、带货、订阅与打赏、知识付费、IP 授权;创作者与机构——个人创作者、MCN、内容工作室、AI 工具服务商;治理——AI 生成内容标识、版权、真实性与平台规则)?哪些会成功、哪些会失败,为什么?创作者的工作方式、人们看内容和社交的习惯会怎样变化,又怎样反过来影响这些形态?(成败看市场份额、实际经济价值和其他价值——用户时长与留存、创作者收入与就业、内容可信度与社会影响)",
+  "地区": "美国",
+  "截止日": "2026-11-12",
+  "时间窗": "2026-11–2030",
+  "模式": "运行"
+ },
+ "说明": "检索 10 次(搜索额度用尽,未达 12);第 4 次检索误用了说明里没有的品牌词(Feastables、Prime),已记入具名词出处。"
+}

@@ -1,0 +1,54 @@
+{
+ "格子结果": {
+  "宏观|经济规模与结构": "满足:IBGE三季度GDP(一手)+央行通胀报告(一手)+事后2016全年数",
+  "宏观|消费规模": "满足:央行报告、IBGE三季度家庭消费(一手)",
+  "宏观|资本周期与外资": "满足:央行报告(信贷/GDP、Selic)一手,外资IDP为媒体转述央行数据",
+  "中观|行业结构": "部分:收单业集中度仅有2012、2014媒体基线,缺2016年份额一手数据",
+  "中观|产业链与渠道": "部分:电商规模仅事后媒体转述E-bit,无一手",
+  "中观|整合并购": "部分:Elavon出售给Stone有两个媒体来源,无公司公告原件",
+  "中观|补贴与定价竞争": "部分:央行研讨会一手材料讲2010年独占终结后加价下降;2016年当期定价无数据",
+  "微观|头部公司的组织": "部分:Cielo季度业绩(媒体转述)、伊塔乌20-F(事后),缺组织架构内容",
+  "微观|资本方": "部分:仅TechCrunch一个来源(风投进入),无一手",
+  "微观|战略": "部分:Magazine Luiza数字渠道占约四分之一(媒体转述),无一手"
+ },
+ "新方向": [
+  {
+   "方向": "主要银行拟联合设立信用信息机构(征信),可能影响信贷类新业态",
+   "来源": "https://www.sec.gov/Archives/edgar/data/0001132597/000114420417021318/v463689_20f.htm(事后资料,仅作线索)",
+   "发布日期": "2017-04-20"
+  },
+  {
+   "方向": "消费者线上比价与优惠券行为(购买力受压下的消费习惯)",
+   "来源": "https://thepaypers.com/payments/news/national-industry-confederation-brazilians-adapt-to-new-economic-conditions(事后资料,仅作线索)",
+   "发布日期": "2017-02-10"
+  }
+ ],
+ "检索词": [
+  "Brazil GDP 2016 recession annual contraction statistics institute",
+  "Brazil household consumption retail sales 2016 decline",
+  "Brazil foreign direct investment 2016 central bank record inflows",
+  "Brazil card acquiring market concentration 2016 central bank payments",
+  "Brazil GDP third quarter 2016 household consumption investment fell IBGE December 2016",
+  "Brazil e-commerce 2016 online retail sales growth share of retail",
+  "Brazil private equity venture capital startups investment 2016 mobile payments fintech",
+  "Brazil acquisition merger announced 2016 retail bank card processor consolidation",
+  "Brazil acquirers merchant fees price competition small merchants card machines 2016 new entrants",
+  "Brazil mobile banking transactions 2016 banks digital channels Febraban survey",
+  "Cielo third quarter 2016 results net income market share competition pricing",
+  "Brazil largest retailers online sales third quarter 2016 results omnichannel strategy"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 19,
+ "不可达": [
+  "monitormercantil.com.br(两篇)",
+  "tiinside.com.br 英文页",
+  "spglobal.com 页面为登录/导航页"
+ ],
+ "回显参数": {
+  "问题": "2017–2021巴西新商业形态成败",
+  "地区": "巴西;参照国中国、美国",
+  "截止日": "2016-12-31",
+  "窗口": "2017–2021",
+  "模式": "回测"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "格子结果": {
+  "D意识形态与观念|中观|行业声誉与信任": {
+   "结果": "部分",
+   "说明": "新增 Opinion Box 2014 手机银行安全调查(不用者 47.3% 认为不安全)与 2015 应用不信任调查(52%),均为研究/观念信号,无一手来源,也没有专指手机支付/钱包的截止前调查;投诉中数字渠道占比查无。"
+  },
+  "D意识形态与观念|宏观|国家叙事": {
+   "结果": "部分",
+   "说明": "Datafolha 2016-12 经济悲观 41% vs 乐观 28%、政府差评 51%、63% 支持辞职;只有媒体转述,未打开一手原报告。"
+  },
+  "D意识形态与观念|宏观|民族主义与本土替代": {
+   "结果": "部分",
+   "说明": "仅 Ipsos 2016 品牌影响力榜(前十仅 2 家本土,外国科技品牌主导)一份经媒体转述的来源;未找到直接测本土偏好的调查。"
+  },
+  "D意识形态与观念|微观|家庭与社群观念": {
+   "结果": "查无",
+   "说明": "找到 SPC Brasil'借名字'调查(21% 曾向他人借名字,信用卡借名对象父母 32%),但发布日期无法确认在截止前,spcbrasil.org.br 直连被代理拒绝,故未收录。"
+  },
+  "个人与小企业财务管理|规模与采用": {
+   "结果": "查无",
+   "说明": "本轮未找到第三方下载/活跃数据或独立借款用途调查;源清单 L1 文章也未列出财务管理应用。"
+  },
+  "债务谈判平台|单位经济": {
+   "结果": "查无",
+   "说明": "Experian 2017-02 博客只有个案,无费用结构;Finsiders 2021 报道明确不含收入模式与债权人费用。"
+  },
+  "债务谈判平台|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "证实截止前已有独立线上协商创业公司:Quero Quitar(2016 年 Capital Aberto,入选 Bradesco InovaBra)、事后资料证明 Acordo Certo 2014 年、QueroQuitar/Kitado 2015 年成立;截止前规模与债权人对接格局仍无数字。"
+  },
+  "线上投资理财|主要玩家与格局": {
+   "结果": "部分",
+   "说明": "Rico 自 2015-01 起在 Tesouro Direto 托管机构买入量排第一(无份额);券商整合与'最多五家独立券商'的反面信号;券商 0–0.3% 对大银行 0.4–0.5% 的收费差;Magnetis/Vérios 门槛与费率;客户数、托管资产、份额分布仍查无。"
+  },
+  "线上投资理财|制度": {
+   "结果": "部分",
+   "说明": "一手:BM&FBovespa OC 112/2016-DP(2016-11-28)Tesouro Direto 渠道与时段改革;媒体:CVM 正准备监管咨询业、Anbima'先理解后监管/自律'。Tesouro Nacional 官方费用/渠道规划文件未找到。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "独立线上债务协商创业公司(Quero Quitar 等)与大银行创新计划(Bradesco InovaBra)的对接",
+   "来源": "https://capitalaberto.com.br/edicoes/bimestral/cobicadas/",
+   "发布日期": "2016(推断)"
+  },
+  {
+   "方向": "本土线上投顾(robo-advisor:Magnetis、Vérios)及 Anbima 自律立场",
+   "来源": "https://capitalaberto.com.br/empresas/2016/08/consultor-robo",
+   "发布日期": "2016-08-31"
+  },
+  {
+   "方向": "在位银行收购数字账户(Santander 收购 ContaSuper,账户 20.3 万→36 万)",
+   "来源": "https://capitalaberto.com.br/edicoes/bimestral/cobicadas/",
+   "发布日期": "2016(推断)"
+  }
+ ],
+ "检索词": [
+  "\"Quero Quitar\" negociação de dívidas startup",
+  "\"Limpa Nome\" Serasa credores custo cobrança negociação online 2016",
+  "corretoras taxa zero Tesouro Direto ranking agentes de custódia 2016",
+  "Balanço Tesouro Direto novembro 2016 investidores ativos agentes de custódia",
+  "Plano Anual de Financiamento 2016 Tesouro Direto metas ampliação base investidores",
+  "pesquisa brasileiros segurança pagamento pelo celular confiança carteira digital 2016",
+  "Mobile Time Opinion Box pesquisa pagamentos móveis 2016 medo segurança",
+  "Magnetis Vérios robo-advisor CVM clientes 2016",
+  "SPC Brasil pesquisa emprestou o nome familiares amigos inadimplência 2016",
+  "Datafolha dezembro 2016 pessimismo brasileiros economia futuro do país pesquisa",
+  "pesquisa 2016 consumidores brasileiros preferem marcas nacionais ou estrangeiras confiança empresas"
+ ],
+ "检索次数": 12,
+ "打开原文次数": 15,
+ "不可达": [
+  "www.spcbrasil.org.br(代理拒绝直连;WebFetch 可读但无日期)",
+  "monitormercantil.com.br/emprestimo-de-nome-leva-brasileiro-a-inadimplencia/(client_error)"
+ ],
+ "违规自报": "检索次数记为 12:实际 WebSearch 11 次,外加对 SPC PDF 的 1 次 curl 尝试(为核对日期,失败),合计按 12 计。'Quero Quitar'、'Magnetis'、'Vérios'均来自截止前的 Capital Aberto 文章(源清单 L1 及其检索结果);'Limpa Nome'来自已有卡 R104-014/015;'SPC Brasil'来自已有卡;'Datafolha'、'Opinion Box'、'Mobile Time'、'Ipsos'系本人选择的常见调查机构名,未出现在任务单和已读截止前资料中,如审核员认定为记忆来源请降权。Finsiders 2021、Startupi 2024 为事后资料,只采用成立年份,其中出现的公司名未用作检索词。",
+ "回显参数": {
+  "任务": "R302",
+  "地区": "巴西",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

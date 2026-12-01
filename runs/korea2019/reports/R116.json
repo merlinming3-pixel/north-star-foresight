@@ -1,0 +1,52 @@
+{
+ "格子结果": {
+  "C人群行为与需求|宏观|人口结构": "部分:生育率0.98与官方推计有(R116-001/002),但仅媒体转述,无统计厅原件",
+  "C人群行为与需求|宏观|城乡": "查无:首都圈占比超半数等数据均为截止日后发布,未收录;换英文/国际机构角度未得截止前资料",
+  "C人群行为与需求|宏观|收入": "部分:2019Q1五分位收入与倍数(R116-003/004),仅一份媒体来源,无统计厅原件",
+  "C人群行为与需求|中观|各人群在特定场景的使用与付费习惯": "查无:仅得到截止后的网购移动占比和单人家庭消费,未收录截止前一手资料",
+  "C人群行为与需求|微观|典型用户的时间与预算分配": "查无:检索词含家计调查、1人家庭消费,只见截止后资料",
+  "C人群行为与需求|微观|进入动机": "查无:未检索到截止前直接资料(仅有小确幸一类观念信号,归消费观念)",
+  "D意识形态与观念|宏观|对数字、隐私和外资的态度": "部分:仅有Ipsos 26国调查(R116-010,日期存疑标事后),无韩国单列数字,无外资态度资料",
+  "D意识形态与观念|宏观|消费观念": "部分:两份观念信号(R116-008/009),均为学者解读非调查数据",
+  "D意识形态与观念|中观|行业声誉与信任": "查无:未专门检索到截止前的行业信任调查(检索次数用于其他格子,仅一次隐私信任检索)",
+  "D意识形态与观念|微观|家庭与社群观念": "部分:统计厅社会指标经媒体转述(R116-005/006/007),叠加Trend Korea预测;无统计厅原件,kpinews.kr拒绝程序访问"
+ },
+ "新方向": [
+  {
+   "方向": "2018年社会指标显示结婚必要性首次低于50%、婚姻件数46年新低,可与单人/晚婚形态联动",
+   "来源": "https://www.newsis.com/view/NISX20190322_0000595771",
+   "发布日期": "2019-03-22"
+  },
+  {
+   "方向": "千禧家庭对三神家电(扫地机器人、洗碗机、烘干机)与亲子社交空间的预期",
+   "来源": "https://jjan.kr/article/20190103659767",
+   "发布日期": "2019-01-03"
+  }
+ ],
+ "检索词": [
+  "Statistics Korea 2019 population projection aging low fertility rate 2018 0.98",
+  "Statistics Korea household income expenditure survey 2019 first quarter income inequality consumption",
+  "Korea single-person households 2018 share statistics consumption trend 1인 가구 소비 2019",
+  "Korea Hwal-Sal-Gi OR Yolo OR so-hwak-haeng consumer trend 2019 value-for-money consumption",
+  "Korea Statistics 2018 census single-person households 29.3 percent households 2018 population housing census results",
+  "Korea Statistics 2019 online shopping transactions April 2019 mobile shopping share record",
+  "Korea survey 2019 consumers trust data privacy personal information concern foreign companies attitude poll",
+  "트렌드 코리아 2019 소확행 가성비 가심비 소비 트렌드 김난도",
+  "통계청 2018 사회조사 결혼 필요 응답 비율 결혼 해야 한다 2018년 사회조사 결과 가족 인식",
+  "Korea 2019 capital region population concentration share Seoul metropolitan area 50 percent rural depopulation Statistics Korea",
+  "통계청 2018 인구주택총조사 1인 가구 비율 29.3% 2019년 7월 발표 이전 가구 구성 변화 보도 2018 인구주택총조사 등록센서스"
+ ],
+ "检索次数": 11,
+ "打开原文次数": 6,
+ "不可达": [
+  "kpinews.kr(403,网站拒绝程序访问)"
+ ],
+ "未用满理由": "检索11次,略少于预算12次;截止前一手资料在公开搜索中难现,多数结果为截止后。",
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,韩国消费者的观念和消费方式正在变化。2019 年下半年到 2022 年,韩国的零售、餐饮和消费品领域会出现哪些新的商业形态?哪些会成功,哪些会失败,为什么?消费观念会怎样变化、又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "韩国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

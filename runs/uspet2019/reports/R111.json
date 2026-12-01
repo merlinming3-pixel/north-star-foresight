@@ -1,0 +1,102 @@
+{
+ "格子结果": {
+  "宠物用品(硬货与耗材)|规模与采用": "满足:APPA 2018 用品+非处方药 160.1 亿(一手转载)、Chewy 招股书 2018 净销售 35.3 亿含硬货 6.3 亿(一手)",
+  "宠物用品(硬货与耗材)|单位经济": "部分:Chewy 招股书毛利率 20.2%、营销费用率约 11%、Autoship 66%、人均 334 美元(一手,仅线上单一玩家);无实体或硬货单独利润率",
+  "宠物用品(硬货与耗材)|用户行为": "部分:Packaged Facts 经 Chewy 招股书引用的家庭成员认知 90%/86%、偏好天然品牌;Moody's 转述宠物主人早期用线上买重粮;缺直接调查原件",
+  "宠物用品(硬货与耗材)|参照国对应": "部分:Pets at Home 零售收入 8.546 亿英镑、同店 +5.1%(只看搜索摘要,官网 403);未查到英国线上宠物用品份额",
+  "非处方药、保健品与安抚类产品|规模与采用": "部分:APPA 用品+OTC 合并口径 160.1 亿,无法拆出;宠物 CBD 2018 约 4800 万美元(事后转述);Chewy 2018-07 推出处方药店,未查到保健品单列规模",
+  "非处方药、保健品与安抚类产品|单位经济": "查无:用过的检索词见检索词 1、6;只搜到 2023 年后的保健品规模,无截止日前价格、毛利或获客成本",
+  "非处方药、保健品与安抚类产品|用户行为": "部分:Packaged Facts 2019-04 报告 39%/34% 喜欢 CBD、29% 有意购买、兽医推荐是首要因素(事后转述);2019 调查 11%/8% 用过(事后);无非 CBD 的保健品或安抚品截止前调查",
+  "非处方药、保健品与安抚类产品|参照国对应": "查无:检索词 5(英国宠物护理市场)只得到 Statista 目录类页面,无英国保健品或安抚品信息",
+  "CBD/大麻类宠物产品与替代疗法|主要玩家与格局": "查无(无苗头份额数据):搜索摘要只列出多个品牌名,无截止日前份额或排名;petfoodindustry、petage 原文 403/504 打不开(petfoodindustry.com 不可达)",
+  "宠物专卖店实体零售|规模与采用": "部分:Packaged Facts 2018 年 2990 万户去 PetSmart/Petco(事后转述),IBISWorld 份额 27.3%/19.9%(摘要);未取得店数与销售额一手数字(两家当时均为私营)",
+  "宠物专卖店实体零售|单位经济": "查无:未找到客单价、毛利;只有 Moody's 转述服务占收入 12%(PetSmart)/ 8%(Petco)",
+  "宠物专卖店实体零售|用户行为": "部分:Moody's 转述两年实体店销售下滑与线上最快;Packaged Facts 2018 家庭覆盖 47%;缺到店原因调查"
+ },
+ "新方向": [
+  {
+   "方向": "线上订阅式宠物产品(定制零食/玩具盒)与自有品牌:亚马逊 2018-05 推出宠物自有品牌,独立线上纯玩家快速增长",
+   "来源": "https://www.retaildive.com/news/petsmart-and-petco-face-pressure-from-online-shift-moodys-says/531085/",
+   "发布日期": "2018-08-28"
+  },
+  {
+   "方向": "线上处方药/药房进入宠物健康(Chewy 2018-07 推出药房),受各州兽药配发法规约束",
+   "来源": "https://www.sec.gov/Archives/edgar/data/1766502/000119312519174261/d665122d424b4.htm",
+   "发布日期": "2019-06-13"
+  },
+  {
+   "方向": "实体专卖连锁向服务转型(美容、训练、医疗,服务占收入 PetSmart 约 12%)",
+   "来源": "https://www.retaildive.com/news/petsmart-and-petco-face-pressure-from-online-shift-moodys-says/531085/",
+   "发布日期": "2018-08-28"
+  },
+  {
+   "方向": "2018 年 12 月农业法案后宠物 CBD 产品涌入,FDA 立场(未批准)构成监管风险",
+   "来源": "https://prnewswire.com/news-releases/dog-and-cat-owners-high-on-cbd-products-in-7-billion-pet-treats-market-reports-packaged-facts-300933147.html",
+   "发布日期": "2019-10-07(事后资料,只证明 2018-12 农业法案事实)"
+  }
+ ],
+ "检索词": [
+  "APPA National Pet Owners Survey 2019 pet industry expenditures supplies over-the-counter medicine 2018",
+  "PetSmart Petco pet specialty retail store count sales 2018 annual report",
+  "hemp CBD pet products market 2019 companies dogs cats",
+  "online pet supplies retailer IPO filing 2019 net sales active customers autoship share of sales",
+  "UK pet care market 2018 online pet supplies share specialist pet retailer annual report revenue stores",
+  "pet supplements market NASC seal US 2018 sales dogs joint health calming products survey owners",
+  "FDA CBD pet products warning veterinarians hemp pet treats sales 2019 Pet Releaf",
+  "Pets at Home annual report 2019 retail revenue stores like-for-like vet group UK",
+  "Packaged Facts pet owners shop where pet specialty stores mass merchants online share of pet supplies sales 2019",
+  "CBD pet treats tinctures brands launch dogs anxiety 2018 Farm Bill hemp pet company",
+  "pet specialty store average transaction margin same-store sales PetSmart Petco 2019 pressure online competition"
+ ],
+ "具名词出处": [
+  {
+   "词": "PetSmart",
+   "出处": "https://www.petworldwide.net/content-1/news/2019/07/23/petco-and-petsmart-sales-to-reach-9-7-bn-dollars.html;检索词 2 在任务单无,来自记忆(行业通用名),审核请留意"
+  },
+  {
+   "词": "Petco",
+   "出处": "同上;检索词 2 中首次使用时来自记忆"
+  },
+  {
+   "词": "APPA",
+   "出处": "任务单无;来自记忆(行业协会通用名),检索 1 使用"
+  },
+  {
+   "词": "Packaged Facts",
+   "出处": "记忆(检索 9 使用);此前已在检索 2 结果中读到"
+  },
+  {
+   "词": "NASC",
+   "出处": "记忆(检索 6 使用)"
+  },
+  {
+   "词": "Pet Releaf",
+   "出处": "记忆(检索 7 使用;此前已在检索 3 结果摘要读到)"
+  },
+  {
+   "词": "Pets at Home",
+   "出处": "检索 5 结果摘要(petsathomeplc.com)"
+  },
+  {
+   "词": "FDA",
+   "出处": "记忆(监管机构通用名)"
+  },
+  {
+   "词": "2019",
+   "出处": "截止年份,任务单截止日"
+  },
+  {
+   "词": "autoship",
+   "出处": "记忆(检索 4 使用,后在 Chewy 招股书确认)"
+  }
+ ],
+ "检索次数": 11,
+ "打开原文次数": 18,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}

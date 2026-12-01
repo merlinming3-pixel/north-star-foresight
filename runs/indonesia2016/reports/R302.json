@@ -1,0 +1,87 @@
+{
+ "格子结果": {
+  "E制度|中观|行业规则": {
+   "结果": "部分",
+   "说明": "仅补到交通部 2015-12 称两轮 ojek 不属公共交通、临时容许运营(独立媒体);交通部两轮立法计划、雅加达等地方限制或配额、合作社要求扩展到摩托均查无(检索结果多为截止日后资料)。"
+  },
+  "E制度|宏观|央行与财政": {
+   "结果": "部分",
+   "说明": "补到 Laku Pandai 2016-09 代理 16.05 万/15 家银行、2016-12 中 160,489;LKD 代理 2016-06 为 114,154;社会救助非现金化 2016-08-18 启动试点、2017-01 起 44 城、渠道为国有银行 KKS+ATM/EDC+代理+e-Warong,TCASH 亦试点;活跃交易率查无,无 OJK/BI 季报原件。"
+  },
+  "电子钱包+基金捆绑:通过钱包用户分销理财产品(Bareksa与DOKU)|规模与采用": {
+   "结果": "查无",
+   "说明": "DOKU 钱包内基金申购人数/金额、线上 APERD 开户占 SID 增量比例、其他钱包接入基金,截止日前资料均查无;找到的 Bareksa 投资者数为 2017-04 公布的截止日后数字,未收录。"
+  },
+  "运营商捆绑分发 VOD(Telkom IndiHome-iflix 免费 6-18 个月,XL-Netflix,Tribe/HOOQ)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到 iflix-IndiHome 免费期分层(10Mbps 6 个月/以上 18 个月)、捆绑目的为拉高 ARPU、Telkom 2016 年底 300 万用户目标(实际 162.4 万,未达);付费转化率、流失率、分成方式、免费期后用户数查无。"
+  },
+  "聊天应用内的品牌官方账号/商业对话(LINE Business Connect 客户含 Go-Jek、Elevenia、SaleStock)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到 App Annie 2016-10 Android 月活排序 WhatsApp>BBM>LINE(无份额数字);BBM Shopping、LINE 官方账号交易笔数或 GMV 查无。"
+  },
+  "电子货币发行方由银行与电信公司共同构成(9家银行+11家电信)|规模与采用": {
+   "结果": "部分",
+   "说明": "补到 T-Cash(2000 万用户/600 万月活 vs 30 万高频活跃,口径冲突)、XL Tunai(180 万用户、约 40% 活跃)、Dompetku(公司称 1-8 月 Rp5 万亿,自相矛盾)、TrueMoney(24 万用户、1.8 万代理);全为媒体报道,无一手来源;BI 允许电信商委任现金代理的新动向未补到(已有 R205-006、R210-013)。"
+  },
+  "网络/手机游戏|主要玩家与格局": {
+   "结果": "查无",
+   "说明": "按收入的本土/外国发行商份额、本土爆款收入均查无;仅补到 App Annie 称印尼 2015 年 Google Play 下载前五但不在收入前五(归规模与采用)。"
+  },
+  "新闻聚合/浏览器|单位经济": {
+   "结果": "查无",
+   "说明": "BaBe、UC News、LINE Today 广告收入与分成查无(Baca 按曝光分成、比例未披露已见 R106-026,UC 60/40 已见 R106-011);虚假信息方面只补到两篇事后发布的评论(总统 2016-12-29 会议议题、2000 家网媒仅 211 家登记),无系统研究。"
+  }
+ },
+ "新方向": [
+  {
+   "方向": "电信系电子货币(TCASH)被纳入社会救助非现金发放试点,与国有银行代理渠道竞争",
+   "来源": "https://inet.detik.com/telecommunication/d-3266749/tcash-dorong-uang-digital-lebih-merakyat",
+   "发布日期": "2016-08-02"
+  },
+  {
+   "方向": "e-Warong(社区合作小店)作为社会救助非现金发放与代理金融服务的终端,BI 称 LKD 代理可转为 e-Warong",
+   "来源": "https://wartaekonomi.co.id/read119527/pemerintah-terus-matangkan-bantuan-sosial-nontunai",
+   "发布日期": "2016-11-08"
+  },
+  {
+   "方向": "非银行非电信的代理型电子货币(TrueMoney,EDC 代理、70-80% 分成)",
+   "来源": "https://www.indotelko.com/read/1476147982/TrueMoney-XL-Tunai-2016",
+   "发布日期": "2016-10-11"
+  }
+ ],
+ "检索词": [
+  "Laku Pandai jumlah agen 2016 OJK",
+  "bantuan sosial non tunai 2017 Presiden Jokowi Kartu Keluarga Sejahtera e-warong 2016",
+  "penyaluran bansos non tunai mulai 2017 Himbara agen Laku Pandai rapat terbatas 2016",
+  "T-Cash pengguna aktif 2016 Telkomsel XL Tunai Dompetku jumlah pengguna",
+  "Bareksa DOKU reksa dana jumlah investor pembelian Desember 2016",
+  "iflix Indonesia pelanggan IndiHome 2016 jumlah pengguna HOOQ Indonesia subscribers",
+  "ojek online pembatasan Pemprov DKI 2016 Kemenhub regulasi sepeda motor angkutan umum revisi PM 32",
+  "App Annie Indonesia game revenue 2016 top publishers Google Play Indonesia",
+  "BaBe Baca Berita pengguna pendapatan iklan bagi hasil media 2016",
+  "penyebaran hoax Indonesia survei riset media sosial Desember 2016",
+  "APJII survei 2016 penetrasi perilaku pengguna internet Indonesia aplikasi chatting",
+  "WhatsApp BBM LINE pengguna Indonesia 2016 survei nasional aplikasi pesan paling banyak digunakan persen",
+  "Dompetku Indosat XL Tunai jumlah pengguna 2016 uang elektronik operator agen tunai Bank Indonesia"
+ ],
+ "检索次数": 13,
+ "打开原文次数": 26,
+ "不可达": [
+  "finansial.bisnis.com(Laku Pandai 2017-01-23 文)",
+  "market.bisnis.com(DOKU 基金 2016-11-03 文)",
+  "tirto.id(taksi online 文)"
+ ],
+ "备注": "检索上限 12 次,实际 13 次(超 1 次,如实记录)。'PM 32''Himbara''e-warong''KKS''TrueMoney'等词来自任务单或此前读到的截止日前资料(R210-001、viva 2016-08-18 等);'Dompetku''XL Tunai''T-Cash''iflix''HOOQ''BaBe''App Annie''APJII'来自任务单或 cards_all。事后资料卡:R302-005、R302-017、R302-018。",
+ "回显参数": {
+  "任务": "R302",
+  "地区": "印度尼西亚",
+  "参照国": [
+   "中国",
+   "美国"
+  ],
+  "截止日": "2016-12-31",
+  "预测时间窗": "2017–2021",
+  "模式": "回测"
+ }
+}

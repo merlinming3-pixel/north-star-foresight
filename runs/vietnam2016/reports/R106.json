@@ -1,0 +1,37 @@
+{
+ "格子结果": {
+  "全服务餐厅与多品牌餐饮集团|规模与采用": "部分:仅有 Euromonitor 转载摘要(增速13.2%,低可信)与快餐门店数;无一手统计(NSO 页面只是空白调查表)",
+  "全服务餐厅与多品牌餐饮集团|单位经济": "查无:2016 年前的单位经济数字未找到(Lotteria 亏损等为 2017 年后资料,未收卡)",
+  "全服务餐厅与多品牌餐饮集团|主要玩家与格局": "部分:Lotteria/KFC/Jollibee/麦当劳门店数,仅媒体单一来源",
+  "全服务餐厅与多品牌餐饮集团|用户行为": "查无",
+  "路边店/街头摊|规模与采用": "部分:仅 Euromonitor 转载(2015 年 438,700 网点,低可信,未打开成功);无一手统计",
+  "路边店/街头摊|单位经济": "部分:VTC 2016-03 个案(价格、日销量、利润)+学术日收入约5美元,均非官方",
+  "路边店/街头摊|主要玩家与格局": "部分:河内禁令范围与摊贩构成,学术论文",
+  "路边店/街头摊|用户行为": "查无:消费者侧数据未找到"
+ },
+ "新方向": [],
+ "检索词": [
+  "Vietnam restaurant chain market 2016 number of restaurants food service revenue",
+  "Vietnam street food vendors Hanoi ban sidewalk 2016 number of vendors",
+  "Lotteria Vietnam 2016 outlets KFC Jollibee Vietnam stores fast food 2016",
+  "doanh thu nhà hàng ăn uống Việt Nam 2016 Tổng cục Thống kê dịch vụ ăn uống",
+  "quán ăn đường phố hàng rong Hà Nội TP.HCM số lượng 2016 thu nhập",
+  "chuỗi nhà hàng Golden Gate Ashima Pizza 4P's 2016 số lượng nhà hàng thị phần",
+  "Euromonitor Vietnam consumer foodservice 2016 street stalls restaurants outlets sales growth",
+  "thói quen ăn uống ngoài hàng người tiêu dùng Việt Nam khảo sát Nielsen 2016 nhà hàng quán ăn"
+ ],
+ "检索次数": 8,
+ "打开原文次数": 7,
+ "不可达": [
+  "e.theleader.vn(403)",
+  "brandsvietnam.com(403)",
+  "vietnamnews.vn(403)"
+ ],
+ "说明": "搜索摘要里读到 Highlands Coffee 2014→2016 门店 60→130、Lotteria 2016 亏损等来自2017年后资料,未入卡。第3次检索词含公司名,来自任务单以外(KFC/Jollibee/Lotteria 来自第1次搜索结果),请审核。 补查:第 5 次检索词中 Golden Gate、Ashima、Pizza 4P's 是我凭记忆写入的公司名,不来自任务单或截止日前资料,违反检索词规则,请审核员标记/忽略该次结果(未据此收任何卡)。Euromonitor 检索词来自前文搜索结果。NSO 2016 PDF 打开后是空白调查表,无数据。Nielsen 搜索只得摘要,未收卡。",
+ "回显参数": {
+  "地区": "越南",
+  "截止日": "2016-12-31",
+  "模式": "回测",
+  "任务": "R106"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "格子结果": {
+  "兽医远程医疗与线上问诊|规模与采用": "查无:本轮未找到截止日以前的用户数、交易额或渗透率;搜到的融资和调查多为 2020 年以后。",
+  "兽医远程医疗与线上问诊|单位经济": "查无:截止日以前的单次问诊价格、抽成资料本轮未找到,搜到的价格(如订阅月费)均为事后资料。",
+  "兽医远程医疗与线上问诊|用户行为": "部分:新增兽医端小样本调查(R208-009,事后刊出,可信度低);宠物主人端截止日以前调查未找到。",
+  "宠物医疗保险|制度": "部分:NAIC 2019 年 3 月设立宠物保险工作组(R208-011,仅搜索摘要,NAIC 网站拒绝程序访问)。",
+  "宠物医疗保险|参照国对应": "部分:新增英国 ABI 平均理赔额、平均保费(R208-012,媒体转述 ABI 数据);ABI 原稿未找到。",
+  "兽医费用分期与支付金融|规模与采用": "满足:Synchrony 2018 年报给出 CareCredit 消费额、账户数、服务点数及 AVMA 背书(R208-001、002,一手;全专科口径,未单列兽医)。",
+  "兽医费用分期与支付金融|单位经济": "满足:年报给出收入构成和收益率(R208-003,一手)+ dvm360 分期条款(R208-006)。",
+  "兽医费用分期与支付金融|用户行为": "部分:只有 dvm360 定性描述(R208-007);截止日以前的宠物主人使用分期的调查未找到(搜到的调查为 2024–2025 年)。",
+  "宠物美容|规模与采用": "部分:本轮未新增美国规模数字;只补了英国 Pets at Home 美容量(R208-013,归参照国对应)。",
+  "宠物美容|单位经济": "部分:BLS CPI“宠物服务”分项同比 +3.5%(R208-008,官方统计,但不单列美容);单次美容价格的截止日前调查未找到。",
+  "宠物美容|用户行为": "查无:本轮未找到新的截止日以前调查(检索词见下)。"
+ },
+ "新方向": [
+  {
+   "方向": "远程诊疗监管门槛:各州是否允许远程建立兽医-客户-患者关系(VCPR),AAVSB 2018 年示范规则与 AVMA 立场分歧",
+   "来源": "https://bmcvetres.biomedcentral.com/track/pdf/10.1186/s12917-019-2219-8",
+   "发布日期": "2019-12-30(事后资料,所述事实为 2018 年)"
+  },
+  {
+   "方向": "兽医分期嵌入诊所管理软件(支付金融与诊所 SaaS 结合)",
+   "来源": "https://www.synchrony.com/downloads/DentalAndVeterinaryPracticeManagementSoftwareSolutions-2018-12-17.pdf",
+   "发布日期": "2018-12-17"
+  }
+ ],
+ "检索词": [
+  "pet owners veterinary costs financing payment plan survey 2018",
+  "veterinary practices third-party financing healthcare credit card pet owners 2019 annual report veterinary",
+  "CareCredit veterinary 2018 annual report 10-K enrolled veterinary practices",
+  "Synchrony Financial 2018 Form 10-K CareCredit platform purchase volume veterinary",
+  "Pets at Home annual report 2019 Groom Room revenue grooming salons services",
+  "Pets at Home preliminary results 52 weeks to 28 March 2019 grooming revenue RNS",
+  "average cost professional dog grooming United States 2018 survey price per groom groomer income",
+  "veterinary telemedicine survey pet owners percent would use virtual vet visit 2018 OR 2019",
+  "AVMA 2018 survey veterinarians percent practices offering telemedicine telehealth adoption",
+  "pet insurance model act state insurance regulators working group draft 2019 pre-existing condition waiting period",
+  "ABI pet insurance claims 2018 record £785 million press release",
+  "veterinary telehealth startup 2018 2019 raises funding price per video consult subscription pet owners users",
+  "取数工具:pet services consumer price index United States / consumer price index BLS / veterinarian services;序列 BLS/cu/CUUR0000SS62053、CUUR0000SS62054、CUUR0000SA0"
+ ],
+ "具名词出处": [
+  {
+   "词": "CareCredit",
+   "出处": "https://www.dvm360.com/view/the-benefits-of-thirdparty-financing(2017-08-30)"
+  },
+  {
+   "词": "Synchrony Financial",
+   "出处": "https://www.synchrony.com/downloads/DentalAndVeterinaryPracticeManagementSoftwareSolutions-2018-12-17.pdf"
+  },
+  {
+   "词": "10-K / 2018",
+   "出处": "同上新闻稿称 CareCredit 为 Synchrony 上市公司业务;年报为通用公司披露名称"
+  },
+  {
+   "词": "Pets at Home / Groom Room",
+   "出处": "卡片 R106-012"
+  },
+  {
+   "词": "28 March 2019",
+   "出处": "上一条检索结果(Pets at Home FY19 业绩摘要)"
+  },
+  {
+   "词": "AVMA",
+   "出处": "卡片 R104-009 来源(AVMA JAVMA News)及 Synchrony 10-K"
+  },
+  {
+   "词": "ABI / £785 million",
+   "出处": "卡片 R114-014"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 18,
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ },
+ "不可达": [
+  "lse.co.uk(Pets at Home FY19 RNS,403)",
+  "investegate.co.uk(需确认投资者身份,未取到正文)",
+  "ncbi.nlm.nih.gov(403)",
+  "content.naic.org(403)",
+  "gtlaw.com(403)",
+  "propertycasualty360.com(403)",
+  "faegrebd.com(403)"
+ ]
+}

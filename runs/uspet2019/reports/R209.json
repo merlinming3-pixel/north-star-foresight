@@ -1,0 +1,86 @@
+{
+ "格子结果": {
+  "宠物寄养、宠物酒店与日托|规模与采用": "满足:人口普查局 SAS 官方收入序列(2017 年 53.5 亿美元)+ PetSmart 10-K 服务收入与 199 家宠物酒店 + BLS 消费支出二次分析(78.7 亿美元,+19.9%)。",
+  "宠物寄养、宠物酒店与日托|用户行为": "部分:新增 Ipsos 2018-12 抽样调查(77% 会寄养或请看护);仍缺一手的实际使用频次数据。",
+  "宠物训练|规模与采用": "部分:只有含训练在内的服务业合计规模(SAS、PetSmart、BLS CE)与 BLS 训练师就业 14,830 人;未找到截止日前单独的训练市场规模或渗透率。",
+  "宠物训练|单位经济": "部分:BLS OES 训练师工资(成本侧,平均时薪 16.95 美元,宠物店内 11.80 美元);截止日前有日期的训练课价格查无(找到的价格页均为截止日后)。",
+  "宠物训练|用户行为": "部分:Purina 调查摘要(训练是养狗首要难题 15%)+ 普渡论文(未上服从课是弃养首要可改变风险因素,68.1%);两份都较旧,缺近年的参课率调查。",
+  "遛狗与上门看护(按需平台)|制度": "满足:旧金山 2013 年起商业遛狗许可制(联邦公报)、Presidio Trust 规则、NPS 许可费用/保险/培训条款,均为一手;旧金山法规原文网站拒绝程序访问。",
+  "遛狗与上门看护(按需平台)|参照国对应": "满足:英格兰 SI 2018/486(家庭寄养、日托许可,含'安排提供'和收佣金者,一手)+ 里士满遛狗 4 只上限与许可(高等法院维持)。"
+ },
+ "新方向": [
+  {
+   "方向": "带宠出行与宠物友好住宿(50% 养宠者会为带宠物选酒店;13% 承认把宠物称作辅助动物带上飞机)",
+   "来源": "https://www.ipsos.com/en-us/news-polls/travelling-with-pets-can-cause-family-strife",
+   "发布日期": "2018-12-19"
+  },
+  {
+   "方向": "地方政府对职业遛狗/寄养的许可与数量上限,可能抬高按需平台兼职服务者的门槛",
+   "来源": "https://www.govinfo.gov/content/pkg/FR-2014-08-19/html/2014-19514.htm",
+   "发布日期": "2014-08-19"
+  }
+ ],
+ "检索词": [
+  "Census \"812910\" pet care except veterinary services receipts establishments",
+  "San Francisco professional dog walker permit ordinance requirements",
+  "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018 dog day care home boarding",
+  "survey percent of dog owners took dog to obedience training class 2018 APPA",
+  "PetSmart 10-K services sales grooming training PetsHotel boarding Doggie Day Camp number of hotels",
+  "2018 survey pet owners travel leave dog boarding kennel pet sitter percent use",
+  "dog training services industry revenue United States 2018 number of businesses growth",
+  "professional dog walker licence council Public Spaces Protection Order maximum six dogs 2018",
+  "average cost group dog obedience class six weeks private dog training session price 2018",
+  "Association of Professional Dog Trainers member survey rates charged private lesson group class income trainers",
+  "pet store chain dog training six-week class price news 2017 2018 trainers paid",
+  "study dogs attended obedience classes relinquishment shelter risk owners percentage United States",
+  "取数工具:pet care services revenue United States"
+ ],
+ "具名词出处": [
+  {
+   "词": "812910 / Census",
+   "出处": "记忆(NAICS 行业代码与人口普查局,行业通用口径)"
+  },
+  {
+   "词": "San Francisco",
+   "出处": "记忆(城市名,用于找美国地方遛狗法规)"
+  },
+  {
+   "词": "Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018",
+   "出处": "记忆(参照国法规名)"
+  },
+  {
+   "词": "APPA",
+   "出处": "R115-006(https://www.petage.com/appa-releases-annual-spending-figures-and-national-pet-owners-survey-results/)"
+  },
+  {
+   "词": "PetSmart / PetsHotel / Doggie Day Camp",
+   "出处": "记忆(公司与服务名)"
+  },
+  {
+   "词": "Public Spaces Protection Order",
+   "出处": "记忆(英国法律工具名)"
+  },
+  {
+   "词": "Association of Professional Dog Trainers",
+   "出处": "记忆(行业协会名)"
+  },
+  {
+   "词": "six weeks / six dogs / 2017 2018",
+   "出处": "six weeks、six dogs 来自记忆的通行做法;年份为截止日前年份"
+  }
+ ],
+ "检索次数": 12,
+ "打开原文次数": 18,
+ "不可达": [
+  "codelibrary.amlegal.com(旧金山卫生法第 39 条,403 拒绝程序访问)",
+  "rover.com 新闻稿页(403)",
+  "federalregister.gov(要求人工验证,改用 govinfo.gov 同一文件)"
+ ],
+ "回显参数": {
+  "问题原文": "站在 2019 年 6 月 30 日,美国宠物行业(宠物食品与用品、兽医与健康服务、保险及其他服务)在 2019 年下半年到 2022 年会出现哪些新的商业形态?哪些会成功、哪些会失败,为什么?宠物主人的观念和消费方式会怎样变化,又怎样影响这些形态?(成败看市场份额、实际经济价值和其他价值)",
+  "地区": "美国",
+  "截止日": "2019-06-30",
+  "时间窗": "2019-07–2022",
+  "模式": "回测"
+ }
+}
