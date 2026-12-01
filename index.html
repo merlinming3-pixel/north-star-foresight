@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>北极星前瞻预测 · North Star Foresight</title>
+<meta name="description" content="多智能体行业前瞻推演:每个判断都挂着可核对的证据卡。A multi-agent framework for evidence-based industry foresight.">
+<meta property="og:title" content="北极星前瞻预测 · North Star Foresight">
+<meta property="og:description" content="多智能体行业前瞻推演:每个判断都挂着可核对的证据卡。">
+<style>
+:root{--bg:#f6f6f3;--panel:#fff;--ink:#1c1c1a;--muted:#62625c;--line:#e2e2dc;--accent:#2557d6;--chip:#eef2fd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151513;--panel:#1f1f1c;--ink:#ecece6;--muted:#a3a39b;--line:#33332e;--accent:#7ea2ff;--chip:#232b40}}
+:root[data-theme="dark"]{--bg:#151513;--panel:#1f1f1c;--ink:#ecece6;--muted:#a3a39b;--line:#33332e;--accent:#7ea2ff;--chip:#232b40}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:48px 16px 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 6px;font-size:17px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 40px}
+.btn{display:inline-block;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid var(--line);color:var(--ink);background:var(--panel)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+h2{font-size:22px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-bottom:44px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.card img{width:100%;height:190px;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:#fff}
+.card .t{padding:14px 16px 16px;display:grid;gap:6px}
+.card b{font-size:16px;line-height:1.4}
+.card span{color:var(--muted);font-size:14px}
+.tag{justify-self:start;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--chip);color:var(--accent);font-weight:600}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.mini{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit}
+.mini b{display:block}
+.mini span{color:var(--muted);font-size:14px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>北极星前瞻预测 · North Star Foresight</h1>
+  <p class="sub">把一个模糊的商业问题,变成一份有依据、可证伪的行业前瞻判断。</p>
+  <p class="sub">Turning a vague business question into evidence-backed, falsifiable industry foresight.</p>
+  <div class="links">
+    <a class="btn primary" href="https://github.com/merlinming3-pixel/north-star-foresight">GitHub 仓库 · Repository</a>
+    <a class="btn" href="backtests/">回测证据库 · Backtests</a>
+  </div>
+
+  <h2>在线证据库 · Evidence libraries</h2>
+  <p class="lead">每一份都能点开每个判断,看它依赖哪些格子、哪些证据卡,以及卡片的原文链接与发布日期。<br>Click any judgment to see the evidence cards behind it.</p>
+  <div class="grid">
+    <a class="card" href="aitrade2026/"><img src="images/landscape_aitrade2026.png" alt="AI 时代中国线上交易方式:未来形态全景"><div class="t"><span class="tag">正式报告 · 中国</span><b>AI 时代中国线上交易方式(2026–2030)</b><span>1,194 张证据卡 · 25 种形态</span></div></a>
+    <a class="card" href="aisocial2026/"><img src="images/landscape_aisocial2026.png" alt="AI 时代美国社交媒体与内容产业:未来形态全景"><div class="t"><span class="tag">正式报告 · 美国</span><b>AI 时代美国社交媒体与内容产业(2026–2030)</b><span>1,285 张证据卡 · 26 种形态 + 6 个定制专题</span></div></a>
+    <a class="card" href="aiperson2026/"><img src="images/landscape_aiperson2026.png" alt="AI 时代中国个人的工作、学习、社交与娱乐:未来形态全景"><div class="t"><span class="tag">正式报告 · 中国</span><b>AI 时代中国个人的工作、学习、社交与娱乐(2026–2030)</b><span>2,444 张证据卡 · 38 组形态</span></div></a>
+    <a class="card" href="uspet2019/"><img src="images/landscape_uspet2019.png" alt="美国宠物行业回测:未来形态全景"><div class="t"><span class="tag">回测 · 美国</span><b>美国宠物行业(站在 2019 年 6 月,推 2019–2022)</b><span>951 张证据卡 · 24 种形态</span></div></a>
+  </div>
+
+  <h2>全部回测 · All backtests</h2>
+  <p class="lead">站在过去某一天推演,不用之后的资料,再和真实结果盲评对账(满分 48)。含封存清单与打分。</p>
+  <div class="row">
+    <a class="mini" href="backtests/"><b>回测证据库</b><span>印尼、巴西、越南、韩国、韩国重跑、美国宠物</span></a>
+    <a class="mini" href="uspet2019_en/"><b>Pet industry backtest (English)</b><span>US pet industry evidence library in English</span></a>
+    <a class="mini" href="https://github.com/merlinming3-pixel/north-star-foresight/tree/main/docs"><b>回测复盘</b><span>每次回测的得分、教训与规则修订</span></a>
+  </div>
+
+  <footer>
+    许可:PolyForm Noncommercial 1.0.0,禁止商业使用 · Non-commercial use only.<br>
+    联系 / Contact:<a href="mailto:18211131052@163.com">18211131052@163.com</a> · <a href="https://github.com/merlinming3-pixel/north-star-foresight">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
